@@ -1,0 +1,2132 @@
+Typing Fishing — THIRD-PARTY NOTICES / 素材・ソフトウェアの権利表示
+
+Game itself: no reuse license granted / ゲーム本体はライセンスなし。All rights reserved in copyrightable portions.
+This restriction does not apply to the separately licensed materials below. Statutory exceptions remain unaffected.
+No additional restrictions or DRM are imposed on CC materials. Display crops of BY-SA images retain their exact image license.
+Creators and institutions do not endorse this game. Source copyright/permission records are evidence, not a warranty of ownership.
+
+IMAGE ATTRIBUTIONS / 画像別の出典（200件）
+
+assets/fish/photo-starfish.jpg
+CSIRO ScienceImage 874 Asterias amurensis Northern Pacific Seastar.jpg
+Creator: division, CSIRO
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_874_Asterias_amurensis_Northern_Pacific_Seastar.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0/
+Required attribution: CSIRO
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 701d756c08b47503e3dc8ed7a551e3fe6e3af5dacb7f038fecb3995bb790a6ce
+
+assets/fish/photo-trachurus-japonicus.jpg
+Trachurus japonicus.jpg
+Creator: http://opencage.info/
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Trachurus_japonicus.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 34ce3f7a91ffca8c8bc2780a60cb2446def95cd14b633cc47ccfc7147462fdec
+
+assets/fish/photo-sardinops-melanostictus.jpg
+Sardinops melanostictus Iwaki1.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sardinops_melanostictus_Iwaki1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 3f9b45fe6dda119cca5e3a2c9b0076bda289fb44c7f60d13e9d70c23ba1d4717
+
+assets/fish/photo-engraulis-japonicus.jpg
+Engraulis japonicus 01.JPG
+Creator: Kingfisher
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Engraulis_japonicus_01.JPG
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 3986006d1a91708e06ddc7ce55b30d0ebacec9414715c2c9c8840eb66062c64f
+
+assets/fish/photo-etrumeus-micropus.jpg
+UrumeIS.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:UrumeIS.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 486f1efb8a59062f41062b1f8adee3d5dbe64cad3ae1c8e4d103dd5add25bc9b
+
+assets/fish/photo-scomber-japonicus.jpg
+Scomber japonicus Mackrel! (5625008836).jpg
+Creator: Brian Gratwicke from DC, USA
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scomber_japonicus_Mackrel!_(5625008836).jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 84c9879f4f72ccd369ecdfe7cbd1e23b959c16e89f7d222ec80a4cb9c4a1acfd
+
+assets/fish/photo-scomber-australasicus.jpg
+Scomber australasicus - IMG 9102.jpg
+Creator: Brian Gratwicke
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scomber_australasicus_-_IMG_9102.jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 8596670d7fb8c424a06ec6839dedb365e12b5afdfa68c967d6a4c710b1e7b92e
+
+assets/fish/photo-konosirus-punctatus.jpg
+Konosirus punctatus.JPG
+Creator: 四葉亭四迷
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Konosirus_punctatus.JPG
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 3d646a5779db4055913a810325eb55dcc24e60c7dff49b221fffb07e82ed1ef9
+
+assets/fish/photo-sardinella-zunasi.jpg
+Sardinella zunasi Katsurahama Aquarium1.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sardinella_zunasi_Katsurahama_Aquarium1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 88a7d860a67d631a4209590fc08ce11c4affb5053a6ec232975c0dcfce214f86
+
+assets/fish/photo-mugil-cephalus.jpg
+Mugil cephalus 251553194.jpg
+Creator: Nathan Ruser
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Mugil_cephalus_251553194.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 21a10686bfb9befc0f360710e0b680548cf9a0887138671f370e44c63da9c98e
+
+assets/fish/photo-chelon-haematocheilus.jpg
+Liza haematocheila by OpenCage.jpg
+Creator: OpenCage
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Liza_haematocheila_by_OpenCage.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 301131bc8f709bedd0d2dd0d1f7e88b0c6ebf79069776fdbdcb6206a42488ac0
+
+assets/fish/photo-hyporhamphus-sajori.jpg
+Hyporhamphus sajori.jpg
+Creator: Kwun H, Park J, Kim H, Kim J, Park H (2017) Checklist of the tidal pool fishes of Jeju Island, Korea. ZooKeys 709: 135-154. https://doi.org/10.3897/zookeys.709.14711
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Hyporhamphus_sajori.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 9f322c1eb345fc9b6e602d375e521ba0e231370fddc2ece8de2d41ce3252eeb5
+
+assets/fish/photo-tylosurus-crocodilus.jpg
+Cropped version of Tylosurus crocodilus crocodilus Réunion.jpg
+Creator: Philippe Bourjon (original file)
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Cropped_version_of_Tylosurus_crocodilus_crocodilus_R%C3%A9union.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: a25ea9d2f7694320c8bb2a93f6890f881e3760a80b6de23179fd5ae44a350f74
+
+assets/fish/photo-cheilopogon-agoo.jpg
+iNaturalist photo 211208586
+Creator: WATANABE Hitoshi 渡辺仁
+Collection: Individual photographers / iNaturalist
+Source: https://www.inaturalist.org/photos/211208586
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: c9981e6b8fa4e1a5f9fa59725eb8cf004a2fc060c95bfcf243d73d6ebc141ea1
+
+assets/fish/photo-acanthogobius-flavimanus.jpg
+Acanthogobius flavimanus.jpeg
+Creator: Bill Stagnaro
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Acanthogobius_flavimanus.jpeg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: b3b4212e543a8a724b9fb8443603dccfb80349eb149ff8bbdc20621611cd737c
+
+assets/fish/photo-sillago-japonica.jpg
+ShiroGSiop.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:ShiroGSiop.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 460debb7f21460b52374bed91e11648b456202edf7b4381a7621cb7be7a5822b
+
+assets/fish/commons-suggrundus-meerdervoortii.jpg
+Iconographia Zoologica, UBA01 IZ13300037, Fig. 3: Platycephalus Meerdevoortii
+Creator: Illustrator not identified in source; Iconographia Zoologica
+Collection: Special Collections, University of Amsterdam / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pterois_volitans_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ13300037.tif
+License: PD-old — https://commons.wikimedia.org/wiki/Commons:Public_domain
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 6a3fa2dc3ca850760be8df6d129c1ac1306d35ece74c41867cebcfded634f11e
+
+assets/fish/photo-platycephalus-indicus.jpg
+Platycephalus indicus, Taiwan.JPG
+Creator: Micromesistius
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Platycephalus_indicus,_Taiwan.JPG
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 8aad03d51b88a795dd8586fb8114a57ba9f023ba7bd74d46079bf08addfb657f
+
+assets/fish/photo-pennahia-argentata.jpg
+Pennahia argentata Uotto.jpg
+Creator: タウナギ
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pennahia_argentata_Uotto.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 39647831f7720fc18fe2a21065e8f9dcc3bc11f0ca930d4157a00367e082fe4f
+
+assets/fish/research-nibea-mitsukurii.png
+Reproductive characteristics and suitability of sterile dead end knockout nibe croaker as a recipient for intraperitoneal germ cell transplantation (Figure 9)
+Creator: Ryosuke Yazawa; Kyoichiro Saitoh; Akihiro Yamauchi; Onur Eyuboglu; Kana Ozawa; Wataru Kawamura; Tetsuro Morita; Yutaka Takeuchi; Goro Yoshizaki
+Collection: Research authors / Research Square
+Source: https://doi.org/10.21203/rs.3.rs-3996577/v1
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Photograph. The embedded image was extracted from the original PDF; the captive offspring in Figure 9 are enlarged for display. Colors and shapes have not been altered.
+SHA-256: 4d857305aa687149da77c413cce1dafc95082eeb23f0320a6cba0edf8b37cd8b
+
+assets/fish/photo-acanthopagrus-schlegelii.jpg
+Acanthopagrus schlegelii.JPG
+Creator: TMDSA
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Acanthopagrus_schlegelii.JPG
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: e528ca1129a4179d740df487e2e689731a8eabc4f682eded81770e8ba6abd1ad
+
+assets/fish/photo-acanthopagrus-latus.jpg
+Acanthopagrus latus - Wang J.P. - 585588928.jpeg
+Creator: Wang J.P.
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Acanthopagrus_latus_-_Wang_J.P._-_585588928.jpeg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 3f392c41fe226daa12d78155a5f2f0f8d160331b3c6049002a106019ad72a010
+
+assets/fish/photo-rhabdosargus-sarba.jpg
+Rhabdosargus sarba Uotto.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Rhabdosargus_sarba_Uotto.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 3b40661a0af02cfef02745cf1d0d4bb8527c7365746927f7679a4ba5ed5df98d
+
+assets/fish/photo-pagrus-major.jpg
+Pagrus major ioworld.jpg
+Creator: タウナギ
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pagrus_major_ioworld.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 2bacd4674a0bf9402d44241f8eba388e7446f056eb46ba4c6aab1102dddf76e7
+
+assets/fish/photo-evynnis-tumifrons.jpg
+Evynnis japonica Marinepia.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Evynnis_japonica_Marinepia.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 1a6f7fc5bbeeea67d939ee7e1b3114268456ab4130cdb49dd0a6050042efb4b7
+
+assets/fish/photo-dentex-hypselosomus.jpg
+Dentex tumifrons Kyoto aquarium 1.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Dentex_tumifrons_Kyoto_aquarium_1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 58c4492ba2ed1e62e22c57dbadd099fabda18090c6f28e77ef9df09c026dc642
+
+assets/fish/photo-lateolabrax-japonicus.jpg
+Lateolabrax japonicus Iwaki.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Lateolabrax_japonicus_Iwaki.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 25518bdde03c75372fb9441a2af8d0f13bafe8fb54258c102e3efc6b52dbc03b
+
+assets/fish/photo-lateolabrax-latus.jpg
+Lateolabrax latus Katsurahama1.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Lateolabrax_latus_Katsurahama1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 80a9c868576ad154d068562f3b29a14317cfc7933a7d05202895ca785a4fa9ae
+
+assets/fish/photo-girella-punctata.jpg
+Girella punctata 452207716.jpg
+Creator: Nicola Crockford
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Girella_punctata_452207716.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: f39ee687b58d62f5e7ea3aacfa9316bdaa07a704e586c9a5d0df09f54a6abd2a
+
+assets/fish/photo-girella-leonina.jpg
+Onaga.jpg
+Creator: No machine-readable author provided. Guitar snufkin assumed (based on copyright claims).
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Onaga.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 82e40efb1374d507b321bd237d7b82a30670ec3fced5a98257122518ac8f5253
+
+assets/fish/photo-ditrema-temminckii.jpg
+UmiTG.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:UmiTG.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: a1366c0d4148c56a2e3bf3caced254dcff51fe3d5ed8c4a917b7f0bdbcf70bd8
+
+assets/fish/photo-parapristipoma-trilineatum.jpg
+Isaki0912.jpg
+Creator: ふうけ
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Isaki0912.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: f7a6df945750d306c32b4e3c402835190f756dc0331d498a35de61c16ab99370
+
+assets/fish/photo-labracoglossa-argentiventris.jpg
+タカベ.jpg
+Creator: Temochiz
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%82%AB%E3%83%99.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 4b2ba7764b31633f0b994d76d69a8a04c382ea0244b0931945dfbc15a453aa1e
+
+assets/fish/photo-rhyncopelates-oxyrhynchus.jpg
+Rhynchopelates oxyrhynchus Wakayama.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Rhynchopelates_oxyrhynchus_Wakayama.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: fd451a5ba31cfe9d7ded66874f61a8fb1e1885c6c173de77ea06968f494fb77d
+
+assets/fish/photo-microcanthus-strigatus.jpg
+Microcanthus strigatus Marinepia.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Microcanthus_strigatus_Marinepia.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 2cc85275dc55e28fbd54e212e5cd9d119ae04ff6a4446d0fdbf63936024c6c29
+
+assets/fish/photo-oplegnathus-fasciatus.jpg
+Striped beakfish Oplegnathus fasciatus.jpg
+Creator: opencage
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Striped_beakfish_Oplegnathus_fasciatus.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 378d6c115a9761f2be34f9a840e929d876e3889739d747a4967c2eff08e6bfcf
+
+assets/fish/photo-oplegnathus-punctatus.jpg
+Oplegnathus punctatus.jpg
+Creator: Dr. Dwayne Meadows, NOAA/NMFS/OPR
+Collection: NOAA / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Oplegnathus_punctatus.jpg
+License: PD-USGov-NOAA — https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 4dde5648dce4d463b0d48ee385d9cc4cf945f53710d6ce7274d3ec1abe5da109
+
+assets/fish/photo-stephanolepis-cirrhifer.jpg
+Stephanolepis cirrhifer.jpg
+Creator: Daiju Azuma
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Stephanolepis_cirrhifer.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 2526ff3aca0a1d40a082c1c70515fe1e93c650ecc1829d216d85d7dbe42918db
+
+assets/fish/photo-thamnaconus-modestus.jpg
+Thamnaconus modestus Enoshima 01.jpg
+Creator: ARandomName123
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Thamnaconus_modestus_Enoshima_01.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: e359416cdee5b186bde0fcc5d2f661350bf14dc54e882a089aaa573e0430661f
+
+assets/fish/photo-aluterus-monoceros.jpg
+Aluterus monoceros 270850876.jpg
+Creator: Fernando Sessegolo
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Aluterus_monoceros_270850876.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: aa5e59e583a4b8e3a739963704af2c042965752aa327d0f509706755039818b8
+
+assets/fish/photo-takifugu-alboplumbeus.jpg
+Takifugu alboplumbeus Marinepia.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Takifugu_alboplumbeus_Marinepia.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 437eae0245b612b325bafb8647a419b450192a5285653f033e4461eae5fd589b
+
+assets/fish/photo-diodon-holocanthus.jpg
+Diodon holocanthus 347145500.jpg
+Creator: Sue Carnahan
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Diodon_holocanthus_347145500.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: fa47f51a57cbeef3ffcc7d4ded5d758d13d9d45d00312dbe2d46c13278f214d2
+
+assets/fish/photo-parajulis-poecilepterus.jpg
+Japan fish, Parajulis poecilepterus (15578947798).jpg
+Creator: harum.koh from Kobe city, Japan
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Japan_fish,_Parajulis_poecilepterus_(15578947798).jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: d6ec83e4c0d2f9188aeb3fe8932c521ba41a86295af8583ce7896d255a1cc28c
+
+assets/fish/photo-halichoeres-tenuispinis.jpg
+HonBRmesu.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:HonBRmesu.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 8c2e7ee322c337ad666308d9ed64119d1c2233ae57758a6da6cc2fb236ef34f7
+
+assets/fish/photo-thalassoma-cupido.jpg
+NishikiBR.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:NishikiBR.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: a107460ff8a84d1d208dc0bd9d3c5d69ab4b08b74f96ef7d58e41340275181a5
+
+assets/fish/photo-semicossyphus-reticulatus.jpg
+Semicossyphus reticulatus Marinepia1.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Semicossyphus_reticulatus_Marinepia1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: ea2693e33ac97e3c4e9d83fbcb0076724b38b35d9002179c7cadb5ced6aa11dd
+
+assets/fish/photo-pteragogus-aurigarius.jpg
+OhaguroBRnup.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:OhaguroBRnup.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 0783071bb0d666db33c1f44a44766c019a7eff25d39041fa9b5b36c32e1995d4
+
+assets/fish/photo-siganus-fuscescens.jpg
+Siganus fuscescens.jpg
+Creator: Chaloklum Diving
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Siganus_fuscescens.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 57169591d95cbc7b29b30454d59e4a09346b9e581a3d31965f9ea0f37c5a7a9a
+
+assets/fish/photo-prionurus-scalprum.jpg
+Prionurus scalprum by OpenCage.jpg
+Creator: OpenCage
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Prionurus_scalprum_by_OpenCage.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: c4cbee08e0b298e4e3b961363ddb874a1eae2ece26fc5016556e8f0719072d98
+
+assets/fish/photo-goniistius-zonatus.jpg
+Goniistius zonatus 710859203.jpg
+Creator: Andra Waagmeester
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Goniistius_zonatus_710859203.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 513699f26b0c62524a356897e1f72339415bb04616cc4d14cdff627c85cb57ac
+
+assets/fish/photo-goniistius-zebra.jpg
+Migimaki.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Migimaki.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 177d4b0955c2dd42925c0fdbc8c487d59af4645eceb8d19cf7d18f011007b60c
+
+assets/fish/photo-sebastiscus-marmoratus.jpg
+Sebastiscus marmoratus Kasai.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sebastiscus_marmoratus_Kasai.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 4f3737ac567c4d62a13d8ea2d20f9b327106aacdf8c811def7ecf5b05096a078
+
+assets/fish/photo-sebastes-schlegelii.jpg
+Sebastes schlegelii by OpenCage 2.jpg
+Creator: OpenCage
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sebastes_schlegelii_by_OpenCage_2.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Required attribution: OpenCage
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: b346bc24fdd874ddb09fa146c4ff955bad3edcb1c6cc9dd19a54d37bd7b83b67
+
+assets/fish/photo-sebastes-pachycephalus.jpg
+Sebastes pachycephalus Nagisa.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sebastes_pachycephalus_Nagisa.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: ce8021adec9ca94d4302bb9e3e83fd47268bbf242d51124b1777bb08854a5ccd
+
+assets/fish/photo-sebastes-cheni.jpg
+Sebastes cheni.JPG
+Creator: ゆうき315
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sebastes_cheni.JPG
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 5f5407ffbd7b360d886cd0980af5960634dd40124146c0ce02b084ef367abff2
+
+assets/fish/photo-hexagrammos-otakii.jpg
+Hexagrammos otakii.jpg
+Creator: OpenCage
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Hexagrammos_otakii.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: acbd5de5beccbe3a6143d1a38bc302ed9481fbcf86d11bf99d42989fc48d5eff
+
+assets/fish/photo-hexagrammos-agrammus.jpg
+Hexagrammos agrammus catched at Jeju Island.jpg
+Creator: Jjw
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Hexagrammos_agrammus_catched_at_Jeju_Island.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: e1a590e994812605483af21457b63ade4cca812b97c3bae4e7af9b29c9d753c6
+
+assets/fish/photo-epinephelus-akaara.jpg
+Epinephelus akaara Toba.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Epinephelus_akaara_Toba.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 4f4cf30e49aaee924f86f6ea094ec308b67bcdc9f15e833cdba8dfd94dbf90d3
+
+assets/fish/photo-hyporthodus-septemfasciatus.jpg
+Epinephelus septemfasciatus Kaikyokan.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Epinephelus_septemfasciatus_Kaikyokan.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: df245667e102f8303c8ea7dd358a7beaa0723ea786f6834ba44bb7738d7735c2
+
+assets/fish/photo-epinephelus-bruneus.jpg
+Epinephelus bruneus at NPA.jpg
+Creator: ふうけ
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Epinephelus_bruneus_at_NPA.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 25715fdc02e68edb1d16da7ca1582db3e5f60a0139aec22922b45fb0e6116e89
+
+assets/fish/photo-epinephelus-fasciatus.jpg
+Epinephelus fasciatus 325947070.jpg
+Creator: portioid
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Epinephelus_fasciatus_325947070.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 770c47b066c339a810cfe4904f07e420fc7336e38f084250a37addf044750d6f
+
+assets/fish/photo-epinephelus-areolatus.jpg
+Epinephelus areolatus 628334316.jpg
+Creator: Chao 江星辰
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Epinephelus_areolatus_628334316.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 71aa4c5e4f0c662f49d22dfa0abab13644697937bc9f87d03a0b253c8f99f055
+
+assets/fish/photo-paralichthys-olivaceus.jpg
+Flounder that came to eat the feed in the fish farm (Ibaraki Prefecture Aquaculture Center).jpg
+Creator: 小石川人晃
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Flounder_that_came_to_eat_the_feed_in_the_fish_farm_(Ibaraki_Prefecture_Aquaculture_Center).jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 2bdde0ee8ca971e2c914b170ba6e505337255424355bfa2170516430b78056a7
+
+assets/fish/photo-pseudopleuronectes-yokohamae.jpg
+Pseudopleuronectes yokohamae Kaikyokan.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pseudopleuronectes_yokohamae_Kaikyokan.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 4602d9924ebc77da88685589151642dcc983a6162b7cbc37e4552b8f531c4ec1
+
+assets/fish/photo-platichthys-bicoloratus.jpg
+Kareius bicoloratus Uotto.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Kareius_bicoloratus_Uotto.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: b38b8c4444f52c754b43f9d6ea1776d5b36ab6683e369faf92cf4c22304b56e5
+
+assets/fish/photo-pseudopleuronectes-herzensteini.jpg
+iNaturalist photo 345517403
+Creator: りなべる
+Collection: Individual photographers / iNaturalist
+Source: https://www.inaturalist.org/photos/345517403
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) りなべる, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 1adb03e1a248621a644859a962f67081457874fd723ee3538a610f165b8665b5
+
+assets/fish/photo-chelidonichthys-spinosus.jpg
+Hobou.jpg
+Creator: Izuzuki
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Hobou.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 57435363ce10b9a25f71a4471ff0207911a8727875f930c51dc32619cb7cf544
+
+assets/fish/photo-lepidotrigla-microptera.jpg
+Lepidotrigla microptera.jpg
+Creator: AlexVG12
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Lepidotrigla_microptera.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 03a5db283c905968a1e0d66f18fb462fb85925df62e3892ef907f8997766f8f5
+
+assets/fish/photo-zeus-faber.jpg
+Saint-Pierre (Zeus faber) (Ifremer 00555-66734 - 44444).jpg
+Creator: Olivier Dugornay (Ifremer)
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Saint-Pierre_(Zeus_faber)_(Ifremer_00555-66734_-_44444).jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: d7240493eddadb2146ada1e76aae2ff3b24be84aee13d86976d5196551ecd4dc
+
+assets/fish/photo-seriola-quinqueradiata.jpg
+Seriola quinqueradiata.jpg
+Creator: re_nebel
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Seriola_quinqueradiata.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: b703cee07918f38c597eb1bd61cfdb49fb03032d00c57a480d00385997fd8f58
+
+assets/fish/photo-seriola-lalandi.jpg
+Kingfish.jpg
+Creator: Nholtzha
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Kingfish.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 31f4c81e3264869d3db2b94ef11587507234bf39070a31d7fb1bb9e66d95d0f6
+
+assets/fish/photo-seriola-dumerili.jpg
+Seriola dumerili Gibraltar.jpg
+Creator: nick88
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Seriola_dumerili_Gibraltar.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 45aaf4c67ee14a1b19910c28fc1c84652e28efc9dad67058748f33a921e98733
+
+assets/fish/photo-pseudocaranx-dentex.jpg
+Pseudocaranx dentex 121376536.jpg
+Creator: Julien Renoult
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pseudocaranx_dentex_121376536.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: e2404c61c67d11e05930764659c9e2f1eecaf64d67be599f807b44539e82edf9
+
+assets/fish/photo-caranx-ignobilis.jpg
+Caranx ignobilis.jpg
+Creator: Dr. Dwayne Meadows, NOAA/NMFS/OPR
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Caranx_ignobilis.jpg
+License: PD-USGov-NOAA — https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 2e2f7ac047c9a7bdad0af42d0e56580df85e4f02fd7f5a7e078c6d562094fae8
+
+assets/fish/photo-katsuwonus-pelamis.jpg
+Katsuwonus pelamis Kagoshima.jpg
+Creator: タウナギ
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Katsuwonus_pelamis_Kagoshima.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: e040f9a8935e71e6614b2e9908bb20e849c93b1cdc35c324f233d49f5f3628c9
+
+assets/fish/photo-euthynnus-affinis.jpg
+Euthynnus affinis.jpg
+Creator: Mohammad Moazzam Khan
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Euthynnus_affinis.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: def6d1f4f1e193870f1e5cfa6cdb62f57851e7c17610ae268ef7d189529740af
+
+assets/fish/photo-scomberomorus-niphonius.jpg
+Scomberomorus niphonius.jpg
+Creator: re_nebel
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scomberomorus_niphonius.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 744b0d43d6fceee23b89e3798701f8125d612420fea75b6e6be953fd0d57f332
+
+assets/fish/photo-coryphaena-hippurus.jpg
+Dolphinfish (Coryphaena hippurus).jpg
+Creator: Brandi Noble
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Dolphinfish_(Coryphaena_hippurus).jpg
+License: PD-USGov-NOAA — https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 652eb0b669b0f44cc3c478791a5161bd3f82b9c9a29626c1b934a20c74347625
+
+assets/fish/kyoto-p397.jpg
+Fauna Japonica: Pisces
+Creator: C. J. Temminck & H. Schlegel; edited by P. F. von Siebold
+Collection: Graduate School of Science, Kyoto University (Biological Science Library)
+Source: https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002
+License: Kyoto-RMDA-Reuse — https://rmda.kulib.kyoto-u.ac.jp/reuse
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 20bef4ddc5d05a9ed699b27a876436e67f1f694db394f59fa0c6bdd7e4813b78
+
+assets/fish/photo-thunnus-orientalis.jpg
+Thunnus orientalis (Osaka Kaiyukan Aquarium).jpg
+Creator: OpenCage
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Thunnus_orientalis_(Osaka_Kaiyukan_Aquarium).jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 92add38fc4186d929eadf8da83a7cbfb9b43bdd05c89ae391e0211a4fc446d36
+
+assets/fish/photo-thunnus-albacares.jpg
+Banc de thons albacores (Thunnus albacares) (Ifremer 00568-68027 - 25177).jpg
+Creator: Marc Taquet
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Banc_de_thons_albacores_(Thunnus_albacares)_(Ifremer_00568-68027_-_25177).jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: af28501b4070759e13eb1ba20a62cc4de8ccad07424a1b1e1a2cdb9c7133d150
+
+assets/fish/photo-thunnus-obesus.jpg
+Thon obèse (Thunnus obesus) (Ifremer 00764-87617).jpg
+Creator: Hugues Evano (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement (RBE), F-97420 Le Port, France)
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Thon_ob%C3%A8se_(Thunnus_obesus)_(Ifremer_00764-87617).jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a267cd1b91fc9d14ef4253a2c826ad03d32fef21cb7536be4c5aadf378413d6c
+
+assets/fish/photo-thunnus-alalunga.jpg
+Thunnus alalunga.jpg
+Creator: User:Pvmoutside
+Collection: NOAA/NMFS / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Thunnus_alalunga.jpg
+License: PD-USGov-NOAA — https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA
+Required attribution: Original source: NOAA/NMFS. Uploaded by User:Pvmoutside; source crop by Vearthy (2021).
+Changes: The source includes a 2021 crop by Vearthy. The supplied JPEG is bundled unchanged and scaled for display. Colors and shapes have not been altered.
+SHA-256: 88b1e144980cd29fcdb77092e4c878504a5802dc8596904a032b0f60bd05dc95
+
+assets/fish/photo-xiphias-gladius.jpg
+Xiphias gladius in the sea.jpg
+Creator: sylvain_eichhorn
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Xiphias_gladius_in_the_sea.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: ed2a839bcfee9a932645776c6f1164e2528a3fb3b57a123bb6c29f7204a1a0b5
+
+assets/fish/photo-beryx-splendens.jpg
+Beryx splendens Marinepia.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Beryx_splendens_Marinepia.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: d536245a2c4020bba9d376c7132ec03717ab055b756a1574cf6d016ab81c97a5
+
+assets/fish/photo-doederleinia-berycoides.jpg
+Doederleinia berycoides 2022 Aug 22 02-29PM.jpeg
+Creator: Nesnad
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Doederleinia_berycoides_2022_Aug_22_02-29PM.jpeg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: b15996b1a05b48cd08b8d265e867bcd2e9412cf3fe2d089536f5123e7b8b8c0a
+
+assets/fish/photo-scombrops-boops.jpg
+Scombrops boops.jpg
+Creator: Miyasoup
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scombrops_boops.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a7802e8306f6193b241553e19d9368770c6b36fc591afe5864e6cc84f1695719
+
+assets/fish/photo-scombrops-gilberti.jpg
+Scombrops gilberti.jpg
+Creator: りなべる
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scombrops_gilberti.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: bf9c37933364aac2103cf4d619d3acdce397997e956dec319b3febe307115d6c
+
+assets/fish/photo-polymixia-japonica.jpg
+Bycatch fish species (10.3897-zookeys.843.32410) Figure 3.jpg
+Creator: Miyazaki Y, Teramura A, Senou H (2019) Preliminary report on bycatch fish species collected from the Tokyo Submarine Canyon, Japan. ZooKeys 843: 129-147. https://doi.org/10.3897/zookeys.843.32410
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Bycatch_fish_species_(10.3897-zookeys.843.32410)_Figure_3.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: fbb20f19a771bf74129e4d73ce8f1d32cb267b76e8193dbda0a34ad607b3c343
+
+assets/fish/photo-branchiostegus-japonicus.jpg
+Branchiostegus japonicus Shizuoka 1.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Branchiostegus_japonicus_Shizuoka_1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 0fdb420a827dc39abba774de531e0eefee8d0c9b26efb851f19ab0f674833bf9
+
+assets/fish/photo-nemipterus-virgatus.jpg
+Nemipterus virgatus (FDA 195).jpg
+Creator: The U.S. Food and Drug Administration
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Nemipterus_virgatus_(FDA_195).jpg
+License: PD-USGov-FDA — https://commons.wikimedia.org/wiki/Template:PD-USGov-FDA
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: bfbf4db2c104c1ad4381531f758b702a3d97b3b5d35a1e613e6d63eed87377ea
+
+assets/fish/photo-gadus-macrocephalus.jpg
+Gadus macrocephalus Kamo1.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Gadus_macrocephalus_Kamo1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: aa9e230b4aceb63c8ce0690a362c298a725c6952432b6b93058f86d641175afc
+
+assets/fish/photo-gadus-chalcogrammus.jpg
+Gadus chalcogrammus Marinepia.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Gadus_chalcogrammus_Marinepia.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 03b1eeb095f8ce7dbfa7da4c7853a5869c8dc39b70ecd8690f40c7600799f730
+
+assets/fish/photo-pleurogrammus-azonus.jpg
+Pleurogrammus azonus.jpg
+Creator: Daiju Azuma
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pleurogrammus_azonus.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 141a8c0ce7205660240df448c948c3ef340b84a47410020c2aed28b8db8aab03
+
+assets/fish/photo-lophius-litulon.jpg
+黃鮟鱇標本.jpg
+Creator: 丘崈
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:%E9%BB%83%E9%AE%9F%E9%B1%87%E6%A8%99%E6%9C%AC.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: e3d8d91efc619a40878c1292980b9a074d862015db6b2b4330250d2769d46bc1
+
+assets/fish/photo-sepioteuthis-lessoniana.jpg
+Bigfin Reef Squid (Sepioteuthis lessoniana) in shallow waters at Yule Point (Great Barrier Reef Marine Park).jpg
+Creator: Hugo Innes
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Bigfin_Reef_Squid_(Sepioteuthis_lessoniana)_in_shallow_waters_at_Yule_Point_(Great_Barrier_Reef_Marine_Park).jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: ef2eecb1ccea65ed9763fee19d0dad387bc8c771a3bec0117ec6d032c423fe1a
+
+assets/fish/photo-todarodes-pacificus.jpg
+Todarodes pacificus.jpg
+Creator: self
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Todarodes_pacificus.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 40eb027162714937cbc64a0ac419071b0595601b527eb5488e328c4c2e5f359c
+
+assets/fish/photo-octopus-sinensis.jpg
+Octopus sinensis.jpg
+Creator: Daiju Azuma
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Octopus_sinensis.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: f053186fcc6fabe9a4556cc719509570a0f918f89d6e4cf1d245442ee8d1d34b
+
+assets/fish/photo-panulirus-japonicus.jpg
+Panulirus japonicus2.jpg
+Creator: Togabi
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Panulirus_japonicus2.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 1dd47c1f95e6381cb332f01b4354b48f7a06f2f46d6e8463e011f5a707a459dd
+
+assets/fish/photo-chionoecetes-opilio.jpg
+Chionoecetes opilio Kanikkokan.jpg
+Creator: Totti
+Collection: Original photographer / collection; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Chionoecetes_opilio_Kanikkokan.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 870dcbd30244df0691933d4326428ea345d1090b232aebf7d4438fc158e57c80
+
+assets/fish/photo-balaenoptera-musculus.jpg
+Bluewhale877.jpg
+Creator: NMFS Northeast Fisheries Science Center (NOAA)
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg
+License: PD-USGov-NOAA — https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: ab045cb0c8d5860a2cb8158e1b2ad9904455ed75f4a1baa10c7626bb4a4071ae
+
+assets/fish/photo-balaenoptera-physalus.jpg
+Finhval.jpg
+Creator: Aqqa Rosing-Asvid - Visit Greenland
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Finhval.jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a053efd05f343f8211ced4a59e34825d6d6eb9441924597cd07981371298e933
+
+assets/fish/photo-megaptera-novaeangliae.jpg
+001 Humpback whale breaching in Ballena Marine National Park Photo by Giles Laurent.jpg
+Creator: Giles Laurent
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 876b1a83a84c9daea49901f4f110cb905410dcb3c8dc81c5a3479db66818ddaa
+
+assets/fish/photo-physeter-macrocephalus.jpg
+Mother and baby sperm whale.jpg
+Creator: Gabriel Barathieu
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: 5d463c357ba7f82967fa5eec07c96394c2ddc62ae1713e370e2a92ae84a04c9f
+
+assets/fish/photo-balaenoptera-acutorostrata.jpg
+Balaenoptera acutorostrata - Minke whale - Horta.jpg
+Creator: Waielbi
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Balaenoptera_acutorostrata_-_Minke_whale_-_Horta.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 6cf9af2f8937bf75eff2ca30c5a121ec896e6473f0877b39f1ae41e6185bd36b
+
+assets/fish/photo-orcinus-orca.jpg
+Jump (14569972915).jpg
+Creator: Christopher Michel
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Jump_(14569972915).jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 5c66969c97d095cdfa576b512fa3f7548ea1221765df56c24e27ef577154b8e8
+
+assets/fish/photo-tursiops-truncatus.jpg
+010 Atlantic bottlenose dolphin jumping at Pelican point Photo by Giles Laurent.jpg
+Creator: Giles Laurent
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 0a07f9af29aa045fd45bf4472bf010a1db842f75b69a3d00a1e2ca3f63a6293e
+
+assets/fish/photo-phocoenoides-dalli.jpg
+Phocoenoides dalli (Dall's porpoise).jpg
+Creator: Susan E Adams (https://www.flickr.com/photos/susanad813/)
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Phocoenoides_dalli_(Dall%27s_porpoise).jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: d076b6b866314464eddc9fded519c9a655a8a6a339dc22b505a32373926a427e
+
+assets/fish/photo-delphinapterus-leucas.jpg
+Beluga oceanografic.jpg
+Creator: Carquinyol from Badalona, Catalunya
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: bbf29388ca18af3f06f49ce9f95794cae0e95177b4090a001b5c79c8be172a04
+
+assets/fish/photo-eschrichtius-robustus.jpg
+Eschrichtius robustus with calf ALM 1702 p1.jpg
+Creator: Carlos Valenzuela
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Eschrichtius_robustus_with_calf_ALM_1702_p1.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 97b409a649c678cc09600db8b295c43bddf94c48d8852ddaea8449648a10cb9d
+
+assets/fish/photo-carcharodon-carcharias.jpg
+Great white shark south africa.jpg
+Creator: Hermanus Backpackers
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Great_white_shark_south_africa.jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 32c40230484c4cbeca0b6f2d07db981da9be1c0a09677fd645744c4c8c53e59c
+
+assets/fish/photo-rhincodon-typus.jpg
+Whale Shark AdF.jpg
+Creator: Arturo de Frias Marques
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Whale_Shark_AdF.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 98b906056efc78d00175ae64184d9230734d5820d6a0ca6ae73133a911994b29
+
+assets/fish/photo-cetorhinus-maximus.jpg
+BS2 small.jpg
+Creator: PL
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:BS2_small.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 55a0028792c9d7316d479322472e8f0f528c7753b6aa852f07eb005a806ae9c0
+
+assets/fish/photo-galeocerdo-cuvier.jpg
+Tiger shark.jpg
+Creator: Albert kok
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Tiger_shark.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: a1f35ede6d96bdb4a1b6e420199b51ae4902520a67d15205c704cbc68d5f2332
+
+assets/fish/photo-prionace-glauca.jpg
+Tiburón azul (Prionace glauca), canal Fayal-Pico, islas Azores, Portugal, 2020-07-27, DD 14.jpg
+Creator: Diego Delso
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca),_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_14.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Required attribution: Diego Delso
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 0a83b29a11b1fdb947f7e39370b9f6cdff6db9825dc2c65d9c1a155dc7ffa998
+
+assets/fish/photo-isurus-oxyrinchus.jpg
+Kurzflossen-Mako.jpg
+Creator: Patrick Doll
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Kurzflossen-Mako.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: d62ff6e77f361d36862931d04c05306ab836f2671199c61d10802124f05f2096
+
+assets/fish/photo-sphyrna-lewini.jpg
+Scalloped hammerhead cocos.jpg
+Creator: Barry Peters`
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a8d1c2b064fcb938469a671cf1c5359bffa2e5582d057514fe3f6811a7528478
+
+assets/fish/photo-alopias-vulpinus.jpg
+Alopias vulpinus 242252421.jpg
+Creator: alicia penney
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Alopias_vulpinus_242252421.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 5fe5f20d5ad68271639c3e21a368d800a9e9c27627e173530dc87ba826bafd8b
+
+assets/fish/photo-mitsukurina-owstoni.jpg
+Goblin shark NHMW.jpg
+Creator: Armin Reindl
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Goblin_shark_NHMW.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 31998e73cc575863ce37f687676fe93edc7865b1bba5f7bcd3673afa72931518
+
+assets/fish/photo-chlamydoselachus-anguineus.jpg
+Chlamydoselachus anguineus2.jpg
+Creator: This illustration was made by Citron
+You must credit this : Citron / CC-BY-SA-3.0
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Chlamydoselachus_anguineus2.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Required attribution: © Citron
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: fdc8e7b985f8c76ada3a8364bc9772813ca876b27556a19f0adbe1c1517d7a95
+
+assets/fish/photo-somniosus-microcephalus.png
+Somniosus microcephalus with Ommatokoita.png
+Creator: Hemming1952
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_with_Ommatokoita.png
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 709d90e999c766a6c22cdc8369a1f641e0007fba12ded12f88e373083caa5320
+
+assets/fish/photo-heterodontus-japonicus.jpg
+Heterodontus japonicus port of nagoya.jpg
+Creator: OpenCage Systems
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Heterodontus_japonicus_port_of_nagoya.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 5ff3fc6fb11e978fa4d1ad2fa67f44251e9171e585caa3b67e7e23e84e8af4ba
+
+assets/fish/photo-mobula-alfredi.png
+Mobula alfredi in Aqua park.png
+Creator: Gant223
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Mobula_alfredi_in_Aqua_park.png
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: f4acbf782f0e9ffebbd86d7dc8037860881a0ab1a739e020977b37da7c53235d
+
+assets/fish/photo-anguilla-japonica.jpg
+Anguilla japonica.jpg
+Creator: opencage
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Anguilla_japonica.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 5435b52588f961c9ecd8ad5f6b60ef19308e90562280444e209cba8f509e1524
+
+assets/fish/photo-salmo-salar.jpg
+Salmo salar-Atlantic Salmon-Atlanterhavsparken Norway (cropped).JPG
+Creator: Hans-Petter Fjeld
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: 25f9ccd8ec2837bde3ebed48a1a8622dcceaab9a0820bc53cabc1d0563532d59
+
+assets/fish/photo-oncorhynchus-keta.jpg
+Oncorhynchus keta 336279549.jpg
+Creator: Focus Saranpat Ouilapan
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Oncorhynchus_keta_336279549.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/deed.en/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: ba431a500018286271bca253b7f967172b1e73026e4016dabea04730f3e8e743
+
+assets/fish/photo-oncorhynchus-nerka.jpg
+Sammamish kokanee (51666400632).jpg
+Creator: USFWS - Pacific Region
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sammamish_kokanee_(51666400632).jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 95e2936f8186a06b0320483ced895713b8a5a3dcfc32595d0667b2197c7f4be0
+
+assets/fish/photo-oncorhynchus-kisutch.jpg
+Coho Salmon in Lower Multnomah Creek.jpg
+Creator: Richardmouser
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Coho_Salmon_in_Lower_Multnomah_Creek.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: e28580a25eca318718f801ea2888f576cb86b514d2d54664cfbd5b0d9efbd5c6
+
+assets/fish/photo-oncorhynchus-tshawytscha.jpg
+Oncorhynchus tshawytscha 202868485.jpg
+Creator: André Giraldi
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Oncorhynchus_tshawytscha_202868485.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/deed.en/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 2c43ddaf0409298009ffb44f4a8d57e7b30ff42abd6bf54b12be260ab65df2ab
+
+assets/fish/photo-oncorhynchus-gorbuscha.jpg
+Oncorhynchus gorbuscha 321516809.jpg
+Creator: Erin McKittrick
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Oncorhynchus_gorbuscha_321516809.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 8d9d0bd15899c90fabe60abeffaf3287c471ec932c99c20e78e20b2d11ec159b
+
+assets/fish/photo-oncorhynchus-masou.jpg
+Oncorhynchus masou - iNaturalist.jpg
+Creator: Tim
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Oncorhynchus_masou_-_iNaturalist.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 223b44cec32b812f69a5eaa30c6fdc74296c36f88919f91c93c761bd04cd9362
+
+assets/fish/photo-oncorhynchus-mykiss.jpg
+Trout.jpg
+Creator: Jonathunder
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Trout.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: bdd114a1147e3f8f2a5daec636db628be563869a20d7db196618a5cc5ac6a174
+
+assets/fish/photo-thunnus-thynnus.jpg
+Atún rojo, thunnus thynnus, pescado a jigging en Cabo de Palos, Murcia..JPG
+Creator: Rafa Gallut
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:At%C3%BAn_rojo,_thunnus_thynnus,_pescado_a_jigging_en_Cabo_de_Palos,_Murcia..JPG
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: edfe0a897df0a2137dd492e87a764eaae97d46e68e3aaebd525fe4ab0f544f9c
+
+assets/fish/photo-thunnus-maccoyii.jpg
+Thunnus maccoyii.jpg
+Creator: Gustavo200897
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Thunnus_maccoyii.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: c9dc9ea3f9c5685a23ecd3c7aad6cd6f68a665a7bef081b5380d09bacf3a0e7b
+
+assets/fish/photo-thunnus-tonggol.jpg
+Thunnus tonggol.jpg
+Creator: Muhammad Moazzam Khan
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Thunnus_tonggol.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 9d1e48bb34cfe1945d2abe3231e9947c4fc6e205bb1330a6db33615f7ea85f37
+
+assets/fish/photo-thunnus-atlanticus.jpg
+Thunnus atlanticus 215085116.jpg
+Creator: Ryan Watson
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Thunnus_atlanticus_215085116.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: ee96ca814cec9bbb28554a82f12bbbde4a7a4587b058f49bda8d7dccd0798150
+
+assets/fish/photo-scomber-scombrus.jpg
+Scomber scombrus.jpg
+Creator: Hans Hillewaert
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Required attribution: © Hans Hillewaert
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: ede6da3379d84903a6b36958bea407058a888da04f8d810d4fcb8292ea67e66d
+
+assets/fish/photo-clupea-pallasii.jpg
+Clupea pallasii CA.jpg
+Creator: arheyman01
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Clupea_pallasii_CA.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/deed.en/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a56f2a9af92282554c71d35e5c4d8142799107a5805fb7b5b2dd47a52b7ef72c
+
+assets/fish/photo-scomberomorus-commerson.jpg
+Scomberomorus commerson Australia.jpg
+Creator: jamie scott
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Scomberomorus_commerson_Australia.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 34652abfda1a9a971cbc1326750575a525d8fa963d0f09b09f80cdb5bc8999ad
+
+assets/fish/photo-acanthocybium-solandri.jpg
+Acanthocybium solandri Canary.jpg
+Creator: michael_bommerer
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Acanthocybium_solandri_Canary.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 7489420f4637c7f194ac5f4b701d578b3b3bc5ec7e1e39b04d07f12acfe88fb7
+
+assets/fish/photo-trachurus-murphyi.jpg
+iNaturalist photo 637196899
+Creator: Daniel Caridad
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/637196899
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Daniel Caridad, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: fbbd305fcee74da7dd517261a51e6f145bdcac01e1088ebeda9d06b61639e49e
+
+assets/fish/photo-mallotus-villosus.jpg
+Mallotus villosus.jpg
+Creator: michaelbakkerpaiva
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Mallotus_villosus.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 0fc2ebfa06b733c90e226d75450297492e6d442d46b5c2d4676343bfe2cd82d9
+
+assets/fish/photo-hippoglossus-stenolepis.jpg
+iNaturalist photo 560555435
+Creator: Pavel Smirnov
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/560555435
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Pavel Smirnov, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 8d824f2c4d1cbe779757a5d8d9ff9cf3be54004da85433106a027635224197fc
+
+assets/fish/photo-hippoglossus-hippoglossus.jpg
+iNaturalist photo 577296204
+Creator: Julien Savoie
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/577296204
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Julien Savoie, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 6ae46511170e15cae36fc92b2ec539c3b30b83d3dc28b8b91de990b1802e1704
+
+assets/fish/photo-reinhardtius-hippoglossoides.jpg
+Fletan-du-groenland-tete.jpg
+Creator: No machine-readable author provided. Matthieu Godbout assumed (based on copyright claims).
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Fletan-du-groenland-tete.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: e2abe7343a89a0634cacdf0c4c4acb2b9c689e0c6e02e15a858fb13105845f0d
+
+assets/fish/photo-verasper-moseri.jpg
+マツカワ (Verasper moseri) (15257828160).jpg
+Creator: harum.koh from Kobe city, Japan
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:%E3%83%9E%E3%83%84%E3%82%AB%E3%83%AF_(Verasper_moseri)_(15257828160).jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: f1e01a909e11029318ed159b2cca3ac389da20dde687707c1c3c332c3350eae9
+
+assets/fish/photo-verasper-variegatus.jpg
+Vevar u0.jpg
+Creator: Myoung, Jung-Goo
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Vevar_u0.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 42f6a100c788ec74525a64326b4e7be589eb83611e54035468ccf1bb798f96df
+
+assets/fish/photo-gadus-morhua.jpg
+iNaturalist photo 759254683
+Creator: Patrick Comins
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/759254683
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Patrick Comins, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 20500dd244f8f86c1f80873c1b465b53c388eeb52011db4b00f81b76312aed31
+
+assets/fish/photo-dissostichus-eleginoides.jpg
+Légine de Kerguelen.jpg
+Creator: Francis Letourmy
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:L%C3%A9gine_de_Kerguelen.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 73a30e6f9bcc0dfad02d91fc0516c4d3c0391600071d427dfdf1285ead55d5a4
+
+assets/fish/photo-anoplopoma-fimbria.jpg
+iNaturalist photo 636912970
+Creator: Alexandria 'Alex' Wenninger
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/636912970
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Alexandria 'Alex' Wenninger, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 6c112c9256d53f771b16d4473eefb70c0ebeb15f167ccda210f10ee2c4861751
+
+assets/fish/photo-sebastolobus-macrochir.jpg
+Sebastolobus macrochir noboribetsu.jpg
+Creator: Totti
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sebastolobus_macrochir_noboribetsu.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 315ee26eec833636f700c7394e101921fa0f1fc14a8fe9c90b66d48d631c0aa7
+
+assets/fish/photo-lophius-piscatorius.jpg
+iNaturalist photo 699563695
+Creator: Libby Keatley
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/699563695
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Libby Keatley, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: f46a21662bb291f446286230de24d6699994eed856efa40c4dd82d05caff86e2
+
+assets/fish/photo-lophius-americanus.jpg
+iNaturalist photo 376896741
+Creator: Elizabeth Axley
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/376896741
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Elizabeth Axley, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 19980496b44bd202d16c11cfa41c889be2bd9d201d67218aa6d49348424e1ecd
+
+assets/fish/photo-regalecus-glesne.jpg
+iNaturalist photo 297908815
+Creator: Gary Dickson
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/297908815
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Gary Dickson, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 800d8d83d290200723452e072fe67bfbd76afc90bf3fcd1d8810ae11aa381d25
+
+assets/fish/photo-latimeria-chalumnae.png
+Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png
+Creator: Bruce A.S. Henderson
+Collection: Original photographer / South African Journal of Science; Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: Photo: Bruce A.S. Henderson. © 2020 The Author(s). Fraser, M.D.; Henderson, B.A.S.; Carstens, P.B.; Fraser, A.D.; Henderson, B.S.; Dukes, M.D.; Bruton, M.N. (2020), South African Journal of Science 116(3/4), doi:10.17159/sajs.2020/7806.
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: f44551e0885e7cdc02c3b8a9a1cbfb080b7fd42c7debca6dfceaa23cf19a9103
+
+assets/fish/photo-anoplogaster-cornuta.jpg
+Anoplogaster cornuta iceland.jpg
+Creator: Brian Suda from Reykjavík, Ísland
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Anoplogaster_cornuta_iceland.jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: e4c19bfa10166e33a35f2b330864798af44f75e2ebebac11b7d8a78301038427
+
+assets/fish/photo-melanocetus-johnsonii.jpg
+Melanocetus johnsonii1.jpg
+Creator: Ryan Somma
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Melanocetus_johnsonii1.jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: af0461a94d08e75a04a3e9c2fcbbf9452d36aa35d14d986b9bcc653fce9f2b7e
+
+assets/fish/photo-chauliodus-sloani.jpg
+iNaturalist photo 654661337
+Creator: Julien Savoie
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/654661337
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Julien Savoie, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 6315b0a462e510b3b61d196c2299449e81c45571663ec5db7440c5407e658941
+
+assets/fish/photo-hoplostethus-atlanticus.jpg
+Hoplostethus atlanticus 02 Pengo.jpg
+Creator: Pengo
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Hoplostethus_atlanticus_02_Pengo.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: f93c32f22155daed380ff38bf85173a64c04735f4b20dd1d05d48270125557d9
+
+assets/fish/photo-bathynomus-giganteus.jpg
+Bathynomus giganteus, Toba Aquarium.jpg
+Creator: Motokoka
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Bathynomus_giganteus,_Toba_Aquarium.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 69d6c9e406370b0c7fea1c1d205e983d6a7b7cf2f5d02c8042c666da24c92fa2
+
+assets/fish/photo-architeuthis-dux.jpg
+iNaturalist photo 635671621
+Creator: Audrey Lacey
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/635671621
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Audrey Lacey, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: c52cb1c5f391a87e8994fbf9b54267c68aca0a2e6454de1fde78e87d934d3c07
+
+assets/fish/photo-mesocentrotus-nudus.jpg
+iNaturalist photo 753561407
+Creator: Иван Семенков
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/753561407
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Иван Семенков, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: b5ff5e4f4897ede4d73249235cd0349e692028bb651bf5b5efcca9926e536547
+
+assets/fish/photo-strongylocentrotus-intermedius.jpg
+Strongylocentrotus intermedius.jpg
+Creator: A. C. Tatarinov
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Strongylocentrotus_intermedius.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 47db5b417c27f27a98917910fd647fcd412ae1f9a95da29267078683f376fadf
+
+assets/fish/photo-hemicentrotus-pulcherrimus.jpg
+iNaturalist photo 167870411
+Creator: Se Lena
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/167870411
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Se Lena, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 7b54e85bde6d8f97125fa49b285f4a9a05bb7953d8b47e527de7af27fd9b4efe
+
+assets/fish/photo-heliocidaris-crassispina.jpg
+iNaturalist photo 768901967
+Creator: Yoshihiro Tokue
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/768901967
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Yoshihiro Tokue, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: e306720eceb544d99a71959ef5b5d0526c5a3080f9238b24caecc50cdbc6cb5c
+
+assets/fish/photo-mizuhopecten-yessoensis.jpg
+iNaturalist photo 753277546
+Creator: Иван Семенков
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/753277546
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Иван Семенков, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 127c361ad545665c315fa2409f78de8aca1f28c1125e11a41dbbf135e0d32bd6
+
+assets/fish/photo-conger-myriaster.jpg
+iNaturalist photo 625135371
+Creator: TonyT
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/625135371
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) TonyT, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 85d43722b5e919a8d84b7bd363191c005c66fa54560871192acdb00006989078
+
+assets/fish/photo-saxidomus-purpurata.jpg
+iNaturalist photo 420284902
+Creator: Tatyana Petrenko
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/420284902
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Tatyana Petrenko, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: efa1b3200c69e832fbca8af5d64b4faa4f0c607e1c688860dbad98e87906fed1
+
+assets/fish/photo-pseudocardium-sachalinense.jpg
+iNaturalist photo 679591093
+Creator: Поляков Александр
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/679591093
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Поляков Александр, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 0c1df60377bfdb2d7f47749714c7e5f18255a249f099eb30ac4bbb7a21c8c0d5
+
+assets/fish/photo-panopea-generosa.jpg
+iNaturalist photo 679993635
+Creator: Steve Taylor
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/679993635
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Steve Taylor, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: e8898790c44b3deb810b760eccaefb5f79c2a8c8eecaf94ffd7e9be18c112fc5
+
+assets/fish/photo-panopea-japonica.jpg
+iNaturalist photo 680187860
+Creator: Saryu Mae 前 朝琉
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/680187860
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Saryu Mae 前 朝琉, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a8b4481306d86bc69b66c26b1d366229ad341a1592f7d0f12a1b7cf9797361da
+
+assets/fish/photo-anadara-broughtonii.jpg
+iNaturalist photo 688740457
+Creator: Tatyana Petrenko
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/688740457
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Tatyana Petrenko, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 5a65630488b553c1b487511ddcfbd5da856bc276c42b50618bd6e01ff5baac27
+
+assets/fish/photo-fulvia-mutica.jpg
+iNaturalist photo 735328060
+Creator: 大澤風季 ohsawa_Fuki
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/735328060
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) 大澤風季 ohsawa_Fuki, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: e21ceeaea291965527cbc2868e713565b00b501519e0aa33c0fe60a7aa8b7cce
+
+assets/fish/photo-mactra-chinensis.jpg
+iNaturalist photo 744197580
+Creator: 振远 王
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/744197580
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) 振远 王, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: e0fc90c01a1de64e4c0a306aaded57f155bf5ae77eed61112a2070d30a5dacd2
+
+assets/fish/photo-meretrix-lusoria.jpg
+iNaturalist photo 624541201
+Creator: Se Lena
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/624541201
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Se Lena, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 569b067c25b5a3e32bea191151c25b6d7db884b12b6ba7a82fd2eac43f4d1d93
+
+assets/fish/photo-ruditapes-philippinarum.jpg
+iNaturalist photo 744197497
+Creator: 振远 王
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/744197497
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) 振远 王, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 393e935b28a11b97a07c713c2421f2d6b93e13f30ff2d25ec4e3f768cabb2e76
+
+assets/fish/photo-haliotis-discus.jpg
+iNaturalist photo 261023962
+Creator: りなべる
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/261023962
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) りなべる, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: ade4c391eda6f2de82051da9870aa79ea5c1c522f4822f4676782130e816d4ee
+
+assets/fish/photo-haliotis-gigantea.jpg
+iNaturalist photo 574754784
+Creator: Nicola Crockford
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/574754784
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Nicola Crockford, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 15d0e14ae801b4894fbe97ead10585720294d117fae84220817f141f73fe837d
+
+assets/fish/photo-turbo-sazae.jpg
+iNaturalist photo 770396117
+Creator: Josiah Londerée
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/770396117
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Josiah Londerée, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 917572bbe589f1dcfa948589ca073861a172e1cee4b8f78bf3fb9a8952a0fca6
+
+assets/fish/photo-neptunea-polycostata.jpg
+iNaturalist photo 364757504
+Creator: Tim
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/364757504
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Tim, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 76821a0d87147d04ee1011fce6dc06acee6ae9f7de1ef7dcfaa73404e800f3aa
+
+assets/fish/photo-pandalus-eous.jpg
+Pandalus eous Kamo.jpg
+Creator: Totti
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pandalus_eous_Kamo.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: eec2341e5a9d8ecce19e81d889d1544b139a4f7f65073a1eed32826ed2abebed
+
+assets/fish/photo-pandalus-hypsinotus.jpg
+iNaturalist photo 207290901
+Creator: Alexandria 'Alex' Wenninger
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/207290901
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Alexandria 'Alex' Wenninger, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 40a8e77ddd60f54440fb21311ead9b99e790da93bfd24a3abe393b310e1b5953
+
+assets/fish/photo-pandalus-nipponensis.jpg
+Pandalus nipponensis Shinagawa.jpg
+Creator: Totti
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Pandalus_nipponensis_Shinagawa.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 4f4b7397465d96569ac3ef2f57e0bb0d5cf9437700e932d05960e383a149d6a0
+
+assets/fish/photo-marsupenaeus-japonicus.jpg
+iNaturalist photo 606402419
+Creator: TonyT
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/606402419
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) TonyT, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: bca64bf0d4c3f06e528a6e64cc3508cde5d8ab09c27655dbdf0f6e0eb4c5ce28
+
+assets/fish/photo-penaeus-monodon.jpg
+iNaturalist photo 642641132
+Creator: Lucy Keith-Diagne
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/642641132
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Lucy Keith-Diagne, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: c3316917c496e1a18f03df2c7df666d3e0795baaa072b30a7a612bc3be403582
+
+assets/fish/photo-penaeus-vannamei.jpg
+iNaturalist photo 651452898
+Creator: Diogo Luiz
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/651452898
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Diogo Luiz, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 12ba15f393abe894b9f5d42a1ec9bb257b67282b3f7f054499573671e461eaaa
+
+assets/fish/photo-paralithodes-camtschaticus.jpg
+iNaturalist photo 731993845
+Creator: Rachel Crane
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/731993845
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Rachel Crane, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 94003b671bc710eec30baf7815d5b04eb0d0f0812cc69bad2fee77bf39c79f31
+
+assets/fish/photo-erimacrus-isenbeckii.jpg
+iNaturalist photo 523293819
+Creator: Andrew Bazdyrev
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/523293819
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Andrew Bazdyrev, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 8ecbb3a33540320cbdc63b6d51a81d0c670868e81ff7820eb9aaae4b90439792
+
+assets/fish/photo-chionoecetes-japonicus.jpg
+Chionoecetes japonicus Kanikko-kan.jpg
+Creator: Totti
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Chionoecetes_japonicus_Kanikko-kan.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 4e3cf26516764ed011cadd161655b6d283267b26d8463dd87be3b6d1491ae5b2
+
+assets/fish/photo-portunus-trituberculatus.jpg
+iNaturalist photo 736965249
+Creator: Yi CHEN
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/736965249
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Yi CHEN, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: b698366fef2b99019ee0bac37c4c69b50eef4a956f413261261c820e376fe3c7
+
+assets/fish/photo-paralithodes-brevipes.jpg
+iNaturalist photo 560508631
+Creator: Pavel Smirnov
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/560508631
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Pavel Smirnov, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: b56f42474f41255036f60d78bb6d259040115cc18643f2a97d7df646003adcea
+
+assets/fish/photo-sepia-esculenta.jpg
+Sepia esculenta Osaka.jpg
+Creator: Kuribo
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sepia_esculenta_Osaka.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: c8c358883d52b168bd21d6b577bf36ccd987732bdb6de274fed07951d1fdf172
+
+assets/fish/photo-sepia-lycidas.jpg
+Sepia lycidas 01.jpg
+Creator: Σ64
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sepia_lycidas_01.jpg
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 578f12897101d8fb07dce929cfed283dae5d492c4d0f3c02a3475cc8e0d1e1e5
+
+assets/fish/photo-dosidicus-gigas.jpg
+Sanc1686.jpg
+Creator: Rick Starr / NOAA/CBNMS; distributed by NOAA Photo Library
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sanc1686.jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0/
+Required attribution: Photograph: Rick Starr. Credit: NOAA/CBNMS.
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: d2efd9824d109ea10b621ecc3543b16e7e1587fdc36ac9c6b8a1cbb0e946b273
+
+assets/fish/photo-heterololigo-bleekeri.jpg
+Heterololigo bleekeri in Sendai Umino-Mori Aquarium.jpg
+Creator: Kinori
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Heterololigo_bleekeri_in_Sendai_Umino-Mori_Aquarium.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/deed.en/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: 53537bc092a6e2414aa152e9a2bff2bcc6f2cc6354af53dac2c7e666c28aabea
+
+assets/fish/photo-uroteuthis-edulis.jpg
+iNaturalist photo 591900752
+Creator: insect ID
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/591900752
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) insect ID, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a75c9201ad79f4a57152e67ce1cc5d056c4170c6c1dfb23476d44a016be208e9
+
+assets/fish/photo-enteroctopus-dofleini.jpg
+Enteroctopus dofleini in aquarium rotated.jpg
+Creator: User:Bachrach44
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Enteroctopus_dofleini_in_aquarium_rotated.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/deed.en/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: a14a1b9ef8785236ee16da98805f94a1001f88dd6b0d6b106f2fcbe32e333477
+
+assets/fish/photo-octopus-vulgaris.jpg
+iNaturalist photo 770770303
+Creator: Sean Hartnett
+Collection: Original photographer / iNaturalist
+Source: https://www.inaturalist.org/photos/770770303
+License: CC-BY-4.0 — https://creativecommons.org/licenses/by/4.0/
+Required attribution: (c) Sean Hartnett, some rights reserved (CC BY)
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+SHA-256: c80f3556c89bfbf35f0d76cb007e2077db70e58fe66d2fe67547fddacdd1f39c
+
+assets/fish/photo-apostichopus-japonicus.jpg
+Apostichopus japonicus.jpg
+Creator: OpenCage
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Apostichopus_japonicus.jpg
+License: CC-BY-SA-2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.5 terms.
+SHA-256: e2395cc12c836cd89f57458739a1aca28a29e5b779f62b023a8b2e65e70d35b9
+
+assets/fish/photo-halocynthia-roretzi.jpg
+Halocynthia roretzi-Sea pineapples at Tsukiji Market-01.jpg
+Creator: bifyu
+Collection: Original photographer / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and scaling. Original source modifications, where present, remain described on the source page.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: 0503ee4f91891234f76b01e59cf491c1b97bfef9852f27eb86c451988105e911
+
+ENVIRONMENT / 3D環境素材
+Rock Face — Greg Zaal (photography), Dario Barresi (processing)
+https://polyhaven.com/a/rock_face
+Rock Face 01 — Dario Barresi
+https://polyhaven.com/a/rock_face_01
+CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+https://polyhaven.com/license
+Original files unchanged; runtime placement, scaling, wetness, material and lighting adjustments.
+assets/environment/rock-face-diffuse-1k.jpg — cce4b50517161264bdef196f5e247e328ca3739083cd6044ad3cc54d88cb82e2
+assets/environment/rock-face-normal-1k.jpg — e2682e1286c8b6aca7e01ba7b8fe1726cb6606042b9ee70d097aa67470d410ef
+assets/environment/rock-face-roughness-1k.jpg — 70ddfc5d7f292909d18ad56dbb1ff7c3a65809dc031854356c7a6978cb446219
+assets/environment/rock-face-01/rock_face_01_1k.gltf — 96c332c01d173a2431115f3bac29be101fba341e5500e2a08e384f4edd17299e
+assets/environment/rock-face-01/textures/rock_face_01_arm_1k.jpg — 59128c79d207a50a69a38002986135ade3b19642d26158cec141eca41578c9ca
+assets/environment/rock-face-01/textures/rock_face_01_nor_gl_1k.jpg — 9a9d85b9a01f4e24fc9ceec8baf96c019f552bca69591ff544c7a725e28b1d97
+assets/environment/rock-face-01/textures/rock_face_01_diff_1k.jpg — 41bd26ed2db1332b1ebb4b1326fd8af4d21f0f0eb57b8ea385033115c722cfdb
+assets/environment/rock-face-01/rock_face_01.bin — 873eac0319333e92bc96ddeedf8ebf69dc3c68ff1dfe32d8c14ddc165cdb20ac
+
+PREVIOUSLY CC0 ORIGINAL ASSETS / 既存の独自CC0素材
+CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+assets/icons/whale.svg — cbf0958afd8dd51e13dbda5be70806b6d9b923f567aafeab0b0d10f1cad04e69
+assets/icons/whale.png — 17cd9a8d412f3f9164be6fda7634695f4876a95b32e00888943c4c62a447ebb5
+assets/icons/Whale.icns — 0a7b97ec3de10d7c89572e08e30007e48927ba01c088644583b2d876dc2f4985
+assets/fish/fish-placeholder.svg — f6b6177ebd57fa883258306bb57c5d3a9c01453972768b8add50069fd39c4f8c
+assets/fish/starfish-placeholder.svg — 702c5ce940413a04709a8dc43097a03fc0a6f1b38fa6ded6d331e714331b539d
+assets/audio/waves.wav — 96fdaffddbeabc4db4359d8f616b59f159eab775cc0daae7ea98f1145abf4cf5
+assets/audio/wind.wav — 0481e52b77f7e5bc4658a4469d40730325b6ce05b7dc0fef76ecce37b430f18f
+assets/audio/cast.wav — eb5bc1ee8ff3d23057e10c14f405fe5c737c5a21d95e1efffe011b470c3d829b
+assets/audio/splash.wav — 7c824a5f37375a5de7a1d7535dfc88764ec2a01a7e52de3da8d651d6febef455
+assets/audio/reel.wav — 2958a76981eff4e8aa257d040a171a040157976cc1aab11573f6e1f9f802ec95
+assets/audio/miss.wav — 7b72234249ef857468aae82ae11c75df9cb779fcf233714402929228ec1abbd0
+assets/audio/combo.wav — 38d6d07981a10552c1c1e980ded0638036ae97c5f32036c875ff65dd480fe59a
+assets/audio/landing.wav — adf974ad5aa2ca101829b068773d89a581bbf59b9ea06e5b480d71504cca0c1e
+
+
+USER-PROVIDED APP ICON / 利用者提供のアプリアイコン
+User-supplied fishing float icon
+User attachment, image 2, 2026-12-06
+User supplied; original author not identified
+Provided for use and publication in this app at the user’s request. The user confirmed GitHub and public website publication permission on 2026-12-07. The project grants no separate reuse license; this image is not CC0. Source ownership was not independently verified.
+UNLICENSED; not CC0. No separate reuse license granted by the project.
+assets/icons/fishing.png — 3a0ba876fe812d6b18440bbb2ac50c9623aefb4e844bc5ae32dd1555c7a89412
+assets/icons/fishing-favicon.png — 25da452c6a4fcd19b013f4bffde072bf486d3503e3c9ea5a321068c568c286ab
+assets/icons/fishing-touch.png — d85937e35e198a3bd632a734833759ae86527bed9525037c25a604304bcd69d8
+assets/icons/Fishing.icns — 31653b3229db7c70894b80fb31c5f7e449bc8c334bce46d872a550587d5beea3
+Source SHA-256: 0776439f0ee797012acdd8abc94a79ce72098a64f19449ab972862655c0cb406
+
+INFORMATION SOURCES / 学名照合データ
+
+WoRMS Editorial Board (2026). World Register of Marine Species. Available from https://www.marinespecies.org at VLIZ. Accessed 2026-12-06. doi:10.14284/170
+CC BY under the provider's terms of use; see the linked policy. A license version is not inferred from an unspecified CC BY label.
+https://www.marinespecies.org/about.php
+Names and marine/accepted-status checks for 200 species only; not a redistribution of the entire database. No WoRMS images are used. Descriptions and game size settings are project text/configuration, not copied species descriptions.
+
+SOFTWARE / ソフトウェア（著作権表示と全文）
+
+react 19.2.0 — MIT
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+react-dom 19.2.0 — MIT
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+scheduler 0.27.0 — MIT
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+three 0.187.0 — MIT
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+vite (browser preload helpers) 7.3.8 — MIT
+# Vite core license
+Vite is released under the MIT license:
+
+MIT License
+
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
