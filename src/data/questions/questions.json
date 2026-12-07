@@ -1,0 +1,4783 @@
+[
+  {
+    "id": "jp1-001",
+    "display": "a",
+    "reading": "a",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-002",
+    "display": "s",
+    "reading": "s",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-003",
+    "display": "d",
+    "reading": "d",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-004",
+    "display": "f",
+    "reading": "f",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-005",
+    "display": "j",
+    "reading": "j",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-006",
+    "display": "k",
+    "reading": "k",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-007",
+    "display": "l",
+    "reading": "l",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-008",
+    "display": "g",
+    "reading": "g",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-009",
+    "display": "h",
+    "reading": "h",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-010",
+    "display": "q",
+    "reading": "q",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-011",
+    "display": "w",
+    "reading": "w",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-012",
+    "display": "e",
+    "reading": "e",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-013",
+    "display": "r",
+    "reading": "r",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-014",
+    "display": "t",
+    "reading": "t",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-015",
+    "display": "y",
+    "reading": "y",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-016",
+    "display": "u",
+    "reading": "u",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-017",
+    "display": "i",
+    "reading": "i",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-018",
+    "display": "o",
+    "reading": "o",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-019",
+    "display": "p",
+    "reading": "p",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-020",
+    "display": "z",
+    "reading": "z",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-021",
+    "display": "x",
+    "reading": "x",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-022",
+    "display": "c",
+    "reading": "c",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-023",
+    "display": "v",
+    "reading": "v",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-024",
+    "display": "b",
+    "reading": "b",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-025",
+    "display": "n",
+    "reading": "n",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp1-026",
+    "display": "m",
+    "reading": "m",
+    "levelId": "JP1",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp2-001",
+    "display": "あ",
+    "reading": "あ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-002",
+    "display": "い",
+    "reading": "い",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-003",
+    "display": "う",
+    "reading": "う",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-004",
+    "display": "え",
+    "reading": "え",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-005",
+    "display": "お",
+    "reading": "お",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-006",
+    "display": "か",
+    "reading": "か",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-007",
+    "display": "き",
+    "reading": "き",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-008",
+    "display": "く",
+    "reading": "く",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-009",
+    "display": "け",
+    "reading": "け",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-010",
+    "display": "こ",
+    "reading": "こ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-011",
+    "display": "さ",
+    "reading": "さ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-012",
+    "display": "し",
+    "reading": "し",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-013",
+    "display": "す",
+    "reading": "す",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-014",
+    "display": "せ",
+    "reading": "せ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-015",
+    "display": "そ",
+    "reading": "そ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-016",
+    "display": "た",
+    "reading": "た",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-017",
+    "display": "ち",
+    "reading": "ち",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-018",
+    "display": "つ",
+    "reading": "つ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-019",
+    "display": "て",
+    "reading": "て",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-020",
+    "display": "と",
+    "reading": "と",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-021",
+    "display": "な",
+    "reading": "な",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-022",
+    "display": "に",
+    "reading": "に",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-023",
+    "display": "ぬ",
+    "reading": "ぬ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-024",
+    "display": "ね",
+    "reading": "ね",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-025",
+    "display": "の",
+    "reading": "の",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-026",
+    "display": "は",
+    "reading": "は",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-027",
+    "display": "ひ",
+    "reading": "ひ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-028",
+    "display": "ふ",
+    "reading": "ふ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-029",
+    "display": "へ",
+    "reading": "へ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-030",
+    "display": "ほ",
+    "reading": "ほ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-031",
+    "display": "ま",
+    "reading": "ま",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-032",
+    "display": "み",
+    "reading": "み",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-033",
+    "display": "む",
+    "reading": "む",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-034",
+    "display": "め",
+    "reading": "め",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-035",
+    "display": "も",
+    "reading": "も",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-036",
+    "display": "や",
+    "reading": "や",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-037",
+    "display": "ゆ",
+    "reading": "ゆ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-038",
+    "display": "よ",
+    "reading": "よ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-039",
+    "display": "ら",
+    "reading": "ら",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-040",
+    "display": "り",
+    "reading": "り",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-041",
+    "display": "る",
+    "reading": "る",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-042",
+    "display": "れ",
+    "reading": "れ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-043",
+    "display": "ろ",
+    "reading": "ろ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-044",
+    "display": "わ",
+    "reading": "わ",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-045",
+    "display": "を",
+    "reading": "を",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp2-046",
+    "display": "ん",
+    "reading": "ん",
+    "levelId": "JP2",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-001",
+    "display": "ねこ",
+    "reading": "ねこ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-002",
+    "display": "さかな",
+    "reading": "さかな",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-003",
+    "display": "うみ",
+    "reading": "うみ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-004",
+    "display": "かに",
+    "reading": "かに",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-005",
+    "display": "たこ",
+    "reading": "たこ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-006",
+    "display": "いか",
+    "reading": "いか",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-007",
+    "display": "ふね",
+    "reading": "ふね",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-008",
+    "display": "あさ",
+    "reading": "あさ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-009",
+    "display": "ほし",
+    "reading": "ほし",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-010",
+    "display": "かい",
+    "reading": "かい",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-011",
+    "display": "なみ",
+    "reading": "なみ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-012",
+    "display": "しお",
+    "reading": "しお",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-013",
+    "display": "つり",
+    "reading": "つり",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-014",
+    "display": "そら",
+    "reading": "そら",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-015",
+    "display": "とり",
+    "reading": "とり",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-016",
+    "display": "えび",
+    "reading": "えび",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-017",
+    "display": "いわ",
+    "reading": "いわ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-018",
+    "display": "すな",
+    "reading": "すな",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-019",
+    "display": "はな",
+    "reading": "はな",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-020",
+    "display": "あめ",
+    "reading": "あめ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-001",
+    "display": "ひまわり",
+    "reading": "ひまわり",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-002",
+    "display": "すいぞくかん",
+    "reading": "すいぞくかん",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-003",
+    "display": "たからもの",
+    "reading": "たからもの",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-004",
+    "display": "なつやすみ",
+    "reading": "なつやすみ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-005",
+    "display": "さくらもち",
+    "reading": "さくらもち",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-006",
+    "display": "おほしさま",
+    "reading": "おほしさま",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-007",
+    "display": "うみほたる",
+    "reading": "うみほたる",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-008",
+    "display": "あまのがわ",
+    "reading": "あまのがわ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-009",
+    "display": "あさひのみち",
+    "reading": "あさひのみち",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-010",
+    "display": "かいすいよく",
+    "reading": "かいすいよく",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-011",
+    "display": "おさかなやさん",
+    "reading": "おさかなやさん",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-012",
+    "display": "あおいそら",
+    "reading": "あおいそら",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-013",
+    "display": "としょかん",
+    "reading": "としょかん",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-014",
+    "display": "あかとんぼ",
+    "reading": "あかとんぼ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-015",
+    "display": "ひこうき",
+    "reading": "ひこうき",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-001",
+    "display": "きょうりゅう",
+    "reading": "きょうりゅう",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-002",
+    "display": "がっこう",
+    "reading": "がっこう",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-003",
+    "display": "しゃしん",
+    "reading": "しゃしん",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-004",
+    "display": "ちょうちょ",
+    "reading": "ちょうちょ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-005",
+    "display": "しゅくだい",
+    "reading": "しゅくだい",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-006",
+    "display": "りょこう",
+    "reading": "りょこう",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-007",
+    "display": "ぎゅうにゅう",
+    "reading": "ぎゅうにゅう",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-008",
+    "display": "ざっし",
+    "reading": "ざっし",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-009",
+    "display": "きっぷ",
+    "reading": "きっぷ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-010",
+    "display": "じゃんけん",
+    "reading": "じゃんけん",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-011",
+    "display": "ぴょんぴょん",
+    "reading": "ぴょんぴょん",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-012",
+    "display": "しんぶん",
+    "reading": "しんぶん",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-013",
+    "display": "かんい",
+    "reading": "かんい",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-014",
+    "display": "こんにゃく",
+    "reading": "こんにゃく",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-015",
+    "display": "まっちゃ",
+    "reading": "まっちゃ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-016",
+    "display": "はっぱ",
+    "reading": "はっぱ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-017",
+    "display": "きんぎょ",
+    "reading": "きんぎょ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-018",
+    "display": "びょういん",
+    "reading": "びょういん",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-019",
+    "display": "ちゅうい",
+    "reading": "ちゅうい",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-020",
+    "display": "にっき",
+    "reading": "にっき",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-001",
+    "display": "うみでさかなをつる",
+    "reading": "うみでさかなをつる",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-002",
+    "display": "あおいそらをみる",
+    "reading": "あおいそらをみる",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-003",
+    "display": "ふねでおきへいく",
+    "reading": "ふねでおきへいく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-004",
+    "display": "おおきなかいをひろう",
+    "reading": "おおきなかいをひろう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-005",
+    "display": "なみのおとをきく",
+    "reading": "なみのおとをきく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-006",
+    "display": "ほしがきれいだね",
+    "reading": "ほしがきれいだね",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-007",
+    "display": "いとをまいてみよう",
+    "reading": "いとをまいてみよう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-008",
+    "display": "さかなはどこにいる",
+    "reading": "さかなはどこにいる",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-009",
+    "display": "みんなでうみへいく",
+    "reading": "みんなでうみへいく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-010",
+    "display": "かもめがそらをとぶ",
+    "reading": "かもめがそらをとぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-011",
+    "display": "やさしくきをおそう",
+    "reading": "やさしくきをおそう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-012",
+    "display": "すなにあしあとをつける",
+    "reading": "すなにあしあとをつける",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-001",
+    "display": "きょうはかぞくでうみへいきます",
+    "reading": "きょうはかぞくでうみへいきます",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-002",
+    "display": "あさのうみにたいようがのぼります",
+    "reading": "あさのうみにたいようがのぼります",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-003",
+    "display": "おおきなさかながつれてうれしいな",
+    "reading": "おおきなさかながつれてうれしいな",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-004",
+    "display": "きょうのきろくをずかんでみよう",
+    "reading": "きょうのきろくをずかんでみよう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-005",
+    "display": "ゆっくりでもただしくうってみよう",
+    "reading": "ゆっくりでもただしくうってみよう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-006",
+    "display": "なみのおとをききながらつりをします",
+    "reading": "なみのおとをききながらつりをします",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-007",
+    "display": "ふねにのってあたらしいうみへいこう",
+    "reading": "ふねにのってあたらしいうみへいこう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-008",
+    "display": "すいぞくかんでたくさんのさかなをみた",
+    "reading": "すいぞくかんでたくさんのさかなをみた",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-009",
+    "display": "ともだちといっしょにかいがらをひろう",
+    "reading": "ともだちといっしょにかいがらをひろう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-010",
+    "display": "きれいなうみをみんなでまもりたいね",
+    "reading": "きれいなうみをみんなでまもりたいね",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "en1-001",
+    "display": "cat",
+    "reading": "cat",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-002",
+    "display": "dog",
+    "reading": "dog",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-003",
+    "display": "fish",
+    "reading": "fish",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-004",
+    "display": "sea",
+    "reading": "sea",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-005",
+    "display": "boat",
+    "reading": "boat",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-006",
+    "display": "sun",
+    "reading": "sun",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-007",
+    "display": "wave",
+    "reading": "wave",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-008",
+    "display": "crab",
+    "reading": "crab",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-009",
+    "display": "bird",
+    "reading": "bird",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-010",
+    "display": "blue",
+    "reading": "blue",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-011",
+    "display": "star",
+    "reading": "star",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-012",
+    "display": "shell",
+    "reading": "shell",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-013",
+    "display": "sand",
+    "reading": "sand",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-014",
+    "display": "wind",
+    "reading": "wind",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-015",
+    "display": "sky",
+    "reading": "sky",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-016",
+    "display": "swim",
+    "reading": "swim",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-001",
+    "display": "elephant",
+    "reading": "elephant",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-002",
+    "display": "beautiful",
+    "reading": "beautiful",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-003",
+    "display": "dolphin",
+    "reading": "dolphin",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-004",
+    "display": "adventure",
+    "reading": "adventure",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-005",
+    "display": "ocean",
+    "reading": "ocean",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-006",
+    "display": "seahorse",
+    "reading": "seahorse",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-007",
+    "display": "jellyfish",
+    "reading": "jellyfish",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-008",
+    "display": "together",
+    "reading": "together",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-009",
+    "display": "treasure",
+    "reading": "treasure",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-010",
+    "display": "wonderful",
+    "reading": "wonderful",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-011",
+    "display": "fishing",
+    "reading": "fishing",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-012",
+    "display": "morning",
+    "reading": "morning",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-013",
+    "display": "sunshine",
+    "reading": "sunshine",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-014",
+    "display": "penguin",
+    "reading": "penguin",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-015",
+    "display": "rainbow",
+    "reading": "rainbow",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-001",
+    "display": "I like fishing.",
+    "reading": "I like fishing.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-002",
+    "display": "The sea is blue.",
+    "reading": "The sea is blue.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-003",
+    "display": "Look at the big fish!",
+    "reading": "Look at the big fish!",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-004",
+    "display": "We are on a boat.",
+    "reading": "We are on a boat.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-005",
+    "display": "Good morning, everyone.",
+    "reading": "Good morning, everyone.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-006",
+    "display": "Can you see the stars?",
+    "reading": "Can you see the stars?",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-007",
+    "display": "I found a shell.",
+    "reading": "I found a shell.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-008",
+    "display": "Let us go to the beach.",
+    "reading": "Let us go to the beach.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-009",
+    "display": "The wind is gentle.",
+    "reading": "The wind is gentle.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-010",
+    "display": "We love the ocean.",
+    "reading": "We love the ocean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-011",
+    "display": "This is my first catch.",
+    "reading": "This is my first catch.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-012",
+    "display": "Fish swim in the sea.",
+    "reading": "Fish swim in the sea.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "jp3-extra-021",
+    "display": "いるか",
+    "reading": "いるか",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-022",
+    "display": "くじら",
+    "reading": "くじら",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-023",
+    "display": "かもめ",
+    "reading": "かもめ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-024",
+    "display": "あさり",
+    "reading": "あさり",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-025",
+    "display": "ほたて",
+    "reading": "ほたて",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-026",
+    "display": "うに",
+    "reading": "うに",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-027",
+    "display": "ゆき",
+    "reading": "ゆき",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-028",
+    "display": "にじ",
+    "reading": "にじ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-029",
+    "display": "つき",
+    "reading": "つき",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-030",
+    "display": "くさ",
+    "reading": "くさ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-031",
+    "display": "もり",
+    "reading": "もり",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-032",
+    "display": "やま",
+    "reading": "やま",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-033",
+    "display": "かわ",
+    "reading": "かわ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-034",
+    "display": "みず",
+    "reading": "みず",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-035",
+    "display": "ひかり",
+    "reading": "ひかり",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-036",
+    "display": "かぜ",
+    "reading": "かぜ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-037",
+    "display": "ひる",
+    "reading": "ひる",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-038",
+    "display": "よる",
+    "reading": "よる",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-039",
+    "display": "ともだち",
+    "reading": "ともだち",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-040",
+    "display": "えがお",
+    "reading": "えがお",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-041",
+    "display": "たから",
+    "reading": "たから",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-042",
+    "display": "およぐ",
+    "reading": "およぐ",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-043",
+    "display": "ひろう",
+    "reading": "ひろう",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-044",
+    "display": "さがす",
+    "reading": "さがす",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-045",
+    "display": "はしる",
+    "reading": "はしる",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-046",
+    "display": "つくる",
+    "reading": "つくる",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp3-extra-047",
+    "display": "まもる",
+    "reading": "まもる",
+    "levelId": "JP3",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-016",
+    "display": "すいへいせん",
+    "reading": "すいへいせん",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-017",
+    "display": "しんかいぎょ",
+    "reading": "しんかいぎょ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-018",
+    "display": "さくらがい",
+    "reading": "さくらがい",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-019",
+    "display": "すなあそび",
+    "reading": "すなあそび",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-020",
+    "display": "たんけんたい",
+    "reading": "たんけんたい",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-021",
+    "display": "しぜんかんさつ",
+    "reading": "しぜんかんさつ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-022",
+    "display": "ふゆやすみ",
+    "reading": "ふゆやすみ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-023",
+    "display": "はるやすみ",
+    "reading": "はるやすみ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-024",
+    "display": "かいがんせん",
+    "reading": "かいがんせん",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-025",
+    "display": "かんさつにっき",
+    "reading": "かんさつにっき",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-026",
+    "display": "うみがめ",
+    "reading": "うみがめ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-027",
+    "display": "おおぞら",
+    "reading": "おおぞら",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-028",
+    "display": "かいちゅうでんとう",
+    "reading": "かいちゅうでんとう",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-029",
+    "display": "すなのしろ",
+    "reading": "すなのしろ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-030",
+    "display": "ほしぞら",
+    "reading": "ほしぞら",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-031",
+    "display": "みずたまり",
+    "reading": "みずたまり",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-032",
+    "display": "うみのいきもの",
+    "reading": "うみのいきもの",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp4-extra-033",
+    "display": "もりのどうぶつ",
+    "reading": "もりのどうぶつ",
+    "levelId": "JP4",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-021",
+    "display": "ぎょぎょう",
+    "reading": "ぎょぎょう",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-022",
+    "display": "きゃくせん",
+    "reading": "きゃくせん",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-023",
+    "display": "じゅんび",
+    "reading": "じゅんび",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-024",
+    "display": "ちょうさ",
+    "reading": "ちょうさ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-025",
+    "display": "きょうしつ",
+    "reading": "きょうしつ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-026",
+    "display": "しっぱい",
+    "reading": "しっぱい",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-027",
+    "display": "しゅっぱつ",
+    "reading": "しゅっぱつ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-028",
+    "display": "ちょっかく",
+    "reading": "ちょっかく",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-029",
+    "display": "はっけん",
+    "reading": "はっけん",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-030",
+    "display": "きって",
+    "reading": "きって",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-031",
+    "display": "けっしょう",
+    "reading": "けっしょう",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-032",
+    "display": "いっしょ",
+    "reading": "いっしょ",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-033",
+    "display": "りゅうぐう",
+    "reading": "りゅうぐう",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-034",
+    "display": "きんようび",
+    "reading": "きんようび",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-035",
+    "display": "せんせい",
+    "reading": "せんせい",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp5-extra-036",
+    "display": "ほんや",
+    "reading": "ほんや",
+    "levelId": "JP5",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-013",
+    "display": "いるかがゆっくりすすむ",
+    "reading": "いるかがゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-011",
+    "display": "あおいうみでいるかがゆっくりすすむ",
+    "reading": "あおいうみでいるかがゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-001",
+    "display": "あさのひかりがうみをてらす。いるかがゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。いるかがゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-014",
+    "display": "いるかがげんきにうごく",
+    "reading": "いるかがげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-012",
+    "display": "あおいうみでいるかがげんきにうごく",
+    "reading": "あおいうみでいるかがげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-002",
+    "display": "あさのひかりがうみをてらす。いるかがげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。いるかがげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-015",
+    "display": "いるかがえさをさがす",
+    "reading": "いるかがえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-013",
+    "display": "あおいうみでいるかがえさをさがす",
+    "reading": "あおいうみでいるかがえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-003",
+    "display": "あさのひかりがうみをてらす。いるかがえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。いるかがえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-016",
+    "display": "いるかがなかまとあそぶ",
+    "reading": "いるかがなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-014",
+    "display": "あおいうみでいるかがなかまとあそぶ",
+    "reading": "あおいうみでいるかがなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-004",
+    "display": "あさのひかりがうみをてらす。いるかがなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。いるかがなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-017",
+    "display": "いるかがとおくへむかう",
+    "reading": "いるかがとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-015",
+    "display": "あおいうみでいるかがとおくへむかう",
+    "reading": "あおいうみでいるかがとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-005",
+    "display": "あさのひかりがうみをてらす。いるかがとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。いるかがとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-018",
+    "display": "かもめがゆっくりすすむ",
+    "reading": "かもめがゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-016",
+    "display": "あおいうみでかもめがゆっくりすすむ",
+    "reading": "あおいうみでかもめがゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-006",
+    "display": "あさのひかりがうみをてらす。かもめがゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。かもめがゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-019",
+    "display": "かもめがげんきにうごく",
+    "reading": "かもめがげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-017",
+    "display": "あおいうみでかもめがげんきにうごく",
+    "reading": "あおいうみでかもめがげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-007",
+    "display": "あさのひかりがうみをてらす。かもめがげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。かもめがげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-020",
+    "display": "かもめがえさをさがす",
+    "reading": "かもめがえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-018",
+    "display": "あおいうみでかもめがえさをさがす",
+    "reading": "あおいうみでかもめがえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-008",
+    "display": "あさのひかりがうみをてらす。かもめがえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。かもめがえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-021",
+    "display": "かもめがなかまとあそぶ",
+    "reading": "かもめがなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-019",
+    "display": "あおいうみでかもめがなかまとあそぶ",
+    "reading": "あおいうみでかもめがなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-009",
+    "display": "あさのひかりがうみをてらす。かもめがなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。かもめがなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-022",
+    "display": "かもめがとおくへむかう",
+    "reading": "かもめがとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-020",
+    "display": "あおいうみでかもめがとおくへむかう",
+    "reading": "あおいうみでかもめがとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-010",
+    "display": "あさのひかりがうみをてらす。かもめがとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。かもめがとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-023",
+    "display": "さかながゆっくりすすむ",
+    "reading": "さかながゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-021",
+    "display": "あおいうみでさかながゆっくりすすむ",
+    "reading": "あおいうみでさかながゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-011",
+    "display": "あさのひかりがうみをてらす。さかながゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。さかながゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-024",
+    "display": "さかながげんきにうごく",
+    "reading": "さかながげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-022",
+    "display": "あおいうみでさかながげんきにうごく",
+    "reading": "あおいうみでさかながげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-012",
+    "display": "あさのひかりがうみをてらす。さかながげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。さかながげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-025",
+    "display": "さかながえさをさがす",
+    "reading": "さかながえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-023",
+    "display": "あおいうみでさかながえさをさがす",
+    "reading": "あおいうみでさかながえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-013",
+    "display": "あさのひかりがうみをてらす。さかながえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。さかながえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-026",
+    "display": "さかながなかまとあそぶ",
+    "reading": "さかながなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-024",
+    "display": "あおいうみでさかながなかまとあそぶ",
+    "reading": "あおいうみでさかながなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-014",
+    "display": "あさのひかりがうみをてらす。さかながなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。さかながなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-027",
+    "display": "さかながとおくへむかう",
+    "reading": "さかながとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-025",
+    "display": "あおいうみでさかながとおくへむかう",
+    "reading": "あおいうみでさかながとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-015",
+    "display": "あさのひかりがうみをてらす。さかながとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。さかながとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-028",
+    "display": "うみがめがゆっくりすすむ",
+    "reading": "うみがめがゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-026",
+    "display": "あおいうみでうみがめがゆっくりすすむ",
+    "reading": "あおいうみでうみがめがゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-016",
+    "display": "あさのひかりがうみをてらす。うみがめがゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。うみがめがゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-029",
+    "display": "うみがめがげんきにうごく",
+    "reading": "うみがめがげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-027",
+    "display": "あおいうみでうみがめがげんきにうごく",
+    "reading": "あおいうみでうみがめがげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-017",
+    "display": "あさのひかりがうみをてらす。うみがめがげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。うみがめがげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-030",
+    "display": "うみがめがえさをさがす",
+    "reading": "うみがめがえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-028",
+    "display": "あおいうみでうみがめがえさをさがす",
+    "reading": "あおいうみでうみがめがえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-018",
+    "display": "あさのひかりがうみをてらす。うみがめがえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。うみがめがえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-031",
+    "display": "うみがめがなかまとあそぶ",
+    "reading": "うみがめがなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-029",
+    "display": "あおいうみでうみがめがなかまとあそぶ",
+    "reading": "あおいうみでうみがめがなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-019",
+    "display": "あさのひかりがうみをてらす。うみがめがなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。うみがめがなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-032",
+    "display": "うみがめがとおくへむかう",
+    "reading": "うみがめがとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-030",
+    "display": "あおいうみでうみがめがとおくへむかう",
+    "reading": "あおいうみでうみがめがとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-020",
+    "display": "あさのひかりがうみをてらす。うみがめがとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。うみがめがとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-033",
+    "display": "くじらがゆっくりすすむ",
+    "reading": "くじらがゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-031",
+    "display": "あおいうみでくじらがゆっくりすすむ",
+    "reading": "あおいうみでくじらがゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-021",
+    "display": "あさのひかりがうみをてらす。くじらがゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。くじらがゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-034",
+    "display": "くじらがげんきにうごく",
+    "reading": "くじらがげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-032",
+    "display": "あおいうみでくじらがげんきにうごく",
+    "reading": "あおいうみでくじらがげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-022",
+    "display": "あさのひかりがうみをてらす。くじらがげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。くじらがげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-035",
+    "display": "くじらがえさをさがす",
+    "reading": "くじらがえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-033",
+    "display": "あおいうみでくじらがえさをさがす",
+    "reading": "あおいうみでくじらがえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-023",
+    "display": "あさのひかりがうみをてらす。くじらがえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。くじらがえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-036",
+    "display": "くじらがなかまとあそぶ",
+    "reading": "くじらがなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-034",
+    "display": "あおいうみでくじらがなかまとあそぶ",
+    "reading": "あおいうみでくじらがなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-024",
+    "display": "あさのひかりがうみをてらす。くじらがなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。くじらがなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-037",
+    "display": "くじらがとおくへむかう",
+    "reading": "くじらがとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-035",
+    "display": "あおいうみでくじらがとおくへむかう",
+    "reading": "あおいうみでくじらがとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-025",
+    "display": "あさのひかりがうみをてらす。くじらがとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。くじらがとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-038",
+    "display": "ぺんぎんがゆっくりすすむ",
+    "reading": "ぺんぎんがゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-036",
+    "display": "あおいうみでぺんぎんがゆっくりすすむ",
+    "reading": "あおいうみでぺんぎんがゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-026",
+    "display": "あさのひかりがうみをてらす。ぺんぎんがゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。ぺんぎんがゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-039",
+    "display": "ぺんぎんがげんきにうごく",
+    "reading": "ぺんぎんがげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-037",
+    "display": "あおいうみでぺんぎんがげんきにうごく",
+    "reading": "あおいうみでぺんぎんがげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-027",
+    "display": "あさのひかりがうみをてらす。ぺんぎんがげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。ぺんぎんがげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-040",
+    "display": "ぺんぎんがえさをさがす",
+    "reading": "ぺんぎんがえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-038",
+    "display": "あおいうみでぺんぎんがえさをさがす",
+    "reading": "あおいうみでぺんぎんがえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-028",
+    "display": "あさのひかりがうみをてらす。ぺんぎんがえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。ぺんぎんがえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-041",
+    "display": "ぺんぎんがなかまとあそぶ",
+    "reading": "ぺんぎんがなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-039",
+    "display": "あおいうみでぺんぎんがなかまとあそぶ",
+    "reading": "あおいうみでぺんぎんがなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-029",
+    "display": "あさのひかりがうみをてらす。ぺんぎんがなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。ぺんぎんがなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-042",
+    "display": "ぺんぎんがとおくへむかう",
+    "reading": "ぺんぎんがとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-040",
+    "display": "あおいうみでぺんぎんがとおくへむかう",
+    "reading": "あおいうみでぺんぎんがとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-030",
+    "display": "あさのひかりがうみをてらす。ぺんぎんがとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。ぺんぎんがとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-043",
+    "display": "あざらしがゆっくりすすむ",
+    "reading": "あざらしがゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-041",
+    "display": "あおいうみであざらしがゆっくりすすむ",
+    "reading": "あおいうみであざらしがゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-031",
+    "display": "あさのひかりがうみをてらす。あざらしがゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。あざらしがゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-044",
+    "display": "あざらしがげんきにうごく",
+    "reading": "あざらしがげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-042",
+    "display": "あおいうみであざらしがげんきにうごく",
+    "reading": "あおいうみであざらしがげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-032",
+    "display": "あさのひかりがうみをてらす。あざらしがげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。あざらしがげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-045",
+    "display": "あざらしがえさをさがす",
+    "reading": "あざらしがえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-043",
+    "display": "あおいうみであざらしがえさをさがす",
+    "reading": "あおいうみであざらしがえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-033",
+    "display": "あさのひかりがうみをてらす。あざらしがえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。あざらしがえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-046",
+    "display": "あざらしがなかまとあそぶ",
+    "reading": "あざらしがなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-044",
+    "display": "あおいうみであざらしがなかまとあそぶ",
+    "reading": "あおいうみであざらしがなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-034",
+    "display": "あさのひかりがうみをてらす。あざらしがなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。あざらしがなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-047",
+    "display": "あざらしがとおくへむかう",
+    "reading": "あざらしがとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-045",
+    "display": "あおいうみであざらしがとおくへむかう",
+    "reading": "あおいうみであざらしがとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-035",
+    "display": "あさのひかりがうみをてらす。あざらしがとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。あざらしがとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-048",
+    "display": "たこがゆっくりすすむ",
+    "reading": "たこがゆっくりすすむ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-046",
+    "display": "あおいうみでたこがゆっくりすすむ",
+    "reading": "あおいうみでたこがゆっくりすすむ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-036",
+    "display": "あさのひかりがうみをてらす。たこがゆっくりすすむ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。たこがゆっくりすすむ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-049",
+    "display": "たこがげんきにうごく",
+    "reading": "たこがげんきにうごく",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-047",
+    "display": "あおいうみでたこがげんきにうごく",
+    "reading": "あおいうみでたこがげんきにうごく",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-037",
+    "display": "あさのひかりがうみをてらす。たこがげんきにうごく。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。たこがげんきにうごく。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-050",
+    "display": "たこがえさをさがす",
+    "reading": "たこがえさをさがす",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-048",
+    "display": "あおいうみでたこがえさをさがす",
+    "reading": "あおいうみでたこがえさをさがす",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-038",
+    "display": "あさのひかりがうみをてらす。たこがえさをさがす。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。たこがえさをさがす。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-051",
+    "display": "たこがなかまとあそぶ",
+    "reading": "たこがなかまとあそぶ",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-049",
+    "display": "あおいうみでたこがなかまとあそぶ",
+    "reading": "あおいうみでたこがなかまとあそぶ",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-039",
+    "display": "あさのひかりがうみをてらす。たこがなかまとあそぶ。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。たこがなかまとあそぶ。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp6-extra-052",
+    "display": "たこがとおくへむかう",
+    "reading": "たこがとおくへむかう",
+    "levelId": "JP6",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp7-extra-050",
+    "display": "あおいうみでたこがとおくへむかう",
+    "reading": "あおいうみでたこがとおくへむかう",
+    "levelId": "JP7",
+    "inputType": "romaji"
+  },
+  {
+    "id": "jp8-extra-040",
+    "display": "あさのひかりがうみをてらす。たこがとおくへむかう。きょうはなににであえるかな。",
+    "reading": "あさのひかりがうみをてらす。たこがとおくへむかう。きょうはなににであえるかな。",
+    "levelId": "JP8",
+    "inputType": "romaji"
+  },
+  {
+    "id": "en1-extra-017",
+    "display": "moon",
+    "reading": "moon",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-018",
+    "display": "lake",
+    "reading": "lake",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-019",
+    "display": "river",
+    "reading": "river",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-020",
+    "display": "rain",
+    "reading": "rain",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-021",
+    "display": "cloud",
+    "reading": "cloud",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-022",
+    "display": "snow",
+    "reading": "snow",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-023",
+    "display": "tree",
+    "reading": "tree",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-024",
+    "display": "leaf",
+    "reading": "leaf",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-016",
+    "display": "flower",
+    "reading": "flower",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-025",
+    "display": "ship",
+    "reading": "ship",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-026",
+    "display": "rock",
+    "reading": "rock",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-027",
+    "display": "hand",
+    "reading": "hand",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-028",
+    "display": "foot",
+    "reading": "foot",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-029",
+    "display": "head",
+    "reading": "head",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-030",
+    "display": "eye",
+    "reading": "eye",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-031",
+    "display": "ear",
+    "reading": "ear",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-032",
+    "display": "nose",
+    "reading": "nose",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-033",
+    "display": "book",
+    "reading": "book",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-034",
+    "display": "pen",
+    "reading": "pen",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-035",
+    "display": "desk",
+    "reading": "desk",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-036",
+    "display": "chair",
+    "reading": "chair",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-037",
+    "display": "door",
+    "reading": "door",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-038",
+    "display": "room",
+    "reading": "room",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-039",
+    "display": "house",
+    "reading": "house",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-017",
+    "display": "school",
+    "reading": "school",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-040",
+    "display": "park",
+    "reading": "park",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-041",
+    "display": "town",
+    "reading": "town",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-042",
+    "display": "road",
+    "reading": "road",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-043",
+    "display": "bus",
+    "reading": "bus",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-044",
+    "display": "train",
+    "reading": "train",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-045",
+    "display": "bike",
+    "reading": "bike",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-046",
+    "display": "car",
+    "reading": "car",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-047",
+    "display": "milk",
+    "reading": "milk",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-048",
+    "display": "rice",
+    "reading": "rice",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-049",
+    "display": "bread",
+    "reading": "bread",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-050",
+    "display": "apple",
+    "reading": "apple",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-051",
+    "display": "egg",
+    "reading": "egg",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-052",
+    "display": "water",
+    "reading": "water",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-018",
+    "display": "friend",
+    "reading": "friend",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-019",
+    "display": "family",
+    "reading": "family",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-020",
+    "display": "mother",
+    "reading": "mother",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-021",
+    "display": "father",
+    "reading": "father",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-022",
+    "display": "sister",
+    "reading": "sister",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-023",
+    "display": "brother",
+    "reading": "brother",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-024",
+    "display": "teacher",
+    "reading": "teacher",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-025",
+    "display": "student",
+    "reading": "student",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-053",
+    "display": "music",
+    "reading": "music",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-054",
+    "display": "sport",
+    "reading": "sport",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-055",
+    "display": "game",
+    "reading": "game",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-056",
+    "display": "time",
+    "reading": "time",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-057",
+    "display": "year",
+    "reading": "year",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-058",
+    "display": "week",
+    "reading": "week",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-059",
+    "display": "day",
+    "reading": "day",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-060",
+    "display": "night",
+    "reading": "night",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-026",
+    "display": "summer",
+    "reading": "summer",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-027",
+    "display": "winter",
+    "reading": "winter",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-028",
+    "display": "spring",
+    "reading": "spring",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-029",
+    "display": "autumn",
+    "reading": "autumn",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-061",
+    "display": "happy",
+    "reading": "happy",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-062",
+    "display": "kind",
+    "reading": "kind",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-063",
+    "display": "small",
+    "reading": "small",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-064",
+    "display": "large",
+    "reading": "large",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-065",
+    "display": "clean",
+    "reading": "clean",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-066",
+    "display": "green",
+    "reading": "green",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-067",
+    "display": "red",
+    "reading": "red",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-068",
+    "display": "white",
+    "reading": "white",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-069",
+    "display": "black",
+    "reading": "black",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-070",
+    "display": "fast",
+    "reading": "fast",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-071",
+    "display": "slow",
+    "reading": "slow",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-072",
+    "display": "read",
+    "reading": "read",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-073",
+    "display": "write",
+    "reading": "write",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-074",
+    "display": "walk",
+    "reading": "walk",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-075",
+    "display": "run",
+    "reading": "run",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-076",
+    "display": "jump",
+    "reading": "jump",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-077",
+    "display": "play",
+    "reading": "play",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-078",
+    "display": "sing",
+    "reading": "sing",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-079",
+    "display": "help",
+    "reading": "help",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-080",
+    "display": "make",
+    "reading": "make",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-081",
+    "display": "take",
+    "reading": "take",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-082",
+    "display": "give",
+    "reading": "give",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-083",
+    "display": "find",
+    "reading": "find",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-084",
+    "display": "look",
+    "reading": "look",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-085",
+    "display": "hear",
+    "reading": "hear",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-086",
+    "display": "speak",
+    "reading": "speak",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-087",
+    "display": "learn",
+    "reading": "learn",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-088",
+    "display": "study",
+    "reading": "study",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-089",
+    "display": "enjoy",
+    "reading": "enjoy",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-090",
+    "display": "watch",
+    "reading": "watch",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-091",
+    "display": "visit",
+    "reading": "visit",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-092",
+    "display": "open",
+    "reading": "open",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-093",
+    "display": "close",
+    "reading": "close",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en1-extra-094",
+    "display": "start",
+    "reading": "start",
+    "levelId": "EN1",
+    "inputType": "literal"
+  },
+  {
+    "id": "en2-extra-030",
+    "display": "finish",
+    "reading": "finish",
+    "levelId": "EN2",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-001",
+    "display": "important",
+    "reading": "important",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-002",
+    "display": "different",
+    "reading": "different",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-003",
+    "display": "beautiful",
+    "reading": "beautiful",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-004",
+    "display": "difficult",
+    "reading": "difficult",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-005",
+    "display": "interesting",
+    "reading": "interesting",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-006",
+    "display": "wonderful",
+    "reading": "wonderful",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-007",
+    "display": "dangerous",
+    "reading": "dangerous",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-008",
+    "display": "popular",
+    "reading": "popular",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-009",
+    "display": "famous",
+    "reading": "famous",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-010",
+    "display": "natural",
+    "reading": "natural",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-011",
+    "display": "possible",
+    "reading": "possible",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-012",
+    "display": "special",
+    "reading": "special",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-013",
+    "display": "careful",
+    "reading": "careful",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-014",
+    "display": "useful",
+    "reading": "useful",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-015",
+    "display": "necessary",
+    "reading": "necessary",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-016",
+    "display": "favorite",
+    "reading": "favorite",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-017",
+    "display": "healthy",
+    "reading": "healthy",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-018",
+    "display": "friendly",
+    "reading": "friendly",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-019",
+    "display": "hospital",
+    "reading": "hospital",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-020",
+    "display": "library",
+    "reading": "library",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-021",
+    "display": "station",
+    "reading": "station",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-022",
+    "display": "airport",
+    "reading": "airport",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-023",
+    "display": "museum",
+    "reading": "museum",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-024",
+    "display": "science",
+    "reading": "science",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-025",
+    "display": "history",
+    "reading": "history",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-026",
+    "display": "subject",
+    "reading": "subject",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-027",
+    "display": "language",
+    "reading": "language",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-028",
+    "display": "culture",
+    "reading": "culture",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-029",
+    "display": "country",
+    "reading": "country",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-030",
+    "display": "village",
+    "reading": "village",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-031",
+    "display": "island",
+    "reading": "island",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-032",
+    "display": "mountain",
+    "reading": "mountain",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-033",
+    "display": "ocean",
+    "reading": "ocean",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-034",
+    "display": "planet",
+    "reading": "planet",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-035",
+    "display": "future",
+    "reading": "future",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-036",
+    "display": "nature",
+    "reading": "nature",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-037",
+    "display": "weather",
+    "reading": "weather",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-038",
+    "display": "season",
+    "reading": "season",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-039",
+    "display": "animal",
+    "reading": "animal",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-040",
+    "display": "dolphin",
+    "reading": "dolphin",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-041",
+    "display": "elephant",
+    "reading": "elephant",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-042",
+    "display": "butterfly",
+    "reading": "butterfly",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-043",
+    "display": "vegetable",
+    "reading": "vegetable",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-044",
+    "display": "breakfast",
+    "reading": "breakfast",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-045",
+    "display": "dinner",
+    "reading": "dinner",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-046",
+    "display": "kitchen",
+    "reading": "kitchen",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-047",
+    "display": "homework",
+    "reading": "homework",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-048",
+    "display": "notebook",
+    "reading": "notebook",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-049",
+    "display": "computer",
+    "reading": "computer",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-050",
+    "display": "internet",
+    "reading": "internet",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-051",
+    "display": "dictionary",
+    "reading": "dictionary",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-052",
+    "display": "practice",
+    "reading": "practice",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-053",
+    "display": "exercise",
+    "reading": "exercise",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-054",
+    "display": "question",
+    "reading": "question",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-055",
+    "display": "answer",
+    "reading": "answer",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-056",
+    "display": "example",
+    "reading": "example",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-057",
+    "display": "message",
+    "reading": "message",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-058",
+    "display": "letter",
+    "reading": "letter",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-059",
+    "display": "newspaper",
+    "reading": "newspaper",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-060",
+    "display": "magazine",
+    "reading": "magazine",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-061",
+    "display": "picture",
+    "reading": "picture",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-062",
+    "display": "holiday",
+    "reading": "holiday",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-063",
+    "display": "vacation",
+    "reading": "vacation",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-064",
+    "display": "festival",
+    "reading": "festival",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-065",
+    "display": "experience",
+    "reading": "experience",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-066",
+    "display": "environment",
+    "reading": "environment",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-067",
+    "display": "information",
+    "reading": "information",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-068",
+    "display": "communication",
+    "reading": "communication",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-069",
+    "display": "international",
+    "reading": "international",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-070",
+    "display": "understand",
+    "reading": "understand",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-071",
+    "display": "remember",
+    "reading": "remember",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-072",
+    "display": "believe",
+    "reading": "believe",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-073",
+    "display": "decide",
+    "reading": "decide",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-074",
+    "display": "explain",
+    "reading": "explain",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-075",
+    "display": "develop",
+    "reading": "develop",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-076",
+    "display": "improve",
+    "reading": "improve",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-077",
+    "display": "introduce",
+    "reading": "introduce",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-078",
+    "display": "protect",
+    "reading": "protect",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-079",
+    "display": "continue",
+    "reading": "continue",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-080",
+    "display": "discover",
+    "reading": "discover",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-081",
+    "display": "choose",
+    "reading": "choose",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-082",
+    "display": "collect",
+    "reading": "collect",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-083",
+    "display": "prepare",
+    "reading": "prepare",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-084",
+    "display": "receive",
+    "reading": "receive",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-085",
+    "display": "imagine",
+    "reading": "imagine",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-086",
+    "display": "invite",
+    "reading": "invite",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-087",
+    "display": "promise",
+    "reading": "promise",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-088",
+    "display": "agree",
+    "reading": "agree",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-089",
+    "display": "return",
+    "reading": "return",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-090",
+    "display": "arrive",
+    "reading": "arrive",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-091",
+    "display": "become",
+    "reading": "become",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-092",
+    "display": "before",
+    "reading": "before",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-093",
+    "display": "after",
+    "reading": "after",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-094",
+    "display": "between",
+    "reading": "between",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-095",
+    "display": "through",
+    "reading": "through",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-096",
+    "display": "during",
+    "reading": "during",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-097",
+    "display": "without",
+    "reading": "without",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-098",
+    "display": "together",
+    "reading": "together",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-099",
+    "display": "however",
+    "reading": "however",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-100",
+    "display": "enough",
+    "reading": "enough",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-101",
+    "display": "perhaps",
+    "reading": "perhaps",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-102",
+    "display": "usually",
+    "reading": "usually",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-103",
+    "display": "sometimes",
+    "reading": "sometimes",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-104",
+    "display": "already",
+    "reading": "already",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-105",
+    "display": "recently",
+    "reading": "recently",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-106",
+    "display": "since",
+    "reading": "since",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-107",
+    "display": "until",
+    "reading": "until",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-108",
+    "display": "although",
+    "reading": "although",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-109",
+    "display": "because",
+    "reading": "because",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-110",
+    "display": "while",
+    "reading": "while",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en4-extra-111",
+    "display": "whether",
+    "reading": "whether",
+    "levelId": "EN4",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-013",
+    "display": "I like the blue ocean.",
+    "reading": "I like the blue ocean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-014",
+    "display": "I visit the library.",
+    "reading": "I visit the library.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-015",
+    "display": "I study English after school.",
+    "reading": "I study English after school.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-016",
+    "display": "I play tennis in the park.",
+    "reading": "I play tennis in the park.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-017",
+    "display": "I help our friends.",
+    "reading": "I help our friends.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-018",
+    "display": "I watch the stars at night.",
+    "reading": "I watch the stars at night.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-019",
+    "display": "I take pictures of nature.",
+    "reading": "I take pictures of nature.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-020",
+    "display": "I keep the beach clean.",
+    "reading": "I keep the beach clean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-021",
+    "display": "I learn about sea animals.",
+    "reading": "I learn about sea animals.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-022",
+    "display": "I enjoy reading books.",
+    "reading": "I enjoy reading books.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-023",
+    "display": "You like the blue ocean.",
+    "reading": "You like the blue ocean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-024",
+    "display": "You visit the library.",
+    "reading": "You visit the library.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-025",
+    "display": "You study English after school.",
+    "reading": "You study English after school.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-026",
+    "display": "You play tennis in the park.",
+    "reading": "You play tennis in the park.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-027",
+    "display": "You help our friends.",
+    "reading": "You help our friends.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-028",
+    "display": "You watch the stars at night.",
+    "reading": "You watch the stars at night.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-029",
+    "display": "You take pictures of nature.",
+    "reading": "You take pictures of nature.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-030",
+    "display": "You keep the beach clean.",
+    "reading": "You keep the beach clean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-031",
+    "display": "You learn about sea animals.",
+    "reading": "You learn about sea animals.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-032",
+    "display": "You enjoy reading books.",
+    "reading": "You enjoy reading books.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-033",
+    "display": "We like the blue ocean.",
+    "reading": "We like the blue ocean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-034",
+    "display": "We visit the library.",
+    "reading": "We visit the library.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-035",
+    "display": "We study English after school.",
+    "reading": "We study English after school.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-036",
+    "display": "We play tennis in the park.",
+    "reading": "We play tennis in the park.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-037",
+    "display": "We help our friends.",
+    "reading": "We help our friends.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-038",
+    "display": "We watch the stars at night.",
+    "reading": "We watch the stars at night.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-039",
+    "display": "We take pictures of nature.",
+    "reading": "We take pictures of nature.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-040",
+    "display": "We keep the beach clean.",
+    "reading": "We keep the beach clean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-041",
+    "display": "We learn about sea animals.",
+    "reading": "We learn about sea animals.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-042",
+    "display": "We enjoy reading books.",
+    "reading": "We enjoy reading books.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-043",
+    "display": "They like the blue ocean.",
+    "reading": "They like the blue ocean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-044",
+    "display": "They visit the library.",
+    "reading": "They visit the library.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-045",
+    "display": "They study English after school.",
+    "reading": "They study English after school.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-046",
+    "display": "They play tennis in the park.",
+    "reading": "They play tennis in the park.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-047",
+    "display": "They help our friends.",
+    "reading": "They help our friends.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-048",
+    "display": "They watch the stars at night.",
+    "reading": "They watch the stars at night.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-049",
+    "display": "They take pictures of nature.",
+    "reading": "They take pictures of nature.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-050",
+    "display": "They keep the beach clean.",
+    "reading": "They keep the beach clean.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-051",
+    "display": "They learn about sea animals.",
+    "reading": "They learn about sea animals.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en3-extra-052",
+    "display": "They enjoy reading books.",
+    "reading": "They enjoy reading books.",
+    "levelId": "EN3",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-001",
+    "display": "This book is more interesting than I thought.",
+    "reading": "This book is more interesting than I thought.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-002",
+    "display": "This book is important to our town.",
+    "reading": "This book is important to our town.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-003",
+    "display": "This book was very popular last summer.",
+    "reading": "This book was very popular last summer.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-004",
+    "display": "This book can teach us something new.",
+    "reading": "This book can teach us something new.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-005",
+    "display": "This book looks different in the morning.",
+    "reading": "This book looks different in the morning.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-006",
+    "display": "This book is the best place to start.",
+    "reading": "This book is the best place to start.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-007",
+    "display": "That picture is more interesting than I thought.",
+    "reading": "That picture is more interesting than I thought.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-008",
+    "display": "That picture is important to our town.",
+    "reading": "That picture is important to our town.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-009",
+    "display": "That picture was very popular last summer.",
+    "reading": "That picture was very popular last summer.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-010",
+    "display": "That picture can teach us something new.",
+    "reading": "That picture can teach us something new.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-011",
+    "display": "That picture looks different in the morning.",
+    "reading": "That picture looks different in the morning.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-012",
+    "display": "That picture is the best place to start.",
+    "reading": "That picture is the best place to start.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-013",
+    "display": "The blue boat is more interesting than I thought.",
+    "reading": "The blue boat is more interesting than I thought.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-014",
+    "display": "The blue boat is important to our town.",
+    "reading": "The blue boat is important to our town.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-015",
+    "display": "The blue boat was very popular last summer.",
+    "reading": "The blue boat was very popular last summer.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-016",
+    "display": "The blue boat can teach us something new.",
+    "reading": "The blue boat can teach us something new.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-017",
+    "display": "The blue boat looks different in the morning.",
+    "reading": "The blue boat looks different in the morning.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-018",
+    "display": "The blue boat is the best place to start.",
+    "reading": "The blue boat is the best place to start.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-019",
+    "display": "Our school is more interesting than I thought.",
+    "reading": "Our school is more interesting than I thought.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-020",
+    "display": "Our school is important to our town.",
+    "reading": "Our school is important to our town.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-021",
+    "display": "Our school was very popular last summer.",
+    "reading": "Our school was very popular last summer.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-022",
+    "display": "Our school can teach us something new.",
+    "reading": "Our school can teach us something new.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-023",
+    "display": "Our school looks different in the morning.",
+    "reading": "Our school looks different in the morning.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-024",
+    "display": "Our school is the best place to start.",
+    "reading": "Our school is the best place to start.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-025",
+    "display": "This island is more interesting than I thought.",
+    "reading": "This island is more interesting than I thought.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-026",
+    "display": "This island is important to our town.",
+    "reading": "This island is important to our town.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-027",
+    "display": "This island was very popular last summer.",
+    "reading": "This island was very popular last summer.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-028",
+    "display": "This island can teach us something new.",
+    "reading": "This island can teach us something new.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-029",
+    "display": "This island looks different in the morning.",
+    "reading": "This island looks different in the morning.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en5-extra-030",
+    "display": "This island is the best place to start.",
+    "reading": "This island is the best place to start.",
+    "levelId": "EN5",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-001",
+    "display": "I have been to the beach with my family.",
+    "reading": "I have been to the beach with my family.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-002",
+    "display": "This is a picture that I took near the beach.",
+    "reading": "This is a picture that I took near the beach.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-003",
+    "display": "Do you know how to get to the beach?",
+    "reading": "Do you know how to get to the beach?",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-004",
+    "display": "I have wanted to visit the beach since last year.",
+    "reading": "I have wanted to visit the beach since last year.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-005",
+    "display": "The people who live near the beach are kind.",
+    "reading": "The people who live near the beach are kind.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-006",
+    "display": "We will visit the beach if it is sunny tomorrow.",
+    "reading": "We will visit the beach if it is sunny tomorrow.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-007",
+    "display": "I have been to the library with my family.",
+    "reading": "I have been to the library with my family.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-008",
+    "display": "This is a picture that I took near the library.",
+    "reading": "This is a picture that I took near the library.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-009",
+    "display": "Do you know how to get to the library?",
+    "reading": "Do you know how to get to the library?",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-010",
+    "display": "I have wanted to visit the library since last year.",
+    "reading": "I have wanted to visit the library since last year.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-011",
+    "display": "The people who live near the library are kind.",
+    "reading": "The people who live near the library are kind.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-012",
+    "display": "We will visit the library if it is sunny tomorrow.",
+    "reading": "We will visit the library if it is sunny tomorrow.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-013",
+    "display": "I have been to the park with my family.",
+    "reading": "I have been to the park with my family.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-014",
+    "display": "This is a picture that I took near the park.",
+    "reading": "This is a picture that I took near the park.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-015",
+    "display": "Do you know how to get to the park?",
+    "reading": "Do you know how to get to the park?",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-016",
+    "display": "I have wanted to visit the park since last year.",
+    "reading": "I have wanted to visit the park since last year.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-017",
+    "display": "The people who live near the park are kind.",
+    "reading": "The people who live near the park are kind.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-018",
+    "display": "We will visit the park if it is sunny tomorrow.",
+    "reading": "We will visit the park if it is sunny tomorrow.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-019",
+    "display": "I have been to the museum with my family.",
+    "reading": "I have been to the museum with my family.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-020",
+    "display": "This is a picture that I took near the museum.",
+    "reading": "This is a picture that I took near the museum.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-021",
+    "display": "Do you know how to get to the museum?",
+    "reading": "Do you know how to get to the museum?",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-022",
+    "display": "I have wanted to visit the museum since last year.",
+    "reading": "I have wanted to visit the museum since last year.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-023",
+    "display": "The people who live near the museum are kind.",
+    "reading": "The people who live near the museum are kind.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-024",
+    "display": "We will visit the museum if it is sunny tomorrow.",
+    "reading": "We will visit the museum if it is sunny tomorrow.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-025",
+    "display": "I have been to the station with my family.",
+    "reading": "I have been to the station with my family.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-026",
+    "display": "This is a picture that I took near the station.",
+    "reading": "This is a picture that I took near the station.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-027",
+    "display": "Do you know how to get to the station?",
+    "reading": "Do you know how to get to the station?",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-028",
+    "display": "I have wanted to visit the station since last year.",
+    "reading": "I have wanted to visit the station since last year.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-029",
+    "display": "The people who live near the station are kind.",
+    "reading": "The people who live near the station are kind.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-030",
+    "display": "We will visit the station if it is sunny tomorrow.",
+    "reading": "We will visit the station if it is sunny tomorrow.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-031",
+    "display": "I have been to the island with my family.",
+    "reading": "I have been to the island with my family.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-032",
+    "display": "This is a picture that I took near the island.",
+    "reading": "This is a picture that I took near the island.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-033",
+    "display": "Do you know how to get to the island?",
+    "reading": "Do you know how to get to the island?",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-034",
+    "display": "I have wanted to visit the island since last year.",
+    "reading": "I have wanted to visit the island since last year.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-035",
+    "display": "The people who live near the island are kind.",
+    "reading": "The people who live near the island are kind.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  },
+  {
+    "id": "en6-extra-036",
+    "display": "We will visit the island if it is sunny tomorrow.",
+    "reading": "We will visit the island if it is sunny tomorrow.",
+    "levelId": "EN6",
+    "inputType": "literal"
+  }
+]

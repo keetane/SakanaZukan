@@ -1,0 +1,31 @@
+{
+  "speciesIds": [
+    "mesocentrotus-nudus",
+    "strongylocentrotus-intermedius",
+    "hemicentrotus-pulcherrimus",
+    "heliocidaris-crassispina",
+    "mizuhopecten-yessoensis",
+    "saxidomus-purpurata",
+    "pseudocardium-sachalinense",
+    "panopea-generosa",
+    "panopea-japonica",
+    "anadara-broughtonii",
+    "fulvia-mutica",
+    "mactra-chinensis",
+    "meretrix-lusoria",
+    "ruditapes-philippinarum",
+    "haliotis-discus",
+    "haliotis-gigantea",
+    "turbo-sazae",
+    "neptunea-polycostata",
+    "apostichopus-japonicus",
+    "halocynthia-roretzi",
+    "sebastiscus-marmoratus",
+    "epinephelus-akaara",
+    "stephanolepis-cirrhifer",
+    "octopus-sinensis"
+  ],
+  "cameraHeight": 1.5,
+  "maxDepth": 35,
+  "gripView": { "raise": 0.2, "depth": 0.94, "x": 0.59, "screenFraction": 0.72 }
+}

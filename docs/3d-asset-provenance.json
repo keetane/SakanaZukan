@@ -1,0 +1,78 @@
+{
+  "checkedAt": "2026-12-05",
+  "asset": "rock_face",
+  "page": "https://polyhaven.com/a/rock_face",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "authors": [
+    "Greg Zaal (photography)",
+    "Dario Barresi (processing)"
+  ],
+  "processing": "Unmodified official 1K JPEG maps; triplanar mapping, wetness/darkening, desaturation and lighting applied by runtime material.",
+  "files": [
+    {
+      "type": "Diffuse",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face/rock_face_diff_1k.jpg",
+      "local": "public/assets/environment/rock-face-diffuse-1k.jpg",
+      "bytes": 732721,
+      "sha256": "cce4b50517161264bdef196f5e247e328ca3739083cd6044ad3cc54d88cb82e2"
+    },
+    {
+      "type": "nor_gl",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face/rock_face_nor_gl_1k.jpg",
+      "local": "public/assets/environment/rock-face-normal-1k.jpg",
+      "bytes": 1139857,
+      "sha256": "e2682e1286c8b6aca7e01ba7b8fe1726cb6606042b9ee70d097aa67470d410ef"
+    },
+    {
+      "type": "Rough",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face/rock_face_rough_1k.jpg",
+      "local": "public/assets/environment/rock-face-roughness-1k.jpg",
+      "bytes": 224371,
+      "sha256": "70ddfc5d7f292909d18ad56dbb1ff7c3a65809dc031854356c7a6978cb446219"
+    }
+  ],
+  "model": {
+    "asset": "rock_face_01",
+    "page": "https://polyhaven.com/a/rock_face_01",
+    "authors": [
+      "Dario Barresi"
+    ],
+    "license": "CC0-1.0",
+    "licenseUrl": "https://polyhaven.com/license",
+    "checkedAt": "2026-12-05",
+    "processing": "Unmodified official 1K glTF/bin/JPEG; instanced, scaled and positioned in the runtime scene.",
+    "files": [
+      {
+        "local": "public/assets/environment/rock-face-01/rock_face_01_1k.gltf",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_face_01/rock_face_01_1k.gltf",
+        "bytes": 2793,
+        "sha256": "96c332c01d173a2431115f3bac29be101fba341e5500e2a08e384f4edd17299e"
+      },
+      {
+        "local": "public/assets/environment/rock-face-01/textures/rock_face_01_arm_1k.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_01/rock_face_01_arm_1k.jpg",
+        "bytes": 693610,
+        "sha256": "59128c79d207a50a69a38002986135ade3b19642d26158cec141eca41578c9ca"
+      },
+      {
+        "local": "public/assets/environment/rock-face-01/textures/rock_face_01_nor_gl_1k.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_01/rock_face_01_nor_gl_1k.jpg",
+        "bytes": 1023400,
+        "sha256": "9a9d85b9a01f4e24fc9ceec8baf96c019f552bca69591ff544c7a725e28b1d97"
+      },
+      {
+        "local": "public/assets/environment/rock-face-01/textures/rock_face_01_diff_1k.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/rock_face_01/rock_face_01_diff_1k.jpg",
+        "bytes": 853749,
+        "sha256": "41bd26ed2db1332b1ebb4b1326fd8af4d21f0f0eb57b8ea385033115c722cfdb"
+      },
+      {
+        "local": "public/assets/environment/rock-face-01/rock_face_01.bin",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/rock_face_01/rock_face_01.bin",
+        "bytes": 476436,
+        "sha256": "873eac0319333e92bc96ddeedf8ebf69dc3c68ff1dfe32d8c14ddc165cdb20ac"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "checkedAt": "2026-12-06T03:35:10.414Z",
+  "species": 200,
+  "photos": 198,
+  "filesCompared": 229,
+  "allHashesMatch": true,
+  "entry": "assets/index-CDbG-6aL.js",
+  "backup": ".launcher-backups/Typing Fishing.before-fish-detail-2026-12-06T03-35-10-412Z.app",
+  "codesign": "ad-hoc verified",
+  "nativeWindow": "not tested in this update; bundled web tested in isolated Chrome",
+  "browser": {
+    "checkedAt": "2026-12-06T03:35:16.541Z",
+    "engine": "isolated Chrome",
+    "measurements": [
+      {
+        "shape": "landscape",
+        "width": 1365,
+        "height": 1000,
+        "dialogWidth": 1100,
+        "imageWidth": 998,
+        "imageHeight": 600
+      },
+      {
+        "shape": "landscape",
+        "width": 768,
+        "height": 1000,
+        "dialogWidth": 736,
+        "imageWidth": 634,
+        "imageHeight": 422.5
+      },
+      {
+        "shape": "landscape",
+        "width": 390,
+        "height": 1000,
+        "dialogWidth": 358,
+        "imageWidth": 308,
+        "imageHeight": 205.25
+      },
+      {
+        "shape": "landscape",
+        "width": 320,
+        "height": 1000,
+        "dialogWidth": 288,
+        "imageWidth": 238,
+        "imageHeight": 158.59375
+      },
+      {
+        "shape": "landscape",
+        "width": 1365,
+        "height": 600,
+        "dialogWidth": 1100,
+        "imageWidth": 998,
+        "imageHeight": 360
+      },
+      {
+        "shape": "portrait",
+        "width": 1365,
+        "height": 1000,
+        "dialogWidth": 1100,
+        "imageWidth": 998,
+        "imageHeight": 600
+      },
+      {
+        "shape": "portrait",
+        "width": 768,
+        "height": 1000,
+        "dialogWidth": 736,
+        "imageWidth": 634,
+        "imageHeight": 600
+      },
+      {
+        "shape": "portrait",
+        "width": 390,
+        "height": 1000,
+        "dialogWidth": 358,
+        "imageWidth": 308,
+        "imageHeight": 410.65625
+      },
+      {
+        "shape": "portrait",
+        "width": 320,
+        "height": 1000,
+        "dialogWidth": 288,
+        "imageWidth": 238,
+        "imageHeight": 317.328125
+      },
+      {
+        "shape": "portrait",
+        "width": 1365,
+        "height": 600,
+        "dialogWidth": 1100,
+        "imageWidth": 998,
+        "imageHeight": 360
+      }
+    ],
+    "unchangedSave": true,
+    "externalRequests": 0,
+    "pageErrors": []
+  }
+}

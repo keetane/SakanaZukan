@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-06T04:27:37.727Z",
+  "species": 200,
+  "photos": 198,
+  "filesCompared": 231,
+  "allHashesMatch": true,
+  "entry": "assets/index-B9f6xZGH.js",
+  "backup": ".launcher-backups/Typing Fishing.before-diving-2026-12-06T04-27-37-726Z.app",
+  "codesign": "ad-hoc verified",
+  "nativeWindow": "not tested in this update; bundled web tested in isolated Chrome"
+}

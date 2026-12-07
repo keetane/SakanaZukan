@@ -1,0 +1,54 @@
+[
+  {
+    "fishId": "thunnus-orientalis",
+    "catalogId": "togopic.2024.168",
+    "recordUrl": "https://togotv.dbcls.jp/togopic.2024.168.html",
+    "imageUrl": "https://dbarchive.biosciencedbc.jp/data/togo-pic/image/202407_Pacific_bluefin_tuna.png",
+    "licenseId": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": "Designed by @_HETAKA; edited by Hiromasa Ono; DBCLS",
+    "width": 400,
+    "height": 330,
+    "sha256": "009346a7628fa6f6993e14d593e299847497a0942dd56a80c8f131ff4e423e28",
+    "checkedAt": "2026-12-04"
+  },
+  {
+    "fishId": "octopus-sinensis",
+    "catalogId": "togopic.2022.018",
+    "recordUrl": "https://togotv.dbcls.jp/togopic.2022.018.html",
+    "imageUrl": "https://dbarchive.biosciencedbc.jp/data/togo-pic/image/202201_East_asian_common_octopus.png",
+    "licenseId": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": "Designed by @_HETAKA; edited by Hiromasa Ono; DBCLS",
+    "width": 400,
+    "height": 400,
+    "sha256": "932f9148cbdee7d53cf23dc51ceae96d4f587371c7c3b9585390200038a70f8b",
+    "checkedAt": "2026-12-04"
+  },
+  {
+    "fishId": "todarodes-pacificus",
+    "catalogId": "togopic.2024.187",
+    "recordUrl": "https://togotv.dbcls.jp/togopic.2024.187.html",
+    "imageUrl": "https://dbarchive.biosciencedbc.jp/data/togo-pic/image/202408_Japanese_flying_squid.png",
+    "licenseId": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": "Designed by @_HETAKA; edited by Hiromasa Ono; DBCLS",
+    "width": 400,
+    "height": 330,
+    "sha256": "f3676897f37fe53ce658e7b7d2149e7251fe2e2e01cf872b4cedbc3dc4e5579b",
+    "checkedAt": "2026-12-04"
+  },
+  {
+    "fishId": "chionoecetes-opilio",
+    "catalogId": "togopic.2024.208",
+    "recordUrl": "https://togotv.dbcls.jp/togopic.2024.208.html",
+    "imageUrl": "https://dbarchive.biosciencedbc.jp/data/togo-pic/image/202409_Snow_crab.png",
+    "licenseId": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": "Designed by @_HETAKA; edited by Hiromasa Ono; DBCLS",
+    "width": 400,
+    "height": 330,
+    "sha256": "e51673ab7e69219c71a5857a35f3759649613b7b9da63a99beed4304a04ea04b",
+    "checkedAt": "2026-12-04"
+  }
+]

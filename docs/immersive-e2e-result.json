@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-05",
+  "command": "npm run test:e2e",
+  "stats": {
+    "total": 58,
+    "expected": 58,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "ok": true
+  },
+  "errors": [],
+  "postAttributionUpdate": {
+    "command": "npx playwright test tests/e2e/assets.spec.ts --grep 'credits available|all reviewed illustrations.*1365'",
+    "passed": 2,
+    "failed": 0
+  }
+}

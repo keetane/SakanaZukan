@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-12-06T00:06:55.342Z",
+  "species": 200,
+  "photos": 198,
+  "filesCompared": 229,
+  "allHashesMatch": true,
+  "entry": "assets/index-_zfsr-NJ.js",
+  "backup": ".launcher-backups/Typing Fishing.before-expansion-2026-12-06T00-06-55-340Z.app",
+  "codesign": "ad-hoc verified",
+  "nativeWindow": "not tested in this update; bundled web tested in isolated Chrome",
+  "browser": {
+    "engine": "installed Chrome, isolated synthetic profile",
+    "species": 200,
+    "decodedImages": 200,
+    "externalRequests": 0,
+    "pageErrors": [],
+    "collectionText": "0 / 200 種\n達成率 0%",
+    "checkedAt": "2026-12-06T00:07:02.873Z"
+  }
+}

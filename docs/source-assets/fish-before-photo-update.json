@@ -1,0 +1,3652 @@
+[
+  {
+    "id": "starfish",
+    "name": "ヒトデ",
+    "englishName": "Northern Pacific sea star",
+    "scientificName": "Asterias amurensis",
+    "category": "その他",
+    "description": "腕を広げて海の底をゆっくり移動します。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "beach",
+      "rocks",
+      "offshore",
+      "deep"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      5,
+      25
+    ],
+    "weightKg": [
+      0.003,
+      0.3
+    ],
+    "measurement": "腕を含む直径",
+    "illustration": "assets/fish/starfish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254497",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Asterias%20amurensis",
+      "https://www.sealifebase.se/"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Asterias amurensis",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254497"
+  },
+  {
+    "id": "trachurus-japonicus",
+    "name": "マアジ",
+    "englishName": "Japanese jack mackerel",
+    "scientificName": "Trachurus japonicus",
+    "category": "魚類",
+    "description": "群れで泳ぎ、体の横にかたい「ぜいご」があります。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "offshore"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      10,
+      40
+    ],
+    "weightKg": [
+      0.006999999999999999,
+      0.7
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p402.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273302",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Trachurus%20japonicus",
+      "https://www.fishbase.se/summary/Trachurus-japonicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Trachurus japonicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273302"
+  },
+  {
+    "id": "sardinops-melanostictus",
+    "name": "マイワシ",
+    "englishName": "Japanese sardine",
+    "scientificName": "Sardinops melanostictus",
+    "category": "魚類",
+    "description": "体の横に黒い点が並ぶ、小さな群れの魚です。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "offshore"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      8,
+      25
+    ],
+    "weightKg": [
+      0.0015,
+      0.15
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p454.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=309913",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sardinops%20melanostictus",
+      "https://www.fishbase.se/summary/Sardinops-melanostictus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sardinops sagax",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=309913"
+  },
+  {
+    "id": "engraulis-japonicus",
+    "name": "カタクチイワシ",
+    "englishName": "Japanese anchovy",
+    "scientificName": "Engraulis japonicus",
+    "category": "魚類",
+    "description": "上あごが長く、口が下向きに見えます。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      5,
+      16
+    ],
+    "weightKg": [
+      0.001,
+      0.04
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p455.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219984",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Engraulis%20japonicus",
+      "https://www.fishbase.se/summary/Engraulis-japonicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Engraulis japonicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219984"
+  },
+  {
+    "id": "etrumeus-micropus",
+    "name": "ウルメイワシ",
+    "englishName": "Round herring",
+    "scientificName": "Etrumeus micropus",
+    "category": "魚類",
+    "description": "目が大きく、細長い体で群れをつくります。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "offshore"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      8,
+      25
+    ],
+    "weightKg": [
+      0.0018,
+      0.18
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p454.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217442",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Etrumeus%20micropus",
+      "https://www.fishbase.se/summary/Etrumeus-micropus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Etrumeus micropus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217442"
+  },
+  {
+    "id": "scomber-japonicus",
+    "name": "マサバ",
+    "englishName": "Chub mackerel",
+    "scientificName": "Scomber japonicus",
+    "category": "魚類",
+    "description": "背中の波のような模様が目印です。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      15,
+      45
+    ],
+    "weightKg": [
+      0.015,
+      1.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p390.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127022",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scomber%20japonicus",
+      "https://www.fishbase.se/summary/Scomber-japonicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Scomber japonicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127022"
+  },
+  {
+    "id": "scomber-australasicus",
+    "name": "ゴマサバ",
+    "englishName": "Blue mackerel",
+    "scientificName": "Scomber australasicus",
+    "category": "魚類",
+    "description": "体の下のほうにも小さな黒い点があります。",
+    "rarity": 2,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      15,
+      45
+    ],
+    "weightKg": [
+      0.013999999999999999,
+      1.4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-scomber-australasicus.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Scomber_australasicus_by_Frank_Edward_Clarke.jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219715",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scomber%20australasicus",
+      "https://www.fishbase.se/summary/Scomber-australasicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Scomber australasicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219715"
+  },
+  {
+    "id": "konosirus-punctatus",
+    "name": "コノシロ",
+    "englishName": "Dotted gizzard shad",
+    "scientificName": "Konosirus punctatus",
+    "category": "魚類",
+    "description": "背びれの一部が糸のように長くのびます。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      10,
+      30
+    ],
+    "weightKg": [
+      0.005,
+      0.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-konosirus-punctatus.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.149_-_Konosirus_punctatus_(Temminck_and_Schlegel)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281225",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Konosirus%20punctatus",
+      "https://www.fishbase.se/summary/Konosirus-punctatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Konosirus punctatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281225"
+  },
+  {
+    "id": "sardinella-zunasi",
+    "name": "サッパ",
+    "englishName": "Japanese sardinella",
+    "scientificName": "Sardinella zunasi",
+    "category": "魚類",
+    "description": "浅い海で群れをつくる、銀色の小さな魚です。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      7,
+      18
+    ],
+    "weightKg": [
+      0.001,
+      0.08
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p454.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272277",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sardinella%20zunasi",
+      "https://www.fishbase.se/summary/Sardinella-zunasi.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sardinella zunasi",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272277"
+  },
+  {
+    "id": "mugil-cephalus",
+    "name": "ボラ",
+    "englishName": "Flathead grey mullet",
+    "scientificName": "Mugil cephalus",
+    "category": "魚類",
+    "description": "浅い海や河口で、群れで泳ぐ姿を見られます。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      15,
+      70
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p416.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126983",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Mugil%20cephalus",
+      "https://www.fishbase.se/summary/Mugil-cephalus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Mugil cephalus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126983"
+  },
+  {
+    "id": "chelon-haematocheilus",
+    "name": "メナダ",
+    "englishName": "Redlip mullet",
+    "scientificName": "Chelon haematocheilus",
+    "category": "魚類",
+    "description": "ボラのなかまで、くちびるが赤みを帯びます。",
+    "rarity": 3,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      60
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-chelon-haematocheilus.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.726_-_Liza_haematocheila_(Temminck_and_Schlegel)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273635",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Chelon%20haematocheilus",
+      "https://www.fishbase.se/summary/Chelon-haematocheilus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Planiliza haematocheilus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273635"
+  },
+  {
+    "id": "hyporhamphus-sajori",
+    "name": "サヨリ",
+    "englishName": "Japanese halfbeak",
+    "scientificName": "Hyporhamphus sajori",
+    "category": "魚類",
+    "description": "下あごが長く突き出た、ほっそりした魚です。",
+    "rarity": 3,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      10,
+      35
+    ],
+    "weightKg": [
+      0.0025,
+      0.25
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p457.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272196",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hyporhamphus%20sajori",
+      "https://www.fishbase.se/summary/Hyporhamphus-sajori.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Hyporhamphus sajori",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272196"
+  },
+  {
+    "id": "tylosurus-crocodilus",
+    "name": "ダツ",
+    "englishName": "Hound needlefish",
+    "scientificName": "Tylosurus crocodilus",
+    "category": "魚類",
+    "description": "上下のあごが細長くのびています。",
+    "rarity": 3,
+    "spotIds": [
+      "beach",
+      "offshore"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      30,
+      120
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-tylosurus-crocodilus.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Tylosurus_crocodilus_crocodilus.jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159259",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Tylosurus%20crocodilus",
+      "https://www.fishbase.se/summary/Tylosurus-crocodilus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Tylosurus crocodilus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159259"
+  },
+  {
+    "id": "cheilopogon-agoo",
+    "name": "トビウオ",
+    "englishName": "Japanese flyingfish",
+    "scientificName": "Cheilopogon agoo",
+    "category": "魚類",
+    "description": "大きな胸びれを広げて、水面の上をすべります。",
+    "rarity": 3,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      35
+    ],
+    "weightKg": [
+      0.005,
+      0.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272149",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Cheilopogon%20agoo",
+      "https://www.fishbase.se/summary/Cheilopogon-agoo.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Cheilopogon agoo",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272149"
+  },
+  {
+    "id": "acanthogobius-flavimanus",
+    "name": "マハゼ",
+    "englishName": "Yellowfin goby",
+    "scientificName": "Acanthogobius flavimanus",
+    "category": "魚類",
+    "description": "砂や泥の海底で、小さな生き物を食べます。",
+    "rarity": 3,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      5,
+      25
+    ],
+    "weightKg": [
+      0.002,
+      0.2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p418.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279475",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Acanthogobius%20flavimanus",
+      "https://www.fishbase.se/summary/Acanthogobius-flavimanus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Acanthogobius flavimanus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279475"
+  },
+  {
+    "id": "sillago-japonica",
+    "name": "シロギス",
+    "englishName": "Japanese whiting",
+    "scientificName": "Sillago japonica",
+    "category": "魚類",
+    "description": "砂の海底にすむ、細長い体の魚です。",
+    "rarity": 4,
+    "spotIds": [
+      "beach"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      8,
+      30
+    ],
+    "weightKg": [
+      0.003,
+      0.3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p346.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273944",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sillago%20japonica",
+      "https://www.fishbase.se/summary/Sillago-japonica.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sillago japonica",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273944"
+  },
+  {
+    "id": "suggrundus-meerdervoortii",
+    "name": "メゴチ",
+    "englishName": "Big-eyed flathead",
+    "scientificName": "Suggrundus meerdervoortii",
+    "category": "魚類",
+    "description": "平たい頭で砂底にかくれる魚です。",
+    "rarity": 4,
+    "spotIds": [
+      "beach"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      8,
+      22
+    ],
+    "weightKg": [
+      0.0015,
+      0.15
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277605",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Suggrundus%20meerdervoortii",
+      "https://www.fishbase.se/summary/Suggrundus-meerdervoortii.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Insidiator meerdervoortii",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277605"
+  },
+  {
+    "id": "platycephalus-indicus",
+    "name": "マゴチ",
+    "englishName": "Bartail flathead",
+    "scientificName": "Platycephalus indicus",
+    "category": "魚類",
+    "description": "平たい頭を持ち、海底で獲物を待ちます。",
+    "rarity": 4,
+    "spotIds": [
+      "beach"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      20,
+      70
+    ],
+    "weightKg": [
+      0.035,
+      3.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127234",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Platycephalus%20indicus",
+      "https://www.fishbase.se/summary/Platycephalus-indicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Platycephalus indicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127234"
+  },
+  {
+    "id": "pennahia-argentata",
+    "name": "イシモチ",
+    "englishName": "Silver croaker",
+    "scientificName": "Pennahia argentata",
+    "category": "魚類",
+    "description": "シログチとも呼ばれ、浮き袋を使って音を出します。",
+    "rarity": 4,
+    "spotIds": [
+      "beach",
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      12,
+      35
+    ],
+    "weightKg": [
+      0.006999999999999999,
+      0.7
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p366.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282196",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pennahia%20argentata",
+      "https://www.fishbase.se/summary/Pennahia-argentata.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Pennahia argentata",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282196"
+  },
+  {
+    "id": "nibea-mitsukurii",
+    "name": "ニベ",
+    "englishName": "Nibe croaker",
+    "scientificName": "Nibea mitsukurii",
+    "category": "魚類",
+    "description": "砂や泥の海底でくらすニベ科の魚です。",
+    "rarity": 4,
+    "spotIds": [
+      "beach",
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      15,
+      60
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281753",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nibea%20mitsukurii",
+      "https://www.fishbase.se/summary/Nibea-mitsukurii.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Nibea mitsukurii",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281753"
+  },
+  {
+    "id": "acanthopagrus-schlegelii",
+    "name": "クロダイ",
+    "englishName": "Blackhead seabream",
+    "scientificName": "Acanthopagrus schlegelii",
+    "category": "魚類",
+    "description": "黒っぽい銀色の体で、かたい歯を持ちます。",
+    "rarity": 5,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 1,
+    "lengthCm": [
+      15,
+      55
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p375.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293534",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Acanthopagrus%20schlegelii",
+      "https://www.fishbase.se/summary/Acanthopagrus-schlegelii.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Acanthopagrus schlegelii",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293534"
+  },
+  {
+    "id": "acanthopagrus-latus",
+    "name": "キチヌ",
+    "englishName": "Yellowfin seabream",
+    "scientificName": "Acanthopagrus latus",
+    "category": "魚類",
+    "description": "腹びれやしりびれが黄色く見えるタイのなかまです。",
+    "rarity": 5,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      15,
+      45
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218587",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Acanthopagrus%20latus",
+      "https://www.fishbase.se/summary/Acanthopagrus-latus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Acanthopagrus latus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218587"
+  },
+  {
+    "id": "rhabdosargus-sarba",
+    "name": "ヘダイ",
+    "englishName": "Goldlined seabream",
+    "scientificName": "Rhabdosargus sarba",
+    "category": "魚類",
+    "description": "銀色の体に、うすい金色のすじが並びます。",
+    "rarity": 5,
+    "spotIds": [
+      "beach",
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      15,
+      50
+    ],
+    "weightKg": [
+      0.025,
+      2.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p374.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218621",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Rhabdosargus%20sarba",
+      "https://www.fishbase.se/summary/Rhabdosargus-sarba.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Rhabdosargus sarba",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218621"
+  },
+  {
+    "id": "pagrus-major",
+    "name": "マダイ",
+    "englishName": "Red seabream",
+    "scientificName": "Pagrus major",
+    "category": "魚類",
+    "description": "赤い体に、青く光る小さな点があります。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks",
+      "offshore"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      15,
+      90
+    ],
+    "weightKg": [
+      0.1,
+      10
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p378.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273976",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pagrus%20major",
+      "https://www.fishbase.se/summary/Pagrus-major.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Pagrus major",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273976"
+  },
+  {
+    "id": "evynnis-tumifrons",
+    "name": "チダイ",
+    "englishName": "Crimson seabream",
+    "scientificName": "Evynnis tumifrons",
+    "category": "魚類",
+    "description": "えらぶたのふちが赤い、タイのなかまです。",
+    "rarity": 5,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      12,
+      40
+    ],
+    "weightKg": [
+      0.012,
+      1.2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p376.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=398545",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Evynnis%20tumifrons",
+      "https://www.fishbase.se/summary/Evynnis-tumifrons.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Evynnis tumifrons",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=398545"
+  },
+  {
+    "id": "dentex-hypselosomus",
+    "name": "キダイ",
+    "englishName": "Yellowback seabream",
+    "scientificName": "Dentex hypselosomus",
+    "category": "魚類",
+    "description": "体やひれに黄色みのあるタイのなかまです。",
+    "rarity": 1,
+    "spotIds": [
+      "offshore",
+      "deep"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      12,
+      35
+    ],
+    "weightKg": [
+      0.008,
+      0.8
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p377.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021581",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Dentex%20hypselosomus",
+      "https://www.fishbase.se/summary/Dentex-hypselosomus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Dentex hypselosomus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021581"
+  },
+  {
+    "id": "lateolabrax-japonicus",
+    "name": "スズキ",
+    "englishName": "Japanese seabass",
+    "scientificName": "Lateolabrax japonicus",
+    "category": "魚類",
+    "description": "大きな口で、小魚などをとらえます。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      20,
+      100
+    ],
+    "weightKg": [
+      0.1,
+      10
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p332.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281275",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lateolabrax%20japonicus",
+      "https://www.fishbase.se/summary/Lateolabrax-japonicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Lateolabrax japonicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281275"
+  },
+  {
+    "id": "lateolabrax-latus",
+    "name": "ヒラスズキ",
+    "englishName": "Blackfin seabass",
+    "scientificName": "Lateolabrax latus",
+    "category": "魚類",
+    "description": "波の強い岩場で見られる、体高のあるスズキです。",
+    "rarity": 1,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      25,
+      90
+    ],
+    "weightKg": [
+      0.08,
+      8
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281276",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lateolabrax%20latus",
+      "https://www.fishbase.se/summary/Lateolabrax-latus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Lateolabrax latus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281276"
+  },
+  {
+    "id": "girella-punctata",
+    "name": "メジナ",
+    "englishName": "Largescale blackfish",
+    "scientificName": "Girella punctata",
+    "category": "魚類",
+    "description": "岩場に多く、成長すると海藻も食べます。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      10,
+      50
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280866",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Girella%20punctata",
+      "https://www.fishbase.se/summary/Girella-punctata.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Girella punctata",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280866"
+  },
+  {
+    "id": "girella-leonina",
+    "name": "クロメジナ",
+    "englishName": "Smallscale blackfish",
+    "scientificName": "Girella leonina",
+    "category": "魚類",
+    "description": "尾びれの切れこみが深く、沖の岩場で見られます。",
+    "rarity": 1,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      15,
+      60
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p382.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280862",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Girella%20leonina",
+      "https://www.fishbase.se/summary/Girella-leonina.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Girella leonina",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280862"
+  },
+  {
+    "id": "ditrema-temminckii",
+    "name": "ウミタナゴ",
+    "englishName": "Surfperch",
+    "scientificName": "Ditrema temminckii",
+    "category": "魚類",
+    "description": "卵ではなく、小さな子どもの姿で産まれます。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      8,
+      25
+    ],
+    "weightKg": [
+      0.003,
+      0.3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p383.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280570",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Ditrema%20temminckii",
+      "https://www.fishbase.se/summary/Ditrema-temminckii.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Ditrema temminckii",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280570"
+  },
+  {
+    "id": "parapristipoma-trilineatum",
+    "name": "イサキ",
+    "englishName": "Chicken grunt",
+    "scientificName": "Parapristipoma trilineatum",
+    "category": "魚類",
+    "description": "若いときには体の横に黄色いしまがあります。",
+    "rarity": 2,
+    "spotIds": [
+      "rocks",
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      12,
+      45
+    ],
+    "weightKg": [
+      0.018000000000000002,
+      1.8
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p368.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273480",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Parapristipoma%20trilineatum",
+      "https://www.fishbase.se/summary/Parapristipoma-trilineatum.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Parapristipoma trilineatum",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273480"
+  },
+  {
+    "id": "labracoglossa-argentiventris",
+    "name": "タカベ",
+    "englishName": "Yellowstriped butterfish",
+    "scientificName": "Labracoglossa argentiventris",
+    "category": "魚類",
+    "description": "青い背と黄色い線が美しい、群れの魚です。",
+    "rarity": 2,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      10,
+      25
+    ],
+    "weightKg": [
+      0.004,
+      0.4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-labracoglossa-argentiventris.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.265_-_Labracoglossa_argenteiventris_(Lac%C3%A9p%C3%A8de)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=314725",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Labracoglossa%20argentiventris",
+      "https://www.fishbase.se/summary/Labracoglossa-argentiventris.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Labracoglossa argenteiventris",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=314725"
+  },
+  {
+    "id": "rhyncopelates-oxyrhynchus",
+    "name": "シマイサキ",
+    "englishName": "Terapon perch",
+    "scientificName": "Rhyncopelates oxyrhynchus",
+    "category": "魚類",
+    "description": "体の横に黒っぽい線が並びます。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      10,
+      30
+    ],
+    "weightKg": [
+      0.005,
+      0.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p339.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=401442",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Rhyncopelates%20oxyrhynchus",
+      "https://www.fishbase.se/summary/Rhyncopelates-oxyrhynchus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Rhynchopelates oxyrhynchus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=401442"
+  },
+  {
+    "id": "microcanthus-strigatus",
+    "name": "カゴカキダイ",
+    "englishName": "Stripey",
+    "scientificName": "Microcanthus strigatus",
+    "category": "魚類",
+    "description": "黄色い体に、黒いしま模様があります。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      8,
+      25
+    ],
+    "weightKg": [
+      0.004,
+      0.4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p384.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281558",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Microcanthus%20strigatus",
+      "https://www.fishbase.se/summary/Microcanthus-strigatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Microcanthus strigatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281558"
+  },
+  {
+    "id": "oplegnathus-fasciatus",
+    "name": "イシダイ",
+    "englishName": "Striped beakfish",
+    "scientificName": "Oplegnathus fasciatus",
+    "category": "魚類",
+    "description": "若い魚には、はっきりした黒い縦じまがあります。",
+    "rarity": 3,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      70
+    ],
+    "weightKg": [
+      0.06,
+      6
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p389.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277892",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Oplegnathus%20fasciatus",
+      "https://www.fishbase.se/summary/Oplegnathus-fasciatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Oplegnathus fasciatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277892"
+  },
+  {
+    "id": "oplegnathus-punctatus",
+    "name": "イシガキダイ",
+    "englishName": "Spotted knifejaw",
+    "scientificName": "Oplegnathus punctatus",
+    "category": "魚類",
+    "description": "石垣のような黒い斑点が体にあります。",
+    "rarity": 3,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      70
+    ],
+    "weightKg": [
+      0.07,
+      7
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277894",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Oplegnathus%20punctatus",
+      "https://www.fishbase.se/summary/Oplegnathus-punctatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Oplegnathus punctatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277894"
+  },
+  {
+    "id": "stephanolepis-cirrhifer",
+    "name": "カワハギ",
+    "englishName": "Threadsail filefish",
+    "scientificName": "Stephanolepis cirrhifer",
+    "category": "魚類",
+    "description": "小さな口と、ざらざらした皮が特徴です。",
+    "rarity": 3,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      8,
+      30
+    ],
+    "weightKg": [
+      0.006999999999999999,
+      0.7
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p477.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275247",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Stephanolepis%20cirrhifer",
+      "https://www.fishbase.se/summary/Stephanolepis-cirrhifer.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Stephanolepis cirrhifer",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275247"
+  },
+  {
+    "id": "thamnaconus-modestus",
+    "name": "ウマヅラハギ",
+    "englishName": "Black scraper",
+    "scientificName": "Thamnaconus modestus",
+    "category": "魚類",
+    "description": "顔が長く、頭の上に強いとげがあります。",
+    "rarity": 3,
+    "spotIds": [
+      "rocks",
+      "offshore"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      12,
+      40
+    ],
+    "weightKg": [
+      0.01,
+      1
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277210",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thamnaconus%20modestus",
+      "https://www.fishbase.se/summary/Thamnaconus-modestus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Thamnaconus modestus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277210"
+  },
+  {
+    "id": "aluterus-monoceros",
+    "name": "ウスバハギ",
+    "englishName": "Unicorn filefish",
+    "scientificName": "Aluterus monoceros",
+    "category": "魚類",
+    "description": "体が左右にうすく、大きく育つカワハギのなかまです。",
+    "rarity": 3,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      20,
+      70
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p478.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127407",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Aluterus%20monoceros",
+      "https://www.fishbase.se/summary/Aluterus-monoceros.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Aluterus monoceros",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127407"
+  },
+  {
+    "id": "takifugu-alboplumbeus",
+    "name": "クサフグ",
+    "englishName": "Grass puffer",
+    "scientificName": "Takifugu alboplumbeus",
+    "category": "魚類",
+    "description": "海岸で見られる小さなフグ。さわったり食べたりしないでね。",
+    "rarity": 4,
+    "spotIds": [
+      "pier",
+      "beach"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      5,
+      20
+    ],
+    "weightKg": [
+      0.002,
+      0.2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278412",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Takifugu%20alboplumbeus",
+      "https://www.fishbase.se/summary/Takifugu-alboplumbeus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Takifugu alboplumbeus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278412"
+  },
+  {
+    "id": "diodon-holocanthus",
+    "name": "ハリセンボン",
+    "englishName": "Long-spined porcupinefish",
+    "scientificName": "Diodon holocanthus",
+    "category": "魚類",
+    "description": "体をふくらませると、長いとげが立ちます。",
+    "rarity": 4,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      10,
+      40
+    ],
+    "weightKg": [
+      0.015,
+      1.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p475.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127402",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Diodon%20holocanthus",
+      "https://www.fishbase.se/summary/Diodon-holocanthus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Diodon holocanthus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127402"
+  },
+  {
+    "id": "parajulis-poecilepterus",
+    "name": "キュウセン",
+    "englishName": "Multicolorfin rainbowfish",
+    "scientificName": "Parajulis poecilepterus",
+    "category": "魚類",
+    "description": "夜になると砂にもぐって休むベラのなかまです。",
+    "rarity": 4,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      8,
+      30
+    ],
+    "weightKg": [
+      0.004,
+      0.4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p433.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282049",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Parajulis%20poecilepterus",
+      "https://www.fishbase.se/summary/Parajulis-poecilepterus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Parajulis poecilepterus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282049"
+  },
+  {
+    "id": "halichoeres-tenuispinis",
+    "name": "ホンベラ",
+    "englishName": "Sundara wrasse",
+    "scientificName": "Halichoeres tenuispinis",
+    "category": "魚類",
+    "description": "海藻のある岩場で見られる小さなベラです。",
+    "rarity": 4,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      6,
+      18
+    ],
+    "weightKg": [
+      0.0012,
+      0.12
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275803",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Halichoeres%20tenuispinis",
+      "https://www.fishbase.se/summary/Halichoeres-tenuispinis.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Halichoeres tenuispinis",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275803"
+  },
+  {
+    "id": "thalassoma-cupido",
+    "name": "ニシキベラ",
+    "englishName": "Surge wrasse",
+    "scientificName": "Thalassoma cupido",
+    "category": "魚類",
+    "description": "緑や赤の模様をもつ、色あざやかな魚です。",
+    "rarity": 4,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      8,
+      25
+    ],
+    "weightKg": [
+      0.003,
+      0.3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p433.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273578",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thalassoma%20cupido",
+      "https://www.fishbase.se/summary/Thalassoma-cupido.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Thalassoma cupido",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273578"
+  },
+  {
+    "id": "semicossyphus-reticulatus",
+    "name": "コブダイ",
+    "englishName": "Asian sheepshead wrasse",
+    "scientificName": "Semicossyphus reticulatus",
+    "category": "魚類",
+    "description": "大きなオスは、頭にこぶが発達します。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      20,
+      100
+    ],
+    "weightKg": [
+      0.15,
+      15
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p430.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282754",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Semicossyphus%20reticulatus",
+      "https://www.fishbase.se/summary/Semicossyphus-reticulatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Bodianus reticulatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282754"
+  },
+  {
+    "id": "pteragogus-aurigarius",
+    "name": "オハグロベラ",
+    "englishName": "Cocktail wrasse",
+    "scientificName": "Pteragogus aurigarius",
+    "category": "魚類",
+    "description": "海藻の近くで、ゆっくり泳ぐベラのなかまです。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      6,
+      20
+    ],
+    "weightKg": [
+      0.002,
+      0.2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p432.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279209",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pteragogus%20aurigarius",
+      "https://www.fishbase.se/summary/Pteragogus-aurigarius.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Pteragogus aurigarius",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279209"
+  },
+  {
+    "id": "siganus-fuscescens",
+    "name": "アイゴ",
+    "englishName": "Mottled spinefoot",
+    "scientificName": "Siganus fuscescens",
+    "category": "魚類",
+    "description": "海藻を食べます。ひれのとげには毒があるので注意。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      12,
+      40
+    ],
+    "weightKg": [
+      0.012,
+      1.2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p412.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273912",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Siganus%20fuscescens",
+      "https://www.fishbase.se/summary/Siganus-fuscescens.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Siganus fuscescens",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273912"
+  },
+  {
+    "id": "prionurus-scalprum",
+    "name": "ニザダイ",
+    "englishName": "Scalpel sawtail",
+    "scientificName": "Prionurus scalprum",
+    "category": "魚類",
+    "description": "尾のつけ根に、かたい板のような突起があります。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      15,
+      45
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p414.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282350",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Prionurus%20scalprum",
+      "https://www.fishbase.se/summary/Prionurus-scalprum.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Prionurus scalprum",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282350"
+  },
+  {
+    "id": "goniistius-zonatus",
+    "name": "タカノハダイ",
+    "englishName": "Spottedtail morwong",
+    "scientificName": "Goniistius zonatus",
+    "category": "魚類",
+    "description": "斜めのしま模様と、尾の白い点が目印です。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      12,
+      45
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p372.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280923",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Goniistius%20zonatus",
+      "https://www.fishbase.se/summary/Goniistius-zonatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Goniistius zonatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280923"
+  },
+  {
+    "id": "goniistius-zebra",
+    "name": "ミギマキ",
+    "englishName": "Redlip morwong",
+    "scientificName": "Goniistius zebra",
+    "category": "魚類",
+    "description": "黒いしま模様と、赤いくちびるが特徴です。",
+    "rarity": 1,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      12,
+      40
+    ],
+    "weightKg": [
+      0.015,
+      1.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280922",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Goniistius%20zebra",
+      "https://www.fishbase.se/summary/Goniistius-zebra.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Goniistius zebra",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280922"
+  },
+  {
+    "id": "sebastiscus-marmoratus",
+    "name": "カサゴ",
+    "englishName": "Marbled rockfish",
+    "scientificName": "Sebastiscus marmoratus",
+    "category": "魚類",
+    "description": "岩の色にまぎれて、海底でじっとしています。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      8,
+      35
+    ],
+    "weightKg": [
+      0.008,
+      0.8
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p362.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282738",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastiscus%20marmoratus",
+      "https://www.fishbase.se/summary/Sebastiscus-marmoratus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sebastiscus marmoratus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282738"
+  },
+  {
+    "id": "sebastes-schlegelii",
+    "name": "クロソイ",
+    "englishName": "Black rockfish",
+    "scientificName": "Sebastes schlegelii",
+    "category": "魚類",
+    "description": "黒っぽい体の、岩場にすむ魚です。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      12,
+      55
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-sebastes-schlegelii.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Korean_fishes_Jordan_and_Metz_1913_(Plate_10).jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274849",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastes%20schlegelii",
+      "https://www.fishbase.se/summary/Sebastes-schlegelii.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sebastes schlegelii",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274849"
+  },
+  {
+    "id": "sebastes-pachycephalus",
+    "name": "ムラソイ",
+    "englishName": "Spotbelly rockfish",
+    "scientificName": "Sebastes pachycephalus",
+    "category": "魚類",
+    "description": "浅い岩場のすき間にかくれます。",
+    "rarity": 1,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      10,
+      35
+    ],
+    "weightKg": [
+      0.01,
+      1
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293739",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastes%20pachycephalus",
+      "https://www.fishbase.se/summary/Sebastes-pachycephalus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sebastes pachycephalus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293739"
+  },
+  {
+    "id": "sebastes-cheni",
+    "name": "シロメバル",
+    "englishName": "White rockfish",
+    "scientificName": "Sebastes cheni",
+    "category": "魚類",
+    "description": "大きな目で、暗いところの獲物を見つけます。",
+    "rarity": 1,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      8,
+      30
+    ],
+    "weightKg": [
+      0.006,
+      0.6
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1398220",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastes%20cheni",
+      "https://www.fishbase.se/summary/Sebastes-cheni.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sebastes cheni",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1398220"
+  },
+  {
+    "id": "hexagrammos-otakii",
+    "name": "アイナメ",
+    "englishName": "Fat greenling",
+    "scientificName": "Hexagrammos otakii",
+    "category": "魚類",
+    "description": "岩や海藻のある海底でくらします。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      12,
+      55
+    ],
+    "weightKg": [
+      0.025,
+      2.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p365.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279411",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hexagrammos%20otakii",
+      "https://www.fishbase.se/summary/Hexagrammos-otakii.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Hexagrammos otakii",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279411"
+  },
+  {
+    "id": "hexagrammos-agrammus",
+    "name": "クジメ",
+    "englishName": "Spotty-bellied greenling",
+    "scientificName": "Hexagrammos agrammus",
+    "category": "魚類",
+    "description": "浅い岩場や海藻のそばにすむ魚です。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      8,
+      30
+    ],
+    "weightKg": [
+      0.005,
+      0.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p364.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279410",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hexagrammos%20agrammus",
+      "https://www.fishbase.se/summary/Hexagrammos-agrammus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Hexagrammos agrammus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279410"
+  },
+  {
+    "id": "epinephelus-akaara",
+    "name": "キジハタ",
+    "englishName": "Red-spotted grouper",
+    "scientificName": "Epinephelus akaara",
+    "category": "魚類",
+    "description": "赤みのある体に、丸い斑点がたくさんあります。",
+    "rarity": 2,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      12,
+      50
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p334.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273833",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20akaara",
+      "https://www.fishbase.se/summary/Epinephelus-akaara.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Epinephelus akaara",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273833"
+  },
+  {
+    "id": "hyporthodus-septemfasciatus",
+    "name": "マハタ",
+    "englishName": "Sevenband grouper",
+    "scientificName": "Hyporthodus septemfasciatus",
+    "category": "魚類",
+    "description": "体に太いしまがある、大きなハタのなかまです。",
+    "rarity": 2,
+    "spotIds": [
+      "rocks",
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      15,
+      100
+    ],
+    "weightKg": [
+      0.2,
+      20
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p336.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=475102",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hyporthodus%20septemfasciatus",
+      "https://www.fishbase.se/summary/Hyporthodus-septemfasciatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Hyporthodus septemfasciatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=475102"
+  },
+  {
+    "id": "epinephelus-bruneus",
+    "name": "クエ",
+    "englishName": "Longtooth grouper",
+    "scientificName": "Epinephelus bruneus",
+    "category": "魚類",
+    "description": "大きな口をもつ、岩場の大型魚です。",
+    "rarity": 2,
+    "spotIds": [
+      "rocks",
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      25,
+      150
+    ],
+    "weightKg": [
+      0.4,
+      40
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p336.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273840",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20bruneus",
+      "https://www.fishbase.se/summary/Epinephelus-bruneus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Epinephelus bruneus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273840"
+  },
+  {
+    "id": "epinephelus-fasciatus",
+    "name": "アカハタ",
+    "englishName": "Blacktip grouper",
+    "scientificName": "Epinephelus fasciatus",
+    "category": "魚類",
+    "description": "赤い体で、背びれの先に黒っぽい部分があります。",
+    "rarity": 3,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      12,
+      45
+    ],
+    "weightKg": [
+      0.015,
+      1.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p337.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218207",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20fasciatus",
+      "https://www.fishbase.se/summary/Epinephelus-fasciatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Epinephelus fasciatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218207"
+  },
+  {
+    "id": "epinephelus-areolatus",
+    "name": "オオモンハタ",
+    "englishName": "Areolate grouper",
+    "scientificName": "Epinephelus areolatus",
+    "category": "魚類",
+    "description": "体全体に、丸い茶色の斑点が並びます。",
+    "rarity": 3,
+    "spotIds": [
+      "rocks",
+      "offshore"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      60
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-epinephelus-areolatus.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Serranus_areolatus_Ford_1.jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218204",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20areolatus",
+      "https://www.fishbase.se/summary/Epinephelus-areolatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Epinephelus areolatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218204"
+  },
+  {
+    "id": "paralichthys-olivaceus",
+    "name": "ヒラメ",
+    "englishName": "Bastard halibut",
+    "scientificName": "Paralichthys olivaceus",
+    "category": "魚類",
+    "description": "多くは体の左側に両目があり、砂にかくれます。",
+    "rarity": 3,
+    "spotIds": [
+      "beach",
+      "offshore"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      20,
+      100
+    ],
+    "weightKg": [
+      0.12,
+      12
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p440.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275816",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Paralichthys%20olivaceus",
+      "https://www.fishbase.se/summary/Paralichthys-olivaceus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Paralichthys olivaceus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275816"
+  },
+  {
+    "id": "pseudopleuronectes-yokohamae",
+    "name": "マコガレイ",
+    "englishName": "Marbled flounder",
+    "scientificName": "Pseudopleuronectes yokohamae",
+    "category": "魚類",
+    "description": "平たい体で、砂や泥の海底にくらします。",
+    "rarity": 3,
+    "spotIds": [
+      "beach"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      12,
+      45
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275360",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pseudopleuronectes%20yokohamae",
+      "https://www.fishbase.se/summary/Pseudopleuronectes-yokohamae.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Pseudopleuronectes yokohamae",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275360"
+  },
+  {
+    "id": "platichthys-bicoloratus",
+    "name": "イシガレイ",
+    "englishName": "Stone flounder",
+    "scientificName": "Platichthys bicoloratus",
+    "category": "魚類",
+    "description": "体に石のようにかたい突起があるカレイです。",
+    "rarity": 3,
+    "spotIds": [
+      "beach"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      60
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305689",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Platichthys%20bicoloratus",
+      "https://www.fishbase.se/summary/Platichthys-bicoloratus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Platichthys bicoloratus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305689"
+  },
+  {
+    "id": "pseudopleuronectes-herzensteini",
+    "name": "マガレイ",
+    "englishName": "Yellow striped flounder",
+    "scientificName": "Pseudopleuronectes herzensteini",
+    "category": "魚類",
+    "description": "冷たい海の砂や泥の底にすみます。",
+    "rarity": 4,
+    "spotIds": [
+      "beach",
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      12,
+      40
+    ],
+    "weightKg": [
+      0.01,
+      1
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275357",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pseudopleuronectes%20herzensteini",
+      "https://www.fishbase.se/summary/Pseudopleuronectes-herzensteini.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Pseudopleuronectes herzensteini",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275357"
+  },
+  {
+    "id": "chelidonichthys-spinosus",
+    "name": "ホウボウ",
+    "englishName": "Bluefin searobin",
+    "scientificName": "Chelidonichthys spinosus",
+    "category": "魚類",
+    "description": "大きな胸びれを広げ、指のようなひれで底を探ります。",
+    "rarity": 4,
+    "spotIds": [
+      "beach",
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      12,
+      50
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p353.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274878",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Chelidonichthys%20spinosus",
+      "https://www.fishbase.se/summary/Chelidonichthys-spinosus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Chelidonichthys spinosus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274878"
+  },
+  {
+    "id": "lepidotrigla-microptera",
+    "name": "カナガシラ",
+    "englishName": "Red gurnard",
+    "scientificName": "Lepidotrigla microptera",
+    "category": "魚類",
+    "description": "頭がかたく、赤みのある体をしています。",
+    "rarity": 4,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      10,
+      30
+    ],
+    "weightKg": [
+      0.005,
+      0.5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274905",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lepidotrigla%20microptera",
+      "https://www.fishbase.se/summary/Lepidotrigla-microptera.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Lepidotrigla microptera",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274905"
+  },
+  {
+    "id": "zeus-faber",
+    "name": "マトウダイ",
+    "englishName": "John dory",
+    "scientificName": "Zeus faber",
+    "category": "魚類",
+    "description": "体の横に、的のような大きな黒い点があります。",
+    "rarity": 4,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      15,
+      60
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p409.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127427",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Zeus%20faber",
+      "https://www.fishbase.se/summary/Zeus-faber.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Zeus faber",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127427"
+  },
+  {
+    "id": "seriola-quinqueradiata",
+    "name": "ブリ",
+    "englishName": "Japanese amberjack",
+    "scientificName": "Seriola quinqueradiata",
+    "category": "魚類",
+    "description": "成長にあわせて呼び名が変わる出世魚です。",
+    "rarity": 4,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      25,
+      110
+    ],
+    "weightKg": [
+      0.15,
+      15
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-seriola-quinqueradiata.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.484_-_Seriola_quinqueradiata_Temminck_and_Schlegel_-_Y%C5%ABshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276651",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Seriola%20quinqueradiata",
+      "https://www.fishbase.se/summary/Seriola-quinqueradiata.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Seriola quinqueradiata",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276651"
+  },
+  {
+    "id": "seriola-lalandi",
+    "name": "ヒラマサ",
+    "englishName": "Yellowtail amberjack",
+    "scientificName": "Seriola lalandi",
+    "category": "魚類",
+    "description": "黄色い線が体の横を走る、力強い魚です。",
+    "rarity": 5,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      30,
+      150
+    ],
+    "weightKg": [
+      0.3,
+      30
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-seriola-lalandi.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Regificola_grandis_Castelnau._(48752451146).jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218436",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Seriola%20lalandi",
+      "https://www.fishbase.se/summary/Seriola-lalandi.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Seriola lalandi",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218436"
+  },
+  {
+    "id": "seriola-dumerili",
+    "name": "カンパチ",
+    "englishName": "Greater amberjack",
+    "scientificName": "Seriola dumerili",
+    "category": "魚類",
+    "description": "頭の上から見ると、目の近くにしまが見えます。",
+    "rarity": 5,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      25,
+      140
+    ],
+    "weightKg": [
+      0.35000000000000003,
+      35
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p404.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126816",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Seriola%20dumerili",
+      "https://www.fishbase.se/summary/Seriola-dumerili.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Seriola dumerili",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126816"
+  },
+  {
+    "id": "pseudocaranx-dentex",
+    "name": "シマアジ",
+    "englishName": "Striped jack",
+    "scientificName": "Pseudocaranx dentex",
+    "category": "魚類",
+    "description": "体の横に黄色い帯のあるアジのなかまです。",
+    "rarity": 5,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      20,
+      90
+    ],
+    "weightKg": [
+      0.1,
+      10
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126812",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pseudocaranx%20dentex",
+      "https://www.fishbase.se/summary/Pseudocaranx-dentex.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Pseudocaranx dentex",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126812"
+  },
+  {
+    "id": "caranx-ignobilis",
+    "name": "ロウニンアジ",
+    "englishName": "Giant trevally",
+    "scientificName": "Caranx ignobilis",
+    "category": "魚類",
+    "description": "強い尾びれをもつ、大きなアジのなかまです。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks",
+      "offshore"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      30,
+      150
+    ],
+    "weightKg": [
+      0.5,
+      50
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-caranx-ignobilis.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:FMIB_41033_Carangus_hippoides_Jenkins,_new_species_Type.jpeg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218414",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Caranx%20ignobilis",
+      "https://www.fishbase.se/summary/Caranx-ignobilis.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Caranx ignobilis",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218414"
+  },
+  {
+    "id": "katsuwonus-pelamis",
+    "name": "カツオ",
+    "englishName": "Skipjack tuna",
+    "scientificName": "Katsuwonus pelamis",
+    "category": "魚類",
+    "description": "おなか側に、長いしま模様があります。",
+    "rarity": 5,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      25,
+      90
+    ],
+    "weightKg": [
+      0.12,
+      12
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p392.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127018",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Katsuwonus%20pelamis",
+      "https://www.fishbase.se/summary/Katsuwonus-pelamis.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Katsuwonus pelamis",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127018"
+  },
+  {
+    "id": "euthynnus-affinis",
+    "name": "スマ",
+    "englishName": "Kawakawa",
+    "scientificName": "Euthynnus affinis",
+    "category": "魚類",
+    "description": "胸びれの下の黒い点が特徴の魚です。",
+    "rarity": 1,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      25,
+      90
+    ],
+    "weightKg": [
+      0.12,
+      12
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p391.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219708",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Euthynnus%20affinis",
+      "https://www.fishbase.se/summary/Euthynnus-affinis.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Euthynnus affinis",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219708"
+  },
+  {
+    "id": "scomberomorus-niphonius",
+    "name": "サワラ",
+    "englishName": "Japanese Spanish mackerel",
+    "scientificName": "Scomberomorus niphonius",
+    "category": "魚類",
+    "description": "細長い体で、鋭い歯を持ちます。",
+    "rarity": 1,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      30,
+      110
+    ],
+    "weightKg": [
+      0.12,
+      12
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p396.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273817",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scomberomorus%20niphonius",
+      "https://www.fishbase.se/summary/Scomberomorus-niphonius.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Scomberomorus niphonius",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273817"
+  },
+  {
+    "id": "coryphaena-hippurus",
+    "name": "シイラ",
+    "englishName": "Common dolphinfish",
+    "scientificName": "Coryphaena hippurus",
+    "category": "魚類",
+    "description": "緑や金色に見える体で、海の表面近くを泳ぎます。",
+    "rarity": 1,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      30,
+      150
+    ],
+    "weightKg": [
+      0.25,
+      25
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p407.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126846",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Coryphaena%20hippurus",
+      "https://www.fishbase.se/summary/Coryphaena-hippurus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Coryphaena hippurus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126846"
+  },
+  {
+    "id": "trichiurus-japonicus",
+    "name": "タチウオ",
+    "englishName": "Largehead hairtail",
+    "scientificName": "Trichiurus japonicus",
+    "category": "魚類",
+    "description": "刀のように細長く、銀色に光る魚です。",
+    "rarity": 1,
+    "spotIds": [
+      "offshore",
+      "deep"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      40,
+      150
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p397.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305414",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Trichiurus%20japonicus",
+      "https://www.fishbase.se/summary/Trichiurus-japonicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Trichiurus japonicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305414"
+  },
+  {
+    "id": "thunnus-orientalis",
+    "name": "クロマグロ",
+    "englishName": "Pacific bluefin tuna",
+    "scientificName": "Thunnus orientalis",
+    "category": "魚類",
+    "description": "速く泳ぐための、流線形の体をしています。",
+    "rarity": 1,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 1,
+    "weight": 12,
+    "lengthCm": [
+      50,
+      250
+    ],
+    "weightKg": [
+      2.5,
+      250
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-thunnus-orientalis.png",
+    "assetStatus": "verified",
+    "assetSource": "https://togotv.dbcls.jp/togopic.2024.168.html",
+    "assetLicense": "CC-BY-4.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273823",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20orientalis",
+      "https://www.fishbase.se/summary/Thunnus-orientalis.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Thunnus orientalis",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273823"
+  },
+  {
+    "id": "thunnus-albacares",
+    "name": "キハダ",
+    "englishName": "Yellowfin tuna",
+    "scientificName": "Thunnus albacares",
+    "category": "魚類",
+    "description": "大きく育つと、黄色いひれが長くのびます。",
+    "rarity": 2,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      40,
+      180
+    ],
+    "weightKg": [
+      1,
+      100
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p394.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127027",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20albacares",
+      "https://www.fishbase.se/summary/Thunnus-albacares.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Thunnus albacares",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127027"
+  },
+  {
+    "id": "thunnus-obesus",
+    "name": "メバチ",
+    "englishName": "Bigeye tuna",
+    "scientificName": "Thunnus obesus",
+    "category": "魚類",
+    "description": "目が大きく、深い海にももぐるマグロです。",
+    "rarity": 2,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      40,
+      180
+    ],
+    "weightKg": [
+      1.3,
+      130
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p393.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127028",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20obesus",
+      "https://www.fishbase.se/summary/Thunnus-obesus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Thunnus obesus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127028"
+  },
+  {
+    "id": "thunnus-alalunga",
+    "name": "ビンナガ",
+    "englishName": "Albacore",
+    "scientificName": "Thunnus alalunga",
+    "category": "魚類",
+    "description": "とても長い胸びれが目印のマグロです。",
+    "rarity": 2,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      35,
+      110
+    ],
+    "weightKg": [
+      0.35000000000000003,
+      35
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-thunnus-alalunga.png",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Thunnus_alalunga.png",
+    "assetLicense": "PD-USGov-NOAA",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127026",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20alalunga",
+      "https://www.fishbase.se/summary/Thunnus-alalunga.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Thunnus alalunga",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127026"
+  },
+  {
+    "id": "xiphias-gladius",
+    "name": "メカジキ",
+    "englishName": "Swordfish",
+    "scientificName": "Xiphias gladius",
+    "category": "魚類",
+    "description": "上あごが平たい剣のように長くのびています。",
+    "rarity": 2,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      70,
+      300
+    ],
+    "weightKg": [
+      2.5,
+      250
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-xiphias-gladius.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius1.jpg",
+    "assetLicense": "PD-USGov-NOAA",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127094",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Xiphias%20gladius",
+      "https://www.fishbase.se/summary/Xiphias-gladius.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Xiphias gladius",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127094"
+  },
+  {
+    "id": "beryx-splendens",
+    "name": "キンメダイ",
+    "englishName": "Splendid alfonsino",
+    "scientificName": "Beryx splendens",
+    "category": "魚類",
+    "description": "赤い体と、光を反射して金色に見える大きな目が特徴です。",
+    "rarity": 2,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 2,
+    "weight": 9,
+    "lengthCm": [
+      15,
+      55
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-beryx-splendens.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Beryx_splendens.jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126395",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Beryx%20splendens",
+      "https://www.fishbase.se/summary/Beryx-splendens.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Beryx splendens",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126395"
+  },
+  {
+    "id": "doederleinia-berycoides",
+    "name": "アカムツ",
+    "englishName": "Blackthroat seaperch",
+    "scientificName": "Doederleinia berycoides",
+    "category": "魚類",
+    "description": "口の中が黒く、のどぐろとも呼ばれます。",
+    "rarity": 3,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      50
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280572",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Doederleinia%20berycoides",
+      "https://www.fishbase.se/summary/Doederleinia-berycoides.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Doederleinia berycoides",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280572"
+  },
+  {
+    "id": "scombrops-boops",
+    "name": "ムツ",
+    "englishName": "Gnomefish",
+    "scientificName": "Scombrops boops",
+    "category": "魚類",
+    "description": "大きな目と歯を持ち、深い海にもくらします。",
+    "rarity": 3,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      65
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p406.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220088",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scombrops%20boops",
+      "https://www.fishbase.se/summary/Scombrops-boops.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Scombrops boops",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220088"
+  },
+  {
+    "id": "scombrops-gilberti",
+    "name": "クロムツ",
+    "englishName": "Japanese bluefish",
+    "scientificName": "Scombrops gilberti",
+    "category": "魚類",
+    "description": "黒っぽい体で、深い岩場にすみます。",
+    "rarity": 3,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      20,
+      70
+    ],
+    "weightKg": [
+      0.05,
+      5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278112",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scombrops%20gilberti",
+      "https://www.fishbase.se/summary/Scombrops-gilberti.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Scombrops gilberti",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278112"
+  },
+  {
+    "id": "polymixia-japonica",
+    "name": "ギンメダイ",
+    "englishName": "Silvereye",
+    "scientificName": "Polymixia japonica",
+    "category": "魚類",
+    "description": "あごに二本のひげを持っています。",
+    "rarity": 3,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      12,
+      40
+    ],
+    "weightKg": [
+      0.01,
+      1
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274320",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Polymixia%20japonica",
+      "https://www.fishbase.se/summary/Polymixia-japonica.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Polymixia japonica",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274320"
+  },
+  {
+    "id": "branchiostegus-japonicus",
+    "name": "アカアマダイ",
+    "englishName": "Red tilefish",
+    "scientificName": "Branchiostegus japonicus",
+    "category": "魚類",
+    "description": "砂や泥の海底に穴をほってくらします。",
+    "rarity": 3,
+    "spotIds": [
+      "offshore",
+      "deep"
+    ],
+    "minRank": 3,
+    "weight": 6,
+    "lengthCm": [
+      15,
+      50
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276739",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Branchiostegus%20japonicus",
+      "https://www.fishbase.se/summary/Branchiostegus-japonicus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Branchiostegus japonicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276739"
+  },
+  {
+    "id": "nemipterus-virgatus",
+    "name": "イトヨリダイ",
+    "englishName": "Golden threadfin bream",
+    "scientificName": "Nemipterus virgatus",
+    "category": "魚類",
+    "description": "体に黄色い線があり、尾びれの先が長くのびます。",
+    "rarity": 4,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      15,
+      50
+    ],
+    "weightKg": [
+      0.018000000000000002,
+      1.8
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/kyoto-p380.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+    "assetLicense": "Kyoto-RMDA-Reuse",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278133",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nemipterus%20virgatus",
+      "https://www.fishbase.se/summary/Nemipterus-virgatus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Nemipterus virgatus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278133"
+  },
+  {
+    "id": "gadus-macrocephalus",
+    "name": "マダラ",
+    "englishName": "Pacific cod",
+    "scientificName": "Gadus macrocephalus",
+    "category": "魚類",
+    "description": "あごにひげがあり、冷たい海でくらします。",
+    "rarity": 4,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      25,
+      100
+    ],
+    "weightKg": [
+      0.12,
+      12
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-gadus-macrocephalus.png",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Gadus_macrocephalus.png",
+    "assetLicense": "PD-USGov-NOAA",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254538",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Gadus%20macrocephalus",
+      "https://www.fishbase.se/summary/Gadus-macrocephalus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Gadus macrocephalus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254538"
+  },
+  {
+    "id": "gadus-chalcogrammus",
+    "name": "スケトウダラ",
+    "englishName": "Alaska pollock",
+    "scientificName": "Gadus chalcogrammus",
+    "category": "魚類",
+    "description": "背びれが三つある、タラのなかまです。",
+    "rarity": 4,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      20,
+      80
+    ],
+    "weightKg": [
+      0.03,
+      3
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-gadus-chalcogrammus.png",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Theragra_chalcogramma.png",
+    "assetLicense": "PD-USGov-NOAA",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=300735",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Gadus%20chalcogrammus",
+      "https://www.fishbase.se/summary/Gadus-chalcogrammus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Gadus chalcogrammus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=300735"
+  },
+  {
+    "id": "pleurogrammus-azonus",
+    "name": "ホッケ",
+    "englishName": "Okhotsk atka mackerel",
+    "scientificName": "Pleurogrammus azonus",
+    "category": "魚類",
+    "description": "北の海にくらす、アイナメ科の魚です。",
+    "rarity": 4,
+    "spotIds": [
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      15,
+      55
+    ],
+    "weightKg": [
+      0.02,
+      2
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-pleurogrammus-azonus.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Korean_fishes_Jordan_and_Metz_1913_(Plate_08).jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282288",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pleurogrammus%20azonus",
+      "https://www.fishbase.se/summary/Pleurogrammus-azonus.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Pleurogrammus azonus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282288"
+  },
+  {
+    "id": "lophius-litulon",
+    "name": "アンコウ",
+    "englishName": "Yellow goosefish",
+    "scientificName": "Lophius litulon",
+    "category": "魚類",
+    "description": "平たい大きな頭で、海底で獲物を待ちます。",
+    "rarity": 4,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 4,
+    "weight": 3,
+    "lengthCm": [
+      25,
+      120
+    ],
+    "weightKg": [
+      0.25,
+      25
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/commons-lophius-litulon.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Lophius_litulon.jpg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272600",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lophius%20litulon",
+      "https://www.fishbase.se/summary/Lophius-litulon.html"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Lophius litulon",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272600"
+  },
+  {
+    "id": "sepioteuthis-lessoniana",
+    "name": "アオリイカ",
+    "englishName": "Bigfin reef squid",
+    "scientificName": "Sepioteuthis lessoniana",
+    "category": "その他",
+    "description": "大きなひれが、胴のまわりを取り囲んでいます。",
+    "rarity": 5,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      8,
+      40
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "外套長（胴の長さ）",
+    "illustration": "assets/fish/fish-placeholder.svg",
+    "assetStatus": "placeholder",
+    "assetSource": "本プロジェクト独自制作の汎用シルエット。種同定には使用不可。",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220317",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sepioteuthis%20lessoniana",
+      "https://www.sealifebase.se/"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Sepioteuthis lessoniana",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220317"
+  },
+  {
+    "id": "todarodes-pacificus",
+    "name": "スルメイカ",
+    "englishName": "Japanese flying squid",
+    "scientificName": "Todarodes pacificus",
+    "category": "その他",
+    "description": "海を回遊するイカで、腕を使って獲物をとらえます。",
+    "rarity": 5,
+    "spotIds": [
+      "offshore",
+      "deep"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      10,
+      30
+    ],
+    "weightKg": [
+      0.006,
+      0.6
+    ],
+    "measurement": "外套長（胴の長さ）",
+    "illustration": "assets/fish/togo-todarodes-pacificus.png",
+    "assetStatus": "verified",
+    "assetSource": "https://togotv.dbcls.jp/togopic.2024.187.html",
+    "assetLicense": "CC-BY-4.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342067",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Todarodes%20pacificus",
+      "https://www.sealifebase.se/"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Todarodes pacificus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342067"
+  },
+  {
+    "id": "octopus-sinensis",
+    "name": "マダコ",
+    "englishName": "Common octopus",
+    "scientificName": "Octopus sinensis",
+    "category": "その他",
+    "description": "八本の腕の吸盤で、岩などにしっかりつかまります。",
+    "rarity": 5,
+    "spotIds": [
+      "pier",
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      10,
+      60
+    ],
+    "weightKg": [
+      0.04,
+      4
+    ],
+    "measurement": "腕を含む全長",
+    "illustration": "assets/fish/commons-octopus-sinensis.png",
+    "assetStatus": "verified",
+    "assetSource": "https://togotv.dbcls.jp/togopic.2022.018.html",
+    "assetLicense": "CC-BY-4.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=534443",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Octopus%20sinensis",
+      "https://www.sealifebase.se/"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Octopus sinensis",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=534443"
+  },
+  {
+    "id": "panulirus-japonicus",
+    "name": "イセエビ",
+    "englishName": "Japanese spiny lobster",
+    "scientificName": "Panulirus japonicus",
+    "category": "その他",
+    "description": "長い触角と、かたい殻をもつエビです。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      12,
+      35
+    ],
+    "weightKg": [
+      0.015,
+      1.5
+    ],
+    "measurement": "体長",
+    "illustration": "assets/fish/commons-panulirus-japonicus.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.68_-_Panulirus_japonicus_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg",
+    "assetLicense": "PD-old",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210356",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Panulirus%20japonicus",
+      "https://www.sealifebase.se/"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Panulirus japonicus",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210356"
+  },
+  {
+    "id": "chionoecetes-opilio",
+    "name": "ズワイガニ",
+    "englishName": "Snow crab",
+    "scientificName": "Chionoecetes opilio",
+    "category": "その他",
+    "description": "冷たい深い海にくらす、長い脚のカニです。",
+    "rarity": 5,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      5,
+      16
+    ],
+    "weightKg": [
+      0.015,
+      1.5
+    ],
+    "measurement": "甲幅（殻の横幅）",
+    "illustration": "assets/fish/commons-chionoecetes-opilio.png",
+    "assetStatus": "verified",
+    "assetSource": "https://togotv.dbcls.jp/togopic.2024.208.html",
+    "assetLicense": "CC-BY-4.0",
+    "ecologySources": [
+      "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107315",
+      "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Chionoecetes%20opilio",
+      "https://www.sealifebase.se/"
+    ],
+    "ecologyStatus": "review-needed",
+    "taxonomyStatus": "verified-marine",
+    "acceptedScientificName": "Chionoecetes opilio",
+    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107315"
+  }
+]

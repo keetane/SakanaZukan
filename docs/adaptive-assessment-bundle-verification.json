@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-05",
+  "entry": "./assets/index-H-qOXagT.js",
+  "indexSha256": "cbc8b6f4c3a56933a43b96e58399013f7102c7b59223d473b077c2ef866c804d",
+  "url": "http://127.0.0.1:5173/",
+  "actualLauncher": true,
+  "imagesVerified": 100,
+  "signatureVerified": true,
+  "firstInputStartsClock": true,
+  "levelsFirstTwo": [
+    {
+      "levelId": "JP1",
+      "outcome": "correct"
+    },
+    {
+      "levelId": "JP2",
+      "outcome": "incorrect"
+    }
+  ],
+  "result": {
+    "id": "6661796b-2bb3-4e9d-a7e6-9f6e1a4d5b5b",
+    "endedAt": "2026-12-05T05:02:34.428Z",
+    "track": "ja",
+    "criteria": {
+      "version": 2,
+      "durationSeconds": 60,
+      "settlingResponses": 5,
+      "minimumResponses": 3
+    },
+    "responses": [
+      {
+        "levelId": "JP1",
+        "outcome": "correct"
+      },
+      {
+        "levelId": "JP2",
+        "outcome": "incorrect"
+      },
+      {
+        "levelId": "JP1",
+        "outcome": "correct"
+      },
+      {
+        "levelId": "JP2",
+        "outcome": "correct"
+      },
+      {
+        "levelId": "JP3",
+        "outcome": "incorrect"
+      },
+      {
+        "levelId": "JP2",
+        "outcome": "correct"
+      },
+      {
+        "levelId": "JP3",
+        "outcome": "incorrect"
+      },
+      {
+        "levelId": "JP2",
+        "outcome": "correct"
+      },
+      {
+        "levelId": "JP3",
+        "outcome": "incorrect"
+      },
+      {
+        "levelId": "JP2",
+        "outcome": "correct"
+      }
+    ],
+    "correctKeys": 9,
+    "incorrectKeys": 4,
+    "finalLevelId": "JP3",
+    "peakLevelId": "JP3",
+    "recommendedLevelId": "JP2"
+  },
+  "rememberedAfterMeasurement": "JP2",
+  "rememberedAfterAbortedPlayAndReload": "JP3",
+  "requestsOnlyLoopback": true,
+  "browserErrors": []
+}

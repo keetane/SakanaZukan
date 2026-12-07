@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-06T07:05:23.409Z",
+  "method": "Fresh isolated Chrome contexts; bundled web on loopback; synthetic profiles",
+  "results": [
+    {
+      "width": 1365,
+      "language": "ja",
+      "sidebar": "left",
+      "filtersWork": true,
+      "faviconHashMatches": true,
+      "saveUnchanged": true,
+      "externalRequests": 0,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "sidebar": "above",
+      "filtersWork": true,
+      "faviconHashMatches": true,
+      "saveUnchanged": true,
+      "externalRequests": 0,
+      "errors": []
+    }
+  ]
+}

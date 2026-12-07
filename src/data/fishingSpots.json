@@ -1,0 +1,68 @@
+[
+  {
+    "id": "pier",
+    "name": "防波堤",
+    "subtitle": "はじまりの海",
+    "description": "おだやかな港。まずはここで、ひと巻き。",
+    "captures": 0,
+    "species": 0,
+    "sky": "#b7dfe8",
+    "sea": "#228f9e",
+    "deep": "#176579"
+  },
+  {
+    "id": "beach",
+    "name": "砂浜",
+    "subtitle": "ひろがる波打ちぎわ",
+    "description": "白い砂と、透き通る浅い海。",
+    "captures": 10,
+    "species": 5,
+    "sky": "#c9e8ef",
+    "sea": "#2ba9b2",
+    "deep": "#167d92"
+  },
+  {
+    "id": "rocks",
+    "name": "磯",
+    "subtitle": "岩かげの探検",
+    "description": "波がくだける岩場には、どんな出会いが？",
+    "captures": 25,
+    "species": 12,
+    "sky": "#b9d7dc",
+    "sea": "#2d8a89",
+    "deep": "#155d67"
+  },
+  {
+    "id": "diving",
+    "name": "素潜り",
+    "subtitle": "岩かげの宝さがし",
+    "description": "海の中でモリをかまえ、貝やウニを探そう。",
+    "captures": 40,
+    "species": 18,
+    "sky": "#277b87",
+    "sea": "#146876",
+    "deep": "#083c50"
+  },
+  {
+    "id": "offshore",
+    "name": "沖合",
+    "subtitle": "船で水平線のむこうへ",
+    "description": "船に乗って、青く深い海へ出発。",
+    "captures": 60,
+    "species": 25,
+    "sky": "#bdd8ed",
+    "sea": "#347ead",
+    "deep": "#204e7e"
+  },
+  {
+    "id": "deep",
+    "name": "深海",
+    "subtitle": "船からねらう深い海",
+    "description": "船の下の暗い海。ふしぎな生き物を探そう。",
+    "captures": 120,
+    "species": 45,
+    "sky": "#91afcd",
+    "sea": "#31597e",
+    "deep": "#172f50"
+  }
+]

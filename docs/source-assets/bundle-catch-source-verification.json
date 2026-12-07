@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-06T00:14:42.001Z",
+  "species": 200,
+  "photos": 198,
+  "filesCompared": 229,
+  "allHashesMatch": true,
+  "entry": "assets/index-yAuDd4Gu.js",
+  "backup": ".launcher-backups/Typing Fishing.before-catch-source-2026-12-06T00-14-41-999Z.app",
+  "codesign": "ad-hoc verified",
+  "nativeWindow": "not tested in this update; bundled web tested in isolated Chrome",
+  "browser": {
+    "checkedAt": "2026-12-06T00:16:45.781Z",
+    "engine": "isolated Chrome",
+    "resultNameSourceButton": true,
+    "inlineCreditCount": 0,
+    "popupCredits": true,
+    "unchangedSessions": true,
+    "externalRequests": 0,
+    "pageErrors": []
+  }
+}

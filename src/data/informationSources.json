@@ -1,0 +1,11 @@
+[
+  {
+    "name": "WoRMS / World Register of Marine Species",
+    "citation": "WoRMS Editorial Board (2026). World Register of Marine Species. Available from https://www.marinespecies.org at VLIZ. Accessed 2026-12-06. doi:10.14284/170",
+    "sourceUrl": "https://www.marinespecies.org/",
+    "termsUrl": "https://www.marinespecies.org/about.php",
+    "doiUrl": "https://doi.org/10.14284/170",
+    "terms": "CC BY under the provider's terms of use; see the linked policy. A license version is not inferred from an unspecified CC BY label.",
+    "scope": "Names and marine/accepted-status checks for 200 species only; not a redistribution of the entire database. No WoRMS images are used. Descriptions and game size settings are project text/configuration, not copied species descriptions."
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/inaturalist/inaturalist/blob/main/app/models/shared/license_module.rb",
+  "checkedAt": "2026-12-04",
+  "sourceSha256": "4f13be6e7aaf8f93d910b764463ce42449abccea21de9a6535e606a60f964965",
+  "evidence": "CC_VERSION = \"4.0\"; CC_BY has https://creativecommons.org/licenses/by/#{CC_VERSION}/; Photo includes Shared::LicenseModule.",
+  "recheckedAt": "2026-12-06",
+  "expansionEvidence": "Official Shared::LicenseModule CC_VERSION is 4.0; CC_BY and CC_BY_SA map to their respective /4.0/ URLs. Each selected photo license_code is recorded separately."
+}

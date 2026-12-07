@@ -1,0 +1,32 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+# Generated macOS launcher and Finder folder-icon metadata.
+/Typing Fishing.app/
+/Icon?
+
+# Local launcher update staging and reversible backups.
+/.launcher-backups/
+/.photo-launcher-stage-*/
+
+# Reference images have no verified redistribution permission.
+/fishing-pob.webp
+/fishing-pov.webp
+/image.webp
+/docs/references/
+# Historical working copies are not part of the current licensed distribution.
+/docs/source-assets/archived-illustrations/
+# Local screenshots/video can contain separately licensed fish photographs.
+/docs/previews/
+
+# Local browser verification reports containing machine-specific paths.
+/docs/setup-copy-verification.json
+/docs/encyclopedia-dialogs-bundle-verification.json
+/docs/assessment-input-start-bundle-verification.json
+/docs/assessment-bundle-verification.json

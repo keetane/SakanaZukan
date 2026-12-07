@@ -1,0 +1,47 @@
+{
+  "version": 4,
+  "defaultDurationSeconds": 60,
+  "durations": [
+    30,
+    60,
+    90
+  ],
+  "settlingResponses": 5,
+  "minimumResponses": 3,
+  "tracks": {
+    "ja": [
+      "JP1",
+      "JP2",
+      "JP3",
+      "JP4",
+      "JP5",
+      "JP6",
+      "JP7",
+      "JP8"
+    ],
+    "en": [
+      "EN1",
+      "EN2",
+      "EN3",
+      "EN4",
+      "EN5",
+      "EN6"
+    ]
+  },
+  "legacyTracks": {
+    "ja": [
+      "JP1",
+      "JP2",
+      "JP3",
+      "JP4",
+      "JP5",
+      "JP6",
+      "JP7"
+    ],
+    "en": [
+      "EN1",
+      "EN2",
+      "EN3"
+    ]
+  }
+}

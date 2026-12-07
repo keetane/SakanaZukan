@@ -1,0 +1,20 @@
+{
+  "completedAt": "2026-12-06",
+  "unit": {
+    "passed": 178,
+    "files": 8,
+    "runDate": "2026-12-05"
+  },
+  "browser": {
+    "uniqueCasesPassed": 50,
+    "landingAndSkip": 5,
+    "relatedRegression": 45
+  },
+  "buildPassed": true,
+  "landingDurationMs": 3800,
+  "landingLiftMs": 1800,
+  "originalAssetFilesUnchanged": true,
+  "launcherVerified": true,
+  "entry": "./assets/index-BlIDnJwB.js",
+  "errors": []
+}

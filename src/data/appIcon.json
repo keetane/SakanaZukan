@@ -1,0 +1,14 @@
+{
+  "title": "User-supplied fishing float icon",
+  "source": "User attachment, image 2, 2026-12-06",
+  "creator": "User supplied; original author not identified",
+  "license": "UNLICENSED",
+  "rights": "Provided for use and publication in this app at the user’s request. The user confirmed GitHub and public website publication permission on 2026-12-07. The project grants no separate reuse license; this image is not CC0. Source ownership was not independently verified.",
+  "sourceSha256": "0776439f0ee797012acdd8abc94a79ce72098a64f19449ab972862655c0cb406",
+  "files": [
+    "assets/icons/fishing.png",
+    "assets/icons/fishing-favicon.png",
+    "assets/icons/fishing-touch.png",
+    "assets/icons/Fishing.icns"
+  ]
+}

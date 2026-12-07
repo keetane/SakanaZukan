@@ -1,0 +1,97 @@
+{
+  "fov": 55,
+  "near": 0.035,
+  "far": 1400,
+  "progressScale": 170,
+  "reelRadiansPerKey": 0.42,
+  "reelDirection": -1,
+  "rotorTurnsPerHandleTurn": 5.2,
+  "presets": {
+    "high": {
+      "pixelRatio": 1.6,
+      "waterSegments": 320,
+      "reflectionSize": 1024,
+      "reflectionEvery": 2,
+      "shadowSize": 2048,
+      "vegetation": 1,
+      "particles": 120,
+      "fps": 60
+    },
+    "standard": {
+      "pixelRatio": 1.2,
+      "waterSegments": 160,
+      "reflectionSize": 384,
+      "reflectionEvery": 4,
+      "shadowSize": 1024,
+      "vegetation": 0.65,
+      "particles": 64,
+      "fps": 60
+    },
+    "light": {
+      "pixelRatio": 0.85,
+      "waterSegments": 48,
+      "reflectionSize": 0,
+      "reflectionEvery": 1,
+      "shadowSize": 0,
+      "vegetation": 0.3,
+      "particles": 24,
+      "fps": 30
+    }
+  },
+  "spots": {
+    "rocks": {
+      "eyeHeight": 1.65,
+      "water": "#106b70",
+      "deep": "#073b4a",
+      "sky": "#246ba2",
+      "haze": "#b5d5dd",
+      "wave": 0.15,
+      "seed": 4281
+    },
+    "pier": {
+      "eyeHeight": 2.3,
+      "water": "#1a797f",
+      "deep": "#0c4656",
+      "sky": "#80b2c8",
+      "haze": "#e0e7df",
+      "wave": 0.1,
+      "seed": 187
+    },
+    "beach": {
+      "eyeHeight": 1.7,
+      "water": "#2b9997",
+      "deep": "#125869",
+      "sky": "#80bfd5",
+      "haze": "#e5eee2",
+      "wave": 0.14,
+      "seed": 307
+    },
+    "offshore": {
+      "eyeHeight": 2.2,
+      "water": "#1b6284",
+      "deep": "#10384e",
+      "sky": "#73a9c9",
+      "haze": "#d5e2e4",
+      "wave": 0.2,
+      "seed": 519
+    },
+    "deep": {
+      "eyeHeight": 2.2,
+      "water": "#24516f",
+      "deep": "#0b263d",
+      "sky": "#758fae",
+      "haze": "#c1ced5",
+      "wave": 0.19,
+      "seed": 823
+    },
+    "diving": {
+      "eyeHeight": 1.5,
+      "water": "#106b70",
+      "deep": "#073b4a",
+      "sky": "#246ba2",
+      "haze": "#b5d5dd",
+      "wave": 0.05,
+      "seed": 4281
+    }
+  }
+}

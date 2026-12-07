@@ -1,0 +1,55 @@
+{
+  "appName": "Typing Fishing",
+  "supportedLanguages": [
+    "ja",
+    "en"
+  ],
+  "defaultDuration": 60,
+  "durations": [
+    30,
+    60,
+    90
+  ],
+  "allLevelsAvailable": true,
+  "animationMs": {
+    "casting": 1100,
+    "waitingForBite": 1000,
+    "landing": 3800,
+    "landingLift": 1800
+  },
+  "defaultSettings": {
+    "language": "ja",
+    "showKeyboardGuide": true,
+    "keyboardLayout": "JIS",
+    "ambientVolume": 0.25,
+    "ambientMuted": false,
+    "effectsVolume": 0.35,
+    "effectsMuted": false
+  },
+  "weakness": {
+    "minimumAttempts": 5,
+    "priorityRepeats": 3,
+    "topKeys": 5
+  },
+  "catch": {
+    "rarityBoostPerRank": 0.35,
+    "sizeBiasPerRank": 0.32
+  },
+  "maxProfileNameLength": 16,
+  "maxProfiles": 12,
+  "icons": [
+    "sailboat",
+    "fish",
+    "shell",
+    "anchor",
+    "sun",
+    "whale"
+  ],
+  "englishCaseSensitive": true,
+  "historyPageSize": 20,
+  "chartSessions": 30,
+  "feedback": {
+    "comboMs": 1500,
+    "glimpseMs": 1250
+  }
+}

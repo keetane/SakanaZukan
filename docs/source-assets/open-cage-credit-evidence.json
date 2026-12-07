@@ -1,0 +1,64 @@
+{
+  "missing-creators-source.json": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "2932624": {
+          "pageid": 2932624,
+          "ns": 6,
+          "title": "File:Hexagrammos otakii.jpg",
+          "revisions": [
+            {
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "== {{int:filedesc}} ==\n'''[[:ja:アイナメ]]''' [[:en:Fat greenling]]\n{{Taxonavigation|\nRegnum|Animalia|\nPhylum|Chordata|\nClassis|Actinopterygii|\nOrdo|Scorpaeniformes|\nFamilia|Hexagrammidae|\nGenus|Hexagrammos}}\n{{wikispecies|Hexagrammos otakii}}\n;Species: '''''[[Hexagrammos otakii]]''''' (Jordan & Starks, 1895)\n[[:ja:動物界|動物界]] [[:ja:脊索動物門|脊索動物門]] [[:ja:条鰭綱|条鰭綱]] [[:ja:カサゴ目|カサゴ目]] [[:ja:アイナメ科|アイナメ科]] [[:ja:アイナメ属|アイナメ属]]\n----\n*Source: http://opencage.info/pics/large_9240.asp {{Wayback|url=http://opencage.info/pics/large_9240.asp |date=20081121165343 }}\n*Location: Himeji City Aquarium, Hyogo, Japan\n*Other photos: http://opencage.info/pics/Hexagrammos_otakii.asp {{Wayback|url=http://opencage.info/pics/Hexagrammos_otakii.asp |date=20080101174127 }}\n*NCBI Taxonomy ID:[https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=72450 72450]\n*Copyright: [[User:Opencage|OpenCage]]\n[[Category:Hexagrammos otakii]]\n== {{int:license-header}} ==\n{{self|cc-by-sa-2.5}}\n[[Category:Media missing infobox template]]\n[[Category:Taken with Fujifilm FinePix F30]]"
+                }
+              }
+            }
+          ]
+        },
+        "114609578": {
+          "pageid": 114609578,
+          "ns": 6,
+          "title": "File:Sebastes schlegelii by OpenCage 2.jpg",
+          "revisions": [
+            {
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "== {{int:filedesc}} ==\n\n*Source: http://opencage.info/pics/large_12408.asp {{Wayback|url=http://opencage.info/pics/large_12408.asp |date=20120316103435 }}\n*Location: Osaka Aquarium Kaiyukan, Japan\n*Other photos: http://opencage.info/pics/Sebastes_schlegelii.asp {{Wayback|url=http://opencage.info/pics/Sebastes_schlegelii.asp |date=20120312145656 }} \n*NCBI Taxonomy ID:[https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=214486 214486]\n* {{ITIS|644596|''Sebastes schlegelii'' (Hilgendorf, 1880) }}\n* Encyclopedia of Life: ''[http://www.eol.org/search?q=Sebastes+schlegelii Sebastes schlegelii]''\n* uBio: ''[http://www.ubio.org/browser/search.php?search_all=Sebastes+schlegelii Sebastes schlegelii]''\n*Copyright: [[User:OpenCage]]\n\n<gallery>Sebastes schlegelii by OpenCage.jpg|\n</gallery>\n== {{int:license-header}} ==\n{{cc-by-sa-2.5|OpenCage}}\n\n[[Category:Sebastes schlegelii]]\n[[Category:Media missing infobox template]]"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "prionurus-creator-source.json": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "22737853": {
+          "pageid": 22737853,
+          "ns": 6,
+          "title": "File:Prionurus scalprum by OpenCage.jpg",
+          "revisions": [
+            {
+              "slots": {
+                "main": {
+                  "contentmodel": "wikitext",
+                  "contentformat": "text/x-wiki",
+                  "*": "== {{int:filedesc}} ==\n'''[[:ja:ニザダイ]]''' [[:en:Scalpel Sawtail]]\n{{Taxonavigation|\ninclude=Actinopterygii|\nOrdo|Perciformes|\nFamilia|Acanthuridae|\nGenus|Prionurus}}\n{{wikispeciesCompact|Prionurus scalprum}}\n;Species: '''''[[Prionurus scalprum]]''''' Valenciennes in Cuvier and Valenciennes, 1835\n[[:ja:動物界|動物界]] [[:ja:脊索動物門|脊索動物門]] [[:ja:条鰭綱|条鰭綱]] [[:ja:スズキ目|スズキ目]] [[:ja:ニザダイ科|ニザダイ科]] [[:ja:ニザダイ属|ニザダイ属]] \n----\n*Source: http://opencage.info/pics/large_17539.asp\n*Location: Kyoto Aquarium, Japan\n*Other photos: http://opencage.info/pics/Prionurus_scalprum.asp {{Wayback|url=http://opencage.info/pics/Prionurus_scalprum.asp |date=20160304095601 }} \n*NCBI Taxonomy ID:[https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=238049 238049]\n* {{ITIS|623259|''Prionurus scalprum'' Valenciennes in Cuvier and Valenciennes, 1835 }}\n* {{EOL | 1156862 | ''Prionurus scalprum'' }}\n* {{uBio search | Prionurus scalprum }}\n*Copyright: [[User:OpenCage]]\n{{Image extracted|1=Prionurus scalprum by OpenCage (cropped).jpg}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-2.5}}\n\n[[Category:Prionurus scalprum]]\n[[Category:Media missing infobox template]]\n[[Category:Fish in Kyoto Aquarium]]\n[[Category:November 2012 in Kyoto]]"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

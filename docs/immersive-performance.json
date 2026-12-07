@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-05",
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpu": "Apple M1",
+  "browser": "Installed Google Chrome, headless; fresh context per quality",
+  "method": "Actual wall-clock time. 80 keydowns, event capture to typing DOM mutation then next requestAnimationFrame; GPU presentation itself is not measured. Browser RAF and scene RAF sampled separately. No recording during measurement.",
+  "results": [
+    {
+      "quality": "high",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "devicePixelRatio": 1,
+      "sceneReadyMs": 990,
+      "canvas": {
+        "width": 1600,
+        "height": 928
+      },
+      "sceneFps": 60,
+      "sceneFrameP95": 16.8,
+      "browserRafFps": 60.100420956171604,
+      "inputSamples": 80,
+      "inputToNextFrameP95": 17.100000023841858,
+      "inputToDomMutationP95": 0.6999999284744263,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "initialSceneDecodedBytes": 6924601,
+      "requestsOnlyLoopback": true,
+      "errors": [],
+      "resources": [
+        {
+          "name": "/assets/index-UhMjVuy_.js",
+          "bytes": 433312
+        },
+        {
+          "name": "/assets/index-DUrhKhFW.css",
+          "bytes": 54810
+        },
+        {
+          "name": "/assets/react-BICmFaye.js",
+          "bytes": 192476
+        },
+        {
+          "name": "/assets/fish/fish-placeholder.svg",
+          "bytes": 296
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/FishingScene-Dc3EK9JV.js",
+          "bytes": 675806
+        },
+        {
+          "name": "/assets/audio/waves.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/wind.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/cast.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/splash.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/reel.wav",
+          "bytes": 2468
+        },
+        {
+          "name": "/assets/audio/miss.wav",
+          "bytes": 4454
+        },
+        {
+          "name": "/assets/audio/combo.wav",
+          "bytes": 9746
+        },
+        {
+          "name": "/assets/audio/landing.wav",
+          "bytes": 16802
+        },
+        {
+          "name": "/assets/environment/rock-face-01/rock_face_01_1k.gltf",
+          "bytes": 2793
+        },
+        {
+          "name": "/assets/environment/rock-face-diffuse-1k.jpg",
+          "bytes": 732721
+        },
+        {
+          "name": "/assets/environment/rock-face-normal-1k.jpg",
+          "bytes": 1139857
+        },
+        {
+          "name": "/assets/environment/rock-face-roughness-1k.jpg",
+          "bytes": 224371
+        },
+        {
+          "name": "/assets/environment/rock-face-01/rock_face_01.bin",
+          "bytes": 476436
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_diff_1k.jpg",
+          "bytes": 853749
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_arm_1k.jpg",
+          "bytes": 693610
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_nor_gl_1k.jpg",
+          "bytes": 1023400
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        }
+      ]
+    },
+    {
+      "quality": "standard",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "devicePixelRatio": 1,
+      "sceneReadyMs": 404,
+      "canvas": {
+        "width": 1600,
+        "height": 928
+      },
+      "sceneFps": 60,
+      "sceneFrameP95": 16.8,
+      "browserRafFps": 60.08146639474734,
+      "inputSamples": 80,
+      "inputToNextFrameP95": 16.100000023841858,
+      "inputToDomMutationP95": 0.7000000476837158,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "initialSceneDecodedBytes": 6924601,
+      "requestsOnlyLoopback": true,
+      "errors": [],
+      "resources": [
+        {
+          "name": "/assets/index-UhMjVuy_.js",
+          "bytes": 433312
+        },
+        {
+          "name": "/assets/index-DUrhKhFW.css",
+          "bytes": 54810
+        },
+        {
+          "name": "/assets/react-BICmFaye.js",
+          "bytes": 192476
+        },
+        {
+          "name": "/assets/fish/fish-placeholder.svg",
+          "bytes": 296
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/FishingScene-Dc3EK9JV.js",
+          "bytes": 675806
+        },
+        {
+          "name": "/assets/audio/waves.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/wind.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/cast.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/splash.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/reel.wav",
+          "bytes": 2468
+        },
+        {
+          "name": "/assets/audio/miss.wav",
+          "bytes": 4454
+        },
+        {
+          "name": "/assets/audio/combo.wav",
+          "bytes": 9746
+        },
+        {
+          "name": "/assets/audio/landing.wav",
+          "bytes": 16802
+        },
+        {
+          "name": "/assets/environment/rock-face-01/rock_face_01_1k.gltf",
+          "bytes": 2793
+        },
+        {
+          "name": "/assets/environment/rock-face-diffuse-1k.jpg",
+          "bytes": 732721
+        },
+        {
+          "name": "/assets/environment/rock-face-normal-1k.jpg",
+          "bytes": 1139857
+        },
+        {
+          "name": "/assets/environment/rock-face-roughness-1k.jpg",
+          "bytes": 224371
+        },
+        {
+          "name": "/assets/environment/rock-face-01/rock_face_01.bin",
+          "bytes": 476436
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_diff_1k.jpg",
+          "bytes": 853749
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_arm_1k.jpg",
+          "bytes": 693610
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_nor_gl_1k.jpg",
+          "bytes": 1023400
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        }
+      ]
+    },
+    {
+      "quality": "light",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "devicePixelRatio": 1,
+      "sceneReadyMs": 394,
+      "canvas": {
+        "width": 1360,
+        "height": 788
+      },
+      "sceneFps": 30,
+      "sceneFrameP95": 33.4,
+      "browserRafFps": 60.175193601260716,
+      "inputSamples": 80,
+      "inputToNextFrameP95": 17.600000023841858,
+      "inputToDomMutationP95": 0.6000000238418579,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "initialSceneDecodedBytes": 6924601,
+      "requestsOnlyLoopback": true,
+      "errors": [],
+      "resources": [
+        {
+          "name": "/assets/index-UhMjVuy_.js",
+          "bytes": 433312
+        },
+        {
+          "name": "/assets/index-DUrhKhFW.css",
+          "bytes": 54810
+        },
+        {
+          "name": "/assets/react-BICmFaye.js",
+          "bytes": 192476
+        },
+        {
+          "name": "/assets/fish/fish-placeholder.svg",
+          "bytes": 296
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/FishingScene-Dc3EK9JV.js",
+          "bytes": 675806
+        },
+        {
+          "name": "/assets/audio/waves.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/wind.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/cast.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/splash.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/reel.wav",
+          "bytes": 2468
+        },
+        {
+          "name": "/assets/audio/miss.wav",
+          "bytes": 4454
+        },
+        {
+          "name": "/assets/audio/combo.wav",
+          "bytes": 9746
+        },
+        {
+          "name": "/assets/audio/landing.wav",
+          "bytes": 16802
+        },
+        {
+          "name": "/assets/environment/rock-face-01/rock_face_01_1k.gltf",
+          "bytes": 2793
+        },
+        {
+          "name": "/assets/environment/rock-face-roughness-1k.jpg",
+          "bytes": 224371
+        },
+        {
+          "name": "/assets/environment/rock-face-diffuse-1k.jpg",
+          "bytes": 732721
+        },
+        {
+          "name": "/assets/environment/rock-face-normal-1k.jpg",
+          "bytes": 1139857
+        },
+        {
+          "name": "/assets/environment/rock-face-01/rock_face_01.bin",
+          "bytes": 476436
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_diff_1k.jpg",
+          "bytes": 853749
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_arm_1k.jpg",
+          "bytes": 693610
+        },
+        {
+          "name": "/assets/environment/rock-face-01/textures/rock_face_01_nor_gl_1k.jpg",
+          "bytes": 1023400
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        }
+      ]
+    }
+  ]
+}

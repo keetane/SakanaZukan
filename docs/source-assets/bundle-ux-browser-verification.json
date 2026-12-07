@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-06T06:36:20.788Z",
+  "entry": "assets/index-C-W1OB8B.js",
+  "method": "Bundled web, fresh isolated Chrome contexts, loopback only, synthetic profiles; native window not opened",
+  "results": [
+    {
+      "width": 1365,
+      "language": "ja",
+      "background": "deep",
+      "meanings": true,
+      "startAboveDuration": true,
+      "photo": {
+        "width": 570,
+        "height": 285,
+        "maxWidth": "570px"
+      },
+      "landing": {
+        "x": 442.5,
+        "y": 372.953125,
+        "width": 480,
+        "height": 320.15625
+      },
+      "sessions": 1,
+      "externalRequests": 0,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "background": "deep",
+      "meanings": true,
+      "startAboveDuration": true,
+      "photo": {
+        "width": 308,
+        "height": 270,
+        "maxWidth": "570px"
+      },
+      "landing": {
+        "x": 28,
+        "y": 390.953125,
+        "width": 333.984375,
+        "height": 222.765625
+      },
+      "sessions": 1,
+      "externalRequests": 0,
+      "pageErrors": []
+    }
+  ]
+}

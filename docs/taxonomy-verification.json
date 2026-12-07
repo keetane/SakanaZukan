@@ -1,0 +1,1806 @@
+{
+  "source": "WoRMS REST API",
+  "note": "Taxonomy existence only. Japanese names, illustration, ecology, habitat and game sizes require separate review.",
+  "records": [
+    {
+      "id": "starfish",
+      "scientificName": "Asterias amurensis",
+      "status": "accepted",
+      "acceptedName": "Asterias amurensis",
+      "aphiaId": 254497,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254497"
+    },
+    {
+      "id": "trachurus-japonicus",
+      "scientificName": "Trachurus japonicus",
+      "status": "accepted",
+      "acceptedName": "Trachurus japonicus",
+      "aphiaId": 273302,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273302"
+    },
+    {
+      "id": "sardinops-melanostictus",
+      "scientificName": "Sardinops melanostictus",
+      "status": "unaccepted",
+      "acceptedName": "Sardinops sagax",
+      "aphiaId": 309913,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=309913"
+    },
+    {
+      "id": "engraulis-japonicus",
+      "scientificName": "Engraulis japonicus",
+      "status": "accepted",
+      "acceptedName": "Engraulis japonicus",
+      "aphiaId": 219984,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219984"
+    },
+    {
+      "id": "etrumeus-micropus",
+      "scientificName": "Etrumeus micropus",
+      "status": "accepted",
+      "acceptedName": "Etrumeus micropus",
+      "aphiaId": 217442,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217442"
+    },
+    {
+      "id": "scomber-japonicus",
+      "scientificName": "Scomber japonicus",
+      "status": "accepted",
+      "acceptedName": "Scomber japonicus",
+      "aphiaId": 127022,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127022"
+    },
+    {
+      "id": "scomber-australasicus",
+      "scientificName": "Scomber australasicus",
+      "status": "accepted",
+      "acceptedName": "Scomber australasicus",
+      "aphiaId": 219715,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219715"
+    },
+    {
+      "id": "konosirus-punctatus",
+      "scientificName": "Konosirus punctatus",
+      "status": "accepted",
+      "acceptedName": "Konosirus punctatus",
+      "aphiaId": 281225,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281225"
+    },
+    {
+      "id": "sardinella-zunasi",
+      "scientificName": "Sardinella zunasi",
+      "status": "accepted",
+      "acceptedName": "Sardinella zunasi",
+      "aphiaId": 272277,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272277"
+    },
+    {
+      "id": "mugil-cephalus",
+      "scientificName": "Mugil cephalus",
+      "status": "accepted",
+      "acceptedName": "Mugil cephalus",
+      "aphiaId": 126983,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126983"
+    },
+    {
+      "id": "chelon-haematocheilus",
+      "scientificName": "Chelon haematocheilus",
+      "status": "unaccepted",
+      "acceptedName": "Planiliza haematocheilus",
+      "aphiaId": 273635,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273635"
+    },
+    {
+      "id": "hyporhamphus-sajori",
+      "scientificName": "Hyporhamphus sajori",
+      "status": "accepted",
+      "acceptedName": "Hyporhamphus sajori",
+      "aphiaId": 272196,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272196"
+    },
+    {
+      "id": "tylosurus-crocodilus",
+      "scientificName": "Tylosurus crocodilus",
+      "status": "accepted",
+      "acceptedName": "Tylosurus crocodilus",
+      "aphiaId": 159259,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159259"
+    },
+    {
+      "id": "cheilopogon-agoo",
+      "scientificName": "Cheilopogon agoo",
+      "status": "accepted",
+      "acceptedName": "Cheilopogon agoo",
+      "aphiaId": 272149,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272149"
+    },
+    {
+      "id": "acanthogobius-flavimanus",
+      "scientificName": "Acanthogobius flavimanus",
+      "status": "accepted",
+      "acceptedName": "Acanthogobius flavimanus",
+      "aphiaId": 279475,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279475"
+    },
+    {
+      "id": "sillago-japonica",
+      "scientificName": "Sillago japonica",
+      "status": "accepted",
+      "acceptedName": "Sillago japonica",
+      "aphiaId": 273944,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273944"
+    },
+    {
+      "id": "suggrundus-meerdervoortii",
+      "scientificName": "Suggrundus meerdervoortii",
+      "status": "superseded combination",
+      "acceptedName": "Insidiator meerdervoortii",
+      "aphiaId": 277605,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277605"
+    },
+    {
+      "id": "platycephalus-indicus",
+      "scientificName": "Platycephalus indicus",
+      "status": "accepted",
+      "acceptedName": "Platycephalus indicus",
+      "aphiaId": 127234,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127234"
+    },
+    {
+      "id": "pennahia-argentata",
+      "scientificName": "Pennahia argentata",
+      "status": "accepted",
+      "acceptedName": "Pennahia argentata",
+      "aphiaId": 282196,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282196"
+    },
+    {
+      "id": "nibea-mitsukurii",
+      "scientificName": "Nibea mitsukurii",
+      "status": "accepted",
+      "acceptedName": "Nibea mitsukurii",
+      "aphiaId": 281753,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281753"
+    },
+    {
+      "id": "acanthopagrus-schlegelii",
+      "scientificName": "Acanthopagrus schlegelii",
+      "status": "accepted",
+      "acceptedName": "Acanthopagrus schlegelii",
+      "aphiaId": 293534,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293534"
+    },
+    {
+      "id": "acanthopagrus-latus",
+      "scientificName": "Acanthopagrus latus",
+      "status": "accepted",
+      "acceptedName": "Acanthopagrus latus",
+      "aphiaId": 218587,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218587"
+    },
+    {
+      "id": "rhabdosargus-sarba",
+      "scientificName": "Rhabdosargus sarba",
+      "status": "accepted",
+      "acceptedName": "Rhabdosargus sarba",
+      "aphiaId": 218621,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218621"
+    },
+    {
+      "id": "pagrus-major",
+      "scientificName": "Pagrus major",
+      "status": "accepted",
+      "acceptedName": "Pagrus major",
+      "aphiaId": 273976,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273976"
+    },
+    {
+      "id": "evynnis-tumifrons",
+      "scientificName": "Evynnis tumifrons",
+      "status": "accepted",
+      "acceptedName": "Evynnis tumifrons",
+      "aphiaId": 398545,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=398545"
+    },
+    {
+      "id": "dentex-hypselosomus",
+      "scientificName": "Dentex hypselosomus",
+      "status": "accepted",
+      "acceptedName": "Dentex hypselosomus",
+      "aphiaId": 1021581,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021581"
+    },
+    {
+      "id": "lateolabrax-japonicus",
+      "scientificName": "Lateolabrax japonicus",
+      "status": "accepted",
+      "acceptedName": "Lateolabrax japonicus",
+      "aphiaId": 281275,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281275"
+    },
+    {
+      "id": "lateolabrax-latus",
+      "scientificName": "Lateolabrax latus",
+      "status": "accepted",
+      "acceptedName": "Lateolabrax latus",
+      "aphiaId": 281276,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281276"
+    },
+    {
+      "id": "girella-punctata",
+      "scientificName": "Girella punctata",
+      "status": "accepted",
+      "acceptedName": "Girella punctata",
+      "aphiaId": 280866,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280866"
+    },
+    {
+      "id": "girella-leonina",
+      "scientificName": "Girella leonina",
+      "status": "accepted",
+      "acceptedName": "Girella leonina",
+      "aphiaId": 280862,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280862"
+    },
+    {
+      "id": "ditrema-temminckii",
+      "scientificName": "Ditrema temminckii",
+      "status": "accepted",
+      "acceptedName": "Ditrema temminckii",
+      "aphiaId": 280570,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280570"
+    },
+    {
+      "id": "parapristipoma-trilineatum",
+      "scientificName": "Parapristipoma trilineatum",
+      "status": "accepted",
+      "acceptedName": "Parapristipoma trilineatum",
+      "aphiaId": 273480,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273480"
+    },
+    {
+      "id": "labracoglossa-argentiventris",
+      "scientificName": "Labracoglossa argentiventris",
+      "status": "misspelling - incorrect subsequent spelling",
+      "acceptedName": "Labracoglossa argenteiventris",
+      "aphiaId": 314725,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=314725"
+    },
+    {
+      "id": "rhyncopelates-oxyrhynchus",
+      "scientificName": "Rhyncopelates oxyrhynchus",
+      "status": "unaccepted",
+      "acceptedName": "Rhynchopelates oxyrhynchus",
+      "aphiaId": 401442,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=401442"
+    },
+    {
+      "id": "microcanthus-strigatus",
+      "scientificName": "Microcanthus strigatus",
+      "status": "accepted",
+      "acceptedName": "Microcanthus strigatus",
+      "aphiaId": 281558,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281558"
+    },
+    {
+      "id": "oplegnathus-fasciatus",
+      "scientificName": "Oplegnathus fasciatus",
+      "status": "accepted",
+      "acceptedName": "Oplegnathus fasciatus",
+      "aphiaId": 277892,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277892"
+    },
+    {
+      "id": "oplegnathus-punctatus",
+      "scientificName": "Oplegnathus punctatus",
+      "status": "accepted",
+      "acceptedName": "Oplegnathus punctatus",
+      "aphiaId": 277894,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277894"
+    },
+    {
+      "id": "stephanolepis-cirrhifer",
+      "scientificName": "Stephanolepis cirrhifer",
+      "status": "accepted",
+      "acceptedName": "Stephanolepis cirrhifer",
+      "aphiaId": 275247,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275247"
+    },
+    {
+      "id": "thamnaconus-modestus",
+      "scientificName": "Thamnaconus modestus",
+      "status": "accepted",
+      "acceptedName": "Thamnaconus modestus",
+      "aphiaId": 277210,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277210"
+    },
+    {
+      "id": "aluterus-monoceros",
+      "scientificName": "Aluterus monoceros",
+      "status": "accepted",
+      "acceptedName": "Aluterus monoceros",
+      "aphiaId": 127407,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127407"
+    },
+    {
+      "id": "takifugu-alboplumbeus",
+      "scientificName": "Takifugu alboplumbeus",
+      "status": "accepted",
+      "acceptedName": "Takifugu alboplumbeus",
+      "aphiaId": 278412,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278412"
+    },
+    {
+      "id": "diodon-holocanthus",
+      "scientificName": "Diodon holocanthus",
+      "status": "accepted",
+      "acceptedName": "Diodon holocanthus",
+      "aphiaId": 127402,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127402"
+    },
+    {
+      "id": "parajulis-poecilepterus",
+      "scientificName": "Parajulis poecilepterus",
+      "status": "accepted",
+      "acceptedName": "Parajulis poecilepterus",
+      "aphiaId": 282049,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282049"
+    },
+    {
+      "id": "halichoeres-tenuispinis",
+      "scientificName": "Halichoeres tenuispinis",
+      "status": "accepted",
+      "acceptedName": "Halichoeres tenuispinis",
+      "aphiaId": 275803,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275803"
+    },
+    {
+      "id": "thalassoma-cupido",
+      "scientificName": "Thalassoma cupido",
+      "status": "accepted",
+      "acceptedName": "Thalassoma cupido",
+      "aphiaId": 273578,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273578"
+    },
+    {
+      "id": "semicossyphus-reticulatus",
+      "scientificName": "Semicossyphus reticulatus",
+      "status": "superseded combination",
+      "acceptedName": "Bodianus reticulatus",
+      "aphiaId": 282754,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282754"
+    },
+    {
+      "id": "pteragogus-aurigarius",
+      "scientificName": "Pteragogus aurigarius",
+      "status": "accepted",
+      "acceptedName": "Pteragogus aurigarius",
+      "aphiaId": 279209,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279209"
+    },
+    {
+      "id": "siganus-fuscescens",
+      "scientificName": "Siganus fuscescens",
+      "status": "accepted",
+      "acceptedName": "Siganus fuscescens",
+      "aphiaId": 273912,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273912"
+    },
+    {
+      "id": "prionurus-scalprum",
+      "scientificName": "Prionurus scalprum",
+      "status": "accepted",
+      "acceptedName": "Prionurus scalprum",
+      "aphiaId": 282350,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282350"
+    },
+    {
+      "id": "goniistius-zonatus",
+      "scientificName": "Goniistius zonatus",
+      "status": "accepted",
+      "acceptedName": "Goniistius zonatus",
+      "aphiaId": 280923,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280923"
+    },
+    {
+      "id": "goniistius-zebra",
+      "scientificName": "Goniistius zebra",
+      "status": "accepted",
+      "acceptedName": "Goniistius zebra",
+      "aphiaId": 280922,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280922"
+    },
+    {
+      "id": "sebastiscus-marmoratus",
+      "scientificName": "Sebastiscus marmoratus",
+      "status": "accepted",
+      "acceptedName": "Sebastiscus marmoratus",
+      "aphiaId": 282738,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282738"
+    },
+    {
+      "id": "sebastes-schlegelii",
+      "scientificName": "Sebastes schlegelii",
+      "status": "accepted",
+      "acceptedName": "Sebastes schlegelii",
+      "aphiaId": 274849,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274849"
+    },
+    {
+      "id": "sebastes-pachycephalus",
+      "scientificName": "Sebastes pachycephalus",
+      "status": "accepted",
+      "acceptedName": "Sebastes pachycephalus",
+      "aphiaId": 293739,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293739"
+    },
+    {
+      "id": "sebastes-cheni",
+      "scientificName": "Sebastes cheni",
+      "status": "accepted",
+      "acceptedName": "Sebastes cheni",
+      "aphiaId": 1398220,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1398220"
+    },
+    {
+      "id": "hexagrammos-otakii",
+      "scientificName": "Hexagrammos otakii",
+      "status": "accepted",
+      "acceptedName": "Hexagrammos otakii",
+      "aphiaId": 279411,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279411"
+    },
+    {
+      "id": "hexagrammos-agrammus",
+      "scientificName": "Hexagrammos agrammus",
+      "status": "accepted",
+      "acceptedName": "Hexagrammos agrammus",
+      "aphiaId": 279410,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279410"
+    },
+    {
+      "id": "epinephelus-akaara",
+      "scientificName": "Epinephelus akaara",
+      "status": "accepted",
+      "acceptedName": "Epinephelus akaara",
+      "aphiaId": 273833,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273833"
+    },
+    {
+      "id": "hyporthodus-septemfasciatus",
+      "scientificName": "Hyporthodus septemfasciatus",
+      "status": "accepted",
+      "acceptedName": "Hyporthodus septemfasciatus",
+      "aphiaId": 475102,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=475102"
+    },
+    {
+      "id": "epinephelus-bruneus",
+      "scientificName": "Epinephelus bruneus",
+      "status": "accepted",
+      "acceptedName": "Epinephelus bruneus",
+      "aphiaId": 273840,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273840"
+    },
+    {
+      "id": "epinephelus-fasciatus",
+      "scientificName": "Epinephelus fasciatus",
+      "status": "accepted",
+      "acceptedName": "Epinephelus fasciatus",
+      "aphiaId": 218207,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218207"
+    },
+    {
+      "id": "epinephelus-areolatus",
+      "scientificName": "Epinephelus areolatus",
+      "status": "accepted",
+      "acceptedName": "Epinephelus areolatus",
+      "aphiaId": 218204,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218204"
+    },
+    {
+      "id": "paralichthys-olivaceus",
+      "scientificName": "Paralichthys olivaceus",
+      "status": "accepted",
+      "acceptedName": "Paralichthys olivaceus",
+      "aphiaId": 275816,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275816"
+    },
+    {
+      "id": "pseudopleuronectes-yokohamae",
+      "scientificName": "Pseudopleuronectes yokohamae",
+      "status": "accepted",
+      "acceptedName": "Pseudopleuronectes yokohamae",
+      "aphiaId": 275360,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275360"
+    },
+    {
+      "id": "platichthys-bicoloratus",
+      "scientificName": "Platichthys bicoloratus",
+      "status": "accepted",
+      "acceptedName": "Platichthys bicoloratus",
+      "aphiaId": 305689,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305689"
+    },
+    {
+      "id": "pseudopleuronectes-herzensteini",
+      "scientificName": "Pseudopleuronectes herzensteini",
+      "status": "accepted",
+      "acceptedName": "Pseudopleuronectes herzensteini",
+      "aphiaId": 275357,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275357"
+    },
+    {
+      "id": "chelidonichthys-spinosus",
+      "scientificName": "Chelidonichthys spinosus",
+      "status": "accepted",
+      "acceptedName": "Chelidonichthys spinosus",
+      "aphiaId": 274878,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274878"
+    },
+    {
+      "id": "lepidotrigla-microptera",
+      "scientificName": "Lepidotrigla microptera",
+      "status": "accepted",
+      "acceptedName": "Lepidotrigla microptera",
+      "aphiaId": 274905,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274905"
+    },
+    {
+      "id": "zeus-faber",
+      "scientificName": "Zeus faber",
+      "status": "accepted",
+      "acceptedName": "Zeus faber",
+      "aphiaId": 127427,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127427"
+    },
+    {
+      "id": "seriola-quinqueradiata",
+      "scientificName": "Seriola quinqueradiata",
+      "status": "accepted",
+      "acceptedName": "Seriola quinqueradiata",
+      "aphiaId": 276651,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276651"
+    },
+    {
+      "id": "seriola-lalandi",
+      "scientificName": "Seriola lalandi",
+      "status": "accepted",
+      "acceptedName": "Seriola lalandi",
+      "aphiaId": 218436,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218436"
+    },
+    {
+      "id": "seriola-dumerili",
+      "scientificName": "Seriola dumerili",
+      "status": "accepted",
+      "acceptedName": "Seriola dumerili",
+      "aphiaId": 126816,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126816"
+    },
+    {
+      "id": "pseudocaranx-dentex",
+      "scientificName": "Pseudocaranx dentex",
+      "status": "accepted",
+      "acceptedName": "Pseudocaranx dentex",
+      "aphiaId": 126812,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126812"
+    },
+    {
+      "id": "caranx-ignobilis",
+      "scientificName": "Caranx ignobilis",
+      "status": "accepted",
+      "acceptedName": "Caranx ignobilis",
+      "aphiaId": 218414,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218414"
+    },
+    {
+      "id": "katsuwonus-pelamis",
+      "scientificName": "Katsuwonus pelamis",
+      "status": "accepted",
+      "acceptedName": "Katsuwonus pelamis",
+      "aphiaId": 127018,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127018"
+    },
+    {
+      "id": "euthynnus-affinis",
+      "scientificName": "Euthynnus affinis",
+      "status": "accepted",
+      "acceptedName": "Euthynnus affinis",
+      "aphiaId": 219708,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219708"
+    },
+    {
+      "id": "scomberomorus-niphonius",
+      "scientificName": "Scomberomorus niphonius",
+      "status": "accepted",
+      "acceptedName": "Scomberomorus niphonius",
+      "aphiaId": 273817,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273817"
+    },
+    {
+      "id": "coryphaena-hippurus",
+      "scientificName": "Coryphaena hippurus",
+      "status": "accepted",
+      "acceptedName": "Coryphaena hippurus",
+      "aphiaId": 126846,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126846"
+    },
+    {
+      "id": "trichiurus-japonicus",
+      "scientificName": "Trichiurus japonicus",
+      "status": "accepted",
+      "acceptedName": "Trichiurus japonicus",
+      "aphiaId": 305414,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305414"
+    },
+    {
+      "id": "thunnus-orientalis",
+      "scientificName": "Thunnus orientalis",
+      "status": "accepted",
+      "acceptedName": "Thunnus orientalis",
+      "aphiaId": 273823,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273823"
+    },
+    {
+      "id": "thunnus-albacares",
+      "scientificName": "Thunnus albacares",
+      "status": "accepted",
+      "acceptedName": "Thunnus albacares",
+      "aphiaId": 127027,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127027"
+    },
+    {
+      "id": "thunnus-obesus",
+      "scientificName": "Thunnus obesus",
+      "status": "accepted",
+      "acceptedName": "Thunnus obesus",
+      "aphiaId": 127028,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127028"
+    },
+    {
+      "id": "thunnus-alalunga",
+      "scientificName": "Thunnus alalunga",
+      "status": "accepted",
+      "acceptedName": "Thunnus alalunga",
+      "aphiaId": 127026,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127026"
+    },
+    {
+      "id": "xiphias-gladius",
+      "scientificName": "Xiphias gladius",
+      "status": "accepted",
+      "acceptedName": "Xiphias gladius",
+      "aphiaId": 127094,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127094"
+    },
+    {
+      "id": "beryx-splendens",
+      "scientificName": "Beryx splendens",
+      "status": "accepted",
+      "acceptedName": "Beryx splendens",
+      "aphiaId": 126395,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126395"
+    },
+    {
+      "id": "doederleinia-berycoides",
+      "scientificName": "Doederleinia berycoides",
+      "status": "accepted",
+      "acceptedName": "Doederleinia berycoides",
+      "aphiaId": 280572,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280572"
+    },
+    {
+      "id": "scombrops-boops",
+      "scientificName": "Scombrops boops",
+      "status": "accepted",
+      "acceptedName": "Scombrops boops",
+      "aphiaId": 220088,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220088"
+    },
+    {
+      "id": "scombrops-gilberti",
+      "scientificName": "Scombrops gilberti",
+      "status": "accepted",
+      "acceptedName": "Scombrops gilberti",
+      "aphiaId": 278112,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278112"
+    },
+    {
+      "id": "polymixia-japonica",
+      "scientificName": "Polymixia japonica",
+      "status": "accepted",
+      "acceptedName": "Polymixia japonica",
+      "aphiaId": 274320,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274320"
+    },
+    {
+      "id": "branchiostegus-japonicus",
+      "scientificName": "Branchiostegus japonicus",
+      "status": "accepted",
+      "acceptedName": "Branchiostegus japonicus",
+      "aphiaId": 276739,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276739"
+    },
+    {
+      "id": "nemipterus-virgatus",
+      "scientificName": "Nemipterus virgatus",
+      "status": "accepted",
+      "acceptedName": "Nemipterus virgatus",
+      "aphiaId": 278133,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278133"
+    },
+    {
+      "id": "gadus-macrocephalus",
+      "scientificName": "Gadus macrocephalus",
+      "status": "accepted",
+      "acceptedName": "Gadus macrocephalus",
+      "aphiaId": 254538,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254538"
+    },
+    {
+      "id": "gadus-chalcogrammus",
+      "scientificName": "Gadus chalcogrammus",
+      "status": "accepted",
+      "acceptedName": "Gadus chalcogrammus",
+      "aphiaId": 300735,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=300735"
+    },
+    {
+      "id": "pleurogrammus-azonus",
+      "scientificName": "Pleurogrammus azonus",
+      "status": "accepted",
+      "acceptedName": "Pleurogrammus azonus",
+      "aphiaId": 282288,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282288"
+    },
+    {
+      "id": "lophius-litulon",
+      "scientificName": "Lophius litulon",
+      "status": "accepted",
+      "acceptedName": "Lophius litulon",
+      "aphiaId": 272600,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272600"
+    },
+    {
+      "id": "sepioteuthis-lessoniana",
+      "scientificName": "Sepioteuthis lessoniana",
+      "status": "accepted",
+      "acceptedName": "Sepioteuthis lessoniana",
+      "aphiaId": 220317,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220317"
+    },
+    {
+      "id": "todarodes-pacificus",
+      "scientificName": "Todarodes pacificus",
+      "status": "accepted",
+      "acceptedName": "Todarodes pacificus",
+      "aphiaId": 342067,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342067"
+    },
+    {
+      "id": "octopus-sinensis",
+      "scientificName": "Octopus sinensis",
+      "status": "accepted",
+      "acceptedName": "Octopus sinensis",
+      "aphiaId": 534443,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=534443"
+    },
+    {
+      "id": "panulirus-japonicus",
+      "scientificName": "Panulirus japonicus",
+      "status": "accepted",
+      "acceptedName": "Panulirus japonicus",
+      "aphiaId": 210356,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210356"
+    },
+    {
+      "id": "chionoecetes-opilio",
+      "scientificName": "Chionoecetes opilio",
+      "status": "accepted",
+      "acceptedName": "Chionoecetes opilio",
+      "aphiaId": 107315,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107315"
+    },
+    {
+      "id": "balaenoptera-musculus",
+      "scientificName": "Balaenoptera musculus",
+      "status": "accepted",
+      "acceptedName": "Balaenoptera musculus",
+      "aphiaId": 137090,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137090"
+    },
+    {
+      "id": "balaenoptera-physalus",
+      "scientificName": "Balaenoptera physalus",
+      "status": "accepted",
+      "acceptedName": "Balaenoptera physalus",
+      "aphiaId": 137091,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137091"
+    },
+    {
+      "id": "megaptera-novaeangliae",
+      "scientificName": "Megaptera novaeangliae",
+      "status": "accepted",
+      "acceptedName": "Megaptera novaeangliae",
+      "aphiaId": 137092,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137092"
+    },
+    {
+      "id": "physeter-macrocephalus",
+      "scientificName": "Physeter macrocephalus",
+      "status": "accepted",
+      "acceptedName": "Physeter macrocephalus",
+      "aphiaId": 137119,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137119"
+    },
+    {
+      "id": "balaenoptera-acutorostrata",
+      "scientificName": "Balaenoptera acutorostrata",
+      "status": "accepted",
+      "acceptedName": "Balaenoptera acutorostrata",
+      "aphiaId": 137087,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137087"
+    },
+    {
+      "id": "orcinus-orca",
+      "scientificName": "Orcinus orca",
+      "status": "accepted",
+      "acceptedName": "Orcinus orca",
+      "aphiaId": 137102,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137102"
+    },
+    {
+      "id": "tursiops-truncatus",
+      "scientificName": "Tursiops truncatus",
+      "status": "accepted",
+      "acceptedName": "Tursiops truncatus",
+      "aphiaId": 137111,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137111"
+    },
+    {
+      "id": "phocoenoides-dalli",
+      "scientificName": "Phocoenoides dalli",
+      "status": "accepted",
+      "acceptedName": "Phocoenoides dalli",
+      "aphiaId": 254987,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254987"
+    },
+    {
+      "id": "delphinapterus-leucas",
+      "scientificName": "Delphinapterus leucas",
+      "status": "accepted",
+      "acceptedName": "Delphinapterus leucas",
+      "aphiaId": 137115,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137115"
+    },
+    {
+      "id": "eschrichtius-robustus",
+      "scientificName": "Eschrichtius robustus",
+      "status": "accepted",
+      "acceptedName": "Eschrichtius robustus",
+      "aphiaId": 137112,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137112"
+    },
+    {
+      "id": "carcharodon-carcharias",
+      "scientificName": "Carcharodon carcharias",
+      "status": "accepted",
+      "acceptedName": "Carcharodon carcharias",
+      "aphiaId": 105838,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105838"
+    },
+    {
+      "id": "rhincodon-typus",
+      "scientificName": "Rhincodon typus",
+      "status": "accepted",
+      "acceptedName": "Rhincodon typus",
+      "aphiaId": 105847,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105847"
+    },
+    {
+      "id": "cetorhinus-maximus",
+      "scientificName": "Cetorhinus maximus",
+      "status": "accepted",
+      "acceptedName": "Cetorhinus maximus",
+      "aphiaId": 105837,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105837"
+    },
+    {
+      "id": "galeocerdo-cuvier",
+      "scientificName": "Galeocerdo cuvier",
+      "status": "accepted",
+      "acceptedName": "Galeocerdo cuvier",
+      "aphiaId": 105799,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105799"
+    },
+    {
+      "id": "prionace-glauca",
+      "scientificName": "Prionace glauca",
+      "status": "accepted",
+      "acceptedName": "Prionace glauca",
+      "aphiaId": 105801,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105801"
+    },
+    {
+      "id": "isurus-oxyrinchus",
+      "scientificName": "Isurus oxyrinchus",
+      "status": "accepted",
+      "acceptedName": "Isurus oxyrinchus",
+      "aphiaId": 105839,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105839"
+    },
+    {
+      "id": "sphyrna-lewini",
+      "scientificName": "Sphyrna lewini",
+      "status": "accepted",
+      "acceptedName": "Sphyrna lewini",
+      "aphiaId": 105816,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105816"
+    },
+    {
+      "id": "alopias-vulpinus",
+      "scientificName": "Alopias vulpinus",
+      "status": "accepted",
+      "acceptedName": "Alopias vulpinus",
+      "aphiaId": 105836,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105836"
+    },
+    {
+      "id": "mitsukurina-owstoni",
+      "scientificName": "Mitsukurina owstoni",
+      "status": "accepted",
+      "acceptedName": "Mitsukurina owstoni",
+      "aphiaId": 105842,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105842"
+    },
+    {
+      "id": "chlamydoselachus-anguineus",
+      "scientificName": "Chlamydoselachus anguineus",
+      "status": "accepted",
+      "acceptedName": "Chlamydoselachus anguineus",
+      "aphiaId": 105831,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105831"
+    },
+    {
+      "id": "somniosus-microcephalus",
+      "scientificName": "Somniosus microcephalus",
+      "status": "accepted",
+      "acceptedName": "Somniosus microcephalus",
+      "aphiaId": 105919,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105919"
+    },
+    {
+      "id": "heterodontus-japonicus",
+      "scientificName": "Heterodontus japonicus",
+      "status": "accepted",
+      "acceptedName": "Heterodontus japonicus",
+      "aphiaId": 276696,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276696"
+    },
+    {
+      "id": "mobula-alfredi",
+      "scientificName": "Mobula alfredi",
+      "status": "accepted",
+      "acceptedName": "Mobula alfredi",
+      "aphiaId": 1042871,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1042871"
+    },
+    {
+      "id": "anguilla-japonica",
+      "scientificName": "Anguilla japonica",
+      "status": "accepted",
+      "acceptedName": "Anguilla japonica",
+      "aphiaId": 271705,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271705"
+    },
+    {
+      "id": "salmo-salar",
+      "scientificName": "Salmo salar",
+      "status": "accepted",
+      "acceptedName": "Salmo salar",
+      "aphiaId": 127186,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127186"
+    },
+    {
+      "id": "oncorhynchus-keta",
+      "scientificName": "Oncorhynchus keta",
+      "status": "accepted",
+      "acceptedName": "Oncorhynchus keta",
+      "aphiaId": 127183,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127183"
+    },
+    {
+      "id": "oncorhynchus-nerka",
+      "scientificName": "Oncorhynchus nerka",
+      "status": "accepted",
+      "acceptedName": "Oncorhynchus nerka",
+      "aphiaId": 254569,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254569"
+    },
+    {
+      "id": "oncorhynchus-kisutch",
+      "scientificName": "Oncorhynchus kisutch",
+      "status": "accepted",
+      "acceptedName": "Oncorhynchus kisutch",
+      "aphiaId": 127184,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127184"
+    },
+    {
+      "id": "oncorhynchus-tshawytscha",
+      "scientificName": "Oncorhynchus tshawytscha",
+      "status": "accepted",
+      "acceptedName": "Oncorhynchus tshawytscha",
+      "aphiaId": 158075,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158075"
+    },
+    {
+      "id": "oncorhynchus-gorbuscha",
+      "scientificName": "Oncorhynchus gorbuscha",
+      "status": "accepted",
+      "acceptedName": "Oncorhynchus gorbuscha",
+      "aphiaId": 127182,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127182"
+    },
+    {
+      "id": "oncorhynchus-masou",
+      "scientificName": "Oncorhynchus masou",
+      "status": "accepted",
+      "acceptedName": "Oncorhynchus masou",
+      "aphiaId": 293637,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293637"
+    },
+    {
+      "id": "oncorhynchus-mykiss",
+      "scientificName": "Oncorhynchus mykiss",
+      "status": "accepted",
+      "acceptedName": "Oncorhynchus mykiss",
+      "aphiaId": 127185,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127185"
+    },
+    {
+      "id": "thunnus-thynnus",
+      "scientificName": "Thunnus thynnus",
+      "status": "accepted",
+      "acceptedName": "Thunnus thynnus",
+      "aphiaId": 127029,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127029"
+    },
+    {
+      "id": "thunnus-maccoyii",
+      "scientificName": "Thunnus maccoyii",
+      "status": "accepted",
+      "acceptedName": "Thunnus maccoyii",
+      "aphiaId": 219720,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219720"
+    },
+    {
+      "id": "thunnus-tonggol",
+      "scientificName": "Thunnus tonggol",
+      "status": "accepted",
+      "acceptedName": "Thunnus tonggol",
+      "aphiaId": 219722,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219722"
+    },
+    {
+      "id": "thunnus-atlanticus",
+      "scientificName": "Thunnus atlanticus",
+      "status": "accepted",
+      "acceptedName": "Thunnus atlanticus",
+      "aphiaId": 159343,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159343"
+    },
+    {
+      "id": "scomber-scombrus",
+      "scientificName": "Scomber scombrus",
+      "status": "accepted",
+      "acceptedName": "Scomber scombrus",
+      "aphiaId": 127023,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127023"
+    },
+    {
+      "id": "clupea-pallasii",
+      "scientificName": "Clupea pallasii",
+      "status": "accepted",
+      "acceptedName": "Clupea pallasii",
+      "aphiaId": 151159,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151159"
+    },
+    {
+      "id": "scomberomorus-commerson",
+      "scientificName": "Scomberomorus commerson",
+      "status": "accepted",
+      "acceptedName": "Scomberomorus commerson",
+      "aphiaId": 127024,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127024"
+    },
+    {
+      "id": "acanthocybium-solandri",
+      "scientificName": "Acanthocybium solandri",
+      "status": "accepted",
+      "acceptedName": "Acanthocybium solandri",
+      "aphiaId": 127014,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127014"
+    },
+    {
+      "id": "trachurus-murphyi",
+      "scientificName": "Trachurus murphyi",
+      "status": "accepted",
+      "acceptedName": "Trachurus murphyi",
+      "aphiaId": 273303,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273303"
+    },
+    {
+      "id": "mallotus-villosus",
+      "scientificName": "Mallotus villosus",
+      "status": "accepted",
+      "acceptedName": "Mallotus villosus",
+      "aphiaId": 126735,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126735"
+    },
+    {
+      "id": "hippoglossus-stenolepis",
+      "scientificName": "Hippoglossus stenolepis",
+      "status": "accepted",
+      "acceptedName": "Hippoglossus stenolepis",
+      "aphiaId": 274290,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274290"
+    },
+    {
+      "id": "hippoglossus-hippoglossus",
+      "scientificName": "Hippoglossus hippoglossus",
+      "status": "accepted",
+      "acceptedName": "Hippoglossus hippoglossus",
+      "aphiaId": 127138,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127138"
+    },
+    {
+      "id": "reinhardtius-hippoglossoides",
+      "scientificName": "Reinhardtius hippoglossoides",
+      "status": "accepted",
+      "acceptedName": "Reinhardtius hippoglossoides",
+      "aphiaId": 127144,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127144"
+    },
+    {
+      "id": "verasper-moseri",
+      "scientificName": "Verasper moseri",
+      "status": "accepted",
+      "acceptedName": "Verasper moseri",
+      "aphiaId": 283141,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283141"
+    },
+    {
+      "id": "verasper-variegatus",
+      "scientificName": "Verasper variegatus",
+      "status": "accepted",
+      "acceptedName": "Verasper variegatus",
+      "aphiaId": 283142,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283142"
+    },
+    {
+      "id": "gadus-morhua",
+      "scientificName": "Gadus morhua",
+      "status": "accepted",
+      "acceptedName": "Gadus morhua",
+      "aphiaId": 126436,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126436"
+    },
+    {
+      "id": "dissostichus-eleginoides",
+      "scientificName": "Dissostichus eleginoides",
+      "status": "accepted",
+      "acceptedName": "Dissostichus eleginoides",
+      "aphiaId": 234700,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=234700"
+    },
+    {
+      "id": "anoplopoma-fimbria",
+      "scientificName": "Anoplopoma fimbria",
+      "status": "accepted",
+      "acceptedName": "Anoplopoma fimbria",
+      "aphiaId": 159463,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159463"
+    },
+    {
+      "id": "sebastolobus-macrochir",
+      "scientificName": "Sebastolobus macrochir",
+      "status": "accepted",
+      "acceptedName": "Sebastolobus macrochir",
+      "aphiaId": 282742,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282742"
+    },
+    {
+      "id": "lophius-piscatorius",
+      "scientificName": "Lophius piscatorius",
+      "status": "accepted",
+      "acceptedName": "Lophius piscatorius",
+      "aphiaId": 126555,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126555"
+    },
+    {
+      "id": "lophius-americanus",
+      "scientificName": "Lophius americanus",
+      "status": "accepted",
+      "acceptedName": "Lophius americanus",
+      "aphiaId": 159184,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159184"
+    },
+    {
+      "id": "regalecus-glesne",
+      "scientificName": "Regalecus glesne",
+      "status": "accepted",
+      "acceptedName": "Regalecus glesne",
+      "aphiaId": 126525,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126525"
+    },
+    {
+      "id": "latimeria-chalumnae",
+      "scientificName": "Latimeria chalumnae",
+      "status": "accepted",
+      "acceptedName": "Latimeria chalumnae",
+      "aphiaId": 217438,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217438"
+    },
+    {
+      "id": "anoplogaster-cornuta",
+      "scientificName": "Anoplogaster cornuta",
+      "status": "accepted",
+      "acceptedName": "Anoplogaster cornuta",
+      "aphiaId": 126393,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126393"
+    },
+    {
+      "id": "melanocetus-johnsonii",
+      "scientificName": "Melanocetus johnsonii",
+      "status": "accepted",
+      "acceptedName": "Melanocetus johnsonii",
+      "aphiaId": 126556,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126556"
+    },
+    {
+      "id": "chauliodus-sloani",
+      "scientificName": "Chauliodus sloani",
+      "status": "accepted",
+      "acceptedName": "Chauliodus sloani",
+      "aphiaId": 127338,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127338"
+    },
+    {
+      "id": "hoplostethus-atlanticus",
+      "scientificName": "Hoplostethus atlanticus",
+      "status": "accepted",
+      "acceptedName": "Hoplostethus atlanticus",
+      "aphiaId": 126402,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126402"
+    },
+    {
+      "id": "bathynomus-giganteus",
+      "scientificName": "Bathynomus giganteus",
+      "status": "accepted",
+      "acceptedName": "Bathynomus giganteus",
+      "aphiaId": 259252,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=259252"
+    },
+    {
+      "id": "architeuthis-dux",
+      "scientificName": "Architeuthis dux",
+      "status": "accepted",
+      "acceptedName": "Architeuthis dux",
+      "aphiaId": 342218,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342218"
+    },
+    {
+      "id": "mesocentrotus-nudus",
+      "scientificName": "Mesocentrotus nudus",
+      "status": "accepted",
+      "acceptedName": "Mesocentrotus nudus",
+      "aphiaId": 591103,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=591103"
+    },
+    {
+      "id": "strongylocentrotus-intermedius",
+      "scientificName": "Strongylocentrotus intermedius",
+      "status": "accepted",
+      "acceptedName": "Strongylocentrotus intermedius",
+      "aphiaId": 513570,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513570"
+    },
+    {
+      "id": "hemicentrotus-pulcherrimus",
+      "scientificName": "Hemicentrotus pulcherrimus",
+      "status": "accepted",
+      "acceptedName": "Hemicentrotus pulcherrimus",
+      "aphiaId": 513318,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513318"
+    },
+    {
+      "id": "heliocidaris-crassispina",
+      "scientificName": "Heliocidaris crassispina",
+      "status": "accepted",
+      "acceptedName": "Heliocidaris crassispina",
+      "aphiaId": 513312,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513312"
+    },
+    {
+      "id": "mizuhopecten-yessoensis",
+      "scientificName": "Mizuhopecten yessoensis",
+      "status": "accepted",
+      "acceptedName": "Mizuhopecten yessoensis",
+      "aphiaId": 393716,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=393716"
+    },
+    {
+      "id": "conger-myriaster",
+      "scientificName": "Conger myriaster",
+      "status": "accepted",
+      "acceptedName": "Conger myriaster",
+      "aphiaId": 271745,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271745"
+    },
+    {
+      "id": "saxidomus-purpurata",
+      "scientificName": "Saxidomus purpurata",
+      "status": "accepted",
+      "acceptedName": "Saxidomus purpurata",
+      "aphiaId": 582808,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=582808"
+    },
+    {
+      "id": "pseudocardium-sachalinense",
+      "scientificName": "Pseudocardium sachalinense",
+      "status": "unaccepted",
+      "acceptedName": "Spisula sachalinensis",
+      "aphiaId": 1781378,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1781378"
+    },
+    {
+      "id": "panopea-generosa",
+      "scientificName": "Panopea generosa",
+      "status": "accepted",
+      "acceptedName": "Panopea generosa",
+      "aphiaId": 545994,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=545994"
+    },
+    {
+      "id": "panopea-japonica",
+      "scientificName": "Panopea japonica",
+      "status": "accepted",
+      "acceptedName": "Panopea japonica",
+      "aphiaId": 766710,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=766710"
+    },
+    {
+      "id": "anadara-broughtonii",
+      "scientificName": "Anadara broughtonii",
+      "status": "accepted",
+      "acceptedName": "Anadara broughtonii",
+      "aphiaId": 504357,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=504357"
+    },
+    {
+      "id": "fulvia-mutica",
+      "scientificName": "Fulvia mutica",
+      "status": "accepted",
+      "acceptedName": "Fulvia mutica",
+      "aphiaId": 605735,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=605735"
+    },
+    {
+      "id": "mactra-chinensis",
+      "scientificName": "Mactra chinensis",
+      "status": "accepted",
+      "acceptedName": "Mactra chinensis",
+      "aphiaId": 367847,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367847"
+    },
+    {
+      "id": "meretrix-lusoria",
+      "scientificName": "Meretrix lusoria",
+      "status": "accepted",
+      "acceptedName": "Meretrix lusoria",
+      "aphiaId": 397139,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=397139"
+    },
+    {
+      "id": "ruditapes-philippinarum",
+      "scientificName": "Ruditapes philippinarum",
+      "status": "accepted",
+      "acceptedName": "Ruditapes philippinarum",
+      "aphiaId": 231750,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=231750"
+    },
+    {
+      "id": "haliotis-discus",
+      "scientificName": "Haliotis discus",
+      "status": "accepted",
+      "acceptedName": "Haliotis discus",
+      "aphiaId": 397082,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=397082"
+    },
+    {
+      "id": "haliotis-gigantea",
+      "scientificName": "Haliotis gigantea",
+      "status": "accepted",
+      "acceptedName": "Haliotis gigantea",
+      "aphiaId": 367891,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367891"
+    },
+    {
+      "id": "turbo-sazae",
+      "scientificName": "Turbo sazae",
+      "status": "accepted",
+      "acceptedName": "Turbo sazae",
+      "aphiaId": 994353,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=994353"
+    },
+    {
+      "id": "neptunea-polycostata",
+      "scientificName": "Neptunea polycostata",
+      "status": "accepted",
+      "acceptedName": "Neptunea polycostata",
+      "aphiaId": 458726,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=458726"
+    },
+    {
+      "id": "pandalus-eous",
+      "scientificName": "Pandalus eous",
+      "status": "accepted",
+      "acceptedName": "Pandalus eous",
+      "aphiaId": 515463,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515463"
+    },
+    {
+      "id": "pandalus-hypsinotus",
+      "scientificName": "Pandalus hypsinotus",
+      "status": "accepted",
+      "acceptedName": "Pandalus hypsinotus",
+      "aphiaId": 515467,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515467"
+    },
+    {
+      "id": "pandalus-nipponensis",
+      "scientificName": "Pandalus nipponensis",
+      "status": "accepted",
+      "acceptedName": "Pandalus nipponensis",
+      "aphiaId": 515470,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515470"
+    },
+    {
+      "id": "marsupenaeus-japonicus",
+      "scientificName": "Marsupenaeus japonicus",
+      "status": "unaccepted",
+      "acceptedName": "Penaeus (Marsupenaeus) japonicus",
+      "aphiaId": 107102,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107102"
+    },
+    {
+      "id": "penaeus-monodon",
+      "scientificName": "Penaeus monodon",
+      "status": "superseded combination",
+      "acceptedName": "Penaeus (Penaeus) monodon",
+      "aphiaId": 210378,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210378"
+    },
+    {
+      "id": "penaeus-vannamei",
+      "scientificName": "Penaeus vannamei",
+      "status": "superseded combination",
+      "acceptedName": "Penaeus (Litopenaeus) vannamei",
+      "aphiaId": 377748,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=377748"
+    },
+    {
+      "id": "paralithodes-camtschaticus",
+      "scientificName": "Paralithodes camtschaticus",
+      "status": "accepted",
+      "acceptedName": "Paralithodes camtschaticus",
+      "aphiaId": 233889,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=233889"
+    },
+    {
+      "id": "erimacrus-isenbeckii",
+      "scientificName": "Erimacrus isenbeckii",
+      "status": "accepted",
+      "acceptedName": "Erimacrus isenbeckii",
+      "aphiaId": 440405,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440405"
+    },
+    {
+      "id": "chionoecetes-japonicus",
+      "scientificName": "Chionoecetes japonicus",
+      "status": "accepted",
+      "acceptedName": "Chionoecetes japonicus",
+      "aphiaId": 442163,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442163"
+    },
+    {
+      "id": "portunus-trituberculatus",
+      "scientificName": "Portunus trituberculatus",
+      "status": "accepted",
+      "acceptedName": "Portunus trituberculatus",
+      "aphiaId": 1061762,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061762"
+    },
+    {
+      "id": "paralithodes-brevipes",
+      "scientificName": "Paralithodes brevipes",
+      "status": "accepted",
+      "acceptedName": "Paralithodes brevipes",
+      "aphiaId": 254494,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254494"
+    },
+    {
+      "id": "sepia-esculenta",
+      "scientificName": "Sepia esculenta",
+      "status": "superseded combination",
+      "acceptedName": "Acanthosepion esculentum",
+      "aphiaId": 342131,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342131"
+    },
+    {
+      "id": "sepia-lycidas",
+      "scientificName": "Sepia lycidas",
+      "status": "superseded combination",
+      "acceptedName": "Acanthosepion lycidas",
+      "aphiaId": 342149,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342149"
+    },
+    {
+      "id": "dosidicus-gigas",
+      "scientificName": "Dosidicus gigas",
+      "status": "accepted",
+      "acceptedName": "Dosidicus gigas",
+      "aphiaId": 342291,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342291"
+    },
+    {
+      "id": "heterololigo-bleekeri",
+      "scientificName": "Heterololigo bleekeri",
+      "status": "accepted",
+      "acceptedName": "Heterololigo bleekeri",
+      "aphiaId": 574562,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=574562"
+    },
+    {
+      "id": "uroteuthis-edulis",
+      "scientificName": "Uroteuthis edulis",
+      "status": "accepted",
+      "acceptedName": "Uroteuthis edulis",
+      "aphiaId": 342409,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342409"
+    },
+    {
+      "id": "enteroctopus-dofleini",
+      "scientificName": "Enteroctopus dofleini",
+      "status": "accepted",
+      "acceptedName": "Enteroctopus dofleini",
+      "aphiaId": 342305,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342305"
+    },
+    {
+      "id": "octopus-vulgaris",
+      "scientificName": "Octopus vulgaris",
+      "status": "accepted",
+      "acceptedName": "Octopus vulgaris",
+      "aphiaId": 140605,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605"
+    },
+    {
+      "id": "apostichopus-japonicus",
+      "scientificName": "Apostichopus japonicus",
+      "status": "accepted",
+      "acceptedName": "Apostichopus japonicus",
+      "aphiaId": 241776,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=241776"
+    },
+    {
+      "id": "halocynthia-roretzi",
+      "scientificName": "Halocynthia roretzi",
+      "status": "accepted",
+      "acceptedName": "Halocynthia roretzi",
+      "aphiaId": 250680,
+      "marine": 1,
+      "source": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=250680"
+    }
+  ]
+}

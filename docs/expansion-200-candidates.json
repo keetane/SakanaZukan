@@ -1,0 +1,802 @@
+[
+  {
+    "name": "シロナガスクジラ",
+    "englishName": "Blue whale",
+    "scientificName": "Balaenoptera musculus",
+    "group": "mammal",
+    "description": "地球で最も大きい動物です。のどには、たくさんのみぞがあります。",
+    "descriptionEn": "The largest animal on Earth has many grooves along its throat."
+  },
+  {
+    "name": "ナガスクジラ",
+    "englishName": "Fin whale",
+    "scientificName": "Balaenoptera physalus",
+    "group": "mammal",
+    "description": "細長い体で泳ぐ、大きなヒゲクジラの仲間です。",
+    "descriptionEn": "This large baleen whale has a long, streamlined body."
+  },
+  {
+    "name": "ザトウクジラ",
+    "englishName": "Humpback whale",
+    "scientificName": "Megaptera novaeangliae",
+    "group": "mammal",
+    "description": "長い胸びれが特徴で、海面からジャンプすることもあります。",
+    "descriptionEn": "Its long pectoral fins are distinctive, and it sometimes breaches."
+  },
+  {
+    "name": "マッコウクジラ",
+    "englishName": "Sperm whale",
+    "scientificName": "Physeter macrocephalus",
+    "group": "mammal",
+    "description": "大きな四角い頭が特徴で、深い海へ潜ります。",
+    "descriptionEn": "A large, block-shaped head distinguishes this deep-diving whale."
+  },
+  {
+    "name": "ミンククジラ",
+    "englishName": "Common minke whale",
+    "scientificName": "Balaenoptera acutorostrata",
+    "group": "mammal",
+    "description": "ヒゲクジラの中では小さめで、とがった口先を持ちます。",
+    "descriptionEn": "This relatively small baleen whale has a pointed snout."
+  },
+  {
+    "name": "シャチ",
+    "englishName": "Orca",
+    "scientificName": "Orcinus orca",
+    "group": "mammal",
+    "description": "白と黒の体が目立つ、イルカの仲間です。",
+    "descriptionEn": "This dolphin relative is recognizable by its black-and-white body."
+  },
+  {
+    "name": "ハンドウイルカ",
+    "englishName": "Common bottlenose dolphin",
+    "scientificName": "Tursiops truncatus",
+    "group": "mammal",
+    "description": "短いくちばしのような口先を持つイルカです。",
+    "descriptionEn": "This dolphin has a short, beak-like snout."
+  },
+  {
+    "name": "イシイルカ",
+    "englishName": "Dall's porpoise",
+    "scientificName": "Phocoenoides dalli",
+    "group": "mammal",
+    "description": "ずんぐりした体で、すばやく泳ぐ小型の鯨類です。",
+    "descriptionEn": "This small cetacean has a stocky body and swims rapidly."
+  },
+  {
+    "name": "シロイルカ",
+    "englishName": "Beluga",
+    "scientificName": "Delphinapterus leucas",
+    "group": "mammal",
+    "description": "成長すると白くなり、丸いおでこが目立ちます。",
+    "descriptionEn": "Adults are white and have a rounded forehead."
+  },
+  {
+    "name": "コククジラ",
+    "englishName": "Gray whale",
+    "scientificName": "Eschrichtius robustus",
+    "group": "mammal",
+    "description": "海底近くでえさを探す、ヒゲクジラの仲間です。",
+    "descriptionEn": "This baleen whale often feeds near the seabed."
+  },
+  {
+    "name": "ホホジロザメ",
+    "englishName": "Great white shark",
+    "scientificName": "Carcharodon carcharias",
+    "group": "shark",
+    "description": "三角形の背びれと、がっしりした体を持つサメです。",
+    "descriptionEn": "This shark has a triangular dorsal fin and a robust body."
+  },
+  {
+    "name": "ジンベエザメ",
+    "englishName": "Whale shark",
+    "scientificName": "Rhincodon typus",
+    "group": "shark",
+    "description": "白い斑点を持つ世界最大の魚で、小さな生き物をこし取ります。",
+    "descriptionEn": "The largest fish has white spots and filters small organisms from the water."
+  },
+  {
+    "name": "ウバザメ",
+    "englishName": "Basking shark",
+    "scientificName": "Cetorhinus maximus",
+    "group": "shark",
+    "description": "大きく開いた口で水中のプランクトンをこし取ります。",
+    "descriptionEn": "It filters plankton through its widely opened mouth."
+  },
+  {
+    "name": "イタチザメ",
+    "englishName": "Tiger shark",
+    "scientificName": "Galeocerdo cuvier",
+    "group": "shark",
+    "description": "若い個体では、体のしま模様がよく目立ちます。",
+    "descriptionEn": "Young individuals have especially visible stripes."
+  },
+  {
+    "name": "ヨシキリザメ",
+    "englishName": "Blue shark",
+    "scientificName": "Prionace glauca",
+    "group": "shark",
+    "description": "青い背中と、長い胸びれが特徴です。",
+    "descriptionEn": "A blue back and long pectoral fins distinguish this shark."
+  },
+  {
+    "name": "アオザメ",
+    "englishName": "Shortfin mako",
+    "scientificName": "Isurus oxyrinchus",
+    "group": "shark",
+    "description": "細身の体で泳ぐ、外洋のサメです。",
+    "descriptionEn": "This streamlined shark lives in the open ocean."
+  },
+  {
+    "name": "シュモクザメ（アカシュモクザメ）",
+    "englishName": "Scalloped hammerhead",
+    "scientificName": "Sphyrna lewini",
+    "group": "shark",
+    "description": "左右に広がった頭は、ハンマーのような形です。",
+    "descriptionEn": "Its head spreads sideways into a hammer-like shape."
+  },
+  {
+    "name": "オナガザメ（マオナガ）",
+    "englishName": "Common thresher",
+    "scientificName": "Alopias vulpinus",
+    "group": "shark",
+    "description": "尾びれの上側が、とても長く伸びています。",
+    "descriptionEn": "The upper lobe of its tail is exceptionally long."
+  },
+  {
+    "name": "ミツクリザメ",
+    "englishName": "Goblin shark",
+    "scientificName": "Mitsukurina owstoni",
+    "group": "deep-shark",
+    "description": "長く平たい鼻先を持つ、深い海のサメです。",
+    "descriptionEn": "This deep-water shark has a long, flattened snout."
+  },
+  {
+    "name": "ラブカ",
+    "englishName": "Frilled shark",
+    "scientificName": "Chlamydoselachus anguineus",
+    "group": "deep-shark",
+    "description": "細長い体と、ひだのあるえらが特徴です。",
+    "descriptionEn": "A long body and frilled gill openings distinguish this shark."
+  },
+  {
+    "name": "ニシオンデンザメ",
+    "englishName": "Greenland shark",
+    "scientificName": "Somniosus microcephalus",
+    "group": "deep-shark",
+    "description": "冷たい海にすむ、大型のサメです。",
+    "descriptionEn": "This large shark inhabits cold seas."
+  },
+  {
+    "name": "ネコザメ",
+    "englishName": "Japanese bullhead shark",
+    "scientificName": "Heterodontus japonicus",
+    "group": "shark",
+    "description": "目の上の盛り上がりと、太い体が特徴です。",
+    "descriptionEn": "It has ridges above its eyes and a stout body."
+  },
+  {
+    "name": "ナンヨウマンタ",
+    "englishName": "Reef manta ray",
+    "scientificName": "Mobula alfredi",
+    "group": "ray",
+    "description": "翼のような大きな胸びれを動かして泳ぎます。",
+    "descriptionEn": "It swims by moving its broad, wing-like pectoral fins."
+  },
+  {
+    "name": "ニホンウナギ",
+    "englishName": "Japanese eel",
+    "scientificName": "Anguilla japonica",
+    "group": "eel",
+    "description": "川などで成長し、産卵のため遠い海へ向かいます。",
+    "descriptionEn": "It grows in rivers and other waters before migrating far out to sea to spawn."
+  },
+  {
+    "name": "アトランティックサーモン",
+    "englishName": "Atlantic salmon",
+    "scientificName": "Salmo salar",
+    "group": "salmon",
+    "description": "海と川を行き来するサケの仲間で、養殖も盛んです。",
+    "descriptionEn": "This salmon migrates between rivers and the sea and is also widely farmed."
+  },
+  {
+    "name": "シロザケ",
+    "englishName": "Chum salmon",
+    "scientificName": "Oncorhynchus keta",
+    "group": "salmon",
+    "description": "日本でよく知られるサケで、秋に川をさかのぼります。",
+    "descriptionEn": "This familiar salmon returns to rivers to spawn, often in autumn."
+  },
+  {
+    "name": "ベニザケ",
+    "englishName": "Sockeye salmon",
+    "scientificName": "Oncorhynchus nerka",
+    "group": "salmon",
+    "description": "産卵期には、体が赤く変化することがあります。",
+    "descriptionEn": "Its body can turn red during the spawning season."
+  },
+  {
+    "name": "ギンザケ",
+    "englishName": "Coho salmon",
+    "scientificName": "Oncorhynchus kisutch",
+    "group": "salmon",
+    "description": "海で暮らす時期は、銀色の体が目立ちます。",
+    "descriptionEn": "Its silvery body is prominent during its marine stage."
+  },
+  {
+    "name": "マスノスケ",
+    "englishName": "Chinook salmon",
+    "scientificName": "Oncorhynchus tshawytscha",
+    "group": "salmon",
+    "description": "キングサーモンとも呼ばれる、大型のサケです。",
+    "descriptionEn": "Also called king salmon, it is a large salmon species."
+  },
+  {
+    "name": "カラフトマス",
+    "englishName": "Pink salmon",
+    "scientificName": "Oncorhynchus gorbuscha",
+    "group": "salmon",
+    "description": "産卵期の雄は、背中が大きく盛り上がります。",
+    "descriptionEn": "Spawning males develop a pronounced hump on their backs."
+  },
+  {
+    "name": "サクラマス",
+    "englishName": "Masu salmon",
+    "scientificName": "Oncorhynchus masou",
+    "group": "salmon",
+    "description": "川と海にかかわる生活をする、サケの仲間です。",
+    "descriptionEn": "This salmon has life histories associated with rivers and the sea."
+  },
+  {
+    "name": "ニジマス（トラウトサーモン）",
+    "englishName": "Rainbow trout",
+    "scientificName": "Oncorhynchus mykiss",
+    "group": "salmon",
+    "description": "体の横に赤紫色の帯があり、海で育つものもいます。",
+    "descriptionEn": "It has a reddish side stripe, and some forms grow at sea."
+  },
+  {
+    "name": "タイセイヨウクロマグロ",
+    "englishName": "Atlantic bluefin tuna",
+    "scientificName": "Thunnus thynnus",
+    "group": "tuna",
+    "description": "大西洋などを回遊する、大型のマグロです。",
+    "descriptionEn": "This large tuna migrates through the Atlantic and nearby seas."
+  },
+  {
+    "name": "ミナミマグロ",
+    "englishName": "Southern bluefin tuna",
+    "scientificName": "Thunnus maccoyii",
+    "group": "tuna",
+    "description": "主に南半球の海を回遊するマグロです。",
+    "descriptionEn": "This tuna migrates mainly through Southern Hemisphere waters."
+  },
+  {
+    "name": "コシナガ",
+    "englishName": "Longtail tuna",
+    "scientificName": "Thunnus tonggol",
+    "group": "tuna",
+    "description": "細長い体を持つ、比較的小型のマグロです。",
+    "descriptionEn": "This relatively small tuna has an elongated body."
+  },
+  {
+    "name": "タイセイヨウマグロ",
+    "englishName": "Blackfin tuna",
+    "scientificName": "Thunnus atlanticus",
+    "group": "tuna",
+    "description": "背中が暗い色をした、暖かい海のマグロです。",
+    "descriptionEn": "This warm-water tuna has a dark back."
+  },
+  {
+    "name": "タイセイヨウサバ",
+    "englishName": "Atlantic mackerel",
+    "scientificName": "Scomber scombrus",
+    "group": "pelagic",
+    "description": "青緑色の背中に、波のようなしま模様があります。",
+    "descriptionEn": "Wavy dark markings run across its blue-green back."
+  },
+  {
+    "name": "ニシン",
+    "englishName": "Pacific herring",
+    "scientificName": "Clupea pallasii",
+    "group": "pelagic",
+    "description": "北の海で大きな群れを作る、銀色の魚です。",
+    "descriptionEn": "This silvery fish forms large schools in northern seas."
+  },
+  {
+    "name": "ヨコシマサワラ",
+    "englishName": "Narrow-barred Spanish mackerel",
+    "scientificName": "Scomberomorus commerson",
+    "group": "pelagic",
+    "description": "体の横に細いしま模様を持つ、大きなサワラの仲間です。",
+    "descriptionEn": "This large mackerel has narrow bars along its sides."
+  },
+  {
+    "name": "オオサワラ",
+    "englishName": "Wahoo",
+    "scientificName": "Acanthocybium solandri",
+    "group": "pelagic",
+    "description": "細長い体と、とがった口先を持つ回遊魚です。",
+    "descriptionEn": "This pelagic fish has an elongated body and a pointed snout."
+  },
+  {
+    "name": "チリマアジ",
+    "englishName": "Chilean jack mackerel",
+    "scientificName": "Trachurus murphyi",
+    "group": "pelagic",
+    "description": "南太平洋などで大きな群れを作る、アジの仲間です。",
+    "descriptionEn": "This jack mackerel forms large schools in the South Pacific and nearby waters."
+  },
+  {
+    "name": "カラフトシシャモ",
+    "englishName": "Capelin",
+    "scientificName": "Mallotus villosus",
+    "group": "pelagic",
+    "description": "冷たい海にすむ小魚で、群れを作って泳ぎます。",
+    "descriptionEn": "This small fish lives in cold seas and forms schools."
+  },
+  {
+    "name": "オヒョウ",
+    "englishName": "Pacific halibut",
+    "scientificName": "Hippoglossus stenolepis",
+    "group": "flatfish",
+    "description": "両目が体の片側にある、大型のカレイの仲間です。",
+    "descriptionEn": "This large flatfish has both eyes on one side of its body."
+  },
+  {
+    "name": "タイセイヨウオヒョウ",
+    "englishName": "Atlantic halibut",
+    "scientificName": "Hippoglossus hippoglossus",
+    "group": "flatfish",
+    "description": "大西洋の海底にすむ、大型のカレイの仲間です。",
+    "descriptionEn": "This large flatfish inhabits Atlantic seabeds."
+  },
+  {
+    "name": "カラスガレイ",
+    "englishName": "Greenland halibut",
+    "scientificName": "Reinhardtius hippoglossoides",
+    "group": "deep-fish",
+    "description": "冷たく深い海で暮らす、カレイの仲間です。",
+    "descriptionEn": "This flatfish lives in cold, deep waters."
+  },
+  {
+    "name": "マツカワ",
+    "englishName": "Barfin flounder",
+    "scientificName": "Verasper moseri",
+    "group": "flatfish",
+    "description": "ひれに黒い帯模様がある、カレイの仲間です。",
+    "descriptionEn": "Dark bands on its fins distinguish this flounder."
+  },
+  {
+    "name": "ホシガレイ",
+    "englishName": "Spotted halibut",
+    "scientificName": "Verasper variegatus",
+    "group": "flatfish",
+    "description": "ひれなどに丸い黒い斑点が見られます。",
+    "descriptionEn": "Round dark spots can be seen on its fins and body."
+  },
+  {
+    "name": "タイセイヨウダラ",
+    "englishName": "Atlantic cod",
+    "scientificName": "Gadus morhua",
+    "group": "deep-fish",
+    "description": "下あごに一本のひげを持つ、タラの仲間です。",
+    "descriptionEn": "This cod has a single barbel under its chin."
+  },
+  {
+    "name": "マジェランアイナメ（メロ）",
+    "englishName": "Patagonian toothfish",
+    "scientificName": "Dissostichus eleginoides",
+    "group": "deep-fish",
+    "description": "南の冷たい深海で暮らす、大きな魚です。",
+    "descriptionEn": "This large fish lives in cold, deep Southern Hemisphere waters."
+  },
+  {
+    "name": "ギンダラ",
+    "englishName": "Sablefish",
+    "scientificName": "Anoplopoma fimbria",
+    "group": "deep-fish",
+    "description": "暗い色の体を持ち、北太平洋の深い海で暮らします。",
+    "descriptionEn": "This dark-bodied fish lives in deep North Pacific waters."
+  },
+  {
+    "name": "キチジ（キンキ）",
+    "englishName": "Broadbanded thornyhead",
+    "scientificName": "Sebastolobus macrochir",
+    "group": "deep-fish",
+    "description": "赤い体と、大きな目が目立つ深海の魚です。",
+    "descriptionEn": "A red body and large eyes distinguish this deep-water fish."
+  },
+  {
+    "name": "ニシアンコウ",
+    "englishName": "Angler",
+    "scientificName": "Lophius piscatorius",
+    "group": "deep-fish",
+    "description": "大きな口を持ち、頭の突起を使ってえさを誘います。",
+    "descriptionEn": "It has a large mouth and uses a head appendage as a lure."
+  },
+  {
+    "name": "アメリカアンコウ",
+    "englishName": "American anglerfish",
+    "scientificName": "Lophius americanus",
+    "group": "deep-fish",
+    "description": "平たい体で海底に待ち伏せする、アンコウの仲間です。",
+    "descriptionEn": "This anglerfish lies in wait on the seabed with its flattened body."
+  },
+  {
+    "name": "リュウグウノツカイ",
+    "englishName": "Giant oarfish",
+    "scientificName": "Regalecus glesne",
+    "group": "deep-fish",
+    "description": "リボンのように長い体と、赤いひれを持ちます。",
+    "descriptionEn": "It has a ribbon-like body and red fins."
+  },
+  {
+    "name": "シーラカンス（アフリカシーラカンス）",
+    "englishName": "West Indian Ocean coelacanth",
+    "scientificName": "Latimeria chalumnae",
+    "group": "deep-fish",
+    "description": "根元が肉厚なひれを持つ、シーラカンスの仲間です。",
+    "descriptionEn": "This coelacanth has fleshy, lobed fins."
+  },
+  {
+    "name": "オニキンメ",
+    "englishName": "Common fangtooth",
+    "scientificName": "Anoplogaster cornuta",
+    "group": "deep-fish",
+    "description": "大きく目立つ歯を持つ、深海の魚です。",
+    "descriptionEn": "This deep-sea fish has very prominent teeth."
+  },
+  {
+    "name": "クロアンコウ",
+    "englishName": "Humpback anglerfish",
+    "scientificName": "Melanocetus johnsonii",
+    "group": "deep-fish",
+    "description": "雌は頭の先に、えさを誘うための突起を持ちます。",
+    "descriptionEn": "Females have a lure extending from the head."
+  },
+  {
+    "name": "ホウライエソ",
+    "englishName": "Sloane's viperfish",
+    "scientificName": "Chauliodus sloani",
+    "group": "deep-fish",
+    "description": "細長い歯が目立つ、深海の魚です。",
+    "descriptionEn": "This deep-sea fish has conspicuously long teeth."
+  },
+  {
+    "name": "オレンジラフィー",
+    "englishName": "Orange roughy",
+    "scientificName": "Hoplostethus atlanticus",
+    "group": "deep-fish",
+    "description": "赤みを帯びた体を持つ、深い海の魚です。",
+    "descriptionEn": "This deep-water fish has a reddish body."
+  },
+  {
+    "name": "ダイオウグソクムシ",
+    "englishName": "Giant isopod",
+    "scientificName": "Bathynomus giganteus",
+    "group": "deep-other",
+    "description": "深い海の底で暮らす、大きなダンゴムシの仲間です。",
+    "descriptionEn": "This large relative of woodlice lives on deep seabeds."
+  },
+  {
+    "name": "ダイオウイカ",
+    "englishName": "Giant squid",
+    "scientificName": "Architeuthis dux",
+    "group": "deep-other",
+    "description": "とても長い触腕を持つ、大型のイカです。",
+    "descriptionEn": "This large squid has exceptionally long feeding tentacles."
+  },
+  {
+    "name": "キタムラサキウニ",
+    "englishName": "Northern sea urchin",
+    "scientificName": "Mesocentrotus nudus",
+    "group": "urchin",
+    "description": "長いとげで体を守る、北の海のウニです。",
+    "descriptionEn": "This northern sea urchin protects its body with long spines."
+  },
+  {
+    "name": "エゾバフンウニ",
+    "englishName": "Short-spined sea urchin",
+    "scientificName": "Strongylocentrotus intermedius",
+    "group": "urchin",
+    "description": "短いとげが密にはえた、北の海のウニです。",
+    "descriptionEn": "This northern sea urchin is covered in dense, short spines."
+  },
+  {
+    "name": "バフンウニ",
+    "englishName": "Japanese short-spined sea urchin",
+    "scientificName": "Hemicentrotus pulcherrimus",
+    "group": "urchin",
+    "description": "丸い体に短いとげを持ち、岩場などで暮らします。",
+    "descriptionEn": "It has a round body with short spines and lives around rocky habitats."
+  },
+  {
+    "name": "ムラサキウニ",
+    "englishName": "Purple sea urchin",
+    "scientificName": "Heliocidaris crassispina",
+    "group": "urchin",
+    "description": "濃い色の長いとげを持つ、海のウニです。",
+    "descriptionEn": "This sea urchin has long, dark spines."
+  },
+  {
+    "name": "ホタテガイ",
+    "englishName": "Japanese scallop",
+    "scientificName": "Mizuhopecten yessoensis",
+    "group": "shell",
+    "description": "扇形の殻を持ち、殻を開け閉めして泳ぐこともあります。",
+    "descriptionEn": "This fan-shaped scallop can swim by opening and closing its shells."
+  },
+  {
+    "name": "マアナゴ",
+    "englishName": "Whitespotted conger",
+    "scientificName": "Conger myriaster",
+    "group": "eel",
+    "description": "細長い体の横に、白い点が列になって並びます。",
+    "descriptionEn": "Rows of white spots run along the sides of its long body."
+  },
+  {
+    "name": "ウチムラサキ（大アサリ）",
+    "englishName": "Purple clam",
+    "scientificName": "Saxidomus purpurata",
+    "group": "shell",
+    "description": "厚い殻を持ち、殻の内側が紫色を帯びます。",
+    "descriptionEn": "This clam has thick shells with a purplish interior."
+  },
+  {
+    "name": "ホッキガイ（ウバガイ）",
+    "englishName": "Sakhalin surf clam",
+    "scientificName": "Pseudocardium sachalinense",
+    "group": "shell",
+    "description": "北の海の砂地にもぐって暮らす二枚貝です。",
+    "descriptionEn": "This bivalve burrows into sand in northern seas."
+  },
+  {
+    "name": "アメリカナミガイ",
+    "englishName": "Pacific geoduck",
+    "scientificName": "Panopea generosa",
+    "group": "shell",
+    "description": "砂や泥の中でくらし、長い水管を伸ばす二枚貝です。",
+    "descriptionEn": "This bivalve lives buried in sand or mud and extends a long siphon."
+  },
+  {
+    "name": "ナミガイ（白ミル）",
+    "englishName": "Japanese geoduck",
+    "scientificName": "Panopea japonica",
+    "group": "shell",
+    "description": "砂の中にもぐり、長い水管を伸ばします。",
+    "descriptionEn": "It burrows in sand and extends long siphons."
+  },
+  {
+    "name": "アカガイ",
+    "englishName": "Ark shell",
+    "scientificName": "Anadara broughtonii",
+    "group": "shell",
+    "description": "丸みのある殻に、放射状のみぞがあります。",
+    "descriptionEn": "Its rounded shell has radiating ribs."
+  },
+  {
+    "name": "トリガイ",
+    "englishName": "Japanese cockle",
+    "scientificName": "Fulvia mutica",
+    "group": "shell",
+    "description": "丸くふくらんだ殻と、よく発達した足を持ちます。",
+    "descriptionEn": "It has a rounded, inflated shell and a well-developed foot."
+  },
+  {
+    "name": "バカガイ（アオヤギ）",
+    "englishName": "Chinese trough shell",
+    "scientificName": "Mactra chinensis",
+    "group": "shell",
+    "description": "砂地にもぐって暮らす、三角形に近い殻の二枚貝です。",
+    "descriptionEn": "This sand-burrowing bivalve has roughly triangular shells."
+  },
+  {
+    "name": "ハマグリ",
+    "englishName": "Common orient clam",
+    "scientificName": "Meretrix lusoria",
+    "group": "shell",
+    "description": "なめらかで厚い殻を持つ、二枚貝です。",
+    "descriptionEn": "This bivalve has smooth, thick shells."
+  },
+  {
+    "name": "アサリ",
+    "englishName": "Manila clam",
+    "scientificName": "Ruditapes philippinarum",
+    "group": "shell",
+    "description": "殻にはさまざまな模様があり、砂泥の中で暮らします。",
+    "descriptionEn": "Its patterned shells vary in appearance, and it lives in sand and mud."
+  },
+  {
+    "name": "クロアワビ",
+    "englishName": "Disk abalone",
+    "scientificName": "Haliotis discus",
+    "group": "shell",
+    "description": "平たい殻に穴が並び、岩にはりついて暮らします。",
+    "descriptionEn": "A row of holes marks its flat shell, and it clings to rocks."
+  },
+  {
+    "name": "メガイアワビ",
+    "englishName": "Giant abalone",
+    "scientificName": "Haliotis gigantea",
+    "group": "shell",
+    "description": "広く平たい殻を持つ、大型のアワビの仲間です。",
+    "descriptionEn": "This large abalone has a broad, flattened shell."
+  },
+  {
+    "name": "サザエ",
+    "englishName": "Japanese turban shell",
+    "scientificName": "Turbo sazae",
+    "group": "shell",
+    "description": "巻いた殻と、硬いふたを持つ巻き貝です。",
+    "descriptionEn": "This sea snail has a coiled shell and a hard operculum."
+  },
+  {
+    "name": "エゾボラ（真ツブ）",
+    "englishName": "Ezo neptune whelk",
+    "scientificName": "Neptunea polycostata",
+    "group": "shell",
+    "description": "大きく巻いた殻を持つ、北の海の巻き貝です。",
+    "descriptionEn": "This northern sea snail has a large, coiled shell."
+  },
+  {
+    "name": "ホッコクアカエビ（甘エビ）",
+    "englishName": "Alaskan pink shrimp",
+    "scientificName": "Pandalus eous",
+    "group": "shrimp",
+    "description": "赤みのある体を持つ、冷たい海のエビです。",
+    "descriptionEn": "This cold-water shrimp has a reddish body."
+  },
+  {
+    "name": "トヤマエビ",
+    "englishName": "Humpback shrimp",
+    "scientificName": "Pandalus hypsinotus",
+    "group": "shrimp",
+    "description": "体の背側が盛り上がり、長い額角を持ちます。",
+    "descriptionEn": "It has a humped back and a long rostrum."
+  },
+  {
+    "name": "ボタンエビ",
+    "englishName": "Botan shrimp",
+    "scientificName": "Pandalus nipponensis",
+    "group": "shrimp",
+    "description": "赤い体に、斑点模様が見られるエビです。",
+    "descriptionEn": "This red shrimp has visible spots on its body."
+  },
+  {
+    "name": "クルマエビ",
+    "englishName": "Kuruma prawn",
+    "scientificName": "Marsupenaeus japonicus",
+    "group": "shrimp",
+    "description": "体にしま模様があり、砂にもぐることがあります。",
+    "descriptionEn": "This striped prawn can bury itself in sand."
+  },
+  {
+    "name": "ウシエビ（ブラックタイガー）",
+    "englishName": "Giant tiger prawn",
+    "scientificName": "Penaeus monodon",
+    "group": "shrimp",
+    "description": "太いしま模様を持つ、大型のエビです。",
+    "descriptionEn": "This large prawn has bold stripes."
+  },
+  {
+    "name": "バナメイエビ",
+    "englishName": "Whiteleg shrimp",
+    "scientificName": "Penaeus vannamei",
+    "group": "shrimp",
+    "description": "白っぽい脚を持つ、養殖でも知られるエビです。",
+    "descriptionEn": "Its pale legs are distinctive, and it is widely farmed."
+  },
+  {
+    "name": "タラバガニ",
+    "englishName": "Red king crab",
+    "scientificName": "Paralithodes camtschaticus",
+    "group": "crab",
+    "description": "大きな脚を持つ、ヤドカリに近い仲間です。",
+    "descriptionEn": "This large-legged crustacean is related to hermit crabs."
+  },
+  {
+    "name": "ケガニ",
+    "englishName": "Horsehair crab",
+    "scientificName": "Erimacrus isenbeckii",
+    "group": "crab",
+    "description": "体や脚に短い毛がたくさんはえています。",
+    "descriptionEn": "Short hairs cover its body and legs."
+  },
+  {
+    "name": "ベニズワイガニ",
+    "englishName": "Red snow crab",
+    "scientificName": "Chionoecetes japonicus",
+    "group": "deep-other",
+    "description": "赤い体と長い脚を持ち、深い海にすみます。",
+    "descriptionEn": "It has a red body and long legs and lives in deep water."
+  },
+  {
+    "name": "ガザミ",
+    "englishName": "Japanese blue crab",
+    "scientificName": "Portunus trituberculatus",
+    "group": "crab",
+    "description": "最後の脚が平たく、泳ぐのに役立ちます。",
+    "descriptionEn": "Its flattened rear legs help it swim."
+  },
+  {
+    "name": "ハナサキガニ",
+    "englishName": "Hanasaki crab",
+    "scientificName": "Paralithodes brevipes",
+    "group": "crab",
+    "description": "とげの目立つ甲らを持つ、タラバガニの仲間です。",
+    "descriptionEn": "This king crab relative has a conspicuously spiny shell."
+  },
+  {
+    "name": "コウイカ",
+    "englishName": "Golden cuttlefish",
+    "scientificName": "Sepia esculenta",
+    "group": "squid",
+    "description": "胴の周りのひれを動かして泳ぐ、コウイカの仲間です。",
+    "descriptionEn": "This cuttlefish swims using fins running around its mantle."
+  },
+  {
+    "name": "カミナリイカ",
+    "englishName": "Kisslip cuttlefish",
+    "scientificName": "Sepia lycidas",
+    "group": "squid",
+    "description": "背中に目玉のような模様が見られることがあります。",
+    "descriptionEn": "Eye-like markings can be visible on its back."
+  },
+  {
+    "name": "アメリカオオアカイカ",
+    "englishName": "Humboldt squid",
+    "scientificName": "Dosidicus gigas",
+    "group": "squid",
+    "description": "大きな群れを作ることがある、大型のイカです。",
+    "descriptionEn": "This large squid can form substantial groups."
+  },
+  {
+    "name": "ヤリイカ",
+    "englishName": "Spear squid",
+    "scientificName": "Heterololigo bleekeri",
+    "group": "squid",
+    "description": "やりの先のように細長い胴を持ちます。",
+    "descriptionEn": "Its elongated mantle resembles the tip of a spear."
+  },
+  {
+    "name": "ケンサキイカ",
+    "englishName": "Swordtip squid",
+    "scientificName": "Uroteuthis edulis",
+    "group": "squid",
+    "description": "細長い胴と、三角形に広がるひれを持ちます。",
+    "descriptionEn": "It has an elongated mantle and broad triangular fins."
+  },
+  {
+    "name": "ミズダコ",
+    "englishName": "Giant Pacific octopus",
+    "scientificName": "Enteroctopus dofleini",
+    "group": "octopus",
+    "description": "北太平洋で暮らす、大型のタコです。",
+    "descriptionEn": "This large octopus lives in the North Pacific."
+  },
+  {
+    "name": "ヨーロッパマダコ",
+    "englishName": "Common octopus",
+    "scientificName": "Octopus vulgaris",
+    "group": "octopus",
+    "description": "吸盤のある八本の腕を使って海底を移動します。",
+    "descriptionEn": "It moves over the seabed using eight sucker-lined arms."
+  },
+  {
+    "name": "マナマコ",
+    "englishName": "Japanese sea cucumber",
+    "scientificName": "Apostichopus japonicus",
+    "group": "other",
+    "description": "細長い体で海底をはう、ウニやヒトデに近い仲間です。",
+    "descriptionEn": "This elongated seabed animal is related to sea urchins and sea stars."
+  },
+  {
+    "name": "マボヤ",
+    "englishName": "Sea pineapple",
+    "scientificName": "Halocynthia roretzi",
+    "group": "other",
+    "description": "岩などにくっつき、水を取り込んで小さなえさを集めます。",
+    "descriptionEn": "It attaches to hard surfaces and filters small food particles from water."
+  }
+]

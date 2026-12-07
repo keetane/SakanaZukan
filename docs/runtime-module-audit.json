@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-05",
+  "chunks": [
+    {
+      "file": "assets/react-BICmFaye.js",
+      "modules": [
+        {
+          "id": "\u0000commonjsHelpers.js",
+          "renderedBytes": 140
+        },
+        {
+          "id": "\u0000node_modules/react/jsx-runtime.js?commonjs-module",
+          "renderedBytes": 31
+        },
+        {
+          "id": "\u0000node_modules/react/cjs/react-jsx-runtime.production.js?commonjs-exports",
+          "renderedBytes": 36
+        },
+        {
+          "id": "node_modules/react/cjs/react-jsx-runtime.production.js",
+          "renderedBytes": 1294
+        },
+        {
+          "id": "node_modules/react/jsx-runtime.js",
+          "renderedBytes": 239
+        },
+        {
+          "id": "\u0000node_modules/react/jsx-runtime.js?commonjs-es-import",
+          "renderedBytes": 44
+        },
+        {
+          "id": "\u0000node_modules/react/index.js?commonjs-module",
+          "renderedBytes": 26
+        },
+        {
+          "id": "\u0000node_modules/react/cjs/react.production.js?commonjs-exports",
+          "renderedBytes": 26
+        },
+        {
+          "id": "node_modules/react/cjs/react.production.js",
+          "renderedBytes": 18321
+        },
+        {
+          "id": "node_modules/react/index.js",
+          "renderedBytes": 194
+        },
+        {
+          "id": "\u0000node_modules/react/index.js?commonjs-es-import",
+          "renderedBytes": 100
+        },
+        {
+          "id": "\u0000node_modules/react-dom/client.js?commonjs-module",
+          "renderedBytes": 27
+        },
+        {
+          "id": "\u0000node_modules/react-dom/cjs/react-dom-client.production.js?commonjs-exports",
+          "renderedBytes": 35
+        },
+        {
+          "id": "\u0000node_modules/scheduler/index.js?commonjs-module",
+          "renderedBytes": 30
+        },
+        {
+          "id": "\u0000node_modules/scheduler/cjs/scheduler.production.js?commonjs-exports",
+          "renderedBytes": 30
+        },
+        {
+          "id": "node_modules/scheduler/cjs/scheduler.production.js",
+          "renderedBytes": 11134
+        },
+        {
+          "id": "node_modules/scheduler/index.js",
+          "renderedBytes": 226
+        },
+        {
+          "id": "\u0000node_modules/react-dom/index.js?commonjs-module",
+          "renderedBytes": 29
+        },
+        {
+          "id": "\u0000node_modules/react-dom/cjs/react-dom.production.js?commonjs-exports",
+          "renderedBytes": 29
+        },
+        {
+          "id": "node_modules/react-dom/cjs/react-dom.production.js",
+          "renderedBytes": 7216
+        },
+        {
+          "id": "node_modules/react-dom/index.js",
+          "renderedBytes": 520
+        },
+        {
+          "id": "node_modules/react-dom/cjs/react-dom-client.production.js",
+          "renderedBytes": 552879
+        },
+        {
+          "id": "node_modules/react-dom/client.js",
+          "renderedBytes": 512
+        },
+        {
+          "id": "\u0000node_modules/react-dom/client.js?commonjs-es-import",
+          "renderedBytes": 36
+        }
+      ]
+    },
+    {
+      "file": "assets/index-UhMjVuy_.js",
+      "modules": [
+        {
+          "id": "\u0000vite/modulepreload-polyfill.js",
+          "renderedBytes": 1168
+        },
+        {
+          "id": "src/i18n/en.json",
+          "renderedBytes": 32068
+        },
+        {
+          "id": "src/i18n/fish.en.json",
+          "renderedBytes": 8161
+        },
+        {
+          "id": "src/data/fishingSpots.json",
+          "renderedBytes": 924
+        },
+        {
+          "id": "src/data/levels.json",
+          "renderedBytes": 652
+        },
+        {
+          "id": "src/i18n/core.ts",
+          "renderedBytes": 1808
+        },
+        {
+          "id": "src/i18n/context.tsx",
+          "renderedBytes": 135
+        },
+        {
+          "id": "src/i18n/LanguagePicker.tsx",
+          "renderedBytes": 834
+        },
+        {
+          "id": "src/data/settings.json",
+          "renderedBytes": 837
+        },
+        {
+          "id": "src/data/rendering.json",
+          "renderedBytes": 1380
+        },
+        {
+          "id": "src/rendering/immersive/QualityManager.ts",
+          "renderedBytes": 754
+        },
+        {
+          "id": "src/features/settings/RenderingSettings.tsx",
+          "renderedBytes": 1452
+        },
+        {
+          "id": "src/components/Modal.tsx",
+          "renderedBytes": 2424
+        },
+        {
+          "id": "src/components/Icon.tsx",
+          "renderedBytes": 4312
+        },
+        {
+          "id": "src/features/typing/KeyboardGuide.tsx",
+          "renderedBytes": 3585
+        },
+        {
+          "id": "src/audio/audio.ts",
+          "renderedBytes": 4090
+        },
+        {
+          "id": "src/data/assessment.json",
+          "renderedBytes": 326
+        },
+        {
+          "id": "src/features/fishing/clock.ts",
+          "renderedBytes": 829
+        },
+        {
+          "id": "src/features/typing/romaji.ts",
+          "renderedBytes": 3469
+        },
+        {
+          "id": "src/features/typing/engine.ts",
+          "renderedBytes": 2980
+        },
+        {
+          "id": "src/data/questions/questions.json",
+          "renderedBytes": 21240
+        },
+        {
+          "id": "src/features/typing/questions.ts",
+          "renderedBytes": 1687
+        },
+        {
+          "id": "src/features/assessment/assessment.ts",
+          "renderedBytes": 4910
+        },
+        {
+          "id": "src/features/assessment/AssessmentView.tsx",
+          "renderedBytes": 7543
+        },
+        {
+          "id": "src/features/assessment/AssessmentResult.tsx",
+          "renderedBytes": 8047
+        },
+        {
+          "id": "src/data/scoring.json",
+          "renderedBytes": 376
+        },
+        {
+          "id": "src/data/fish.json",
+          "renderedBytes": 99418
+        },
+        {
+          "id": "src/features/fishing/score.ts",
+          "renderedBytes": 727
+        },
+        {
+          "id": "src/features/fishing/catch.ts",
+          "renderedBytes": 1579
+        },
+        {
+          "id": "src/features/statistics/aggregate.ts",
+          "renderedBytes": 2551
+        },
+        {
+          "id": "src/storage/assessment.ts",
+          "renderedBytes": 3509
+        },
+        {
+          "id": "src/storage/repository.ts",
+          "renderedBytes": 7781
+        },
+        {
+          "id": "src/data/assetCredits.json",
+          "renderedBytes": 141527
+        },
+        {
+          "id": "src/features/credits/assets.ts",
+          "renderedBytes": 1441
+        },
+        {
+          "id": "src/features/credits/Artwork.tsx",
+          "renderedBytes": 4025
+        },
+        {
+          "id": "src/features/credits/ArtworkDialogs.tsx",
+          "renderedBytes": 2937
+        },
+        {
+          "id": "src/features/encyclopedia/IllustrationPreview.tsx",
+          "renderedBytes": 2235
+        },
+        {
+          "id": "src/features/encyclopedia/Encyclopedia.tsx",
+          "renderedBytes": 12155
+        },
+        {
+          "id": "src/features/statistics/Statistics.tsx",
+          "renderedBytes": 17211
+        },
+        {
+          "id": "src/utils/random.ts",
+          "renderedBytes": 371
+        },
+        {
+          "id": "src/features/fishing/game.ts",
+          "renderedBytes": 4038
+        },
+        {
+          "id": "\u0000vite/preload-helper.js",
+          "renderedBytes": 2135
+        },
+        {
+          "id": "src/rendering/SeaScene.tsx",
+          "renderedBytes": 12305
+        },
+        {
+          "id": "src/rendering/immersive/ImmersiveScene.tsx",
+          "renderedBytes": 2575
+        },
+        {
+          "id": "src/features/fishing/GameView.tsx",
+          "renderedBytes": 15018
+        },
+        {
+          "id": "src/data/softwareLicenses.json",
+          "renderedBytes": 6055
+        },
+        {
+          "id": "src/data/informationSources.json",
+          "renderedBytes": 792
+        },
+        {
+          "id": "src/features/credits/Credits.tsx",
+          "renderedBytes": 9165
+        },
+        {
+          "id": "src/features/credits/AssetStatus.tsx",
+          "renderedBytes": 523
+        },
+        {
+          "id": "src/app/App.tsx",
+          "renderedBytes": 56352
+        },
+        {
+          "id": "src/main.tsx",
+          "renderedBytes": 188
+        }
+      ]
+    },
+    {
+      "file": "assets/FishingScene-Dc3EK9JV.js",
+      "modules": [
+        {
+          "id": "node_modules/three/build/three.core.js",
+          "renderedBytes": 925756
+        },
+        {
+          "id": "node_modules/three/build/three.module.js",
+          "renderedBytes": 647861
+        },
+        {
+          "id": "node_modules/three/examples/jsm/utils/BufferGeometryUtils.js",
+          "renderedBytes": 2452
+        },
+        {
+          "id": "node_modules/three/examples/jsm/utils/SkeletonUtils.js",
+          "renderedBytes": 1405
+        },
+        {
+          "id": "node_modules/three/examples/jsm/loaders/GLTFLoader.js",
+          "renderedBytes": 117821
+        },
+        {
+          "id": "src/rendering/immersive/SceneController.ts",
+          "renderedBytes": 2481
+        },
+        {
+          "id": "src/rendering/immersive/Landscape.ts",
+          "renderedBytes": 10792
+        },
+        {
+          "id": "src/rendering/immersive/shaders.ts",
+          "renderedBytes": 4658
+        },
+        {
+          "id": "src/rendering/immersive/AssetManager.ts",
+          "renderedBytes": 6094
+        },
+        {
+          "id": "src/rendering/immersive/FishingRig.ts",
+          "renderedBytes": 9682
+        },
+        {
+          "id": "src/rendering/immersive/FishingScene.ts",
+          "renderedBytes": 13271
+        }
+      ]
+    }
+  ]
+}

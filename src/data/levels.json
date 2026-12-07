@@ -1,0 +1,72 @@
+[
+  {
+    "id": "JP1",
+    "name": "Lv.1 アルファベット",
+    "hint": "ひとつのキーから"
+  },
+  {
+    "id": "JP2",
+    "name": "Lv.2 ひらがな",
+    "hint": "あ・か・さ の基本"
+  },
+  {
+    "id": "JP3",
+    "name": "Lv.3 みじかい単語",
+    "hint": "さかな・ねこ"
+  },
+  {
+    "id": "JP4",
+    "name": "Lv.4 ながい単語",
+    "hint": "すいぞくかん"
+  },
+  {
+    "id": "JP5",
+    "name": "Lv.5 むずかしい音",
+    "hint": "きゃ・っ・が に挑戦"
+  },
+  {
+    "id": "JP6",
+    "name": "Lv.6 みじかい文",
+    "hint": "言葉をつなげよう"
+  },
+  {
+    "id": "JP7",
+    "name": "Lv.7 ながい文",
+    "hint": "海のお話を打とう"
+  },
+  {
+    "id": "JP8",
+    "name": "Lv.8 海の物語",
+    "hint": "長い文をつなげよう"
+  },
+  {
+    "id": "EN1",
+    "name": "English 1 英単語",
+    "hint": "cat・fish"
+  },
+  {
+    "id": "EN2",
+    "name": "English 2 ながい英単語",
+    "hint": "beautiful・elephant"
+  },
+  {
+    "id": "EN3",
+    "name": "English 3 英文",
+    "hint": "大文字・空白・句読点"
+  },
+  {
+    "id": "EN4",
+    "name": "English 4 中学英単語",
+    "hint": "experience・environment"
+  },
+  {
+    "id": "EN5",
+    "name": "English 5 中学の文",
+    "hint": "比べる・伝える・説明する"
+  },
+  {
+    "id": "EN6",
+    "name": "English 6 中3までの長文",
+    "hint": "現在完了・関係代名詞の文"
+  }
+]

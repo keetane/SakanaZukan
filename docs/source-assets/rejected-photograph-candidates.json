@@ -1,0 +1,27 @@
+[
+  {
+    "fishId": "oplegnathus-punctatus",
+    "recordUrl": "https://commons.wikimedia.org/wiki/File:Oplegnathus_punctatus.png",
+    "fileTitle": "File:Oplegnathus punctatus.png",
+    "metadata": {
+      "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jvee09&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jvee09 (page does not exist)\">Jvee09</a>",
+      "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "ImageDescription": "Figure 2: Distribution of Oplegnathus punctatus in the Northern Pacific relative to open ocean and new records in the southern South China Sea in Malaysia (Yusuf et al. 2021).",
+      "LicenseShortName": "CC0",
+      "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+      "Copyrighted": "True",
+      "AttributionRequired": "false",
+      "Restrictions": "",
+      "Categories": "Oplegnathus punctatus|CC-Zero|Self-published work"
+    },
+    "rejectedAt": "2026-12-05",
+    "reasonJa": "研究図版Yusuf et al. 2021への説明と、投稿者Jvee09のOwn work/CC0表示が混在。著作者の対応が明確でないため不採用。画像はアプリ・公開配信物から除外し、NOAAの撮影者・資料IDが明確な写真へ交換。",
+    "sha256": "595e4717e7036e302f77b85e0c219a218c0534d2e23c7adb76ab6bd11db2f947"
+  },
+  {
+    "recordUrl": "https://www.inaturalist.org/photos/770968286",
+    "sha256": "6596f8140cb55d1c2b0fa698d9238ee551292a96402b6bd91a1407034094f017",
+    "reasonJa": "現物標本か模型かを確定できない展示写真を、撮影対象が生きた個体と明記された研究資料写真へ交換。元写真の権利違反を断定しない。"
+  }
+]

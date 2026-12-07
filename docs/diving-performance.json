@@ -1,0 +1,636 @@
+{
+  "date": "2026-12-06",
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpu": "Apple M1",
+  "browser": "Installed Google Chrome, headless; fresh context per quality",
+  "method": "Actual wall-clock time. 80 keydowns, event capture to typing DOM mutation then next requestAnimationFrame; GPU presentation itself is not measured. Browser RAF and actual WebGL2 clear calls sampled separately. No recording during measurement.",
+  "results": [
+    {
+      "quality": "high",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "devicePixelRatio": 1,
+      "sceneReadyMs": 182,
+      "canvas": {
+        "width": 1600,
+        "height": 928
+      },
+      "sceneFps": 60.03014279437442,
+      "sceneFrameP95": 18.399999976158142,
+      "browserRafFps": 60.05089058451311,
+      "inputSamples": 80,
+      "inputToNextFrameP95": 15.600000023841858,
+      "inputToDomMutationP95": 0.7000000476837158,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "initialSceneDecodedBytes": 2080207,
+      "decodedBytesAfter80Keys": 15344149,
+      "requestsOnlyLoopback": true,
+      "errors": [],
+      "resources": [
+        {
+          "name": "/assets/index-HCV1WmkR.js",
+          "bytes": 728339
+        },
+        {
+          "name": "/assets/index-la9fhgNK.css",
+          "bytes": 56390
+        },
+        {
+          "name": "/assets/react-BICmFaye.js",
+          "bytes": 192476
+        },
+        {
+          "name": "/assets/fish/fish-placeholder.svg",
+          "bytes": 296
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/DivingScene-D5EfJWi7.js",
+          "bytes": 5496
+        },
+        {
+          "name": "/assets/AssetManager-Da6zWekG.js",
+          "bytes": 661252
+        },
+        {
+          "name": "/assets/audio/waves.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/wind.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/cast.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/splash.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/reel.wav",
+          "bytes": 2468
+        },
+        {
+          "name": "/assets/audio/miss.wav",
+          "bytes": 4454
+        },
+        {
+          "name": "/assets/audio/combo.wav",
+          "bytes": 24740
+        },
+        {
+          "name": "/assets/audio/landing.wav",
+          "bytes": 16802
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-gigantea.jpg",
+          "bytes": 235120
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-discus.jpg",
+          "bytes": 454796
+        },
+        {
+          "name": "/assets/fish/photo-hemicentrotus-pulcherrimus.jpg",
+          "bytes": 174548
+        },
+        {
+          "name": "/assets/fish/photo-apostichopus-japonicus.jpg",
+          "bytes": 624037
+        },
+        {
+          "name": "/assets/fish/photo-mizuhopecten-yessoensis.jpg",
+          "bytes": 501797
+        },
+        {
+          "name": "/assets/fish/photo-meretrix-lusoria.jpg",
+          "bytes": 273492
+        },
+        {
+          "name": "/assets/fish/photo-ruditapes-philippinarum.jpg",
+          "bytes": 498521
+        },
+        {
+          "name": "/assets/fish/photo-saxidomus-purpurata.jpg",
+          "bytes": 426093
+        },
+        {
+          "name": "/assets/fish/photo-pseudocardium-sachalinense.jpg",
+          "bytes": 661730
+        },
+        {
+          "name": "/assets/fish/photo-anadara-broughtonii.jpg",
+          "bytes": 856097
+        },
+        {
+          "name": "/assets/fish/photo-panopea-generosa.jpg",
+          "bytes": 977496
+        },
+        {
+          "name": "/assets/fish/photo-halocynthia-roretzi.jpg",
+          "bytes": 1119647
+        },
+        {
+          "name": "/assets/fish/photo-mesocentrotus-nudus.jpg",
+          "bytes": 523515
+        },
+        {
+          "name": "/assets/fish/photo-turbo-sazae.jpg",
+          "bytes": 98810
+        },
+        {
+          "name": "/assets/fish/photo-panopea-japonica.jpg",
+          "bytes": 894405
+        },
+        {
+          "name": "/assets/fish/photo-sebastiscus-marmoratus.jpg",
+          "bytes": 358089
+        },
+        {
+          "name": "/assets/fish/photo-heliocidaris-crassispina.jpg",
+          "bytes": 1201281
+        },
+        {
+          "name": "/assets/fish/photo-strongylocentrotus-intermedius.jpg",
+          "bytes": 977045
+        },
+        {
+          "name": "/assets/fish/photo-mactra-chinensis.jpg",
+          "bytes": 323293
+        },
+        {
+          "name": "/assets/fish/photo-epinephelus-akaara.jpg",
+          "bytes": 298128
+        },
+        {
+          "name": "/assets/fish/photo-neptunea-polycostata.jpg",
+          "bytes": 593524
+        },
+        {
+          "name": "/assets/fish/photo-fulvia-mutica.jpg",
+          "bytes": 1192478
+        }
+      ]
+    },
+    {
+      "quality": "standard",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "devicePixelRatio": 1,
+      "sceneReadyMs": 145,
+      "canvas": {
+        "width": 1600,
+        "height": 928
+      },
+      "sceneFps": 59.99336243613123,
+      "sceneFrameP95": 18.199999928474426,
+      "browserRafFps": 60.15957582400775,
+      "inputSamples": 80,
+      "inputToNextFrameP95": 16.40000009536743,
+      "inputToDomMutationP95": 0.9000000953674316,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "initialSceneDecodedBytes": 2080207,
+      "decodedBytesAfter80Keys": 15344149,
+      "requestsOnlyLoopback": true,
+      "errors": [],
+      "resources": [
+        {
+          "name": "/assets/react-BICmFaye.js",
+          "bytes": 192476
+        },
+        {
+          "name": "/assets/index-HCV1WmkR.js",
+          "bytes": 728339
+        },
+        {
+          "name": "/assets/index-la9fhgNK.css",
+          "bytes": 56390
+        },
+        {
+          "name": "/assets/fish/fish-placeholder.svg",
+          "bytes": 296
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/DivingScene-D5EfJWi7.js",
+          "bytes": 5496
+        },
+        {
+          "name": "/assets/AssetManager-Da6zWekG.js",
+          "bytes": 661252
+        },
+        {
+          "name": "/assets/audio/waves.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/wind.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/cast.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/reel.wav",
+          "bytes": 2468
+        },
+        {
+          "name": "/assets/audio/splash.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/miss.wav",
+          "bytes": 4454
+        },
+        {
+          "name": "/assets/audio/combo.wav",
+          "bytes": 24740
+        },
+        {
+          "name": "/assets/audio/landing.wav",
+          "bytes": 16802
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/fish/photo-hemicentrotus-pulcherrimus.jpg",
+          "bytes": 174548
+        },
+        {
+          "name": "/assets/fish/photo-saxidomus-purpurata.jpg",
+          "bytes": 426093
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-gigantea.jpg",
+          "bytes": 235120
+        },
+        {
+          "name": "/assets/fish/photo-neptunea-polycostata.jpg",
+          "bytes": 593524
+        },
+        {
+          "name": "/assets/fish/photo-fulvia-mutica.jpg",
+          "bytes": 1192478
+        },
+        {
+          "name": "/assets/fish/photo-mesocentrotus-nudus.jpg",
+          "bytes": 523515
+        },
+        {
+          "name": "/assets/fish/photo-sebastiscus-marmoratus.jpg",
+          "bytes": 358089
+        },
+        {
+          "name": "/assets/fish/photo-ruditapes-philippinarum.jpg",
+          "bytes": 498521
+        },
+        {
+          "name": "/assets/fish/photo-mizuhopecten-yessoensis.jpg",
+          "bytes": 501797
+        },
+        {
+          "name": "/assets/fish/photo-panopea-japonica.jpg",
+          "bytes": 894405
+        },
+        {
+          "name": "/assets/fish/photo-pseudocardium-sachalinense.jpg",
+          "bytes": 661730
+        },
+        {
+          "name": "/assets/fish/photo-heliocidaris-crassispina.jpg",
+          "bytes": 1201281
+        },
+        {
+          "name": "/assets/fish/photo-meretrix-lusoria.jpg",
+          "bytes": 273492
+        },
+        {
+          "name": "/assets/fish/photo-mactra-chinensis.jpg",
+          "bytes": 323293
+        },
+        {
+          "name": "/assets/fish/photo-halocynthia-roretzi.jpg",
+          "bytes": 1119647
+        },
+        {
+          "name": "/assets/fish/photo-panopea-generosa.jpg",
+          "bytes": 977496
+        },
+        {
+          "name": "/assets/fish/photo-anadara-broughtonii.jpg",
+          "bytes": 856097
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-discus.jpg",
+          "bytes": 454796
+        },
+        {
+          "name": "/assets/fish/photo-apostichopus-japonicus.jpg",
+          "bytes": 624037
+        },
+        {
+          "name": "/assets/fish/photo-epinephelus-akaara.jpg",
+          "bytes": 298128
+        },
+        {
+          "name": "/assets/fish/photo-turbo-sazae.jpg",
+          "bytes": 98810
+        },
+        {
+          "name": "/assets/fish/photo-strongylocentrotus-intermedius.jpg",
+          "bytes": 977045
+        }
+      ]
+    },
+    {
+      "quality": "light",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "devicePixelRatio": 1,
+      "sceneReadyMs": 141,
+      "canvas": {
+        "width": 1360,
+        "height": 788
+      },
+      "sceneFps": 30.009233610708666,
+      "sceneFrameP95": 35.10000002384186,
+      "browserRafFps": 60.099826829912736,
+      "inputSamples": 80,
+      "inputToNextFrameP95": 16.299999952316284,
+      "inputToDomMutationP95": 1.2000000476837158,
+      "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+      "initialSceneDecodedBytes": 2080207,
+      "decodedBytesAfter80Keys": 29646442,
+      "requestsOnlyLoopback": true,
+      "errors": [],
+      "resources": [
+        {
+          "name": "/assets/index-HCV1WmkR.js",
+          "bytes": 728339
+        },
+        {
+          "name": "/assets/index-la9fhgNK.css",
+          "bytes": 56390
+        },
+        {
+          "name": "/assets/react-BICmFaye.js",
+          "bytes": 192476
+        },
+        {
+          "name": "/assets/fish/fish-placeholder.svg",
+          "bytes": 296
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/DivingScene-D5EfJWi7.js",
+          "bytes": 5496
+        },
+        {
+          "name": "/assets/AssetManager-Da6zWekG.js",
+          "bytes": 661252
+        },
+        {
+          "name": "/assets/audio/waves.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/wind.wav",
+          "bytes": 176444
+        },
+        {
+          "name": "/assets/audio/cast.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/splash.wav",
+          "bytes": 15478
+        },
+        {
+          "name": "/assets/audio/miss.wav",
+          "bytes": 4454
+        },
+        {
+          "name": "/assets/audio/reel.wav",
+          "bytes": 2468
+        },
+        {
+          "name": "/assets/audio/combo.wav",
+          "bytes": 24740
+        },
+        {
+          "name": "/assets/audio/landing.wav",
+          "bytes": 16802
+        },
+        {
+          "name": "/assets/icons/whale.svg",
+          "bytes": 1825
+        },
+        {
+          "name": "/assets/fish/photo-hemicentrotus-pulcherrimus.jpg",
+          "bytes": 174548
+        },
+        {
+          "name": "/assets/fish/photo-turbo-sazae.jpg",
+          "bytes": 98810
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-gigantea.jpg",
+          "bytes": 235120
+        },
+        {
+          "name": "/assets/fish/photo-panopea-generosa.jpg",
+          "bytes": 977496
+        },
+        {
+          "name": "/assets/fish/photo-fulvia-mutica.jpg",
+          "bytes": 1192478
+        },
+        {
+          "name": "/assets/fish/photo-saxidomus-purpurata.jpg",
+          "bytes": 426093
+        },
+        {
+          "name": "/assets/fish/photo-strongylocentrotus-intermedius.jpg",
+          "bytes": 977045
+        },
+        {
+          "name": "/assets/fish/photo-mactra-chinensis.jpg",
+          "bytes": 323293
+        },
+        {
+          "name": "/assets/fish/photo-ruditapes-philippinarum.jpg",
+          "bytes": 498521
+        },
+        {
+          "name": "/assets/fish/photo-heliocidaris-crassispina.jpg",
+          "bytes": 1201281
+        },
+        {
+          "name": "/assets/fish/photo-anadara-broughtonii.jpg",
+          "bytes": 856097
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-gigantea.jpg",
+          "bytes": 235120
+        },
+        {
+          "name": "/assets/fish/photo-fulvia-mutica.jpg",
+          "bytes": 1192478
+        },
+        {
+          "name": "/assets/fish/photo-heliocidaris-crassispina.jpg",
+          "bytes": 1201281
+        },
+        {
+          "name": "/assets/fish/photo-panopea-japonica.jpg",
+          "bytes": 894405
+        },
+        {
+          "name": "/assets/fish/photo-mesocentrotus-nudus.jpg",
+          "bytes": 523515
+        },
+        {
+          "name": "/assets/fish/photo-ruditapes-philippinarum.jpg",
+          "bytes": 498521
+        },
+        {
+          "name": "/assets/fish/photo-turbo-sazae.jpg",
+          "bytes": 98810
+        },
+        {
+          "name": "/assets/fish/photo-mizuhopecten-yessoensis.jpg",
+          "bytes": 501797
+        },
+        {
+          "name": "/assets/fish/photo-neptunea-polycostata.jpg",
+          "bytes": 593524
+        },
+        {
+          "name": "/assets/fish/photo-saxidomus-purpurata.jpg",
+          "bytes": 426093
+        },
+        {
+          "name": "/assets/fish/photo-meretrix-lusoria.jpg",
+          "bytes": 273492
+        },
+        {
+          "name": "/assets/fish/photo-apostichopus-japonicus.jpg",
+          "bytes": 624037
+        },
+        {
+          "name": "/assets/fish/photo-sebastiscus-marmoratus.jpg",
+          "bytes": 358089
+        },
+        {
+          "name": "/assets/fish/photo-mactra-chinensis.jpg",
+          "bytes": 323293
+        },
+        {
+          "name": "/assets/fish/photo-pseudocardium-sachalinense.jpg",
+          "bytes": 661730
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-discus.jpg",
+          "bytes": 454796
+        },
+        {
+          "name": "/assets/fish/photo-saxidomus-purpurata.jpg",
+          "bytes": 426093
+        },
+        {
+          "name": "/assets/fish/photo-sebastiscus-marmoratus.jpg",
+          "bytes": 358089
+        },
+        {
+          "name": "/assets/fish/photo-neptunea-polycostata.jpg",
+          "bytes": 593524
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-discus.jpg",
+          "bytes": 454796
+        },
+        {
+          "name": "/assets/fish/photo-panopea-generosa.jpg",
+          "bytes": 977496
+        },
+        {
+          "name": "/assets/fish/photo-haliotis-gigantea.jpg",
+          "bytes": 235120
+        },
+        {
+          "name": "/assets/fish/photo-epinephelus-akaara.jpg",
+          "bytes": 298128
+        },
+        {
+          "name": "/assets/fish/photo-fulvia-mutica.jpg",
+          "bytes": 1192478
+        },
+        {
+          "name": "/assets/fish/photo-halocynthia-roretzi.jpg",
+          "bytes": 1119647
+        },
+        {
+          "name": "/assets/fish/photo-mactra-chinensis.jpg",
+          "bytes": 323293
+        },
+        {
+          "name": "/assets/fish/photo-heliocidaris-crassispina.jpg",
+          "bytes": 1201281
+        },
+        {
+          "name": "/assets/fish/photo-apostichopus-japonicus.jpg",
+          "bytes": 624037
+        },
+        {
+          "name": "/assets/fish/photo-turbo-sazae.jpg",
+          "bytes": 98810
+        },
+        {
+          "name": "/assets/fish/photo-anadara-broughtonii.jpg",
+          "bytes": 856097
+        },
+        {
+          "name": "/assets/fish/photo-stephanolepis-cirrhifer.jpg",
+          "bytes": 1211531
+        },
+        {
+          "name": "/assets/fish/photo-meretrix-lusoria.jpg",
+          "bytes": 273492
+        },
+        {
+          "name": "/assets/fish/photo-strongylocentrotus-intermedius.jpg",
+          "bytes": 977045
+        },
+        {
+          "name": "/assets/fish/photo-mesocentrotus-nudus.jpg",
+          "bytes": 523515
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "standaloneRightsVerified": true,
+  "date": "2026-12-06",
+  "entry": "./assets/index-BlIDnJwB.js",
+  "indexSha256": "f7666a1780629c9e504aa21cadc27a50f9eb6284d7af988b95d37f04a47eded4",
+  "actualLauncher": false,
+  "url": "http://127.0.0.1:61468/",
+  "signatureVerified": true,
+  "fishImagesVerified": 100,
+  "environmentFilesVerified": 8,
+  "renderer": "WebGL2 / Three.js",
+  "session": {
+    "correct": 25,
+    "incorrect": 1,
+    "points": 34,
+    "catchFishId": "epinephelus-akaara"
+  },
+  "landingDurationMs": 3800,
+  "landingLiftMs": 1800,
+  "firstInputStartsClock": true,
+  "waitingWithoutInputSeconds": 65,
+  "landingMatchesResult": true,
+  "saveCountAfterReload": 1,
+  "requestsOnlyLoopback": true,
+  "errors": []
+}

@@ -1,0 +1,3300 @@
+{
+  "checkedAt": "2026-12-06",
+  "scope": "Only public file titles and observation IDs sent; stores rights/attribution fields only. Original evidence retained separately. A metadata recheck is not an ownership guarantee.",
+  "records": [
+    {
+      "fishId": "starfish",
+      "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_874_Asterias_amurensis_Northern_Pacific_Seastar.jpg",
+      "selectedLicense": "CC-BY-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 35440894,
+      "metadata": {
+        "Artist": "division, <a href=\"https://en.wikipedia.org/wiki/Commonwealth_Scientific_and_Industrial_Research_Organisation\" class=\"extiw\" title=\"w:Commonwealth Scientific and Industrial Research Organisation\">CSIRO</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.scienceimage.csiro.au/image/874\">http://www.scienceimage.csiro.au/image/874</a>",
+        "LicenseShortName": "CC BY 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "UsageTerms": "Creative Commons Attribution 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Attribution": "CSIRO",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "trachurus-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Trachurus_japonicus.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 26388984,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external free\" href=\"http://opencage.info/\">http://opencage.info/</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://opencage.info/pics.e/large_17577.asp\">http://opencage.info/pics.e/large_17577.asp</a>",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sardinops-melanostictus",
+      "url": "https://commons.wikimedia.org/wiki/File:Sardinops_melanostictus_Iwaki1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 123149842,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "engraulis-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Engraulis_japonicus_01.JPG",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 34277210,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Kingfiser\" title=\"User:Kingfiser\">Kingfisher</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "etrumeus-micropus",
+      "url": "https://commons.wikimedia.org/wiki/File:UrumeIS.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 32246273,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.izuzuki.com/\">http://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "scomber-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Scomber_japonicus_Mackrel!_(5625008836).jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 129837731,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/19731486@N07\">Brian Gratwicke</a> from DC, USA",
+        "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/briangratwicke/5625008836/\">Scomber japonicus Mackrel!</a>",
+        "LicenseShortName": "CC BY 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "scomber-australasicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Scomber_australasicus_-_IMG_9102.jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 107033282,
+      "metadata": {
+        "Artist": "Brian Gratwicke",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/briangratwicke/36605326150/\">https://www.flickr.com/photos/briangratwicke/36605326150/</a>",
+        "LicenseShortName": "CC BY 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "konosirus-punctatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Konosirus_punctatus.JPG",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 39629858,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E5%9B%9B%E8%91%89%E4%BA%AD%E5%9B%9B%E8%BF%B7\" title=\"User:四葉亭四迷\">四葉亭四迷</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sardinella-zunasi",
+      "url": "https://commons.wikimedia.org/wiki/File:Sardinella_zunasi_Katsurahama_Aquarium1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 76366195,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "mugil-cephalus",
+      "url": "https://commons.wikimedia.org/wiki/File:Mugil_cephalus_251553194.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 127776866,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/4292\">Nathan Ruser</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/251553194\">https://www.inaturalist.org/photos/251553194</a>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "chelon-haematocheilus",
+      "url": "https://commons.wikimedia.org/wiki/File:Liza_haematocheila_by_OpenCage.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 16443559,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:OpenCage\" class=\"mw-redirect\" title=\"User:OpenCage\">OpenCage</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://opencage.info/pics/large_15202.asp\">http://opencage.info/pics/large_15202.asp</a>",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "hyporhamphus-sajori",
+      "url": "https://commons.wikimedia.org/wiki/File:Hyporhamphus_sajori.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 119194985,
+      "metadata": {
+        "Artist": "Kwun H, Park J, Kim H, Kim J, Park H (2017) Checklist of the tidal pool fishes of Jeju Island, Korea. ZooKeys 709: 135-154. <a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.3897/zookeys.709.14711\">https://doi.org/10.3897/zookeys.709.14711</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://zookeys.pensoft.net/article/14711/list/2/\">https://zookeys.pensoft.net/article/14711/list/2/</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://zookeys.pensoft.net/article/14711/list/8/\">(license)</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "tylosurus-crocodilus",
+      "url": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Tylosurus_crocodilus_crocodilus_R%C3%A9union.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 114071879,
+      "metadata": {
+        "Artist": "Philippe Bourjon (original file)",
+        "Credit": "cropped version of <a class=\"external free\" href=\"https://commons.wikimedia.org/wiki/File:Tylosurus_crocodilus_crocodilus_R%C3%A9union.jpg\">https://commons.wikimedia.org/wiki/File:Tylosurus_crocodilus_crocodilus_R%C3%A9union.jpg</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "acanthogobius-flavimanus",
+      "url": "https://commons.wikimedia.org/wiki/File:Acanthogobius_flavimanus.jpeg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 26056766,
+      "metadata": {
+        "Artist": "Bill Stagnaro",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://calphotos.berkeley.edu/cgi/img_query?enlarge=0000+0000+0311+2225\">http://calphotos.berkeley.edu/cgi/img_query?enlarge=0000+0000+0311+2225</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sillago-japonica",
+      "url": "https://commons.wikimedia.org/wiki/File:ShiroGSiop.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 32246249,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.izuzuki.com/\">https://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "suggrundus-meerdervoortii",
+      "url": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ13300037.tif",
+      "selectedLicense": "PD-old",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 54938796,
+      "metadata": {
+        "Credit": "Iconographia Zoologica",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "Copyrighted": "False",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "platycephalus-indicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Platycephalus_indicus,_Taiwan.JPG",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 37865414,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Micromesistius&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Micromesistius (page does not exist)\">Micromesistius</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pennahia-argentata",
+      "url": "https://commons.wikimedia.org/wiki/File:Pennahia_argentata_Uotto.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 173153022,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E3%82%BF%E3%82%A6%E3%83%8A%E3%82%AE&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:タウナギ (page does not exist)\">タウナギ</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "acanthopagrus-schlegelii",
+      "url": "https://commons.wikimedia.org/wiki/File:Acanthopagrus_schlegelii.JPG",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 28856384,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:TMDSA&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:TMDSA (page does not exist)\">TMDSA</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "acanthopagrus-latus",
+      "url": "https://commons.wikimedia.org/wiki/File:Acanthopagrus_latus_-_Wang_J.P._-_585588928.jpeg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 179650503,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1438223\">Wang J.P.</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/585588928\">https://www.inaturalist.org/photos/585588928</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "rhabdosargus-sarba",
+      "url": "https://commons.wikimedia.org/wiki/File:Rhabdosargus_sarba_Uotto.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 120652097,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pagrus-major",
+      "url": "https://commons.wikimedia.org/wiki/File:Pagrus_major_ioworld.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 150556237,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E3%82%BF%E3%82%A6%E3%83%8A%E3%82%AE&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:タウナギ (page does not exist)\">タウナギ</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "evynnis-tumifrons",
+      "url": "https://commons.wikimedia.org/wiki/File:Evynnis_japonica_Marinepia.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 126658129,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "dentex-hypselosomus",
+      "url": "https://commons.wikimedia.org/wiki/File:Dentex_tumifrons_Kyoto_aquarium_1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 77603036,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "lateolabrax-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Lateolabrax_japonicus_Iwaki.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 160841559,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "lateolabrax-latus",
+      "url": "https://commons.wikimedia.org/wiki/File:Lateolabrax_latus_Katsurahama1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 133410559,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "girella-punctata",
+      "url": "https://commons.wikimedia.org/wiki/File:Girella_punctata_452207716.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 202907206,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1879003\">Nicola Crockford</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/452207716\">https://www.inaturalist.org/photos/452207716</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "girella-leonina",
+      "url": "https://commons.wikimedia.org/wiki/File:Onaga.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 8895884,
+      "metadata": {
+        "Artist": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/w/index.php?title=User:Guitar_snufkin&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Guitar snufkin (page does not exist)\">Guitar snufkin</a> assumed (based on copyright claims).",
+        "Credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "ditrema-temminckii",
+      "url": "https://commons.wikimedia.org/wiki/File:UmiTG.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 32246272,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.izuzuki.com/\">http://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "parapristipoma-trilineatum",
+      "url": "https://commons.wikimedia.org/wiki/File:Isaki0912.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 8834271,
+      "metadata": {
+        "Artist": "ふうけ",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "labracoglossa-argentiventris",
+      "url": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%82%AB%E3%83%99.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 34168891,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Temochiz&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Temochiz (page does not exist)\">Temochiz</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "rhyncopelates-oxyrhynchus",
+      "url": "https://commons.wikimedia.org/wiki/File:Rhynchopelates_oxyrhynchus_Wakayama.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 147935425,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "microcanthus-strigatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Microcanthus_strigatus_Marinepia.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 85132319,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oplegnathus-fasciatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Striped_beakfish_Oplegnathus_fasciatus.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 14821504,
+      "metadata": {
+        "Artist": "opencage",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://opencage.net/pics/large_15028.asp\">http://opencage.net/pics/large_15028.asp</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oplegnathus-punctatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Oplegnathus_punctatus.jpg",
+      "selectedLicense": "PD-USGov-NOAA",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 2111827,
+      "metadata": {
+        "Artist": "Dr. Dwayne Meadows, NOAA/NMFS/OPR",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.photolib.noaa.gov/htmls/reef0603.htm\">http://www.photolib.noaa.gov/htmls/reef0603.htm</a>",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "Copyrighted": "False",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "stephanolepis-cirrhifer",
+      "url": "https://commons.wikimedia.org/wiki/File:Stephanolepis_cirrhifer.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 1549171,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Daiju_Azuma\" title=\"User:Daiju Azuma\">Daiju Azuma</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thamnaconus-modestus",
+      "url": "https://commons.wikimedia.org/wiki/File:Thamnaconus_modestus_Enoshima_01.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 150388898,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:ARandomName123\" title=\"User:ARandomName123\">ARandomName123</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "aluterus-monoceros",
+      "url": "https://commons.wikimedia.org/wiki/File:Aluterus_monoceros_270850876.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 162240409,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/2431441\">Fernando Sessegolo</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/270850876\">https://www.inaturalist.org/photos/270850876</a>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "takifugu-alboplumbeus",
+      "url": "https://commons.wikimedia.org/wiki/File:Takifugu_alboplumbeus_Marinepia.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 85132292,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "diodon-holocanthus",
+      "url": "https://commons.wikimedia.org/wiki/File:Diodon_holocanthus_347145500.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 154928448,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/37566\">Sue Carnahan</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/347145500\">https://www.inaturalist.org/photos/347145500</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "parajulis-poecilepterus",
+      "url": "https://commons.wikimedia.org/wiki/File:Japan_fish,_Parajulis_poecilepterus_(15578947798).jpg",
+      "selectedLicense": "CC-BY-SA-2.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 39169503,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/89279812@N07\">harum.koh</a> from Kobe city, Japan",
+        "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/harumkoh/15578947798/\">Japan fish, Parajulis poecilepterus</a>",
+        "LicenseShortName": "CC BY-SA 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "halichoeres-tenuispinis",
+      "url": "https://commons.wikimedia.org/wiki/File:HonBRmesu.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 32126918,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.izuzuki.com/\">http://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thalassoma-cupido",
+      "url": "https://commons.wikimedia.org/wiki/File:NishikiBR.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 32127334,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.izuzuki.com/\">http://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "semicossyphus-reticulatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Semicossyphus_reticulatus_Marinepia1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 126658136,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pteragogus-aurigarius",
+      "url": "https://commons.wikimedia.org/wiki/File:OhaguroBRnup.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 32127344,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.izuzuki.com/\">http://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "siganus-fuscescens",
+      "url": "https://commons.wikimedia.org/wiki/File:Siganus_fuscescens.jpg",
+      "selectedLicense": "CC-BY-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 40465965,
+      "metadata": {
+        "Artist": "Chaloklum Diving",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.eol.org/data_objects/31320822\">http://www.eol.org/data_objects/31320822</a>",
+        "LicenseShortName": "CC BY 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "UsageTerms": "Creative Commons Attribution 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "prionurus-scalprum",
+      "url": "https://commons.wikimedia.org/wiki/File:Prionurus_scalprum_by_OpenCage.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 22737853,
+      "metadata": {
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "goniistius-zonatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Goniistius_zonatus_710859203.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 203912856,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/488776\">Andra Waagmeester</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/710859203\">https://www.inaturalist.org/photos/710859203</a>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "goniistius-zebra",
+      "url": "https://commons.wikimedia.org/wiki/File:Migimaki.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 203966051,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.izuzuki.com/\">http://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sebastiscus-marmoratus",
+      "url": "https://commons.wikimedia.org/wiki/File:Sebastiscus_marmoratus_Kasai.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 199877872,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sebastes-schlegelii",
+      "url": "https://commons.wikimedia.org/wiki/File:Sebastes_schlegelii_by_OpenCage_2.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 114609578,
+      "metadata": {
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Attribution": "OpenCage",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sebastes-pachycephalus",
+      "url": "https://commons.wikimedia.org/wiki/File:Sebastes_pachycephalus_Nagisa.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 160994635,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sebastes-cheni",
+      "url": "https://commons.wikimedia.org/wiki/File:Sebastes_cheni.JPG",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 22218653,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E3%82%86%E3%81%86%E3%81%8D315&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ゆうき315 (page does not exist)\">ゆうき315</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "hexagrammos-otakii",
+      "url": "https://commons.wikimedia.org/wiki/File:Hexagrammos_otakii.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 2932624,
+      "metadata": {
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "hexagrammos-agrammus",
+      "url": "https://commons.wikimedia.org/wiki/File:Hexagrammos_agrammus_catched_at_Jeju_Island.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 58564285,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Jjw\" title=\"User:Jjw\">Jjw</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "epinephelus-akaara",
+      "url": "https://commons.wikimedia.org/wiki/File:Epinephelus_akaara_Toba.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 105649427,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "hyporthodus-septemfasciatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Epinephelus_septemfasciatus_Kaikyokan.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 199747840,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "epinephelus-bruneus",
+      "url": "https://commons.wikimedia.org/wiki/File:Epinephelus_bruneus_at_NPA.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 545769,
+      "metadata": {
+        "Artist": "ふうけ",
+        "Credit": "ふうけ's file",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "epinephelus-fasciatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Epinephelus_fasciatus_325947070.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 154793948,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/495142\">portioid</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/325947070\">https://www.inaturalist.org/photos/325947070</a>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "epinephelus-areolatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Epinephelus_areolatus_628334316.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 201872516,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/4712316\">Chao 江星辰</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/628334316\">https://www.inaturalist.org/photos/628334316</a>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "paralichthys-olivaceus",
+      "url": "https://commons.wikimedia.org/wiki/File:Flounder_that_came_to_eat_the_feed_in_the_fish_farm_(Ibaraki_Prefecture_Aquaculture_Center).jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 193495452,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E5%B0%8F%E7%9F%B3%E5%B7%9D%E4%BA%BA%E6%99%83\" title=\"User:小石川人晃\">小石川人晃</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pseudopleuronectes-yokohamae",
+      "url": "https://commons.wikimedia.org/wiki/File:Pseudopleuronectes_yokohamae_Kaikyokan.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 199747863,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "platichthys-bicoloratus",
+      "url": "https://commons.wikimedia.org/wiki/File:Kareius_bicoloratus_Uotto.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 160930501,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "chelidonichthys-spinosus",
+      "url": "https://commons.wikimedia.org/wiki/File:Hobou.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 32121419,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Izuzuki\" title=\"User:Izuzuki\">Izuzuki</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.izuzuki.com/\">http://www.izuzuki.com/</a>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "lepidotrigla-microptera",
+      "url": "https://commons.wikimedia.org/wiki/File:Lepidotrigla_microptera.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 158683730,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:AlexVG12&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AlexVG12 (page does not exist)\">AlexVG12</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "zeus-faber",
+      "url": "https://commons.wikimedia.org/wiki/File:Saint-Pierre_(Zeus_faber)_(Ifremer_00555-66734_-_44444).jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 157392044,
+      "metadata": {
+        "Artist": "Olivier Dugornay (Ifremer)",
+        "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://image.ifremer.fr/data/00555/66734\">Saint-Pierre (Zeus faber)</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "seriola-quinqueradiata",
+      "url": "https://commons.wikimedia.org/wiki/File:Seriola_quinqueradiata.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 158223102,
+      "metadata": {
+        "Artist": "re_nebel",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/observations/68483028\">https://www.inaturalist.org/observations/68483028</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "seriola-lalandi",
+      "url": "https://commons.wikimedia.org/wiki/File:Kingfish.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 9760668,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nholtzha&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nholtzha (page does not exist)\">Nholtzha</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "seriola-dumerili",
+      "url": "https://commons.wikimedia.org/wiki/File:Seriola_dumerili_Gibraltar.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 175061556,
+      "metadata": {
+        "Artist": "nick88",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/observations/111763738\">https://www.inaturalist.org/observations/111763738</a>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pseudocaranx-dentex",
+      "url": "https://commons.wikimedia.org/wiki/File:Pseudocaranx_dentex_121376536.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 143965433,
+      "metadata": {
+        "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/175009\">Julien Renoult</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/121376536\">https://www.inaturalist.org/photos/121376536</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "caranx-ignobilis",
+      "url": "https://commons.wikimedia.org/wiki/File:Caranx_ignobilis.jpg",
+      "selectedLicense": "PD-USGov-NOAA",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 2114432,
+      "metadata": {
+        "Artist": "Dr. Dwayne Meadows, NOAA/NMFS/OPR",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.photolib.noaa.gov/htmls/reef0735.htm\">http://www.photolib.noaa.gov/htmls/reef0735.htm</a>",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "Copyrighted": "False",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "katsuwonus-pelamis",
+      "url": "https://commons.wikimedia.org/wiki/File:Katsuwonus_pelamis_Kagoshima.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 181267173,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E3%82%BF%E3%82%A6%E3%83%8A%E3%82%AE&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:タウナギ (page does not exist)\">タウナギ</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "euthynnus-affinis",
+      "url": "https://commons.wikimedia.org/wiki/File:Euthynnus_affinis.jpg",
+      "selectedLicense": "CC-BY-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 21664664,
+      "metadata": {
+        "Artist": "Mohammad Moazzam Khan",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.fishbase.de/Photos/ThumbnailsSummary.php?ID=96#\">http://www.fishbase.de/Photos/ThumbnailsSummary.php?ID=96#</a>",
+        "LicenseShortName": "CC BY 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "UsageTerms": "Creative Commons Attribution 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "scomberomorus-niphonius",
+      "url": "https://commons.wikimedia.org/wiki/File:Scomberomorus_niphonius.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 158901591,
+      "metadata": {
+        "Artist": "re_nebel",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/observations/69128976\">https://www.inaturalist.org/observations/69128976</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "coryphaena-hippurus",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolphinfish_(Coryphaena_hippurus).jpg",
+      "selectedLicense": "PD-USGov-NOAA",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 10058528,
+      "metadata": {
+        "Artist": "Brandi Noble",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.photolib.noaa.gov/htmls/fish4173.htm\">http://www.photolib.noaa.gov/htmls/fish4173.htm</a>",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "Copyrighted": "False",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-orientalis",
+      "url": "https://commons.wikimedia.org/wiki/File:Thunnus_orientalis_(Osaka_Kaiyukan_Aquarium).jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 1584724,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Opencage\" class=\"mw-redirect\" title=\"User:Opencage\">OpenCage</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://opencage.info/pics/large_7431.asp\">opencage.info</a>",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-albacares",
+      "url": "https://commons.wikimedia.org/wiki/File:Banc_de_thons_albacores_(Thunnus_albacares)_(Ifremer_00568-68027_-_25177).jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 155157610,
+      "metadata": {
+        "Artist": "Marc Taquet",
+        "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://image.ifremer.fr/data/00568/68027\">Banc de thons albacores (Thunnus albacares)</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-obesus",
+      "url": "https://commons.wikimedia.org/wiki/File:Thon_ob%C3%A8se_(Thunnus_obesus)_(Ifremer_00764-87617).jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 159207959,
+      "metadata": {
+        "Artist": "Hugues Evano (IFREMER, Délégation océan Indien (DOI), Département Ressources Biologiques et Environnement (RBE), F-97420 Le Port, France)",
+        "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://image.ifremer.fr/data/00764/87617\">Thon obèse (Thunnus obesus)</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-alalunga",
+      "url": "https://commons.wikimedia.org/wiki/File:Thunnus_alalunga.jpg",
+      "selectedLicense": "PD-USGov-NOAA",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 3675512,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Pvmoutside\" title=\"User:Pvmoutside\">User:Pvmoutside</a>",
+        "Credit": "Taken from <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.nmfs.noaa.gov/fishwatch/images/pac_albacore_photo4_exp.jpg\">[1]</a>",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "Copyrighted": "False",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "xiphias-gladius",
+      "url": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius_in_the_sea.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 172344038,
+      "metadata": {
+        "Artist": "sylvain_eichhorn",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/observations/156410761\">https://www.inaturalist.org/observations/156410761</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "beryx-splendens",
+      "url": "https://commons.wikimedia.org/wiki/File:Beryx_splendens_Marinepia.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 85132281,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "doederleinia-berycoides",
+      "url": "https://commons.wikimedia.org/wiki/File:Doederleinia_berycoides_2022_Aug_22_02-29PM.jpeg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 122177545,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Nesnad\" title=\"User:Nesnad\">Nesnad</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "scombrops-boops",
+      "url": "https://commons.wikimedia.org/wiki/File:Scombrops_boops.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 154921495,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Miyasoup&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Miyasoup (page does not exist)\">Miyasoup</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "scombrops-gilberti",
+      "url": "https://commons.wikimedia.org/wiki/File:Scombrops_gilberti.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 171087437,
+      "metadata": {
+        "Artist": "りなべる",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.inaturalist.org/photos/350240523\">https://www.inaturalist.org/photos/350240523</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "polymixia-japonica",
+      "url": "https://commons.wikimedia.org/wiki/File:Bycatch_fish_species_(10.3897-zookeys.843.32410)_Figure_3.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 103151330,
+      "metadata": {
+        "Artist": "Miyazaki Y, Teramura A, Senou H (2019) Preliminary report on bycatch fish species collected from the Tokyo Submarine Canyon, Japan. ZooKeys 843: 129-147. <a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.3897/zookeys.843.32410\">https://doi.org/10.3897/zookeys.843.32410</a>",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://zookeys.pensoft.net/article/32410/list/2/\">https://zookeys.pensoft.net/article/32410/list/2/</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://zookeys.pensoft.net/article/32410/list/8/\">(license)</a>",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "branchiostegus-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Branchiostegus_japonicus_Shizuoka_1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 160994677,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "nemipterus-virgatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Nemipterus_virgatus_(FDA_195).jpg",
+      "selectedLicense": "PD-USGov-FDA",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 152817294,
+      "metadata": {
+        "Artist": "The U.S. Food and Drug Administration",
+        "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/fdaphotos/51700596664/\">https://www.flickr.com/photos/fdaphotos/51700596664/</a>",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "Copyrighted": "False",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "gadus-macrocephalus",
+      "url": "https://commons.wikimedia.org/wiki/File:Gadus_macrocephalus_Kamo1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 133356548,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "gadus-chalcogrammus",
+      "url": "https://commons.wikimedia.org/wiki/File:Gadus_chalcogrammus_Marinepia.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 172832321,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pleurogrammus-azonus",
+      "url": "https://commons.wikimedia.org/wiki/File:Pleurogrammus_azonus.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 1364668,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Daiju_Azuma\" title=\"User:Daiju Azuma\">Daiju Azuma</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "lophius-litulon",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E9%AE%9F%E9%B1%87%E6%A8%99%E6%9C%AC.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 180535904,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E4%B8%98%E5%B4%88&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:丘崈 (page does not exist)\">丘崈</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC0",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "Copyrighted": "True",
+        "AttributionRequired": "false",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sepioteuthis-lessoniana",
+      "url": "https://commons.wikimedia.org/wiki/File:Bigfin_Reef_Squid_(Sepioteuthis_lessoniana)_in_shallow_waters_at_Yule_Point_(Great_Barrier_Reef_Marine_Park).jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 119605809,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hugamuga&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hugamuga (page does not exist)\">Hugo Innes</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "todarodes-pacificus",
+      "url": "https://commons.wikimedia.org/wiki/File:Todarodes_pacificus.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 5078029,
+      "metadata": {
+        "Artist": "self",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "octopus-sinensis",
+      "url": "https://commons.wikimedia.org/wiki/File:Octopus_sinensis.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 1552019,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Daiju_Azuma\" title=\"User:Daiju Azuma\">Daiju Azuma</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "panulirus-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Panulirus_japonicus2.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 59748961,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Togabi\" title=\"User:Togabi\">Togabi</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "chionoecetes-opilio",
+      "url": "https://commons.wikimedia.org/wiki/File:Chionoecetes_opilio_Kanikkokan.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "pageId": 80235225,
+      "metadata": {
+        "Artist": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+        "Credit": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Copyrighted": "True",
+        "AttributionRequired": "true",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "cheilopogon-agoo",
+      "url": "https://www.inaturalist.org/photos/211208586",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "licenseCode": "cc-by",
+      "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pseudopleuronectes-herzensteini",
+      "url": "https://www.inaturalist.org/photos/345517403",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-05T10:49:16.104Z",
+      "licenseCode": "cc-by",
+      "attribution": "(c) りなべる, some rights reserved (CC BY)",
+      "status": "retrieved"
+    },
+    {
+      "fishId": "balaenoptera-musculus",
+      "url": "https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg",
+      "selectedLicense": "PD-USGov-NOAA",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "http://www.nmfs.noaa.gov/pr/species/mammals/cetaceans/bluewhale.htm",
+        "Artist": "NMFS Northeast Fisheries Science Center (NOAA)",
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain",
+        "Restrictions": "",
+        "selectedLicense": "PD-USGov-NOAA"
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "balaenoptera-physalus",
+      "url": "https://commons.wikimedia.org/wiki/File:Finhval.jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Flickr: Finhval",
+        "Artist": "Aqqa Rosing-Asvid - Visit Greenland",
+        "LicenseShortName": "CC BY 2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "megaptera-novaeangliae",
+      "url": "https://commons.wikimedia.org/wiki/File:001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Giles Laurent",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "physeter-macrocephalus",
+      "url": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg",
+      "selectedLicense": "CC-BY-SA-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.flickr.com/photos/barathieu/7277953560/",
+        "Artist": "Gabriel Barathieu",
+        "LicenseShortName": "CC BY-SA 2.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "balaenoptera-acutorostrata",
+      "url": "https://commons.wikimedia.org/wiki/File:Balaenoptera_acutorostrata_-_Minke_whale_-_Horta.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Waielbi",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "orcinus-orca",
+      "url": "https://commons.wikimedia.org/wiki/File:Jump_(14569972915).jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Jump",
+        "Artist": "Christopher Michel",
+        "LicenseShortName": "CC BY 2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "tursiops-truncatus",
+      "url": "https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Giles Laurent",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "phocoenoides-dalli",
+      "url": "https://commons.wikimedia.org/wiki/File:Phocoenoides_dalli_(Dall%27s_porpoise).jpg",
+      "selectedLicense": "CC-BY-SA-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "File:Phocoenoides dalli.jpg",
+        "Artist": "Susan E Adams (https://www.flickr.com/photos/susanad813/)",
+        "LicenseShortName": "CC BY-SA 2.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "delphinapterus-leucas",
+      "url": "https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg",
+      "selectedLicense": "CC-BY-SA-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "València - Beluga de l'Oceanogràfic",
+        "Artist": "Carquinyol from Badalona, Catalunya",
+        "LicenseShortName": "CC BY-SA 2.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "eschrichtius-robustus",
+      "url": "https://commons.wikimedia.org/wiki/File:Eschrichtius_robustus_with_calf_ALM_1702_p1.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Carlos Valenzuela",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "carcharodon-carcharias",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_white_shark_south_africa.jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Great White Shark Cage Diving",
+        "Artist": "Hermanus Backpackers",
+        "LicenseShortName": "CC BY 2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "rhincodon-typus",
+      "url": "https://commons.wikimedia.org/wiki/File:Whale_Shark_AdF.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Arturo de Frias Marques",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "cetorhinus-maximus",
+      "url": "https://commons.wikimedia.org/wiki/File:BS2_small.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "PL",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "galeocerdo-cuvier",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiger_shark.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Albert kok",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "prionace-glauca",
+      "url": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca),_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_14.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Diego Delso",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "Attribution": "Diego Delso",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "isurus-oxyrinchus",
+      "url": "https://commons.wikimedia.org/wiki/File:Kurzflossen-Mako.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Patrick Doll",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sphyrna-lewini",
+      "url": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "637943300305",
+        "Artist": "Barry Peters`",
+        "LicenseShortName": "CC BY 2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "alopias-vulpinus",
+      "url": "https://commons.wikimedia.org/wiki/File:Alopias_vulpinus_242252421.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/photos/242252421",
+        "Artist": "alicia penney",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "mitsukurina-owstoni",
+      "url": "https://commons.wikimedia.org/wiki/File:Goblin_shark_NHMW.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Armin Reindl",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "chlamydoselachus-anguineus",
+      "url": "https://commons.wikimedia.org/wiki/File:Chlamydoselachus_anguineus2.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "This illustration was made by Citron\nYou must credit this : Citron / CC-BY-SA-3.0",
+        "Attribution": "© Citron",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "somniosus-microcephalus",
+      "url": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_with_Ommatokoita.png",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Hemming1952",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "heterodontus-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Heterodontus_japonicus_port_of_nagoya.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "http://opencage.info/pics.e/large_17591.asp",
+        "Artist": "OpenCage Systems",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "mobula-alfredi",
+      "url": "https://commons.wikimedia.org/wiki/File:Mobula_alfredi_in_Aqua_park.png",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Gant223",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "anguilla-japonica",
+      "url": "https://commons.wikimedia.org/wiki/File:Anguilla_japonica.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "http://opencage.info/pics/large_14405.asp",
+        "Artist": "opencage",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "salmo-salar",
+      "url": "https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Hans-Petter Fjeld",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oncorhynchus-keta",
+      "url": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_keta_336279549.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/photos/336279549",
+        "Artist": "Focus Saranpat Ouilapan",
+        "LicenseShortName": "CC0",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oncorhynchus-nerka",
+      "url": "https://commons.wikimedia.org/wiki/File:Sammamish_kokanee_(51666400632).jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Sammamish kokanee",
+        "Artist": "USFWS - Pacific Region",
+        "LicenseShortName": "CC BY 2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oncorhynchus-kisutch",
+      "url": "https://commons.wikimedia.org/wiki/File:Coho_Salmon_in_Lower_Multnomah_Creek.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Richardmouser",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oncorhynchus-tshawytscha",
+      "url": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_tshawytscha_202868485.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/photos/202868485",
+        "Artist": "André Giraldi",
+        "LicenseShortName": "CC0",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oncorhynchus-gorbuscha",
+      "url": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_gorbuscha_321516809.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/photos/321516809",
+        "Artist": "Erin McKittrick",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oncorhynchus-masou",
+      "url": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_masou_-_iNaturalist.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "iNaturalist https://www.inaturalist.org/photos/364757588",
+        "Artist": "Tim",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "oncorhynchus-mykiss",
+      "url": "https://commons.wikimedia.org/wiki/File:Trout.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Jonathunder",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-thynnus",
+      "url": "https://commons.wikimedia.org/wiki/File:At%C3%BAn_rojo,_thunnus_thynnus,_pescado_a_jigging_en_Cabo_de_Palos,_Murcia..JPG",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Rafa Gallut",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-maccoyii",
+      "url": "https://commons.wikimedia.org/wiki/File:Thunnus_maccoyii.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Gustavo200897",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-tonggol",
+      "url": "https://commons.wikimedia.org/wiki/File:Thunnus_tonggol.jpg",
+      "selectedLicense": "CC-BY-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "http://www.fishbase.org/photos/UploadedBy.php?autoctr=18670&win=uploaded",
+        "Artist": "Muhammad Moazzam Khan",
+        "LicenseShortName": "CC BY 3.0",
+        "UsageTerms": "Creative Commons Attribution 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "thunnus-atlanticus",
+      "url": "https://commons.wikimedia.org/wiki/File:Thunnus_atlanticus_215085116.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/photos/215085116",
+        "Artist": "Ryan Watson",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "scomber-scombrus",
+      "url": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Hans Hillewaert",
+        "Credit": "Own work",
+        "Attribution": "© Hans Hillewaert",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "clupea-pallasii",
+      "url": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_CA.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/observations/36926472",
+        "Artist": "arheyman01",
+        "LicenseShortName": "CC0",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "scomberomorus-commerson",
+      "url": "https://commons.wikimedia.org/wiki/File:Scomberomorus_commerson_Australia.jpg",
+      "selectedLicense": "CC-BY-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "http://www.fishbase.org/photos/UploadedBy.php?autoctr=16672&win=uploaded",
+        "Artist": "jamie scott",
+        "LicenseShortName": "CC BY 3.0",
+        "UsageTerms": "Creative Commons Attribution 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "acanthocybium-solandri",
+      "url": "https://commons.wikimedia.org/wiki/File:Acanthocybium_solandri_Canary.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/observations/250469347",
+        "Artist": "michael_bommerer",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "trachurus-murphyi",
+      "url": "https://www.inaturalist.org/photos/637196899",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Daniel Caridad",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Daniel Caridad, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 637196899
+    },
+    {
+      "fishId": "mallotus-villosus",
+      "url": "https://commons.wikimedia.org/wiki/File:Mallotus_villosus.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.inaturalist.org/observations/170643639",
+        "Artist": "michaelbakkerpaiva",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "hippoglossus-stenolepis",
+      "url": "https://www.inaturalist.org/photos/560555435",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Pavel Smirnov",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Pavel Smirnov, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 560555435
+    },
+    {
+      "fishId": "hippoglossus-hippoglossus",
+      "url": "https://www.inaturalist.org/photos/577296204",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Julien Savoie",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Julien Savoie, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 577296204
+    },
+    {
+      "fishId": "reinhardtius-hippoglossoides",
+      "url": "https://commons.wikimedia.org/wiki/File:Fletan-du-groenland-tete.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+        "Artist": "No machine-readable author provided. Matthieu Godbout assumed (based on copyright claims).",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "verasper-moseri",
+      "url": "https://commons.wikimedia.org/wiki/File:%E3%83%9E%E3%83%84%E3%82%AB%E3%83%AF_(Verasper_moseri)_(15257828160).jpg",
+      "selectedLicense": "CC-BY-SA-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "マツカワ (Verasper moseri)",
+        "Artist": "harum.koh from Kobe city, Japan",
+        "LicenseShortName": "CC BY-SA 2.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "verasper-variegatus",
+      "url": "https://commons.wikimedia.org/wiki/File:Vevar_u0.jpg",
+      "selectedLicense": "CC-BY-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "http://www.fishbase.se/photos/PicturesSummary.php?ID=6607&what=species",
+        "Artist": "Myoung, Jung-Goo",
+        "LicenseShortName": "CC BY 3.0",
+        "UsageTerms": "Creative Commons Attribution 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "gadus-morhua",
+      "url": "https://www.inaturalist.org/photos/759254683",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Patrick Comins",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Patrick Comins, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 759254683
+    },
+    {
+      "fishId": "dissostichus-eleginoides",
+      "url": "https://commons.wikimedia.org/wiki/File:L%C3%A9gine_de_Kerguelen.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Francis Letourmy",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "anoplopoma-fimbria",
+      "url": "https://www.inaturalist.org/photos/636912970",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Alexandria 'Alex' Wenninger",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Alexandria 'Alex' Wenninger, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 636912970
+    },
+    {
+      "fishId": "sebastolobus-macrochir",
+      "url": "https://commons.wikimedia.org/wiki/File:Sebastolobus_macrochir_noboribetsu.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Totti",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "lophius-piscatorius",
+      "url": "https://www.inaturalist.org/photos/699563695",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Libby Keatley",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Libby Keatley, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 699563695
+    },
+    {
+      "fishId": "lophius-americanus",
+      "url": "https://www.inaturalist.org/photos/376896741",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Elizabeth Axley",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Elizabeth Axley, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 376896741
+    },
+    {
+      "fishId": "regalecus-glesne",
+      "url": "https://www.inaturalist.org/photos/297908815",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Gary Dickson",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Gary Dickson, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 297908815
+    },
+    {
+      "fishId": "latimeria-chalumnae",
+      "url": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Bruce A.S. Henderson",
+        "Credit": "Fraser, Michael D.; Henderson, Bruce A.S.; Carstens, Pieter B.; Fraser, Alan D.; Henderson, Benjamin S.; Dukes, Marc D.; Bruton, Michael N. (26 March 2020). \"Live coelacanth discovered off the KwaZulu-Natal South Coast, South Africa\". South African Journal of Science. 116 (3/4 March/April 2020). doi:10.17159/sajs.2020/7806  © 2020. The Author(s). Published under a Creative Commons Attribution Licence.",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "anoplogaster-cornuta",
+      "url": "https://commons.wikimedia.org/wiki/File:Anoplogaster_cornuta_iceland.jpg",
+      "selectedLicense": "CC-BY-SA-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Fangtooth",
+        "Artist": "Brian Suda from Reykjavík, Ísland",
+        "LicenseShortName": "CC BY-SA 2.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "melanocetus-johnsonii",
+      "url": "https://commons.wikimedia.org/wiki/File:Melanocetus_johnsonii1.jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Flickr",
+        "Artist": "Ryan Somma",
+        "LicenseShortName": "CC BY 2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "chauliodus-sloani",
+      "url": "https://www.inaturalist.org/photos/654661337",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Julien Savoie",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Julien Savoie, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 654661337
+    },
+    {
+      "fishId": "hoplostethus-atlanticus",
+      "url": "https://commons.wikimedia.org/wiki/File:Hoplostethus_atlanticus_02_Pengo.jpg",
+      "selectedLicense": "CC-BY-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Pengo",
+        "LicenseShortName": "CC BY 3.0",
+        "UsageTerms": "Creative Commons Attribution 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "bathynomus-giganteus",
+      "url": "https://commons.wikimedia.org/wiki/File:Bathynomus_giganteus,_Toba_Aquarium.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Motokoka",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "architeuthis-dux",
+      "url": "https://www.inaturalist.org/photos/635671621",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Audrey Lacey",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Audrey Lacey, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 635671621
+    },
+    {
+      "fishId": "mesocentrotus-nudus",
+      "url": "https://www.inaturalist.org/photos/753561407",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Иван Семенков",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Иван Семенков, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 753561407
+    },
+    {
+      "fishId": "strongylocentrotus-intermedius",
+      "url": "https://commons.wikimedia.org/wiki/File:Strongylocentrotus_intermedius.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "A. C. Tatarinov",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "hemicentrotus-pulcherrimus",
+      "url": "https://www.inaturalist.org/photos/167870411",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Se Lena",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Se Lena, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 167870411
+    },
+    {
+      "fishId": "heliocidaris-crassispina",
+      "url": "https://www.inaturalist.org/photos/768901967",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Yoshihiro Tokue",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Yoshihiro Tokue, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 768901967
+    },
+    {
+      "fishId": "mizuhopecten-yessoensis",
+      "url": "https://www.inaturalist.org/photos/753277546",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Иван Семенков",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Иван Семенков, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 753277546
+    },
+    {
+      "fishId": "conger-myriaster",
+      "url": "https://www.inaturalist.org/photos/625135371",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "TonyT",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) TonyT, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 625135371
+    },
+    {
+      "fishId": "saxidomus-purpurata",
+      "url": "https://www.inaturalist.org/photos/420284902",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Tatyana Petrenko",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Tatyana Petrenko, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 420284902
+    },
+    {
+      "fishId": "pseudocardium-sachalinense",
+      "url": "https://www.inaturalist.org/photos/679591093",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Поляков Александр",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Поляков Александр, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 679591093
+    },
+    {
+      "fishId": "panopea-generosa",
+      "url": "https://www.inaturalist.org/photos/679993635",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Steve Taylor",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Steve Taylor, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 679993635
+    },
+    {
+      "fishId": "panopea-japonica",
+      "url": "https://www.inaturalist.org/photos/680187860",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Saryu Mae 前 朝琉",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 680187860
+    },
+    {
+      "fishId": "anadara-broughtonii",
+      "url": "https://www.inaturalist.org/photos/688740457",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Tatyana Petrenko",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Tatyana Petrenko, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 688740457
+    },
+    {
+      "fishId": "fulvia-mutica",
+      "url": "https://www.inaturalist.org/photos/735328060",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "大澤風季 ohsawa_Fuki",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) 大澤風季 ohsawa_Fuki, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 735328060
+    },
+    {
+      "fishId": "mactra-chinensis",
+      "url": "https://www.inaturalist.org/photos/744197580",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "振远 王",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) 振远 王, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 744197580
+    },
+    {
+      "fishId": "meretrix-lusoria",
+      "url": "https://www.inaturalist.org/photos/624541201",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Se Lena",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Se Lena, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 624541201
+    },
+    {
+      "fishId": "ruditapes-philippinarum",
+      "url": "https://www.inaturalist.org/photos/744197497",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "振远 王",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) 振远 王, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 744197497
+    },
+    {
+      "fishId": "haliotis-discus",
+      "url": "https://www.inaturalist.org/photos/261023962",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "りなべる",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) りなべる, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 261023962
+    },
+    {
+      "fishId": "haliotis-gigantea",
+      "url": "https://www.inaturalist.org/photos/574754784",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Nicola Crockford",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Nicola Crockford, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 574754784
+    },
+    {
+      "fishId": "turbo-sazae",
+      "url": "https://www.inaturalist.org/photos/770396117",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Josiah Londerée",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Josiah Londerée, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 770396117
+    },
+    {
+      "fishId": "neptunea-polycostata",
+      "url": "https://www.inaturalist.org/photos/364757504",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Tim",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Tim, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 364757504
+    },
+    {
+      "fishId": "pandalus-eous",
+      "url": "https://commons.wikimedia.org/wiki/File:Pandalus_eous_Kamo.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Totti",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "pandalus-hypsinotus",
+      "url": "https://www.inaturalist.org/photos/207290901",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Alexandria 'Alex' Wenninger",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Alexandria 'Alex' Wenninger, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 207290901
+    },
+    {
+      "fishId": "pandalus-nipponensis",
+      "url": "https://commons.wikimedia.org/wiki/File:Pandalus_nipponensis_Shinagawa.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Totti",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "marsupenaeus-japonicus",
+      "url": "https://www.inaturalist.org/photos/606402419",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "TonyT",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) TonyT, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 606402419
+    },
+    {
+      "fishId": "penaeus-monodon",
+      "url": "https://www.inaturalist.org/photos/642641132",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Lucy Keith-Diagne",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Lucy Keith-Diagne, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 642641132
+    },
+    {
+      "fishId": "penaeus-vannamei",
+      "url": "https://www.inaturalist.org/photos/651452898",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Diogo Luiz",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Diogo Luiz, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 651452898
+    },
+    {
+      "fishId": "paralithodes-camtschaticus",
+      "url": "https://www.inaturalist.org/photos/731993845",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Rachel Crane",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Rachel Crane, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 731993845
+    },
+    {
+      "fishId": "erimacrus-isenbeckii",
+      "url": "https://www.inaturalist.org/photos/523293819",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Andrew Bazdyrev",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 523293819
+    },
+    {
+      "fishId": "chionoecetes-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Chionoecetes_japonicus_Kanikko-kan.jpg",
+      "selectedLicense": "CC-BY-SA-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Totti",
+        "LicenseShortName": "CC BY-SA 4.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "portunus-trituberculatus",
+      "url": "https://www.inaturalist.org/photos/736965249",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Yi CHEN",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Yi CHEN, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 736965249
+    },
+    {
+      "fishId": "paralithodes-brevipes",
+      "url": "https://www.inaturalist.org/photos/560508631",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Pavel Smirnov",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Pavel Smirnov, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 560508631
+    },
+    {
+      "fishId": "sepia-esculenta",
+      "url": "https://commons.wikimedia.org/wiki/File:Sepia_esculenta_Osaka.jpg",
+      "selectedLicense": "CC-BY-SA-3.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Kuribo",
+        "LicenseShortName": "CC BY-SA 3.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "sepia-lycidas",
+      "url": "https://commons.wikimedia.org/wiki/File:Sepia_lycidas_01.jpg",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Σ64",
+        "LicenseShortName": "CC BY 4.0",
+        "UsageTerms": "Creative Commons Attribution 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "dosidicus-gigas",
+      "url": "https://commons.wikimedia.org/wiki/File:Sanc1686.jpg",
+      "selectedLicense": "CC-BY-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "https://www.flickr.com/photos/noaaphotolib/5018648584/",
+        "Artist": "NOAA Photo Library",
+        "LicenseShortName": "CC BY 2.0",
+        "UsageTerms": "Creative Commons Attribution 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "additionalAttribution": "Photograph: Rick Starr. Credit: NOAA/CBNMS. Source Artist field: NOAA Photo Library."
+    },
+    {
+      "fishId": "heterololigo-bleekeri",
+      "url": "https://commons.wikimedia.org/wiki/File:Heterololigo_bleekeri_in_Sendai_Umino-Mori_Aquarium.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Own work",
+        "Artist": "Kinori",
+        "LicenseShortName": "CC0",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "uroteuthis-edulis",
+      "url": "https://www.inaturalist.org/photos/591900752",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "insect ID",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) insect ID, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 591900752
+    },
+    {
+      "fishId": "enteroctopus-dofleini",
+      "url": "https://commons.wikimedia.org/wiki/File:Enteroctopus_dofleini_in_aquarium_rotated.jpg",
+      "selectedLicense": "CC0-1.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "Enteroctopus dofleini in aquarium crop.jpg",
+        "Artist": "User:Bachrach44",
+        "LicenseShortName": "CC0",
+        "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+        "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "octopus-vulgaris",
+      "url": "https://www.inaturalist.org/photos/770770303",
+      "selectedLicense": "CC-BY-4.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Artist": "Sean Hartnett",
+        "LicenseShortName": "CC BY 4.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "Attribution": "(c) Sean Hartnett, some rights reserved (CC BY)",
+        "Restrictions": ""
+      },
+      "status": "retrieved",
+      "licenseCode": "cc-by",
+      "photoId": 770770303
+    },
+    {
+      "fishId": "apostichopus-japonicus",
+      "url": "https://commons.wikimedia.org/wiki/File:Apostichopus_japonicus.jpg",
+      "selectedLicense": "CC-BY-SA-2.5",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "http://opencage.info/pics.e/large_16561.asp",
+        "Artist": "OpenCage",
+        "LicenseShortName": "CC BY-SA 2.5",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.5",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    },
+    {
+      "fishId": "halocynthia-roretzi",
+      "url": "https://commons.wikimedia.org/wiki/File:Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+      "selectedLicense": "CC-BY-SA-2.0",
+      "fetchedAt": "2026-12-06",
+      "metadata": {
+        "Credit": "sea squirts",
+        "Artist": "bifyu",
+        "LicenseShortName": "CC BY-SA 2.0",
+        "UsageTerms": "Creative Commons Attribution-Share Alike 2.0",
+        "LicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "Restrictions": ""
+      },
+      "status": "retrieved"
+    }
+  ],
+  "additionalEvidence": [
+    {
+      "fishId": "trichiurus-japonicus",
+      "checkedAt": "2026-12-05",
+      "recordUrl": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+      "termsUrl": "https://rmda.kulib.kyoto-u.ac.jp/reuse",
+      "status": "reviewed",
+      "finding": "Record identifies Kyoto University Graduate School of Science; reuse page permits website reproduction with source/holding institution/link and modification disclosure. The app identifies a partial enlarged display. No CC relicensing."
+    },
+    {
+      "fishId": "nibea-mitsukurii",
+      "checkedAt": "2026-12-05",
+      "recordUrl": "https://doi.org/10.21203/rs.3.rs-3996577/v1",
+      "evidenceUrl": "https://assets-eu.researchsquare.com/files/rs-3996577/v1/12367503-be6f-4bf1-8878-5711c02608c1.pdf",
+      "status": "reviewed",
+      "finding": "PDF first page expressly identifies CC BY 4.0; Figure 9 is the offspring photograph. Authors, figure, extraction and display crop are retained in app/manifest."
+    }
+  ]
+}

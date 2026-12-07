@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-06T07:02:06.092Z",
+  "filesCompared": 235,
+  "allHashesMatch": true,
+  "iconSha256": "31653b3229db7c70894b80fb31c5f7e449bc8c334bce46d872a550587d5beea3",
+  "bundleIconSha256": "31653b3229db7c70894b80fb31c5f7e449bc8c334bce46d872a550587d5beea3",
+  "entry": "assets/index-KfhjZndN.js",
+  "backup": ".launcher-backups/Typing Fishing.before-launcher-icon-2026-12-06T07-02-05-843Z.app",
+  "codesign": "ad-hoc verified",
+  "window": "normal launch has no informational window; smoke-test verification reported separately"
+}

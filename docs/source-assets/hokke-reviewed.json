@@ -1,0 +1,102 @@
+{
+  "pageid": 150952381,
+  "ns": 6,
+  "title": "File:Korean fishes Jordan and Metz 1913 (Plate 08).jpg",
+  "index": 4,
+  "imagerepository": "local",
+  "imageinfo": [
+    {
+      "size": 935522,
+      "width": 2556,
+      "height": 3607,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Korean_fishes_Jordan_and_Metz_1913_%28Plate_08%29.jpg/1280px-Korean_fishes_Jordan_and_Metz_1913_%28Plate_08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1200,
+      "thumbheight": 1693,
+      "responsiveUrls": {
+        "2": "https://upload.wikimedia.org/wikipedia/commons/1/13/Korean_fishes_Jordan_and_Metz_1913_%28Plate_08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Korean_fishes_Jordan_and_Metz_1913_%28Plate_08%29.jpg/1280px-Korean_fishes_Jordan_and_Metz_1913_%28Plate_08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "decoding": "async",
+        "loading": "lazy",
+        "width": 1200,
+        "height": 1693,
+        "srcset": "https://upload.wikimedia.org/wikipedia/commons/1/13/Korean_fishes_Jordan_and_Metz_1913_%28Plate_08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Korean_fishes_Jordan_and_Metz_1913_%28Plate_08%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Korean_fishes_Jordan_and_Metz_1913_(Plate_08).jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150952381",
+      "extmetadata": {
+        "DateTime": {
+          "value": "2024-07-29 04:35:30",
+          "source": "mediawiki-metadata",
+          "hidden": ""
+        },
+        "ObjectName": {
+          "value": "Korean fishes Jordan and Metz 1913 (Plate 08)",
+          "source": "mediawiki-metadata"
+        },
+        "CommonsMetadataExtension": {
+          "value": 1.2,
+          "source": "extension",
+          "hidden": ""
+        },
+        "Categories": {
+          "value": "Takifugu|PD US expired|A catalog of the fishes known from the waters of Korea (1913)",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "Assessments": {
+          "value": "",
+          "source": "commons-categories",
+          "hidden": ""
+        },
+        "ImageDescription": {
+          "value": "Plate 8 of the article \"A catalog of the fishes known from the waters of Korea\" in volume six of the journal <i>Memoirs of the Carnegie Museum</i>. The species depicted are:<br>\n<p>1) <i>Takifugu basilevskianus</i> (referred to with synonym <i>Sphoeroides basilewskianus</i>)<br>\n2) <i>Pleurogrammus azonus</i><br>\n<br>\nOriginal caption reads:<br>\nFra. 1. <i>Spheroides [sic] basilewskianus</i> (BASILEWSKY). 9.75 in.<br>\n</p>\nFIG. 2. <i>Pleurogrammus azonus</i> JORDAN &amp; METZ. (Type.) C. M. Cat. No. 4573. 14 in. C. M. Cat. No. 4558.",
+          "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+          "value": "1913",
+          "source": "commons-desc-page"
+        },
+        "Credit": {
+          "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/details/catalogoffishesk61jord/page/n65/mode/2up\">https://archive.org/details/catalogoffishesk61jord/page/n65/mode/2up</a> and <a rel=\"nofollow\" class=\"external free\" href=\"https://www.biodiversitylibrary.org/bibliography/42936\">https://www.biodiversitylibrary.org/bibliography/42936</a>",
+          "source": "commons-desc-page"
+        },
+        "Artist": {
+          "value": "David Starr Jordan and Charles William Metz",
+          "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+          "value": "Public domain",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "UsageTerms": {
+          "value": "Public domain",
+          "source": "commons-desc-page"
+        },
+        "AttributionRequired": {
+          "value": "false",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Copyrighted": {
+          "value": "False",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "Restrictions": {
+          "value": "",
+          "source": "commons-desc-page",
+          "hidden": ""
+        },
+        "License": {
+          "value": "pd",
+          "source": "commons-templates",
+          "hidden": ""
+        }
+      }
+    }
+  ]
+}

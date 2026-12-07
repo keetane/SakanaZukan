@@ -1,0 +1,389 @@
+[
+  {
+    "fishId": "lateolabrax-japonicus",
+    "indexName": "スズキ",
+    "indexScientificName": "Perca-labrax japonicus",
+    "indexPlate": "2(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 332,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "epinephelus-akaara",
+    "indexName": "キジハタ",
+    "indexScientificName": "Serranus akaara",
+    "indexPlate": "3(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 334,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "hyporthodus-septemfasciatus",
+    "indexName": "マハタ",
+    "indexScientificName": "Serranus octocinotus",
+    "indexPlate": "4(1),",
+    "reviewedFigure": "1",
+    "canvasPage": 336,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "epinephelus-fasciatus",
+    "indexName": "アカハタ",
+    "indexScientificName": "Serranus Tsirimenara",
+    "indexPlate": "4A(3)",
+    "reviewedFigure": "3",
+    "canvasPage": 337,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "rhyncopelates-oxyrhynchus",
+    "indexName": "シマイサギ",
+    "indexScientificName": "Therapon oxyrhynchus",
+    "indexPlate": "6(3)",
+    "reviewedFigure": "3",
+    "canvasPage": 339,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "chelidonichthys-spinosus",
+    "indexName": "ホウボウ",
+    "indexScientificName": "Trigla Kumu",
+    "indexPlate": "14A(3)",
+    "reviewedFigure": "3",
+    "canvasPage": 353,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "hexagrammos-agrammus",
+    "indexName": "クジメ",
+    "indexScientificName": "Labrax agrammus",
+    "indexPlate": "22A(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 364,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "hexagrammos-otakii",
+    "indexName": "アイナメ",
+    "indexScientificName": "Labrax hexagrammus",
+    "indexPlate": "23(1)(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 365,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "pennahia-argentata",
+    "indexName": "イシモチ",
+    "indexScientificName": "Corvina sina",
+    "indexPlate": "24(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 366,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "parapristipoma-trilineatum",
+    "indexName": "イサキ",
+    "indexScientificName": "Pristipoma japonicum",
+    "indexPlate": "26(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 368,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "goniistius-zonatus",
+    "indexName": "タカノハダイ",
+    "indexScientificName": "Cheilodactylus zonatus",
+    "indexPlate": "29",
+    "reviewedFigure": "",
+    "canvasPage": 372,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "evynnis-tumifrons",
+    "indexName": "チダイ",
+    "indexScientificName": "Chrysophrys cardinalis",
+    "indexPlate": "33",
+    "reviewedFigure": "",
+    "canvasPage": 376,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "dentex-hypselosomus",
+    "indexName": "キダイ",
+    "indexScientificName": "Chrysophrys tumifrons",
+    "indexPlate": "34",
+    "reviewedFigure": "",
+    "canvasPage": 377,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "nemipterus-virgatus",
+    "indexName": "イトヨリ",
+    "indexScientificName": "Dentex setigerus",
+    "indexPlate": "37(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 380,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "girella-leonina",
+    "indexName": "クロメジナ",
+    "indexScientificName": "Melanychthys",
+    "indexPlate": "39",
+    "reviewedFigure": "",
+    "canvasPage": 382,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "ditrema-temminckii",
+    "indexName": "ウミタナゴ",
+    "indexScientificName": "Ditrema",
+    "indexPlate": "40(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 383,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "microcanthus-strigatus",
+    "indexName": "カゴカキダイ",
+    "indexScientificName": "Chaetodon strigatus",
+    "indexPlate": "41(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 384,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "euthynnus-affinis",
+    "indexName": "タイワンヤイト",
+    "indexScientificName": "Thynnus thunina",
+    "indexPlate": "48",
+    "reviewedFigure": "",
+    "canvasPage": 391,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "katsuwonus-pelamis",
+    "indexName": "カツオ",
+    "indexScientificName": "Thynnus pelamys",
+    "indexPlate": "49",
+    "reviewedFigure": "",
+    "canvasPage": 392,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "thunnus-albacares",
+    "indexName": "キワダ",
+    "indexScientificName": "Thynnus macropterus",
+    "indexPlate": "51",
+    "reviewedFigure": "",
+    "canvasPage": 394,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "scomberomorus-niphonius",
+    "indexName": "サワラ",
+    "indexScientificName": "Cybium niphonium",
+    "indexPlate": "53(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 396,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "trichiurus-japonicus",
+    "indexName": "タチウオ",
+    "indexScientificName": "Trichiurus lepturus japonicus",
+    "indexPlate": "54",
+    "reviewedFigure": "",
+    "canvasPage": 397,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "seriola-dumerili",
+    "indexName": "カンパチ",
+    "indexScientificName": "Seriola purpurascens",
+    "indexPlate": "61",
+    "reviewedFigure": "",
+    "canvasPage": 404,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "seriola-quinqueradiata",
+    "indexName": "ブリ",
+    "indexScientificName": "Seriola quinqueradiata",
+    "indexPlate": "62(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 405,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "scombrops-boops",
+    "indexName": "ムツ",
+    "indexScientificName": "Scombrops",
+    "indexPlate": "63(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 406,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "coryphaena-hippurus",
+    "indexName": "シイラ",
+    "indexScientificName": "Coryphaena japonica",
+    "indexPlate": "64",
+    "reviewedFigure": "",
+    "canvasPage": 407,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "zeus-faber",
+    "indexName": "マトウダイ",
+    "indexScientificName": "Zeus japonicus",
+    "indexPlate": "66A",
+    "reviewedFigure": "",
+    "canvasPage": 409,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "siganus-fuscescens",
+    "indexName": "アイゴ",
+    "indexScientificName": "Amphacanthus fuscescens",
+    "indexPlate": "68(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 412,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "prionurus-scalprum",
+    "indexName": "ニザダイ",
+    "indexScientificName": "Prionurus scalprum",
+    "indexPlate": "70",
+    "reviewedFigure": "",
+    "canvasPage": 414,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "semicossyphus-reticulatus",
+    "indexName": "カンダイ",
+    "indexScientificName": "Labrus reticulatus",
+    "indexPlate": "83,",
+    "reviewedFigure": "",
+    "canvasPage": 430,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "pteragogus-aurigarius",
+    "indexName": "オハグロベラ",
+    "indexScientificName": "Crenilabrus flagellifer",
+    "indexPlate": "86(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 432,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "parajulis-poecilepterus",
+    "indexName": "キュウセン(雄)",
+    "indexScientificName": "Julis poecilepterus",
+    "indexPlate": "86bis(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 433,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "thalassoma-cupido",
+    "indexName": "ニシキベラ",
+    "indexScientificName": "Julis cupido",
+    "indexPlate": "86bis(3)",
+    "reviewedFigure": "3",
+    "canvasPage": 433,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "paralichthys-olivaceus",
+    "indexName": "ヒラメ",
+    "indexScientificName": "Hippoglossus olivaceus",
+    "indexPlate": "94",
+    "reviewedFigure": "",
+    "canvasPage": 440,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "sardinella-zunasi",
+    "indexName": "サッパ",
+    "indexScientificName": "Clupea Kowal",
+    "indexPlate": "107(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 454,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "etrumeus-micropus",
+    "indexName": "ウルメイワシ",
+    "indexScientificName": "Clupea micropus",
+    "indexPlate": "107(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 454,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "sardinops-melanostictus",
+    "indexName": "マイワシ",
+    "indexScientificName": "Clupea melanosticta",
+    "indexPlate": "107(3)",
+    "reviewedFigure": "3",
+    "canvasPage": 454,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "engraulis-japonicus",
+    "indexName": "カタクチイワシ",
+    "indexScientificName": "Engraulis japonicus",
+    "indexPlate": "108(3)",
+    "reviewedFigure": "3",
+    "canvasPage": 455,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "konosirus-punctatus",
+    "indexName": "コノシロ",
+    "indexScientificName": "Chatoessus punctatus",
+    "indexPlate": "109(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 456,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "hyporhamphus-sajori",
+    "indexName": "サヨリ",
+    "indexScientificName": "Hemiramphus Sajori",
+    "indexPlate": "110(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 457,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "diodon-holocanthus",
+    "indexName": "ハリセンボン",
+    "indexScientificName": "Diodon novemmaculatus",
+    "indexPlate": "128(2)",
+    "reviewedFigure": "2",
+    "canvasPage": 475,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "stephanolepis-cirrhifer",
+    "indexName": "カワハギ",
+    "indexScientificName": "Monacanthus cirrhifer",
+    "indexPlate": "130(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 477,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  },
+  {
+    "fishId": "aluterus-monoceros",
+    "indexName": "ウスバハギ",
+    "indexScientificName": "Alutera cinerea",
+    "indexPlate": "131(1)",
+    "reviewedFigure": "1",
+    "canvasPage": 478,
+    "review": "Original digitized plate and figure label visually checked; other figures excluded from display."
+  }
+]

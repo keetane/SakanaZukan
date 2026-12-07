@@ -1,0 +1,1806 @@
+{
+  "checkedAt": "2026-12-06",
+  "scope": "Commons scientific-name and synonym searches, public iNaturalist observations and openly licensed research; bounded search, not proof that other photographs do not exist.",
+  "species": [
+    {
+      "fishId": "starfish",
+      "scientificName": "Asterias amurensis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_874_Asterias_amurensis_Northern_Pacific_Seastar.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "trachurus-japonicus",
+      "scientificName": "Trachurus japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Trachurus_japonicus.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sardinops-melanostictus",
+      "scientificName": "Sardinops sagax",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sardinops_melanostictus_Iwaki1.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "engraulis-japonicus",
+      "scientificName": "Engraulis japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Engraulis_japonicus_01.JPG",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "etrumeus-micropus",
+      "scientificName": "Etrumeus micropus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:UrumeIS.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "scomber-japonicus",
+      "scientificName": "Scomber japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scomber_japonicus_Mackrel!_(5625008836).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "scomber-australasicus",
+      "scientificName": "Scomber australasicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scomber_australasicus_-_IMG_9102.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "konosirus-punctatus",
+      "scientificName": "Konosirus punctatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Konosirus_punctatus.JPG",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sardinella-zunasi",
+      "scientificName": "Sardinella zunasi",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sardinella_zunasi_Katsurahama_Aquarium1.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "mugil-cephalus",
+      "scientificName": "Mugil cephalus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Mugil_cephalus_251553194.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "chelon-haematocheilus",
+      "scientificName": "Planiliza haematocheilus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Liza_haematocheila_by_OpenCage.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "hyporhamphus-sajori",
+      "scientificName": "Hyporhamphus sajori",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Hyporhamphus_sajori.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "tylosurus-crocodilus",
+      "scientificName": "Tylosurus crocodilus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Tylosurus_crocodilus_crocodilus_R%C3%A9union.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "cheilopogon-agoo",
+      "scientificName": "Cheilopogon agoo",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/211208586",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "acanthogobius-flavimanus",
+      "scientificName": "Acanthogobius flavimanus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Acanthogobius_flavimanus.jpeg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sillago-japonica",
+      "scientificName": "Sillago japonica",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:ShiroGSiop.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "suggrundus-meerdervoortii",
+      "scientificName": "Insidiator meerdervoortii",
+      "status": "imported",
+      "mediaType": "illustration",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pterois_volitans_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ13300037.tif",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "ファイル名はPteroisだが原図のFig. 3と説明はPlatycephalus/Suggrundus meerdervoortii。受理名Insidiator meerdervoortiiと照合。利用条件・種を確認できる写真は今回の検索範囲で確保できず歴史図版を使用。"
+    },
+    {
+      "fishId": "platycephalus-indicus",
+      "scientificName": "Platycephalus indicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Platycephalus_indicus,_Taiwan.JPG",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "pennahia-argentata",
+      "scientificName": "Pennahia argentata",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pennahia_argentata_Uotto.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "nibea-mitsukurii",
+      "scientificName": "Nibea mitsukurii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://doi.org/10.21203/rs.3.rs-3996577/v1",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "acanthopagrus-schlegelii",
+      "scientificName": "Acanthopagrus schlegelii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Acanthopagrus_schlegelii.JPG",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "acanthopagrus-latus",
+      "scientificName": "Acanthopagrus latus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Acanthopagrus_latus_-_Wang_J.P._-_585588928.jpeg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "rhabdosargus-sarba",
+      "scientificName": "Rhabdosargus sarba",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Rhabdosargus_sarba_Uotto.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "pagrus-major",
+      "scientificName": "Pagrus major",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pagrus_major_ioworld.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "evynnis-tumifrons",
+      "scientificName": "Evynnis tumifrons",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Evynnis_japonica_Marinepia.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "dentex-hypselosomus",
+      "scientificName": "Dentex hypselosomus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Dentex_tumifrons_Kyoto_aquarium_1.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "lateolabrax-japonicus",
+      "scientificName": "Lateolabrax japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Lateolabrax_japonicus_Iwaki.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "lateolabrax-latus",
+      "scientificName": "Lateolabrax latus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Lateolabrax_latus_Katsurahama1.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "girella-punctata",
+      "scientificName": "Girella punctata",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Girella_punctata_452207716.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "girella-leonina",
+      "scientificName": "Girella leonina",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Onaga.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "ditrema-temminckii",
+      "scientificName": "Ditrema temminckii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:UmiTG.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "parapristipoma-trilineatum",
+      "scientificName": "Parapristipoma trilineatum",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Isaki0912.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "labracoglossa-argentiventris",
+      "scientificName": "Labracoglossa argenteiventris",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%BF%E3%82%AB%E3%83%99.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "rhyncopelates-oxyrhynchus",
+      "scientificName": "Rhynchopelates oxyrhynchus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Rhynchopelates_oxyrhynchus_Wakayama.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "microcanthus-strigatus",
+      "scientificName": "Microcanthus strigatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Microcanthus_strigatus_Marinepia.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "oplegnathus-fasciatus",
+      "scientificName": "Oplegnathus fasciatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Striped_beakfish_Oplegnathus_fasciatus.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "oplegnathus-punctatus",
+      "scientificName": "Oplegnathus punctatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Oplegnathus_punctatus.jpg",
+      "checkedAt": "2026-12-05",
+      "reasonJa": "撮影者・NOAA資料ID・Public domain表示と魚体が明確な写真に交換。曖昧な研究図版候補は不採用。"
+    },
+    {
+      "fishId": "stephanolepis-cirrhifer",
+      "scientificName": "Stephanolepis cirrhifer",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Stephanolepis_cirrhifer.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "thamnaconus-modestus",
+      "scientificName": "Thamnaconus modestus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Thamnaconus_modestus_Enoshima_01.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "aluterus-monoceros",
+      "scientificName": "Aluterus monoceros",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Aluterus_monoceros_270850876.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "takifugu-alboplumbeus",
+      "scientificName": "Takifugu alboplumbeus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Takifugu_alboplumbeus_Marinepia.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "diodon-holocanthus",
+      "scientificName": "Diodon holocanthus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Diodon_holocanthus_347145500.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "parajulis-poecilepterus",
+      "scientificName": "Parajulis poecilepterus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Japan_fish,_Parajulis_poecilepterus_(15578947798).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "halichoeres-tenuispinis",
+      "scientificName": "Halichoeres tenuispinis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:HonBRmesu.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "thalassoma-cupido",
+      "scientificName": "Thalassoma cupido",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:NishikiBR.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "semicossyphus-reticulatus",
+      "scientificName": "Bodianus reticulatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Semicossyphus_reticulatus_Marinepia1.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "pteragogus-aurigarius",
+      "scientificName": "Pteragogus aurigarius",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:OhaguroBRnup.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "siganus-fuscescens",
+      "scientificName": "Siganus fuscescens",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Siganus_fuscescens.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "prionurus-scalprum",
+      "scientificName": "Prionurus scalprum",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Prionurus_scalprum_by_OpenCage.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "goniistius-zonatus",
+      "scientificName": "Goniistius zonatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Goniistius_zonatus_710859203.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "goniistius-zebra",
+      "scientificName": "Goniistius zebra",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Migimaki.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sebastiscus-marmoratus",
+      "scientificName": "Sebastiscus marmoratus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sebastiscus_marmoratus_Kasai.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sebastes-schlegelii",
+      "scientificName": "Sebastes schlegelii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sebastes_schlegelii_by_OpenCage_2.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sebastes-pachycephalus",
+      "scientificName": "Sebastes pachycephalus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sebastes_pachycephalus_Nagisa.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sebastes-cheni",
+      "scientificName": "Sebastes cheni",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sebastes_cheni.JPG",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "hexagrammos-otakii",
+      "scientificName": "Hexagrammos otakii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Hexagrammos_otakii.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "hexagrammos-agrammus",
+      "scientificName": "Hexagrammos agrammus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Hexagrammos_agrammus_catched_at_Jeju_Island.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "epinephelus-akaara",
+      "scientificName": "Epinephelus akaara",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus_akaara_Toba.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "hyporthodus-septemfasciatus",
+      "scientificName": "Hyporthodus septemfasciatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus_septemfasciatus_Kaikyokan.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "epinephelus-bruneus",
+      "scientificName": "Epinephelus bruneus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus_bruneus_at_NPA.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "epinephelus-fasciatus",
+      "scientificName": "Epinephelus fasciatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus_fasciatus_325947070.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "epinephelus-areolatus",
+      "scientificName": "Epinephelus areolatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus_areolatus_628334316.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "paralichthys-olivaceus",
+      "scientificName": "Paralichthys olivaceus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Flounder_that_came_to_eat_the_feed_in_the_fish_farm_(Ibaraki_Prefecture_Aquaculture_Center).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "pseudopleuronectes-yokohamae",
+      "scientificName": "Pseudopleuronectes yokohamae",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pseudopleuronectes_yokohamae_Kaikyokan.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "platichthys-bicoloratus",
+      "scientificName": "Platichthys bicoloratus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Kareius_bicoloratus_Uotto.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "pseudopleuronectes-herzensteini",
+      "scientificName": "Pseudopleuronectes herzensteini",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/345517403",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "chelidonichthys-spinosus",
+      "scientificName": "Chelidonichthys spinosus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Hobou.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "lepidotrigla-microptera",
+      "scientificName": "Lepidotrigla microptera",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Lepidotrigla_microptera.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "zeus-faber",
+      "scientificName": "Zeus faber",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Saint-Pierre_(Zeus_faber)_(Ifremer_00555-66734_-_44444).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "seriola-quinqueradiata",
+      "scientificName": "Seriola quinqueradiata",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Seriola_quinqueradiata.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "seriola-lalandi",
+      "scientificName": "Seriola lalandi",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Kingfish.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "seriola-dumerili",
+      "scientificName": "Seriola dumerili",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Seriola_dumerili_Gibraltar.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "pseudocaranx-dentex",
+      "scientificName": "Pseudocaranx dentex",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pseudocaranx_dentex_121376536.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "caranx-ignobilis",
+      "scientificName": "Caranx ignobilis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Caranx_ignobilis.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "katsuwonus-pelamis",
+      "scientificName": "Katsuwonus pelamis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Katsuwonus_pelamis_Kagoshima.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "euthynnus-affinis",
+      "scientificName": "Euthynnus affinis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Euthynnus_affinis.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "scomberomorus-niphonius",
+      "scientificName": "Scomberomorus niphonius",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scomberomorus_niphonius.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "coryphaena-hippurus",
+      "scientificName": "Coryphaena hippurus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Dolphinfish_(Coryphaena_hippurus).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "trichiurus-japonicus",
+      "scientificName": "Trichiurus japonicus",
+      "status": "imported",
+      "mediaType": "illustration",
+      "recordUrl": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00000002",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "旧図版の原図・種照合を継承。写真は今回確認した候補がNC/ND/無許諾、または別種T. lepturusだったため採用せず。"
+    },
+    {
+      "fishId": "thunnus-orientalis",
+      "scientificName": "Thunnus orientalis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_orientalis_(Osaka_Kaiyukan_Aquarium).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "thunnus-albacares",
+      "scientificName": "Thunnus albacares",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Banc_de_thons_albacores_(Thunnus_albacares)_(Ifremer_00568-68027_-_25177).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "thunnus-obesus",
+      "scientificName": "Thunnus obesus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Thon_ob%C3%A8se_(Thunnus_obesus)_(Ifremer_00764-87617).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "thunnus-alalunga",
+      "scientificName": "Thunnus alalunga",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_alalunga.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "xiphias-gladius",
+      "scientificName": "Xiphias gladius",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius_in_the_sea.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "beryx-splendens",
+      "scientificName": "Beryx splendens",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Beryx_splendens_Marinepia.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "doederleinia-berycoides",
+      "scientificName": "Doederleinia berycoides",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Doederleinia_berycoides_2022_Aug_22_02-29PM.jpeg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "scombrops-boops",
+      "scientificName": "Scombrops boops",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scombrops_boops.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "scombrops-gilberti",
+      "scientificName": "Scombrops gilberti",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scombrops_gilberti.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "polymixia-japonica",
+      "scientificName": "Polymixia japonica",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Bycatch_fish_species_(10.3897-zookeys.843.32410)_Figure_3.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "branchiostegus-japonicus",
+      "scientificName": "Branchiostegus japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Branchiostegus_japonicus_Shizuoka_1.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "nemipterus-virgatus",
+      "scientificName": "Nemipterus virgatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Nemipterus_virgatus_(FDA_195).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "gadus-macrocephalus",
+      "scientificName": "Gadus macrocephalus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Gadus_macrocephalus_Kamo1.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "gadus-chalcogrammus",
+      "scientificName": "Gadus chalcogrammus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Gadus_chalcogrammus_Marinepia.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "pleurogrammus-azonus",
+      "scientificName": "Pleurogrammus azonus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pleurogrammus_azonus.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "lophius-litulon",
+      "scientificName": "Lophius litulon",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:%E9%BB%83%E9%AE%9F%E9%B1%87%E6%A8%99%E6%9C%AC.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "sepioteuthis-lessoniana",
+      "scientificName": "Sepioteuthis lessoniana",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Bigfin_Reef_Squid_(Sepioteuthis_lessoniana)_in_shallow_waters_at_Yule_Point_(Great_Barrier_Reef_Marine_Park).jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "todarodes-pacificus",
+      "scientificName": "Todarodes pacificus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Todarodes_pacificus.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "octopus-sinensis",
+      "scientificName": "Octopus sinensis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Octopus_sinensis.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "panulirus-japonicus",
+      "scientificName": "Panulirus japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Panulirus_japonicus2.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "chionoecetes-opilio",
+      "scientificName": "Chionoecetes opilio",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Chionoecetes_opilio_Kanikkokan.jpg",
+      "checkedAt": "2026-12-04",
+      "reasonJa": "許諾表示・撮影者・魚体を確認した写真を導入。生態情報の校閲は別途。"
+    },
+    {
+      "fishId": "balaenoptera-musculus",
+      "scientificName": "Balaenoptera musculus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "balaenoptera-physalus",
+      "scientificName": "Balaenoptera physalus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Finhval.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "megaptera-novaeangliae",
+      "scientificName": "Megaptera novaeangliae",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:001_Humpback_whale_breaching_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "physeter-macrocephalus",
+      "scientificName": "Physeter macrocephalus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "balaenoptera-acutorostrata",
+      "scientificName": "Balaenoptera acutorostrata",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Balaenoptera_acutorostrata_-_Minke_whale_-_Horta.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "orcinus-orca",
+      "scientificName": "Orcinus orca",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Jump_(14569972915).jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "tursiops-truncatus",
+      "scientificName": "Tursiops truncatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:010_Atlantic_bottlenose_dolphin_jumping_at_Pelican_point_Photo_by_Giles_Laurent.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "phocoenoides-dalli",
+      "scientificName": "Phocoenoides dalli",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Phocoenoides_dalli_(Dall%27s_porpoise).jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "delphinapterus-leucas",
+      "scientificName": "Delphinapterus leucas",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Beluga_oceanografic.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "eschrichtius-robustus",
+      "scientificName": "Eschrichtius robustus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Eschrichtius_robustus_with_calf_ALM_1702_p1.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "carcharodon-carcharias",
+      "scientificName": "Carcharodon carcharias",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Great_white_shark_south_africa.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "rhincodon-typus",
+      "scientificName": "Rhincodon typus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Whale_Shark_AdF.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "cetorhinus-maximus",
+      "scientificName": "Cetorhinus maximus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:BS2_small.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "galeocerdo-cuvier",
+      "scientificName": "Galeocerdo cuvier",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Tiger_shark.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "prionace-glauca",
+      "scientificName": "Prionace glauca",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca),_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_14.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "isurus-oxyrinchus",
+      "scientificName": "Isurus oxyrinchus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Kurzflossen-Mako.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "sphyrna-lewini",
+      "scientificName": "Sphyrna lewini",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scalloped_hammerhead_cocos.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "alopias-vulpinus",
+      "scientificName": "Alopias vulpinus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Alopias_vulpinus_242252421.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "mitsukurina-owstoni",
+      "scientificName": "Mitsukurina owstoni",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Goblin_shark_NHMW.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "chlamydoselachus-anguineus",
+      "scientificName": "Chlamydoselachus anguineus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Chlamydoselachus_anguineus2.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "somniosus-microcephalus",
+      "scientificName": "Somniosus microcephalus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_with_Ommatokoita.png",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "heterodontus-japonicus",
+      "scientificName": "Heterodontus japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Heterodontus_japonicus_port_of_nagoya.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "mobula-alfredi",
+      "scientificName": "Mobula alfredi",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Mobula_alfredi_in_Aqua_park.png",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "anguilla-japonica",
+      "scientificName": "Anguilla japonica",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Anguilla_japonica.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "salmo-salar",
+      "scientificName": "Salmo salar",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Salmo_salar-Atlantic_Salmon-Atlanterhavsparken_Norway_(cropped).JPG",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "oncorhynchus-keta",
+      "scientificName": "Oncorhynchus keta",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_keta_336279549.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "oncorhynchus-nerka",
+      "scientificName": "Oncorhynchus nerka",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sammamish_kokanee_(51666400632).jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "oncorhynchus-kisutch",
+      "scientificName": "Oncorhynchus kisutch",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Coho_Salmon_in_Lower_Multnomah_Creek.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "oncorhynchus-tshawytscha",
+      "scientificName": "Oncorhynchus tshawytscha",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_tshawytscha_202868485.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "oncorhynchus-gorbuscha",
+      "scientificName": "Oncorhynchus gorbuscha",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_gorbuscha_321516809.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "oncorhynchus-masou",
+      "scientificName": "Oncorhynchus masou",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_masou_-_iNaturalist.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "oncorhynchus-mykiss",
+      "scientificName": "Oncorhynchus mykiss",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Trout.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "thunnus-thynnus",
+      "scientificName": "Thunnus thynnus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:At%C3%BAn_rojo,_thunnus_thynnus,_pescado_a_jigging_en_Cabo_de_Palos,_Murcia..JPG",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "thunnus-maccoyii",
+      "scientificName": "Thunnus maccoyii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_maccoyii.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "thunnus-tonggol",
+      "scientificName": "Thunnus tonggol",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_tonggol.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "thunnus-atlanticus",
+      "scientificName": "Thunnus atlanticus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Thunnus_atlanticus_215085116.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "scomber-scombrus",
+      "scientificName": "Scomber scombrus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "clupea-pallasii",
+      "scientificName": "Clupea pallasii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_CA.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "scomberomorus-commerson",
+      "scientificName": "Scomberomorus commerson",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Scomberomorus_commerson_Australia.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "acanthocybium-solandri",
+      "scientificName": "Acanthocybium solandri",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Acanthocybium_solandri_Canary.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "trachurus-murphyi",
+      "scientificName": "Trachurus murphyi",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/637196899",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "mallotus-villosus",
+      "scientificName": "Mallotus villosus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Mallotus_villosus.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "hippoglossus-stenolepis",
+      "scientificName": "Hippoglossus stenolepis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/560555435",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "hippoglossus-hippoglossus",
+      "scientificName": "Hippoglossus hippoglossus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/577296204",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "reinhardtius-hippoglossoides",
+      "scientificName": "Reinhardtius hippoglossoides",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Fletan-du-groenland-tete.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "verasper-moseri",
+      "scientificName": "Verasper moseri",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:%E3%83%9E%E3%83%84%E3%82%AB%E3%83%AF_(Verasper_moseri)_(15257828160).jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "verasper-variegatus",
+      "scientificName": "Verasper variegatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Vevar_u0.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "gadus-morhua",
+      "scientificName": "Gadus morhua",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/759254683",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "dissostichus-eleginoides",
+      "scientificName": "Dissostichus eleginoides",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A9gine_de_Kerguelen.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "anoplopoma-fimbria",
+      "scientificName": "Anoplopoma fimbria",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/636912970",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "sebastolobus-macrochir",
+      "scientificName": "Sebastolobus macrochir",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sebastolobus_macrochir_noboribetsu.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "lophius-piscatorius",
+      "scientificName": "Lophius piscatorius",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/699563695",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "lophius-americanus",
+      "scientificName": "Lophius americanus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/376896741",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "regalecus-glesne",
+      "scientificName": "Regalecus glesne",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/297908815",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "latimeria-chalumnae",
+      "scientificName": "Latimeria chalumnae",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "anoplogaster-cornuta",
+      "scientificName": "Anoplogaster cornuta",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Anoplogaster_cornuta_iceland.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "melanocetus-johnsonii",
+      "scientificName": "Melanocetus johnsonii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Melanocetus_johnsonii1.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "chauliodus-sloani",
+      "scientificName": "Chauliodus sloani",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/654661337",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "hoplostethus-atlanticus",
+      "scientificName": "Hoplostethus atlanticus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Hoplostethus_atlanticus_02_Pengo.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "bathynomus-giganteus",
+      "scientificName": "Bathynomus giganteus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Bathynomus_giganteus,_Toba_Aquarium.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "architeuthis-dux",
+      "scientificName": "Architeuthis dux",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/635671621",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "mesocentrotus-nudus",
+      "scientificName": "Mesocentrotus nudus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/753561407",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "strongylocentrotus-intermedius",
+      "scientificName": "Strongylocentrotus intermedius",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Strongylocentrotus_intermedius.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "hemicentrotus-pulcherrimus",
+      "scientificName": "Hemicentrotus pulcherrimus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/167870411",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "heliocidaris-crassispina",
+      "scientificName": "Heliocidaris crassispina",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/768901967",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "mizuhopecten-yessoensis",
+      "scientificName": "Mizuhopecten yessoensis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/753277546",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "conger-myriaster",
+      "scientificName": "Conger myriaster",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/625135371",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "saxidomus-purpurata",
+      "scientificName": "Saxidomus purpurata",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/420284902",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "pseudocardium-sachalinense",
+      "scientificName": "Spisula sachalinensis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/679591093",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "panopea-generosa",
+      "scientificName": "Panopea generosa",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/679993635",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "panopea-japonica",
+      "scientificName": "Panopea japonica",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/680187860",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "anadara-broughtonii",
+      "scientificName": "Anadara broughtonii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/688740457",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "fulvia-mutica",
+      "scientificName": "Fulvia mutica",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/735328060",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "mactra-chinensis",
+      "scientificName": "Mactra chinensis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/744197580",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "meretrix-lusoria",
+      "scientificName": "Meretrix lusoria",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/624541201",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "ruditapes-philippinarum",
+      "scientificName": "Ruditapes philippinarum",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/744197497",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "haliotis-discus",
+      "scientificName": "Haliotis discus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/261023962",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "haliotis-gigantea",
+      "scientificName": "Haliotis gigantea",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/574754784",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "turbo-sazae",
+      "scientificName": "Turbo sazae",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/770396117",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "neptunea-polycostata",
+      "scientificName": "Neptunea polycostata",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/364757504",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "pandalus-eous",
+      "scientificName": "Pandalus eous",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pandalus_eous_Kamo.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "pandalus-hypsinotus",
+      "scientificName": "Pandalus hypsinotus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/207290901",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "pandalus-nipponensis",
+      "scientificName": "Pandalus nipponensis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Pandalus_nipponensis_Shinagawa.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "marsupenaeus-japonicus",
+      "scientificName": "Penaeus (Marsupenaeus) japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/606402419",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "penaeus-monodon",
+      "scientificName": "Penaeus (Penaeus) monodon",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/642641132",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "penaeus-vannamei",
+      "scientificName": "Penaeus (Litopenaeus) vannamei",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/651452898",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "paralithodes-camtschaticus",
+      "scientificName": "Paralithodes camtschaticus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/731993845",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "erimacrus-isenbeckii",
+      "scientificName": "Erimacrus isenbeckii",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/523293819",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "chionoecetes-japonicus",
+      "scientificName": "Chionoecetes japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Chionoecetes_japonicus_Kanikko-kan.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "portunus-trituberculatus",
+      "scientificName": "Portunus trituberculatus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/736965249",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "paralithodes-brevipes",
+      "scientificName": "Paralithodes brevipes",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/560508631",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "sepia-esculenta",
+      "scientificName": "Acanthosepion esculentum",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sepia_esculenta_Osaka.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "sepia-lycidas",
+      "scientificName": "Acanthosepion lycidas",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sepia_lycidas_01.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "dosidicus-gigas",
+      "scientificName": "Dosidicus gigas",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sanc1686.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "heterololigo-bleekeri",
+      "scientificName": "Heterololigo bleekeri",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Heterololigo_bleekeri_in_Sendai_Umino-Mori_Aquarium.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "uroteuthis-edulis",
+      "scientificName": "Uroteuthis edulis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/591900752",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "enteroctopus-dofleini",
+      "scientificName": "Enteroctopus dofleini",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Enteroctopus_dofleini_in_aquarium_rotated.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "octopus-vulgaris",
+      "scientificName": "Octopus vulgaris",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://www.inaturalist.org/photos/770770303",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "apostichopus-japonicus",
+      "scientificName": "Apostichopus japonicus",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Apostichopus_japonicus.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "halocynthia-roretzi",
+      "scientificName": "Halocynthia roretzi",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
+      "checkedAt": "2026-12-06",
+      "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    }
+  ]
+}
