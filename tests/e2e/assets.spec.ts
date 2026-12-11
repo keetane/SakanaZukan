@@ -25,7 +25,7 @@ test("credits available before profile creation in both languages, with no reque
   const requests: string[] = [];
   page.on("request", req => requests.push(req.url()));
   await page.goto("./");
-  await expect(page.getByTestId("asset-status")).toContainText(`図鑑の画像：${artworks.length} / ${fish.length}種`);
+  await expect(page.getByTestId("asset-status")).toHaveCount(0);
   const before = await page.evaluate(key => localStorage.getItem(key), KEY);
   await page.getByRole("button", { name: "素材・出典・ライセンス", exact: true }).click();
   await expect(page.getByRole("heading", { name: "素材・出典・ライセンス", exact: true })).toBeFocused();

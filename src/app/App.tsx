@@ -41,7 +41,6 @@ import { SeaScene } from "../rendering/SeaScene";
 import { Modal } from "../components/Modal";
 import { Icon } from "../components/Icon";
 import { Credits } from "../features/credits/Credits";
-import { AssetStatus } from "../features/credits/AssetStatus";
 import { assetCounts } from "../features/credits/assets";
 import { ArtworkSourceDialog } from "../features/credits/ArtworkDialogs";
 type Screen =
@@ -376,7 +375,6 @@ export function App() {
               </button>
             </div>
           )}
-          {(screen === "profiles" || screen === "home") && <div className="asset-status-wrap"><AssetStatus onOpen={() => navigate("credits")} /></div>}
           {screen === "profiles" && (
             <main id="main" className="page profiles-page">
               <Hero
