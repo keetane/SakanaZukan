@@ -5,7 +5,7 @@ This restriction does not apply to the separately licensed materials below. Stat
 No additional restrictions or DRM are imposed on CC materials. Display crops of BY-SA images retain their exact image license.
 Creators and institutions do not endorse this game. Source copyright/permission records are evidence, not a warranty of ownership.
 
-IMAGE ATTRIBUTIONS / 画像別の出典（200件）
+IMAGE ATTRIBUTIONS / 画像別の出典（214件）
 
 assets/fish/photo-starfish.jpg
 CSIRO ScienceImage 874 Asterias amurensis Northern Pacific Seastar.jpg
@@ -1953,6 +1953,139 @@ Changes: Provider image bytes unchanged; displayed with an SVG viewport/clip and
 Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
 SHA-256: 0503ee4f91891234f76b01e59cf491c1b97bfef9852f27eb86c451988105e911
 
+assets/fish/otodus-megalodon.jpg
+Megalodon Tooth.jpg
+Creator: Fred Cherrygarden
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Megalodon_Tooth.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Changes: Provider image bytes unchanged; display scaling only.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 775021cd867d64daa6758cb9c4786be4305aec32fc2b5eb15a0e763dfa95bbc6
+
+assets/fish/dactylioceras-commune.jpg
+Dactylioceras commune.jpg
+Creator: Fred Cherrygarden
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Dactylioceras_commune.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Changes: Provider image bytes unchanged; display scaling only.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: f853b6b90f15aad3c54b0fd9cb392e93124738f8b53f4ce2b77c3171b82113ac
+
+assets/fish/clione-limacina.jpg
+Clione limacina5.jpg
+Creator: Russ Hopcroft, University of Alaska, Fairbanks.
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Clione_limacina5.jpg
+License: PD-USGov-NOAA — https://www.noaa.gov/disclaimer
+Changes: Provider image bytes unchanged; display scaling only.
+SHA-256: 4bbc76c29519d768085ccd982793a405f134139c0ee986c6c10b657ea7fef590
+
+assets/fish/aurelia-aurita.jpg
+Aurelia aurita 01.jpg
+Creator: Σ64
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Aurelia_aurita_01.jpg
+License: CC-BY-3.0 — https://creativecommons.org/licenses/by/3.0
+Changes: Provider image bytes unchanged; display scaling only.
+SHA-256: 34d65b4028b86c39d95edb97fca8b7c7b1506412d4bdc0a8935d3d57b24c9483
+
+assets/fish/chelonia-mydas.jpg
+Chelonia mydas E.JPG
+Creator: Jens Petersen
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Chelonia_mydas_E.JPG
+License: CC-BY-2.5 — https://creativecommons.org/licenses/by/2.5
+Changes: Provider image bytes unchanged; display scaling only.
+SHA-256: fd97abea167e27a8389d1900b84d6fc55ed02f1afee2b1f7e79eb509804476a5
+
+assets/fish/mola-mola.jpg
+Mola mola (Mediterranean).jpg
+Creator: Hans Hillewaert
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Mola_mola_(Mediterranean).jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Changes: Provider image bytes unchanged; display scaling only.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: 3987cfc17645822d28ab170c5961d9cf046cc1f499839c947bbcab0e5d896aa5
+
+assets/fish/hypselodoris-festiva.jpg
+Hypselodoris festiva aoumiusi01.jpg
+Creator: Keisotyo
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Hypselodoris_festiva_aoumiusi01.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Changes: Provider image bytes unchanged; display scaling only.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 9d9370b702489c76c518cb2a95ce27bd47c937c9c154a6034f9c73d99a18072d
+
+assets/fish/gymnothorax-kidako.jpg
+Gymnothorax kidako Minamichita.jpg
+Creator: タウナギ
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Gymnothorax_kidako_Minamichita.jpg
+License: CC0-1.0 — https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Changes: Provider image bytes unchanged; display scaling only.
+SHA-256: 30b237d8b59f5c83dae16c59b7bc6dd89c36436000dc7eb4b35eacdff5de65dc
+
+assets/fish/sphyraena-barracuda.jpg
+Sphyraena barracuda01.jpg
+Creator: Liné1
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Sphyraena_barracuda01.jpg
+License: CC-BY-2.5 — https://creativecommons.org/licenses/by/2.5
+Changes: Provider image bytes unchanged; display scaling only.
+SHA-256: 137e3fdb95d5a86f6712078b2843a596013bbb29a9422a999238a38db647d5f9
+
+assets/fish/hapalochlaena-lunulata.jpg
+Greater blue-ringed octopus (Hapalochlaena lunulata).jpg
+Creator: Rickard Zerpe
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Greater_blue-ringed_octopus_(Hapalochlaena_lunulata).jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0
+Changes: Provider image bytes unchanged; display scaling only.
+SHA-256: bbb2ec84e46a7c483174ce4aee6329f869fd69baad3482ad142f0ad18cadc754
+
+assets/fish/pseudocarcinus-gigas.jpg
+Tasmanian Giant Crab.jpg
+Creator: Aaron Gustafson
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Tasmanian_Giant_Crab.jpg
+License: CC-BY-SA-2.0 — https://creativecommons.org/licenses/by-sa/2.0
+Changes: Provider image bytes unchanged; display scaling only.
+Any copyright in our display crop is offered under the same CC-BY-SA-2.0 terms.
+SHA-256: 2ff9f26e06f5bb28d86e7bdf1650891bb87012738ce55a49b557efadfb12e02b
+
+assets/fish/mytilus-galloprovincialis.jpg
+Mytilus galloprovincialis 0001.jpg
+Creator: H. Zell
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Mytilus_galloprovincialis_0001.jpg
+License: CC-BY-SA-3.0 — https://creativecommons.org/licenses/by-sa/3.0
+Changes: Provider image bytes unchanged. An SVG viewport focuses on the shell with display scaling; this display crop retains the image license.
+Any copyright in our display crop is offered under the same CC-BY-SA-3.0 terms.
+SHA-256: 6c0bcd3faf9b410532c270995829f186d5cad554012c9164732497e76fd7b7dd
+
+assets/fish/magallana-gigas.jpg
+Magallana gigas.001 - Burela.jpg
+Creator: Fernando Losada Rodríguez
+Collection: Individual photographers / Wikimedia Commons
+Source: https://commons.wikimedia.org/wiki/File:Magallana_gigas.001_-_Burela.jpg
+License: CC-BY-SA-4.0 — https://creativecommons.org/licenses/by-sa/4.0
+Changes: Provider image bytes unchanged. An SVG viewport focuses on the shell with display scaling; this display crop retains the image license.
+Any copyright in our display crop is offered under the same CC-BY-SA-4.0 terms.
+SHA-256: c7057686fb26200b87bbb787c799630387bc5235765c559a2582e75ca5720e49
+
+assets/fish/helicoprion-sp.jpg
+Helicoprion tooth whorl
+Creator: James St. John
+Collection: Utah Field House of Natural History (specimen display); James St. John (photography)
+Source: https://commons.wikimedia.org/wiki/File:Helicoprion_tooth_whorl.jpg
+License: CC-BY-2.0 — https://creativecommons.org/licenses/by/2.0
+Changes: The provider-supplied 1280-pixel JPEG rendition is bundled unchanged and displayed with scaling. This is a fossil tooth-whorl photograph, not a photograph of a living animal.
+SHA-256: e7a7fa91ec6067b8323020a2c3852a8146106d1fe3c195a6391671c237b73c60
+
 ENVIRONMENT / 3D環境素材
 Rock Face — Greg Zaal (photography), Dario Barresi (processing)
 https://polyhaven.com/a/rock_face
@@ -1981,23 +2114,1130 @@ assets/audio/waves.wav — 96fdaffddbeabc4db4359d8f616b59f159eab775cc0daae7ea98f
 assets/audio/wind.wav — 0481e52b77f7e5bc4658a4469d40730325b6ce05b7dc0fef76ecce37b430f18f
 assets/audio/cast.wav — eb5bc1ee8ff3d23057e10c14f405fe5c737c5a21d95e1efffe011b470c3d829b
 assets/audio/splash.wav — 7c824a5f37375a5de7a1d7535dfc88764ec2a01a7e52de3da8d651d6febef455
-assets/audio/reel.wav — 2958a76981eff4e8aa257d040a171a040157976cc1aab11573f6e1f9f802ec95
-assets/audio/miss.wav — 7b72234249ef857468aae82ae11c75df9cb779fcf233714402929228ec1abbd0
+assets/audio/reel.wav — 5b258ab694ca5bd077ca1a86ac6bf6580ccc5b0631ec216c14f24f88ea12807c
+assets/audio/miss.wav — 8afa53167d450d3cec012ad0bd9203e3234f2285e1177173bbe434674be3b787
 assets/audio/combo.wav — 38d6d07981a10552c1c1e980ded0638036ae97c5f32036c875ff65dd480fe59a
 assets/audio/landing.wav — adf974ad5aa2ca101829b068773d89a581bbf59b9ea06e5b480d71504cca0c1e
+assets/audio/start.wav — 0149044ce92556584b357129fd01ab06fb36c96c6d84285fd1eef6984edce013
 
 
-USER-PROVIDED APP ICON / 利用者提供のアプリアイコン
-User-supplied fishing float icon
-User attachment, image 2, 2026-12-06
-User supplied; original author not identified
-Provided for use and publication in this app at the user’s request. The user confirmed GitHub and public website publication permission on 2026-12-07. The project grants no separate reuse license; this image is not CC0. Source ownership was not independently verified.
+APP ICON / アプリアイコン
+Caught sea bream — pixel-art fishing icon
+Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+AI-generated artwork directed by the user
+Generated, integrated and published in this app at the user’s explicit request on 2026-12-13. No separate reuse license granted by this project; not CC0. No warranty of exclusive copyright in AI-generated material.
 UNLICENSED; not CC0. No separate reuse license granted by the project.
-assets/icons/fishing.png — 3a0ba876fe812d6b18440bbb2ac50c9623aefb4e844bc5ae32dd1555c7a89412
-assets/icons/fishing-favicon.png — 25da452c6a4fcd19b013f4bffde072bf486d3503e3c9ea5a321068c568c286ab
-assets/icons/fishing-touch.png — d85937e35e198a3bd632a734833759ae86527bed9525037c25a604304bcd69d8
-assets/icons/Fishing.icns — 31653b3229db7c70894b80fb31c5f7e449bc8c334bce46d872a550587d5beea3
-Source SHA-256: 0776439f0ee797012acdd8abc94a79ce72098a64f19449ab972862655c0cb406
+assets/icons/fishing.png — 7936f9074c540bdd6729ed84e6eb48180ed99c060a9762fae7549d8610b60aa1
+assets/icons/fishing-favicon.png — fad9dda29b6bc1d5c9aab704cd6b2f213d41855039261ef3444da99e4302d8aa
+assets/icons/fishing-touch.png — fd075b59fb9f55732164e73af22c7b3db704e95503c155398c7916c37b605caa
+assets/icons/Fishing.icns — 8fae1e1aa943d8f3e8c028e98b80957d5c7b6481768cafbde3275f4044674d86
+Source SHA-256: fe5c29ef29cf298b30a4f72e28f2dc7170719459621b4dd8772cf59b25d536d2
+
+PROVIDED 2D PIXEL ART / 利用者提供のドット絵
+User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+Integrated and published in SakanaZukan at the user’s explicit request on 2026-12-13. No separate reuse license is granted by this project; not CC0. No warranty of exclusive copyright in AI-generated material.
+Six stage backgrounds newly generated in pixel-art style. Other supplied PNG bytes unchanged; runtime scaling, mirroring, opacity, frame selection and positioning only.
+assets/pixel2d/backgrounds/tropical_pier.png — 2fc63da8e270d9431bfc3f469190490e084f5e5f385ae665830e2145168cee3c
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/cast_00.png — e8524bc4be4129922538f4c4982d6e772b7cf1424f9aad705783b0540d355453
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/cast_01.png — 00a29ed19fb6a4a155435cfe77063c9823f2247ec4546f4affc345955d3f8879
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/cast_02.png — 1eaf93c4141fbdf4ff42bbf1f624376814068234201fb333baf193601594900b
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/cast_sheet.png — bcbf868fcdc8588438a96ad7a1afd067a7b5e402ac3b2c355b8164f09df754b0
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/idle_00.png — 2e1b7e96f96b083a86bc192a1dfbe0babb6264799c706f02386bae45e2fe7c1a
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/idle_01.png — f3eee3ddd3fbe902a27e7817e8dfe09ab1df4a2e587b1aca2a8ef25a93fa4d08
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/idle_02.png — b749cbd5355edbd17154cecb33df44f437b601c402db316dc449bdfe0a747471
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/idle_03.png — 68324b2c8f75fc0d6619ac41e04853f48087f91cd500c02185e6e6ebbb54dd33
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/idle_sheet.png — ab4177a65924046aad63f1f44af38a9f699e72d1a5a572c073aa3b8a68ce1daf
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/pull_00.png — 3aaece5fe7f92e86b7abb3a7d39dc18aa469472c9e4827725516401a9080612e
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/pull_01.png — 2baa7a6ef4e537de7ac192d49702665df1f4abf9c4bd340298caccf4c497cbd4
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/pull_02.png — 6b33b5871c563187c505459f6ff707b695f40ad4f66f5d558113cd11d0bd0cc9
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/characters/pull_sheet.png — 5799600cd3af8297ee06787538a60ac2704159f768ee7b57e4ba0fcfd0662636
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/bubbles_00.png — 7b908d848af6aa832f0d9d9b3fd2c4e4cda54cbcc7690f521a751936c7fd2aa2
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/bubbles_01.png — 022301463655790276c3a222fa536ef4e34422272e53f0d64ff1363ab310101e
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/bubbles_02.png — e1693129d153c20c0e3b489760ee74abd0f679e8981c45fa16808a278d7a8cd4
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/bubbles_03.png — c52079b8a509977e254a1a21fba05945965dfca71010c262ee6b5131d0641c0a
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/bubbles_sheet.png — e39efc77b6408632a4e580c936789d5c33f1d787f6c6ee29452fd65637f15d6e
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/ripple_00.png — 3436cf93fa9df9dda8b5f2688fa1d87af5a85cf4016243706cf092c8aa281384
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/ripple_01.png — 63157c662500afa197c4e8af69ebc95ac7e302762da9d85f1181b2926c21e3f5
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/ripple_02.png — bb329373937eeed2641d5decb672e3cd3ed822bcc10c37c2dfc8b7bcfc3c0e38
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/ripple_03.png — 08796aa48a1363f0203348dcb4ae85863b5895427b59456d2d301f3e4f87b717
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/ripple_sheet.png — 1140af0f064472563dbbbf690498b458a8884ced9d478b2467c65dc8ca57623b
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/splash_00.png — f4174ed7f77672f5a2beb658039acea12a9f234791991742826edd3a06bf0cbc
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/splash_01.png — 40b01c4c98e57f792c64fec5214d250004cac1adcabc05099a9d76bf1cf41c06
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/splash_02.png — cf12834a0c9e5da1f6ce37f76d052e4b7924fe80e9a0d500ab5aeaa8ff8f98a4
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/splash_03.png — a66d93e15ce0f52df2b62ad55d946cc3118ea3e785f2f51138cae5f94f1f350b
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/effects/splash_sheet.png — b6759da4d7d609e7c0b7f18035712ae2b276f92f7cb841703a37193e491adfc8
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/blue_00.png — 5b9b225c755ec1359b55f9d9acb6de32adcfa4fdb1b10a588e583a9f3d481db0
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/blue_01.png — 468d6686d1969766f730803194c0c1b278d0b13498d13899ca6e9eee10d50422
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/blue_02.png — 3699be45ebef0a1e814490b31264aa6816f4b27ce2dd86948ad63f4f8dc2b5b3
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/blue_sheet.png — 940f1779c68349eb63013f4cdc98a5042a41a5b24d2b226421dda24e3da8f5cb
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/flat_00.png — 18f6a8376d0c544c7bd7af0d4a15984223d3c7a14c15066894b3ff4cb6beaa44
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/flat_01.png — fba7e2868a9ee8e46027e92eedd7598629c914483c80746171f8f1637610fe0b
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/flat_02.png — a2c678a0c3b9855aa94704767e9870e30cf13ea10d289e1c912f5d48fb579054
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/flat_sheet.png — 662ad92e2feb06a7ac8598d77731e0b75d1b28dbb4738c35fd8d57e8fa03626d
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/red_00.png — 8d04e2e8976e421916fc440da20043f1ceb6fe46d6ce5fb757441b631cbf56a9
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/red_01.png — 5cb66d9aeb2c216710998c918b533fcb10c094e44f5c327e258bfaaf212c2f7b
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/red_02.png — fcb14dd66b1c7d19c9a53e944589e47ff0f56dd666d66caa42e7977afa281509
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/red_sheet.png — d0b21999c250588c884dfe7a2fcb07876c2657c23472d7293d223d8d47d30329
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/shadow.png — 49c911bbe5e1b130605912703fc75c5b155d4b11e5dbd28b5df3ee3a6bae0f61
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/squid_00.png — 58c5efe5775e705140b65483679bd7917b9f32be3bf238a9219c943291db49f3
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/squid_01.png — 50cbcbe22faa2f2c1cb6ef2d802c80aab2c3000306f12eac332fbc297a327a94
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/squid_02.png — 3b3260d4cd1f4b4f0024f6c081023191758c6c8b0008a6a725e4ad54e810e98e
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/squid_sheet.png — 8bdab91da3d8ae4830a23f83e6cdd66741a989a336c3bc6a6ec83716afd2f8c2
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/yellow_00.png — c29a054a3d3413a59692b3d98c744c58992bfdb8f9b12a1622781510f78532f9
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/yellow_01.png — c2863aa7a2631825e2c34ade2a83eb1d987dabd67a145fa05929c51fe2488015
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/yellow_02.png — 47b90628aa9f2362dddf2add6459daf2a9b0abc8b2566abd16c6fcbd96a8806e
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/fish/yellow_sheet.png — d3cc1eae9d6493b767c7fce93c2e51aa0104f9ab2e46adf8c550095eccff19fc
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/gear/bobber.png — a0a956a61436b2dd20e24ce799e55bca9c826ce7341b9f1a91950c6c47b2fac4
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/gear/reel_00.png — b0b33a4bba363bc38a5b83c93067d80aa9117c45f4d710968dda1d8822f914c8
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/gear/reel_01.png — 878ccc1fdcbe7a5061ee9168f9746ca6425ddf831d8a0e4850ed4911ee8274f5
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/gear/reel_02.png — b191b905a31d4bd221e4fa065d1de3844818284817d2a8c71b6c5a3418ac0d69
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/gear/reel_03.png — 4186e006857a96960c34f9d4f5eb7ff3625964775bdd5320d68dfe8f7060f0c2
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/gear/reel_sheet.png — 7ea3ab67d3e316eab969991a5f553ed67a212631dc82a995003fb20f86db587e
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/gear/rod.png — 86288f015838c9223de15bb7c35cd2d619ec8eb2344479a2c0d8510774391e0e
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/water/wave_strip.png — 07791df4629408ca570437dc99f606b9cdf9a174dd6647b588b2e41ed99f904d
+Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
+assets/pixel2d/backgrounds/stage_beach.png — 508847055aefa3bcfce7d9bde178262c66c8dfe7bcc2668621151bcacd3ea01f
+Source: Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/backgrounds/stage_deep_sea.png — 6c8f2236d0ad9b7aa53d3d2960dca8d0244ec7833d566e2ee2805bc7767c1ae2
+Source: Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/backgrounds/stage_offshore.png — 24da165c17847f0ad3648efb02d91351aac1dc442fbe2f48110c0b2c4bc79550
+Source: User-provided SakanaZukan_2D_stages_for_Codex, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in STAGES_PROMPT.md)
+assets/pixel2d/backgrounds/stage_rocky_shore.png — 22200184979112ef4e1eae60c8249cf6c66cff37663e9c7a1d3d7faad1dd51b0
+Source: Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/backgrounds/stage_skin_diving.png — 65bd7694047829752e489c3feef0953332d2662065e600ef0b43b442389d8ccb
+Source: Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/backgrounds/stage_tropical_default.png — accef484f1914dbaa20d699234a211654c4a12187372dd789810fdb197964871
+Source: Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/title/title_screen.png — 05a68a8a8d078c07321311b3dc152088fef8422e4849ac18afd2800722e6a569
+Source: User-provided SakanaZukan_2D_stages_for_Codex, 2026-12-12
+Creator: User-provided AI-generated artwork (as described in STAGES_PROMPT.md)
+assets/pixel2d/diving/catchables/abalone_shell.png — 7cbf8151c650a784afe51d7cd0bddb4bddb76e78fa44b1de22ec1f8474f87c74
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/catchables/octopus_common.png — c73ad1864451686fe8b1dbd45a096f78ede98cf26ac32938a8aeda9ca4506ff8
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/catchables/parrotfish_tropical.png — ce3a5df9b662d05c109a9e7d434d313b47d0f8ba0a9d077546d94f45bed0b359
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/catchables/sea_cucumber.png — f474acbef9aee480d6724c3ee6540cabcbf2036e695146f6cda769fcc4d46598
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/catchables/sea_urchin_black.png — eedc9ebda0092b57367c7fa1a2af3b0efe4d0e45c6e4a02aace5f19ab179fd8f
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/catchables/spiny_lobster.png — cb71a0421963b0e2c38ee9a17e05422b592c0b9bcc0d75d3349c940e5a06e17c
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/catchables/turban_shell_sazae.png — c5c7c29b66d9f3d34398348838fc4bce7214ed717972d8ff8339ac6e9f6e5ebf
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/characters/diver_attack.png — 487af5981ed35ab1cf4088fb0bdaa1505b7241a71e01d2cc51f7202de356096a
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/characters/diver_idle.png — 4f702c3d1ba3b6375fbdc128d2ee4c4ba4836651f4515e714798f48faa6f306b
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/diving/gear/speargun_basic.png — e2218263da2dc3d67385027ac7317b59770a25d2750e2b39403cf5bd2de2ab57
+Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+assets/pixel2d/backgrounds/stage_offshore_boat.png — 6172c621a6d8ed9cbbfe9f6cc748d57efcdbd542eb38f99b519e26462453874e
+Source: Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+Creator: AI-generated artwork directed by the user
+
+ENCYCLOPEDIA PIXEL ART / 図鑑のドット絵
+User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+User-provided artwork; original creator not specified in the supplied pack
+Provided or generated for SakanaZukan and published at the user’s explicit request on 2026-12-13. Original reuse terms of supplied artwork were not specified; this project grants no separate reuse license. Not CC0.
+Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/001_northern_pacific_sea_star.png — 5a13151998ee12e51b2be226842a37b5eab61b312e4cb71e32e436c3a2124b7f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/002_japanese_jack_mackerel.png — 7a5dc25cdbed91c115778b04ac04f35a68857dd5a3859d1e07ba4ebaa89f8386
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/003_japanese_sardine.png — dc4661fc1799dfe3994ee36c9e3f3ab62187aa3bc93d3f9ed76d1254ef64d56e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/004_japanese_anchovy.png — 2ccfe50b12309a91ecef7cc0b471d209be8738b394909a8e3d18043a55a9b790
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/005_round_herring.png — 766dc5e3867f73bc056d6b5732ccdb09b5df64abfc3f53a16fff0fdc22378437
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/006_chub_mackerel.png — 9ad8d04ee4d767451a53d990cb804acb93c2efaffde8ce317cd96685e2da9446
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/007_blue_mackerel.png — b061e29cb7c02afb9eee77aac7f540300f34008e79735b268ab0d506eaf870c1
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/008_dotted_gizzard_shad.png — a0b389e4fa76dd5ad4076191a20d3d03da352b0f59331c786f4ff8c2f92b4800
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/009_japanese_sardinella.png — 9e17ae223dbacfe31cf26f11582c24f9f91632a17291953b59268ff3b16336d3
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/010_flathead_grey_mullet.png — 49f77c5bcffaac9db27cd73fb63b01adbf7c10d81a4aa0f172968ad2e76afa2f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/011_redlip_mullet.png — c1cdb6ffdf1db8f9e074aad9b01c7b80d8366ac8069c6055841c889448e91def
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/012_japanese_halfbeak.png — cfd949568633c8fe3c05107ea78a5edd8ae0c3eb2cb16454c8c82884d65e09de
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/013_hound_needlefish.png — 764bd91114451f9feafac9f27473931538050309504e3041203162de5976379f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/014_japanese_flyingfish.png — ea65663c9a3b0d04102bd1ff78a890e99e00ede8a439953331982c80dccccc0a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/015_yellowfin_goby.png — b643452d7a2e8f77f3f4ac38d46ce7dc6136e94a124f53b0491cfb42354f8077
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/016_japanese_whiting.png — 6136d6e9c4952112faba9bcc3806fc15142b5123f28068df7b7b2214642f5153
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/017_big_eyed_flathead.png — bc543ce45703b1e63c61972ebdce32ca69a5d5b859bde7e2374169ff4394d93a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/018_bartail_flathead.png — f0f1ecc49b0ce31b23712e6b9cbf2026437892fd662f2063395a4597f955628d
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/019_silver_croaker.png — 17ed36a8bdf592d30821b6957f40ac362df74dfa0f18443dd537a514595378cf
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/020_nibe_croaker.png — f939fd2c0eea81af773b88441c279178a1c14e6679a1743487df39a683f364eb
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/021_blackhead_seabream.png — 2f380d3cc2f73d98dca0d2d0f9543f365d1d14fb3da697df214216293f4d1eec
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/022_yellowfin_seabream.png — 8db1a4b778cd3dc225eccf8d3ac701326f1fdb7b231703de7ac6d3f0cf0d3e90
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/023_goldlined_seabream.png — b215227b76cb6996996279671a6425c1d0751d35517e4960b655c080a386ebf0
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/024_red_seabream.png — 928549c0d3e70b097122d40c68529782155daf075f142c4cfaaec239de72d126
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/025_crimson_seabream.png — c3fb28351c55dfdeb13b6fe0f0355b96a52a4180db96830a8509b79c49024989
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/026_yellowback_seabream.png — 2741304ada1d17aa113bf2a87a98af82a478ffd773a504b46669c4134486c1bd
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/027_japanese_seabass.png — 991e6941581f517322d482037d9db07b033abb9e3363e245070a64dd83b5b675
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/028_blackfin_seabass.png — 7463e655fd55af7da2eedae8b2f2cd06a32e0c6d8c906acc460c50b8180dfdf9
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/029_largescale_blackfish.png — 458341010c46fe76acd04d4dcc807566788bd01bd799cbabb94e7458af3e266e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/030_smallscale_blackfish.png — 76fc90940e5ddf54ae47857b754ab298a296cb1bbf12e9bb60df8f9f74f2825e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/031_surfperch.png — b376cd59a06dd4471f3eeb8045e8c9f1b5d8acd0b888ad2d45869de93c124dd8
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/032_chicken_grunt.png — eab7533b0db82a69120b5ec029e5051adb7a1a0cdb851168d2788d4034cb4a96
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/033_yellowstriped_butterfish.png — 83fe71b63310146297f6a623f887d696c14c3448606be9e444e584c25728207b
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/034_terapon_perch.png — e3c7a4558d1ae0d1ab86779cc3f6a56b15780dee20d3c348f8363515848215f0
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/035_stripey.png — 3a8adbd30bf4a4eea18fad86cfec2b1267ff4c6cbd294f2a7da3fddee690630d
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/036_striped_beakfish.png — 66173f52cecd98b84fbc9052c5ff9d1e1ab6663308abdb3d0cc347b8d8784b08
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/037_spotted_knifejaw.png — 770e5a385fd82a630ef975726989d7b8c9db651426ef4d9444af4613d62bcae1
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/038_threadsail_filefish.png — 1954e0140438c322cd3bf9837e2d41d60adda10e9e73142698462b5127ae60c0
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/039_black_scraper.png — ef7101278fbfb4612d4663f360cc9d71296cbda0837209b055233d780f9c57aa
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/040_unicorn_filefish.png — 10919946642506daeff8ce36edfdb763d6914ef1ab17dae52b343f86d1eee138
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/041_grass_puffer.png — ca5785e4b78588e1798452de13453e210dd5b60d0f21b157ec6e4fe828a26d3d
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/042_long_spined_porcupinefish.png — a2cc3583024e01b5973d6cff8a8329421ed0f8ff1a9e2a44bff468a5daff42c4
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/043_multicolorfin_rainbowfish.png — 0eec2d68ba65dffe9a7ecfd108087523bf9a0c4ca2cb050d52c6a4d3ec51de9c
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/044_sundara_wrasse.png — e9eff57cc5bac7583abc2e967387eae5f26dd3df00e0f144fd908215686f11b4
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/045_surge_wrasse.png — d176d4695fbf5731c3ef2a42dd47532f58d8b93e2a39368f91be24cc047c19a6
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/046_asian_sheepshead_wrasse.png — 22dfce061b7e39c70530956267744a99965e88cf264bb9761bc2ddf7989e756f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/047_cocktail_wrasse.png — 7570e5e2791ad38da3e857bdb780f559ca3949b704b8ee25e2c85cf6e37208b5
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/048_mottled_spinefoot.png — d166d22533159c3077cfc2315189bcb80880b5e51db9be23a2fa5a8a3582bf45
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/049_scalpel_sawtail.png — 0566f02cb35770e5d786a40a859ed1e5eb6baa82f5eff3adc9ac5dc81474ec19
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/050_spottedtail_morwong.png — 93766c0ebfe8302fdf6deb9a32df77519187b928c7f04df8cafca8ce7c6acacb
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/051_redlip_morwong.png — 7ec50bb53848a9fac6b918c16c3375b163e303b9a351fe29bd5fa420e588ab0f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/052_marbled_rockfish.png — 2dadddaccc8f0963d5dd9d5c5d6819d1f3dac41d1d223681894e930bf04f4c8b
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/053_black_rockfish.png — e46fdcec77ce2cfa1f50db1fc47e780bd99ea5aac1e5a03659e8fa25b9f90335
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/054_spotbelly_rockfish.png — c8ffe8034793822b3f48dc0bf344b71f434a585e86abab515f03b1475f24f977
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/055_white_rockfish.png — 38095bff3d4624e39016bd9f41a5c17d0e65b954edde300f477113ef03138a23
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/056_fat_greenling.png — 87d28ac141529d5dae278f6f8507c379fd1bfbee09f2663d1add81ef0b69f247
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/057_spotty_bellied_greenling.png — a1eb03dd78804823a76297474f26009bff5800a566a4ea230d6d2f3a8c44fa63
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/058_red_spotted_grouper.png — 21c9b9edf18888c29dfd4513ef522f2a50a70c5a10023af8603e41e183ebf9fa
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/059_sevenband_grouper.png — 66dc9787c7b092c2a68b16e85c93d9d1bf94e2ee8707b2ae00db700bd7134b17
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/060_longtooth_grouper.png — 60eb3dc3643aecd38e3322833743410d373633272f69e5281e2dd9ee9c8aa157
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/061_blacktip_grouper.png — 1e06d066565eaa9a83b7afbfb47d9f5e93c21563805a1aa344ef4580b4de128f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/062_areolate_grouper.png — 08dcdd2529d91355b652a34db88f5837187ea86c2e4d187ba79781127467c829
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/063_bastard_halibut.png — 71cab90565c6e7857d0a86f208141e1dfc1fe22b9e3007e5ab0aac2eb8cd3aef
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/064_marbled_flounder.png — 1b3bf762d6d18032ec2423af8c603b39e205065eed23465313694402cd9fe370
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/065_stone_flounder.png — 8c493cda5781abbf44608e86ed5960774f27fd459384bb7224503ce9e2b3c3d2
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/066_yellow_striped_flounder.png — 59f4bf183830f2ac962a0e533c62625e2f79d9cd0d0a419c46b4029bab395b8a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/067_bluefin_searobin.png — bbb14e6c8c4706f8f4c962bf21ca86045cdf34d126ef15968131b3f40b326bc1
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/068_red_gurnard.png — cc6f34c0dbc6eb45fde2a10fde0622bb313ab531e75560657fb73528d7670a39
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/069_john_dory.png — 33dba92646e4e1508e2bc480839e7bef27b76e2445e9983a565cb064beb4e366
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/070_japanese_amberjack.png — d1669246bde9d17e63dacf0f65dbfa9e851907e2937af02bb6eab2f37d4b2932
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/071_yellowtail_amberjack.png — 4a3859c1f12d5157df1a8bfd23b543820994aabc6fdcce716b812828db9b8ead
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/072_greater_amberjack.png — d1ca9c2137b4e2f025523578cd1d773dd658ba337706a7abd5cf76bb617a6047
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/073_striped_jack.png — 09743951b55dcaf8b9276f431b9b100123a46a94c32afaf516e6e4a82a373354
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/074_giant_trevally.png — 4b01695438d83be20e323efff5b11a39068d641a81e18406a4f67fb5d762bb9d
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/075_skipjack_tuna.png — cd340359f5c631897d4fc468a993c48193d3b756d36f3b53bec96891965d5c36
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/076_kawakawa.png — 7cad788efe3c5f2a9ce570f2f5f5d74265159864cbc6b950700df0ac5523b59b
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/077_japanese_spanish_mackerel.png — ea80d926f6a33bef4de8cf60e22b9aa4b5f30a929ec929918e5c8db32fd2d7d8
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/078_common_dolphinfish.png — 059c4ffa4763a022df80b340aa21da9984def23a2f43ce720b2e4e623cefadd7
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/079_largehead_hairtail.png — d7378dc69e5faef4dd94c9e1aa66029a898f11606df4adcb4005eee471f4aa9c
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/080_pacific_bluefin_tuna.png — f4e953c7555f7a5221497ef9e60f4eaafdbbb7492b8c06bd3f52a3906b46328c
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/081_yellowfin_tuna.png — d9b174ddddb4d8dd00a0904f887b82519f3a5621a12eff4c74eb0d9af243ada9
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/082_bigeye_tuna.png — e10d8c85a3b07f175db0487a328c8e3e05832da5848e9da9ca50db4a41584b55
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/083_albacore.png — 76787ff98123a8b91982c285018d1a10056c7036c9aba13e5cd4d06c5cb07118
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/084_swordfish.png — b7cfb46c8472922eb48177dea325ef71aba9f90200f6b0f0ab4977503cfd88bf
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/085_splendid_alfonsino.png — 6b4f7abc1c52fe5eac6c475296f04130908934d932b533813bea56b7f2925e85
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/086_blackthroat_seaperch.png — 995fe8dad77bb95e1624d2b28b372db1cb9bff8042200760e2f7bba82ed7c5ba
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/087_gnomefish.png — 74371dd2d94ef2faa2b34dc9ada4a8204d57a5bad293199bdc44d44ecc1bf2eb
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/088_japanese_bluefish.png — a271b05a7c55e07c4050f019b930c311c1646afad45fe5f0ff4a0e4921eb85a7
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/089_silvereye.png — 9aba16ce90f9405be96cdd95c46c2a0646cf32d8d854b13ee9b0165d428f02fb
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/090_red_tilefish.png — 3258641d42d58b9c9a0a8a54b42a7cc26368431ec14c119e61d05fda3f666144
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/091_golden_threadfin_bream.png — ae404912ffa847aec91971653d48f68fd8c478f0b5de3269df08206aaf05fc5c
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/092_pacific_cod.png — e7d7d69e375e4fdd09b3f0165347341a6dd95abf90177ccb6034d2c25ddd4329
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/093_alaska_pollock.png — 0a41ee7bd981736cb42f671b9f0ccbd2021380197d1810ed97c5987e438d57f0
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/094_okhotsk_atka_mackerel.png — 5b0c5704a24ba34fdcd1e0a047c4dbd609edfaba1a8002a2c6d3006fb25399de
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/095_yellow_goosefish.png — 6c75960b4a9f8c57f71361615753cb621a41c0f4270e0a627eccf324a2286422
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/096_bigfin_reef_squid.png — b760801cccb406e66d94b83a4ee99a1f5f3dc0981946c21b0da0b4cf41d79c72
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/097_japanese_flying_squid.png — 275b03cbc1911926b331051a6c5c29f19c4d209fda6a0f9f8dad7f380c339e80
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/098_common_octopus.png — 85c0dabb7cf30753fe6a278b2e2846eb3bfdb6a736abbcf1713e7d78e2ed6261
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/099_japanese_spiny_lobster.png — e6b0e46b19d2e50740eae1f08b0f7057a3b287f46cd0b601f2252039813dff4c
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/100_snow_crab.png — 3651e8518ad954f06b4cca006f95ea0eb71c59b5170fdf6f739d793e81a5bc0f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/101_blue_whale.png — 1eb5cd714e2c06bb2f6602c8699025a7769d327ebfbe34891749333eb0288974
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/102_fin_whale.png — f029d7510a7ab7254a4e812d1777d65548583d2d69cf0c9656929b07d24e03b9
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/103_humpback_whale.png — 579b681807ebd51e9d05847e87850fadb1337442e36ed6467dc5089e6925ea1c
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/104_sperm_whale.png — 316a0a223dea084b6387c987b6114263ceba33fc9f129cc86ad56b86d2798bb8
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/105_common_minke_whale.png — e31c6f2128731a54b6ce89381a4248dbbd46796f218297a85fe731ad34960353
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/106_orca.png — a354e89f75b8570c82706ae688085c4a60ea2e40018711a54a5a8c047ddde27a
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/107_common_bottlenose_dolphin.png — 3b5473bd313f57d681d9f147ff5bcbd41f14cd46a5a7f314c6cc882ce8fcd049
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/108_dalls_porpoise.png — 5a5bfd7ed0744381531f83dd60d16a3d267270d72d7c13edb62527d3c8defada
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/109_beluga.png — 39af66b4b66e9eb6bf3626ec3b984cfd9386c1077988a1e95cc26ce2b5314f8b
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/110_gray_whale.png — 53e07ed9bb6e176f188a06427824e3b32046d84ec0e03e931a773497a623d3f2
+Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/111_great_white_shark.png — f073ec96c0afc6d47e63d11d205459aa1ab4ac4c0582dd6d953bfb49462ccc8f
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/112_whale_shark.png — 29d7d2dc79687fecaebefe1121769ffb0de8c969c636eccd2a7f9da85f167a9e
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/113_basking_shark.png — 2e257e7c6707de767ad3023e93c5dd9d33ff4f42649e1789ec8b9b32d01c5971
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/114_tiger_shark.png — f4120c87ced4d8a8601a2a81d963fe01531d95239a6936472557db8abcea61db
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/115_blue_shark.png — c72ecadcbb58175823cce2f34247e7eb081053abd56882fcdb647896e4ecf5c7
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/116_shortfin_mako.png — e3ead27de674e488b1c706b281964cc17987f5798e478ba54919a709de07aac4
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/117_scalloped_hammerhead.png — 9e326e0f531dcfcc2d2fa494a7342eaac2c240c83b25851d90030f22c4e9cc0d
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/118_common_thresher.png — 05813c6f183fadbcbe7baba33aea2555d25be0f71973b6d583bacf63fc99eaab
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/119_goblin_shark.png — 69e71ae00cb437710761782319f069f06db0e0e8610d360005a807c8657a4820
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/120_frilled_shark.png — 8a97f633a88102a1089ddccf4ad1ca722411061b072a6549ef13a257e726977f
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/121_greenland_shark.png — 7e0db819f5cf4c278f2ac06a2e5e09ca35824aa8c6ff7ae36d346ff973c8a0a1
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/122_japanese_bullhead_shark.png — 49960493f0e5162b5402606e14fb5b80d055fa4043c937e84e24830eed45ba6d
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/species/123_reef_manta_ray.png — 237e8cd78d7abdb2d420f559e3164ac1096699a214e1a189ab4ba03606975952
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/124_japanese_eel.png — f3702ab3fc33ade0f985a125c2ad7d23a1e0acaa24684d0dafda3d95f2ea3b3a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/125_atlantic_salmon.png — 60405440de86d7c15312ae604e07dc80b8858a1736a663afc92ad353e93be8a0
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/126_chum_salmon.png — 8a7429cea90294702e4fb3181e48bdd38a3e41fac4744f3abc8e99b8d1e7f718
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/127_sockeye_salmon.png — 61d3e893b3efdf0edd2a364599990be81a832ee638439a96284c5197e4af25be
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/128_coho_salmon.png — caeed023fdffdc4e5af729b24f83001301d894702cbdbcc725a5a51c40ddc89e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/129_chinook_salmon.png — dc2b0e16b1dd8fc254ab965d1086fa5fc1f9dcb5d616bbe349d16a71e0fcc4eb
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/130_pink_salmon.png — 14086853f6a70d5e82339a30c9f8f28fb9d68a87ba4275c1fd98bb6d446ef9ee
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/131_masu_salmon.png — a155eacb038381b4d82af130fa9735d1dd8ee8bca965da53139d865f1b791042
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/132_rainbow_trout.png — af97ebc5598d92f4b9ed628b62c1404a83da26d5074ae9fa9ac02cf0c2d9ca9f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/133_atlantic_bluefin_tuna.png — 152de7436c9650731956887f94b2a6c06499c56575ca801a5d0e0ee25c837cb7
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/134_southern_bluefin_tuna.png — 89eecce06e77528097dffd3a9ac2460dfff4c086295c0e35b6a89c5379e8787f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/135_longtail_tuna.png — c16d24337661b081e710a4530accc277cfebfb791423ff9f5048464cc5e94767
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/136_blackfin_tuna.png — f5329479cecb568f5dd7b560e5985e2ee6fa3adf7beaf52a205b6ae339dde6a4
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/137_atlantic_mackerel.png — 81a829db3645032796e0105b31adfae15a3378979a3718d987b4afcebfee76c9
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/138_pacific_herring.png — 00fdba811dbdbe44aa65b5949856bb7b03ae37bc4e92d13aaabd9291ffcb8b51
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/139_narrow_barred_spanish_mackerel.png — cff8e95fcfce2b63bfdec7a3187fd37f38b66600b5ea44cf9a5f18405c75a452
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/140_wahoo.png — 42bcf39936dadf3aeabfdb9392559db844b6f9900aadc1736ab4c9d308a38815
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/141_chilean_jack_mackerel.png — 510f45974473e3dca293ed4fa8d27a706dc8f26dc4a16c5d091bff63b018db7a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/142_capelin.png — 02d8250b843962811f682d52204289edfde542716773deef505421df6731381e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/143_pacific_halibut.png — 1f18a047ce89e878f6a51362011103b6aa428fcc632ea06be3be3c6c58e93d1e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/144_atlantic_halibut.png — 9bd86d518080a5f3cccb9c59d49eceed6b71683b78b019c46b6cf54454f946c3
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/145_greenland_halibut.png — 7ef88731e2010c2045082324708d101baea9c31adbc82a20c86fa986814fbc8f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/146_barfin_flounder.png — 005e9d445212c8a32f3ec4d7aa7277cb1b43455b361944bf31efe2eda072c3e1
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/147_spotted_halibut.png — fb04f80f250eda16cbb7e92fc23a95a48cbb93b63d4a218d1a583e912a5cda45
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/148_atlantic_cod.png — 57d6a37dda0e73c07d0fe01a0bac74c3fd84245b176378e6d40969f8953b9a50
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/149_patagonian_toothfish.png — f80f4fdf1428a87079f143b2068c600dcb77fdcaab0384281bf7b5fae11a9a1d
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/150_sablefish.png — 5b2dbf6720ee1f7830fec93919ea0e19ba050d98166d94915aa945b85cd8dfe1
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/151_broadbanded_thornyhead.png — e97c65d4a28ded88e68678d26f5bbaf95e445b4e0981f3fefba14b37a7ab2832
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/152_angler.png — 8a27047bb036e9455ff3d6578d74ab775e314d9d9f5268efc4cab876069c3487
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/153_american_anglerfish.png — fe88295691e73fd126ac51a0ad90c18bffbfa5ce112790d95114539cb42feebd
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/154_giant_oarfish.png — 6a1e7f8ad6d0679d5f6e10f0c14c419465e88ed6a0f4fb1b79ab7622280c13a8
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/155_west_indian_ocean_coelacanth.png — ac2c7db09326d7c9e40028409c2a6e1c31c8c77dfe4b3e7cf7ec2c2aeb8bc4d8
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/156_common_fangtooth.png — e301a506ced105658fadec41bfa8f7a51830f85ae20c7fabe0d9e05105fc659e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/157_humpback_anglerfish.png — a78f1012c04a5a54613fb480019fc2295e850d54dedaf63af8208099d87d301e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/158_sloanes_viperfish.png — f50b301405c2f0c1cb1f2481cfcf522c7fb6e05f9a5be1e49e34f8529f7c4331
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/159_orange_roughy.png — f10b546813f015d8f3728381a66cde994d4a740fb567bd2c6cec8b163b065162
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/160_giant_isopod.png — 1ed3963032669d8036da21d0f800d947c11c6b1db45c74742a145ac0cc4288e4
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/161_giant_squid.png — 2f4baf202c578b6e62057d847fcb4d68520277f2ccf3e23ee13a30ab6923bee3
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/162_northern_sea_urchin.png — 0430c5dfb1ace70f263b11f5cb2c8bfdbcd0adbe5b0413f234b0849363ee71de
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/163_short_spined_sea_urchin.png — a1181e7ab65ae63eb0fdff429272efd7e1e921815eda605f41e78d329c895c10
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/164_japanese_short_spined_sea_urchin.png — 97e04b90d14205d173eab139f56d05f62adf10c2c502b9d3840b899a6c170ad5
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/165_purple_sea_urchin.png — a4ca0f19a8196fb39ffcad16544e7d1591022ff72fdd957f95f83e5414024ccb
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/166_japanese_scallop.png — 95bf4b7a195e7c8d6df60046d1fe909551fb34fdd35c847084817b02dc554eac
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/167_whitespotted_conger.png — 49a600a7123dcd72a53d0427bec2ffe352f5967d80bbd2392a79dde17a9ff67b
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/168_purple_clam.png — 1edc1e967227bebb2aeb7a2ec45a3f14b3aa87b5c6321ad2623dfd583e0d082b
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/169_sakhalin_surf_clam.png — 8d01f81af2be0c46f22a565c0c4ec8d4ab85df03c405c417233c13b2d78682b2
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/170_pacific_geoduck.png — 8d4c4e3ae200045e6a7d118357859961bab48728a56c68927556df704c9f8bba
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/171_japanese_geoduck.png — 146f3a489dd27a1d5cd98afaa233e02545d5c5a347047f50199d1e1666888cf5
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/172_ark_shell.png — 6732207c580a68fd292f367010db6676635276b181572ed2d43e388c2e84f14f
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/173_japanese_cockle.png — c5edf986c07f298b4ea9271614a6ee3e1a8f329703b54ca239f1f5e83b78fa7e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/174_chinese_trough_shell.png — 308ae14cc705f32692c6bc331db87d11daca9f1c09efbf9586f2ea68ac5d23d6
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/175_common_orient_clam.png — c3ca03d75f7bbef19adcb1a89f15412c8100d5a76ccfbcc529a1e1727c983dba
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/176_manila_clam.png — f604b4df89b2a2ecac270c5c47715839e2dc617a8fc098060bae91db8a4176e0
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/177_disk_abalone.png — dc0a0420c26dc94c0b66f06c27dcf88d0e3f01dd21bb307468f84f04c2326438
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/178_giant_abalone.png — 8ae0a4ab644eb8d7c400dd12e006c3083dd67f681947eb8e2dc5da01b8e5fac6
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/179_japanese_turban_shell.png — 7f7243e317890c856ee0665f10d1ebcf8218ed22cd9e942717ec7ac225d59145
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/180_ezo_neptune_whelk.png — 113620a150c9c73394238cfc2c8d991199606a335eeef667193b030189a1fd77
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/181_alaskan_pink_shrimp.png — 95afa13efe0ee0e54aa6f99ab37e62ae45219376bb451c69a5b3c30d249da779
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/182_humpback_shrimp.png — af8e185a01583d7f306e14e2c0082e54cd70e62586a862e562aed7c0747afe42
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/183_botan_shrimp.png — c4765c9e70618541db3fd6c7e2ae48cb7cf21f12444e86818cdf27b55d8309ce
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/184_kuruma_prawn.png — c3f7126fd44a017dd90a19e05eb0459e4a0427f1c31c933a760e06a877436a96
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/185_giant_tiger_prawn.png — 2b40edf349d1ed527c9e9d42a9ebdf49cb97d9dde0be90ff1f34c2fcfd73b54a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/186_whiteleg_shrimp.png — 50e93f436ecd82f53d5bdde2b1effbae11631e4bbf03ba6067d4cf746a5a105a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/187_red_king_crab.png — e4ae7e511bc6e5d770129bce5da6269eea3cbc2761edd786046201aca7e2106a
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/188_horsehair_crab.png — d312fb602dcb22b361b3a44bc4d5ad0dda7b9c23899412f2ee44c701046d8af9
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/189_red_snow_crab.png — b145c7dfa27d443796ce336a5dc6b1c59908a7d8ad919329019b7e36a9f70764
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/190_japanese_blue_crab.png — 83b122f31df9fd83723559b916fd5f1d259956d3064e1d8365b9734f91c1550e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/191_hanasaki_crab.png — 4c6394de732ecef073cd3ab25426ae155fc1c5b769f5449242dd9cbedcdbe694
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/192_golden_cuttlefish.png — df97d5d07be2b8ca9f9e9d75919595031359ad96308c79fe6ff9493359693ca0
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/193_kisslip_cuttlefish.png — 92a52126d007cb24ff8a3cfcca5ac37d20634e6c97df4ac7b32c4d6db5596bbd
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/194_humboldt_squid.png — 051bf39579220e96db48c28eaa630fa4ed3073d67314885e022340b251a11344
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/195_spear_squid.png — ac6f4916701bea2484f9d4077deb04ce3c82f03b9c409ada6dd439706ff1dc6e
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/196_swordtip_squid.png — 5601d9b78b63d4408d3983b8efb7b0bc9f38005422ca9c699decc09f308a6490
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/197_giant_pacific_octopus.png — b8d5bf82a13c41076ab60ba9b6b9d675a7adf319a1661ef286123e3adffb2571
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/198_common_octopus.png — d5281c343f500fdd971e92da2f41aac1dff4c7d8e2ef5271f3a36607bdf9ce80
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/199_japanese_sea_cucumber.png — 02a0483e746c45c6c90b1038ded0d8c51f43bfe5372ec15e842a4c38cd577406
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/200_sea_pineapple.png — 4193eedbcede85cfada21d234ba850529d8bd43e9238a1fad2afcdacc5493914
+Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
+Creator: User-provided artwork; original creator not specified in the supplied pack
+Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
+assets/encyclopedia2d_pixel/species/201_otodus_megalodon.png — cbb63934943f2520b514c622333a2822e4daef89c6063cd909b87097b3f21685
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/202_dactylioceras_commune.png — 4f1f3ddb945ce863517937726a47cb2fdbe30f6df43f6c2a570775bb1808447e
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/203_clione_limacina.png — 85d4880730a99a2d8827542c5690c0288980ac14ef38c02e12fa69cce08bd469
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/204_aurelia_aurita.png — 07f903511f695b11554db1f808ea87e64890752438a1b43b6f44f0862b19e84f
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/205_chelonia_mydas.png — c5f14e00dbd9427e5e69b4dd49cc8532356a5a32a185d91be8a32166d18ea877
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/206_mola_mola.png — 9338c4ef56305e60552a9d517d9f53c89f4b3515a69be71d251b1c34c1cb10f5
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/207_hypselodoris_festiva.png — ce6025dff23e5e6baf0fa295faa669b4931fd58932a9e9f76ba92853d033b9e7
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/208_gymnothorax_kidako.png — 5bd43a02c628b3f22718d2a702463cdb3e579f22348ead65aaaae07616732433
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/209_sphyraena_barracuda.png — 93572311742d26b9739aee298464e3c5bdfc14a25c2c8f454804080341b9627f
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/210_hapalochlaena_lunulata.png — 2261bc05f7bc7c47e9bcfaf36349ffab33d7599091967f00eeb89cceb4b6a105
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/211_pseudocarcinus_gigas.png — a3ffb79c2edd4b9daf21370273ddc5ed7e228cf5f4e675f0e02af14ae24f55a8
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/212_mytilus_galloprovincialis.png — db5edbf307b1b29f4ac939e037d660f5d5e10b779822a427e121015f0c205226
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/213_magallana_gigas.png — 4c34d14f1120cf3e729b727e64e29a4647e3af91e30e61096ea03a9055743257
+Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+assets/encyclopedia2d_pixel/species/214_helicoprion.png — 7ee7969298658d6e871eea832c7716ae7dfe954d12fe6b2680a46d6847dbd322
+Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Creator: AI-generated artwork directed by the user
+Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+assets/encyclopedia2d_pixel/sheets/sheet_01.png — be9e1616435163748e9f55b7e3036bde361127f04a837d6811a77b7bf5f729f0
+assets/encyclopedia2d_pixel/sheets/sheet_02.png — a5b7ff5211f2168ef2032a6af6f88ec06f53262695c4564149cfdf8b22afa13a
+assets/encyclopedia2d_pixel/sheets/sheet_03.png — be117684ec6ffd8d292f89e89d81bf366b8724ba2c9183f23bf2ae867788bd52
+assets/encyclopedia2d_pixel/sheets/sheet_04.png — d3db8ddcdb7b45d1a2717d2e8d942b0964007ea652bf6c3c9e19df734b205884
+assets/encyclopedia2d_pixel/sheets/sheet_05.png — 900446f8b66f4077da3f3d9918fb16eb6d4cdf85e7b34ca389d88140a9317cdf
+assets/encyclopedia2d_pixel/sheets/sheet_06.png — 52e026817cf2e0a7956cff24a4d78c9cfeca2dc1d8c0125a61688d81633ed14f
+assets/encyclopedia2d_pixel/sheets/sheet_07.png — b6f21d2ec9383f90d648c916ff516f044475b12c355a8f44dd394f4b4db1a44f
+assets/encyclopedia2d_pixel/sheets/sheet_08.png — 186f4c1fb3864f10798514a3a816c6fa342a0f4adc3a771f6f829081e8f89551
+assets/encyclopedia2d_pixel/sheets/sheet_09.png — 9184bff6c517235494f16470634821de913354385ce314bd3b0f0c8d07d66c34
+assets/encyclopedia2d_pixel/sheets/sheet_10.png — 0400e20baf995f374da829bffca79f8f2eb82edabe68b9fa20514f3323b379d3
 
 INFORMATION SOURCES / 学名照合データ
 
@@ -2005,6 +3245,16 @@ WoRMS Editorial Board (2026). World Register of Marine Species. Available from h
 CC BY under the provider's terms of use; see the linked policy. A license version is not inferred from an unspecified CC BY label.
 https://www.marinespecies.org/about.php
 Names and marine/accepted-status checks for 200 species only; not a redistribution of the entire database. No WoRMS images are used. Descriptions and game size settings are project text/configuration, not copied species descriptions.
+
+Froese, R. and D. Pauly. Editors. 2026. FishBase. www.fishbase.org, version (06/2026). Accessed 2026-12-13. Per-species pages and data-reference IDs are listed in the ecology source dialogs and src/data/speciesDetails.json.
+CC BY-NC 4.0, as stated on the official copyright page. Noncommercial use with source-page backlinks and original reference numbers where available. Images have separate rights; no FishBase images or article paragraphs are added here.
+https://www.fishbase.se/
+Selected factual size, published mass and distribution references for the species guide; independently written short bilingual descriptions and observation prompts. Missing or questionable values are not guessed. Game settings and save records are separate.
+
+Palomares, M.L.D. and D. Pauly. Editors. 2026. SeaLifeBase. www.sealifebase.org, version (06/2026). Accessed 2026-12-13. Per-species pages and data-reference IDs are listed in the ecology source dialogs and src/data/speciesDetails.json.
+CC BY-NC 4.0, as stated on the official mirror copyright page. Noncommercial use with source-page backlinks and original reference numbers where available. Images have separate rights; no SeaLifeBase images or article paragraphs are added here.
+https://sealifebase.nrm.se/search.php
+Selected factual measurements and habitat references for marine invertebrates. Primary government, aquarium, museum and NOAA sources supplement or replace uncertain database entries; their exact links remain in the species records.
 
 SOFTWARE / ソフトウェア（著作権表示と全文）
 
