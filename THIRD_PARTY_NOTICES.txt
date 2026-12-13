@@ -2136,8 +2136,8 @@ Source SHA-256: fe5c29ef29cf298b30a4f72e28f2dc7170719459621b4dd8772cf59b25d536d2
 PROVIDED 2D PIXEL ART / 利用者提供のドット絵
 User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
 User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
-Integrated and published in SakanaZukan at the user’s explicit request on 2026-12-13. No separate reuse license is granted by this project; not CC0. No warranty of exclusive copyright in AI-generated material.
-Six stage backgrounds newly generated in pixel-art style. Other supplied PNG bytes unchanged; runtime scaling, mirroring, opacity, frame selection and positioning only.
+Integrated for use and publication in SakanaZukan at the user’s request, including three spot-selection scenes generated on 2026-12-14. No separate reuse license granted by this project; not CC0. No warranty of exclusive copyright in AI-generated material.
+Six stage backgrounds and three spot-selection previews independently generated. Other supplied PNG bytes unchanged; runtime scaling, mirroring, opacity, frame selection and positioning only.
 assets/pixel2d/backgrounds/tropical_pier.png — 2fc63da8e270d9431bfc3f469190490e084f5e5f385ae665830e2145168cee3c
 Source: User-provided SakanaZukan_2D_pixel_pack, 2026-12-12
 Creator: User-provided AI-generated artwork (as described in ASSET_GUIDE.md)
@@ -2365,6 +2365,15 @@ Source: User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12
 Creator: User-provided artwork; original creator not specified in the supplied pack
 assets/pixel2d/backgrounds/stage_offshore_boat.png — 6172c621a6d8ed9cbbfe9f6cc748d57efcdbd542eb38f99b519e26462453874e
 Source: Built-in image_gen, independently generated for SakanaZukan, 2026-12-13
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/previews/spot_diving_rocky.png — 7a3c0560af09f122bdb8a8e35628b1636d82d429d15e04e5ed454c20b98e2779
+Source: Independently generated using built-in image_gen at the user’s request, 2026-12-14
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/previews/spot_deep_abyss.png — ee92a6291a820b9cfef074708dfbd05ce551a1981d5726ccd4d85b24bc0ad135
+Source: Independently generated using built-in image_gen at the user’s request, 2026-12-14
+Creator: AI-generated artwork directed by the user
+assets/pixel2d/previews/spot_offshore_open_ocean.png — eb72ce2a4a0dc603aae85014ec808ec2a3e0b6cfc08d1dd9e25b134b349bbe73
+Source: Independently generated using built-in image_gen at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
 
 ENCYCLOPEDIA PIXEL ART / 図鑑のドット絵
