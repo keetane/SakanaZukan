@@ -2370,7 +2370,7 @@ Creator: AI-generated artwork directed by the user
 ENCYCLOPEDIA PIXEL ART / 図鑑のドット絵
 User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
 User-provided artwork; original creator not specified in the supplied pack
-Provided or generated for SakanaZukan and published at the user’s explicit request on 2026-12-13. Original reuse terms of supplied artwork were not specified; this project grants no separate reuse license. Not CC0.
+Provided or generated for SakanaZukan at the user’s request. Face-forward images were adopted for inclusion and publication on 2026-12-14. Original supplied reuse terms were not specified. This project grants no separate reuse license; not CC0.
 Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
 assets/encyclopedia2d_pixel/species/001_northern_pacific_sea_star.png — 5a13151998ee12e51b2be226842a37b5eab61b312e4cb71e32e436c3a2124b7f
 Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
@@ -2812,54 +2812,54 @@ assets/encyclopedia2d_pixel/species/110_gray_whale.png — 53e07ed9bb6e176f188a0
 Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
 Creator: AI-generated artwork directed by the user
 Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/111_great_white_shark.png — f073ec96c0afc6d47e63d11d205459aa1ab4ac4c0582dd6d953bfb49462ccc8f
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+assets/encyclopedia2d_pixel/species/111_great_white_shark.png — e625631b98184af12452449ced6363fea989acaab975900e4257ed8376e2d706
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/112_whale_shark.png — 29d7d2dc79687fecaebefe1121769ffb0de8c969c636eccd2a7f9da85f167a9e
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/112_whale_shark.png — 602316e42e38b8ccfbf1ae8ad9979e74df343ea02163f09841c82b8c5896499e
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/113_basking_shark.png — 2e257e7c6707de767ad3023e93c5dd9d33ff4f42649e1789ec8b9b32d01c5971
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/113_basking_shark.png — f127b67d57eb51907328e5cdf876d095ecbb37aae0dfb970198c466d3e7bd1d6
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/114_tiger_shark.png — f4120c87ced4d8a8601a2a81d963fe01531d95239a6936472557db8abcea61db
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/114_tiger_shark.png — 3ba336b10faf02bc81a017bd83638caf435650df538c028c55af349e3080a247
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/115_blue_shark.png — c72ecadcbb58175823cce2f34247e7eb081053abd56882fcdb647896e4ecf5c7
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/115_blue_shark.png — ed9bdd747d9982dfd666868ed662fea328007bee8de406c2a73c7c36814b45aa
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/116_shortfin_mako.png — e3ead27de674e488b1c706b281964cc17987f5798e478ba54919a709de07aac4
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/116_shortfin_mako.png — f5af7cb6bb511a00b0617a1a764f1a07edecf02dba5834e840d78907032cc86c
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
 assets/encyclopedia2d_pixel/species/117_scalloped_hammerhead.png — 9e326e0f531dcfcc2d2fa494a7342eaac2c240c83b25851d90030f22c4e9cc0d
 Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
 Creator: User-provided artwork; original creator not specified in the supplied pack
 Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
-assets/encyclopedia2d_pixel/species/118_common_thresher.png — 05813c6f183fadbcbe7baba33aea2555d25be0f71973b6d583bacf63fc99eaab
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+assets/encyclopedia2d_pixel/species/118_common_thresher.png — 4de0f152676b13efef271108887ba82feb6adba9b30def3a54fb1188626efe16
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/119_goblin_shark.png — 69e71ae00cb437710761782319f069f06db0e0e8610d360005a807c8657a4820
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/119_goblin_shark.png — ecd3cbaded7ed0ecb2864a43a7bc58d9098441ae1dd995c453e104a53863f756
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/120_frilled_shark.png — 8a97f633a88102a1089ddccf4ad1ca722411061b072a6549ef13a257e726977f
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/120_frilled_shark.png — 752894750c76bc94d171bcc38f67455e9997095328898cd45494e6bec0c3956c
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/121_greenland_shark.png — 7e0db819f5cf4c278f2ac06a2e5e09ca35824aa8c6ff7ae36d346ff973c8a0a1
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/121_greenland_shark.png — 1055b46f8e0d62af4b68914b0ccd750f940e9f0c9b57509ac182d2cd6fe5e6a2
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
-assets/encyclopedia2d_pixel/species/122_japanese_bullhead_shark.png — 49960493f0e5162b5402606e14fb5b80d055fa4043c937e84e24830eed45ba6d
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
+assets/encyclopedia2d_pixel/species/122_japanese_bullhead_shark.png — 259316323a16bb2503b9d29a099d39c4fd30eeb720b9bfa1d382a182e18b74b9
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
 assets/encyclopedia2d_pixel/species/123_reef_manta_ray.png — 237e8cd78d7abdb2d420f559e3164ac1096699a214e1a189ab4ba03606975952
 Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
 Creator: User-provided artwork; original creator not specified in the supplied pack
@@ -3172,10 +3172,10 @@ assets/encyclopedia2d_pixel/species/200_sea_pineapple.png — 4193eedbcede85cfad
 Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
 Creator: User-provided artwork; original creator not specified in the supplied pack
 Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
-assets/encyclopedia2d_pixel/species/201_otodus_megalodon.png — cbb63934943f2520b514c622333a2822e4daef89c6063cd909b87097b3f21685
-Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+assets/encyclopedia2d_pixel/species/201_otodus_megalodon.png — 5a67021583d41f8f4ebadce9174b26b0d7d8f090d1b759ebf86c7504fc882f96
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
 assets/encyclopedia2d_pixel/species/202_dactylioceras_commune.png — 4f1f3ddb945ce863517937726a47cb2fdbe30f6df43f6c2a570775bb1808447e
 Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
 Creator: AI-generated artwork directed by the user
@@ -3224,10 +3224,10 @@ assets/encyclopedia2d_pixel/species/213_magallana_gigas.png — 4c34d14f1120cf3e
 Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
 Creator: AI-generated artwork directed by the user
 Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
-assets/encyclopedia2d_pixel/species/214_helicoprion.png — 7ee7969298658d6e871eea832c7716ae7dfe954d12fe6b2680a46d6847dbd322
-Source: Individually generated front-three-quarter sprite for SakanaZukan using built-in image_gen, 2026-12-13
+assets/encyclopedia2d_pixel/species/214_helicoprion.png — 8671e3d1af609db6c1d9b5805975e71b5cefe0164c47a0f7dae3fd8f725fff43
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without raster cropping, with transparent padding. Display removes only empty space, keeping a two-pixel inset around the full silhouette.
+Changes: Face-forward composition with a large near-camera head and foreshortened torso. Entire generated canvas scaled by nearest-neighbour into a transparent 320-pixel canvas; display framing fits all alpha bounds with a two-source-pixel margin.
 assets/encyclopedia2d_pixel/sheets/sheet_01.png — be9e1616435163748e9f55b7e3036bde361127f04a837d6811a77b7bf5f729f0
 assets/encyclopedia2d_pixel/sheets/sheet_02.png — a5b7ff5211f2168ef2032a6af6f88ec06f53262695c4564149cfdf8b22afa13a
 assets/encyclopedia2d_pixel/sheets/sheet_03.png — be117684ec6ffd8d292f89e89d81bf366b8724ba2c9183f23bf2ae867788bd52
