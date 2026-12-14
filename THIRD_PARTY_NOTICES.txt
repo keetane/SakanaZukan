@@ -2781,46 +2781,46 @@ assets/encyclopedia2d_pixel/species/100_snow_crab.png — 3651e8518ad954f06b4cca
 Source: User-provided SakanaZukan_2D_pixel_encyclopedia_assets_for_Codex, 2026-12-12
 Creator: User-provided artwork; original creator not specified in the supplied pack
 Changes: Supplied individual PNG and source-sheet bytes unchanged. Corrected per-species source-sheet display windows, clipping of neighboring cells, transparent display padding and scaling only.
-assets/encyclopedia2d_pixel/species/101_blue_whale.png — 1eb5cd714e2c06bb2f6602c8699025a7769d327ebfbe34891749333eb0288974
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+assets/encyclopedia2d_pixel/species/101_blue_whale.png — 6327ba552007262c54834f446081965dc2c5351468500099cda536aaf44baf78
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/102_fin_whale.png — f029d7510a7ab7254a4e812d1777d65548583d2d69cf0c9656929b07d24e03b9
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/102_fin_whale.png — abdd08fd113e57b4156eebe675ed3ef2809f6500783977bb137555c65ad9e9e5
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/103_humpback_whale.png — 579b681807ebd51e9d05847e87850fadb1337442e36ed6467dc5089e6925ea1c
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/103_humpback_whale.png — 8ea91a135077f37681f0592ddb7303f0f26ec4198b7d82ee6a54d3f40467aa3f
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/104_sperm_whale.png — 316a0a223dea084b6387c987b6114263ceba33fc9f129cc86ad56b86d2798bb8
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/104_sperm_whale.png — a3574fd78ca5e2aece95f5e3df4716def0f8338c1587b8f3a6bd24c953363b8b
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/105_common_minke_whale.png — e31c6f2128731a54b6ce89381a4248dbbd46796f218297a85fe731ad34960353
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/105_common_minke_whale.png — 3da0b44babf38a84d271686bd6675d96a179af55b62e30d9ecc22890a4e992c8
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/106_orca.png — a354e89f75b8570c82706ae688085c4a60ea2e40018711a54a5a8c047ddde27a
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/106_orca.png — ed888aa4f75255339c5dfe6b32de3946c154da843e76db25b78411b99de46080
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/107_common_bottlenose_dolphin.png — 3b5473bd313f57d681d9f147ff5bcbd41f14cd46a5a7f314c6cc882ce8fcd049
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/107_common_bottlenose_dolphin.png — 48ed1c0043187cd81f66e4c57d440023cee0ff9eee3df54016f3892b2f1d6a22
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/108_dalls_porpoise.png — 5a5bfd7ed0744381531f83dd60d16a3d267270d72d7c13edb62527d3c8defada
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/108_dalls_porpoise.png — dde6814a065bd29b01a19f1e1512117077169089b5fa13699f5ddbca3a5a0496
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/109_beluga.png — 39af66b4b66e9eb6bf3626ec3b984cfd9386c1077988a1e95cc26ce2b5314f8b
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/109_beluga.png — 274ec5d59747792a074d97c5abfeb9b2842ebccf84bc1a79d6ff1d2a9b68399a
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
-assets/encyclopedia2d_pixel/species/110_gray_whale.png — 53e07ed9bb6e176f188a06427824e3b32046d84ec0e03e931a773497a623d3f2
-Source: built-in image_gen, existing three-quarter-angle sprite re-adopted at the user’s request, 2026-12-13
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
+assets/encyclopedia2d_pixel/species/110_gray_whale.png — 703ab129e828e98cf34785096a0806a0b1c1a4475b8ae07f90d99efee9003c24
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete existing diagonal animal PNG preserved byte-for-byte; display window fits all nontransparent pixels with a two-source-pixel margin.
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
 assets/encyclopedia2d_pixel/species/111_great_white_shark.png — e625631b98184af12452449ced6363fea989acaab975900e4257ed8376e2d706
 Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
@@ -3201,10 +3201,10 @@ assets/encyclopedia2d_pixel/species/205_chelonia_mydas.png — c5f14e00dbd9427e5
 Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
 Creator: AI-generated artwork directed by the user
 Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
-assets/encyclopedia2d_pixel/species/206_mola_mola.png — 9338c4ef56305e60552a9d517d9f53c89f4b3515a69be71d251b1c34c1cb10f5
-Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
+assets/encyclopedia2d_pixel/species/206_mola_mola.png — bf07074253adaeab6c3cdc1bbc459775d5cd4213b4072240afcdcde11d195676
+Source: Individually generated face-forward sprite using built-in image_gen; adopted at the user’s request, 2026-12-14
 Creator: AI-generated artwork directed by the user
-Changes: Complete generated canvas scaled without cropping; transparent padding added to 320 x 320 PNG. Not extracted from a sprite sheet.
+Changes: Enlarged near-camera face and foreshortened body. Native generated PNG bytes and alpha preserved without raster resizing, cropping or repainting. Runtime display window contains the complete visible silhouette (alpha at least 2/255) with a two-source-pixel margin; only barely visible alpha=1 background residue is outside the display window. Original alpha bytes are unchanged.
 assets/encyclopedia2d_pixel/species/207_hypselodoris_festiva.png — ce6025dff23e5e6baf0fa295faa669b4931fd58932a9e9f76ba92853d033b9e7
 Source: Individually generated for SakanaZukan using built-in image_gen, 2026-12-13
 Creator: AI-generated artwork directed by the user
