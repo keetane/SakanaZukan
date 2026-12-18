@@ -1,0 +1,634 @@
+{
+  "source": "User-provided SakanaZukan_2D_pixel_pack, 2026-12-12",
+  "creator": "User-provided AI-generated artwork (as described in ASSET_GUIDE.md)",
+  "rights": "Integrated for use and publication in SakanaZukan at the user’s request, including three spot-selection scenes generated on 2026-12-14. No separate reuse license granted by this project; not CC0. No warranty of exclusive copyright in AI-generated material.",
+  "license": "UNLICENSED",
+  "changes": "Six stage backgrounds and three spot-selection previews independently generated. Other supplied PNG bytes unchanged; runtime scaling, mirroring, opacity, frame selection and positioning only.",
+  "files": [
+    {
+      "path": "assets/pixel2d/backgrounds/tropical_pier.png",
+      "sha256": "2fc63da8e270d9431bfc3f469190490e084f5e5f385ae665830e2145168cee3c",
+      "bytes": 1676487,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "assets/pixel2d/characters/cast_00.png",
+      "sha256": "e8524bc4be4129922538f4c4982d6e772b7cf1424f9aad705783b0540d355453",
+      "bytes": 6906,
+      "width": 87,
+      "height": 80
+    },
+    {
+      "path": "assets/pixel2d/characters/cast_01.png",
+      "sha256": "00a29ed19fb6a4a155435cfe77063c9823f2247ec4546f4affc345955d3f8879",
+      "bytes": 7073,
+      "width": 87,
+      "height": 80
+    },
+    {
+      "path": "assets/pixel2d/characters/cast_02.png",
+      "sha256": "1eaf93c4141fbdf4ff42bbf1f624376814068234201fb333baf193601594900b",
+      "bytes": 7085,
+      "width": 87,
+      "height": 80
+    },
+    {
+      "path": "assets/pixel2d/characters/cast_sheet.png",
+      "sha256": "bcbf868fcdc8588438a96ad7a1afd067a7b5e402ac3b2c355b8164f09df754b0",
+      "bytes": 20584,
+      "width": 261,
+      "height": 80
+    },
+    {
+      "path": "assets/pixel2d/characters/idle_00.png",
+      "sha256": "2e1b7e96f96b083a86bc192a1dfbe0babb6264799c706f02386bae45e2fe7c1a",
+      "bytes": 6343,
+      "width": 61,
+      "height": 65
+    },
+    {
+      "path": "assets/pixel2d/characters/idle_01.png",
+      "sha256": "f3eee3ddd3fbe902a27e7817e8dfe09ab1df4a2e587b1aca2a8ef25a93fa4d08",
+      "bytes": 5760,
+      "width": 61,
+      "height": 65
+    },
+    {
+      "path": "assets/pixel2d/characters/idle_02.png",
+      "sha256": "b749cbd5355edbd17154cecb33df44f437b601c402db316dc449bdfe0a747471",
+      "bytes": 5758,
+      "width": 61,
+      "height": 65
+    },
+    {
+      "path": "assets/pixel2d/characters/idle_03.png",
+      "sha256": "68324b2c8f75fc0d6619ac41e04853f48087f91cd500c02185e6e6ebbb54dd33",
+      "bytes": 5871,
+      "width": 61,
+      "height": 65
+    },
+    {
+      "path": "assets/pixel2d/characters/idle_sheet.png",
+      "sha256": "ab4177a65924046aad63f1f44af38a9f699e72d1a5a572c073aa3b8a68ce1daf",
+      "bytes": 23070,
+      "width": 244,
+      "height": 65
+    },
+    {
+      "path": "assets/pixel2d/characters/pull_00.png",
+      "sha256": "3aaece5fe7f92e86b7abb3a7d39dc18aa469472c9e4827725516401a9080612e",
+      "bytes": 7021,
+      "width": 62,
+      "height": 71
+    },
+    {
+      "path": "assets/pixel2d/characters/pull_01.png",
+      "sha256": "2baa7a6ef4e537de7ac192d49702665df1f4abf9c4bd340298caccf4c497cbd4",
+      "bytes": 6861,
+      "width": 62,
+      "height": 71
+    },
+    {
+      "path": "assets/pixel2d/characters/pull_02.png",
+      "sha256": "6b33b5871c563187c505459f6ff707b695f40ad4f66f5d558113cd11d0bd0cc9",
+      "bytes": 7326,
+      "width": 62,
+      "height": 71
+    },
+    {
+      "path": "assets/pixel2d/characters/pull_sheet.png",
+      "sha256": "5799600cd3af8297ee06787538a60ac2704159f768ee7b57e4ba0fcfd0662636",
+      "bytes": 20815,
+      "width": 186,
+      "height": 71
+    },
+    {
+      "path": "assets/pixel2d/effects/bubbles_00.png",
+      "sha256": "7b908d848af6aa832f0d9d9b3fd2c4e4cda54cbcc7690f521a751936c7fd2aa2",
+      "bytes": 2061,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "path": "assets/pixel2d/effects/bubbles_01.png",
+      "sha256": "022301463655790276c3a222fa536ef4e34422272e53f0d64ff1363ab310101e",
+      "bytes": 1512,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "path": "assets/pixel2d/effects/bubbles_02.png",
+      "sha256": "e1693129d153c20c0e3b489760ee74abd0f679e8981c45fa16808a278d7a8cd4",
+      "bytes": 1115,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "path": "assets/pixel2d/effects/bubbles_03.png",
+      "sha256": "c52079b8a509977e254a1a21fba05945965dfca71010c262ee6b5131d0641c0a",
+      "bytes": 644,
+      "width": 45,
+      "height": 57
+    },
+    {
+      "path": "assets/pixel2d/effects/bubbles_sheet.png",
+      "sha256": "e39efc77b6408632a4e580c936789d5c33f1d787f6c6ee29452fd65637f15d6e",
+      "bytes": 5067,
+      "width": 180,
+      "height": 57
+    },
+    {
+      "path": "assets/pixel2d/effects/ripple_00.png",
+      "sha256": "3436cf93fa9df9dda8b5f2688fa1d87af5a85cf4016243706cf092c8aa281384",
+      "bytes": 1919,
+      "width": 68,
+      "height": 32
+    },
+    {
+      "path": "assets/pixel2d/effects/ripple_01.png",
+      "sha256": "63157c662500afa197c4e8af69ebc95ac7e302762da9d85f1181b2926c21e3f5",
+      "bytes": 1717,
+      "width": 68,
+      "height": 32
+    },
+    {
+      "path": "assets/pixel2d/effects/ripple_02.png",
+      "sha256": "bb329373937eeed2641d5decb672e3cd3ed822bcc10c37c2dfc8b7bcfc3c0e38",
+      "bytes": 1705,
+      "width": 68,
+      "height": 32
+    },
+    {
+      "path": "assets/pixel2d/effects/ripple_03.png",
+      "sha256": "08796aa48a1363f0203348dcb4ae85863b5895427b59456d2d301f3e4f87b717",
+      "bytes": 1705,
+      "width": 68,
+      "height": 32
+    },
+    {
+      "path": "assets/pixel2d/effects/ripple_sheet.png",
+      "sha256": "1140af0f064472563dbbbf690498b458a8884ced9d478b2467c65dc8ca57623b",
+      "bytes": 6450,
+      "width": 272,
+      "height": 32
+    },
+    {
+      "path": "assets/pixel2d/effects/splash_00.png",
+      "sha256": "f4174ed7f77672f5a2beb658039acea12a9f234791991742826edd3a06bf0cbc",
+      "bytes": 2611,
+      "width": 66,
+      "height": 59
+    },
+    {
+      "path": "assets/pixel2d/effects/splash_01.png",
+      "sha256": "40b01c4c98e57f792c64fec5214d250004cac1adcabc05099a9d76bf1cf41c06",
+      "bytes": 3016,
+      "width": 66,
+      "height": 59
+    },
+    {
+      "path": "assets/pixel2d/effects/splash_02.png",
+      "sha256": "cf12834a0c9e5da1f6ce37f76d052e4b7924fe80e9a0d500ab5aeaa8ff8f98a4",
+      "bytes": 3879,
+      "width": 66,
+      "height": 59
+    },
+    {
+      "path": "assets/pixel2d/effects/splash_03.png",
+      "sha256": "a66d93e15ce0f52df2b62ad55d946cc3118ea3e785f2f51138cae5f94f1f350b",
+      "bytes": 5154,
+      "width": 66,
+      "height": 59
+    },
+    {
+      "path": "assets/pixel2d/effects/splash_sheet.png",
+      "sha256": "b6759da4d7d609e7c0b7f18035712ae2b276f92f7cb841703a37193e491adfc8",
+      "bytes": 14037,
+      "width": 264,
+      "height": 59
+    },
+    {
+      "path": "assets/pixel2d/fish/blue_00.png",
+      "sha256": "5b9b225c755ec1359b55f9d9acb6de32adcfa4fdb1b10a588e583a9f3d481db0",
+      "bytes": 5056,
+      "width": 79,
+      "height": 43
+    },
+    {
+      "path": "assets/pixel2d/fish/blue_01.png",
+      "sha256": "468d6686d1969766f730803194c0c1b278d0b13498d13899ca6e9eee10d50422",
+      "bytes": 4231,
+      "width": 79,
+      "height": 43
+    },
+    {
+      "path": "assets/pixel2d/fish/blue_02.png",
+      "sha256": "3699be45ebef0a1e814490b31264aa6816f4b27ce2dd86948ad63f4f8dc2b5b3",
+      "bytes": 3998,
+      "width": 79,
+      "height": 43
+    },
+    {
+      "path": "assets/pixel2d/fish/blue_sheet.png",
+      "sha256": "940f1779c68349eb63013f4cdc98a5042a41a5b24d2b226421dda24e3da8f5cb",
+      "bytes": 12890,
+      "width": 237,
+      "height": 43
+    },
+    {
+      "path": "assets/pixel2d/fish/flat_00.png",
+      "sha256": "18f6a8376d0c544c7bd7af0d4a15984223d3c7a14c15066894b3ff4cb6beaa44",
+      "bytes": 5512,
+      "width": 80,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/flat_01.png",
+      "sha256": "fba7e2868a9ee8e46027e92eedd7598629c914483c80746171f8f1637610fe0b",
+      "bytes": 4681,
+      "width": 80,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/flat_02.png",
+      "sha256": "a2c678a0c3b9855aa94704767e9870e30cf13ea10d289e1c912f5d48fb579054",
+      "bytes": 4634,
+      "width": 80,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/flat_sheet.png",
+      "sha256": "662ad92e2feb06a7ac8598d77731e0b75d1b28dbb4738c35fd8d57e8fa03626d",
+      "bytes": 14398,
+      "width": 240,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/red_00.png",
+      "sha256": "8d04e2e8976e421916fc440da20043f1ceb6fe46d6ce5fb757441b631cbf56a9",
+      "bytes": 5196,
+      "width": 79,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/red_01.png",
+      "sha256": "5cb66d9aeb2c216710998c918b533fcb10c094e44f5c327e258bfaaf212c2f7b",
+      "bytes": 4188,
+      "width": 79,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/red_02.png",
+      "sha256": "fcb14dd66b1c7d19c9a53e944589e47ff0f56dd666d66caa42e7977afa281509",
+      "bytes": 4224,
+      "width": 79,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/red_sheet.png",
+      "sha256": "d0b21999c250588c884dfe7a2fcb07876c2657c23472d7293d223d8d47d30329",
+      "bytes": 13218,
+      "width": 237,
+      "height": 44
+    },
+    {
+      "path": "assets/pixel2d/fish/shadow.png",
+      "sha256": "49c911bbe5e1b130605912703fc75c5b155d4b11e5dbd28b5df3ee3a6bae0f61",
+      "bytes": 426,
+      "width": 79,
+      "height": 43
+    },
+    {
+      "path": "assets/pixel2d/fish/squid_00.png",
+      "sha256": "58c5efe5775e705140b65483679bd7917b9f32be3bf238a9219c943291db49f3",
+      "bytes": 4240,
+      "width": 75,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/fish/squid_01.png",
+      "sha256": "50cbcbe22faa2f2c1cb6ef2d802c80aab2c3000306f12eac332fbc297a327a94",
+      "bytes": 3453,
+      "width": 75,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/fish/squid_02.png",
+      "sha256": "3b3260d4cd1f4b4f0024f6c081023191758c6c8b0008a6a725e4ad54e810e98e",
+      "bytes": 3023,
+      "width": 75,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/fish/squid_sheet.png",
+      "sha256": "8bdab91da3d8ae4830a23f83e6cdd66741a989a336c3bc6a6ec83716afd2f8c2",
+      "bytes": 10390,
+      "width": 225,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/fish/yellow_00.png",
+      "sha256": "c29a054a3d3413a59692b3d98c744c58992bfdb8f9b12a1622781510f78532f9",
+      "bytes": 5405,
+      "width": 79,
+      "height": 47
+    },
+    {
+      "path": "assets/pixel2d/fish/yellow_01.png",
+      "sha256": "c2863aa7a2631825e2c34ade2a83eb1d987dabd67a145fa05929c51fe2488015",
+      "bytes": 4903,
+      "width": 79,
+      "height": 47
+    },
+    {
+      "path": "assets/pixel2d/fish/yellow_02.png",
+      "sha256": "47b90628aa9f2362dddf2add6459daf2a9b0abc8b2566abd16c6fcbd96a8806e",
+      "bytes": 5006,
+      "width": 79,
+      "height": 47
+    },
+    {
+      "path": "assets/pixel2d/fish/yellow_sheet.png",
+      "sha256": "d3cc1eae9d6493b767c7fce93c2e51aa0104f9ab2e46adf8c550095eccff19fc",
+      "bytes": 14889,
+      "width": 237,
+      "height": 47
+    },
+    {
+      "path": "assets/pixel2d/gear/bobber.png",
+      "sha256": "a0a956a61436b2dd20e24ce799e55bca9c826ce7341b9f1a91950c6c47b2fac4",
+      "bytes": 1574,
+      "width": 20,
+      "height": 27
+    },
+    {
+      "path": "assets/pixel2d/gear/reel_00.png",
+      "sha256": "b0b33a4bba363bc38a5b83c93067d80aa9117c45f4d710968dda1d8822f914c8",
+      "bytes": 2714,
+      "width": 43,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/gear/reel_01.png",
+      "sha256": "878ccc1fdcbe7a5061ee9168f9746ca6425ddf831d8a0e4850ed4911ee8274f5",
+      "bytes": 2480,
+      "width": 43,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/gear/reel_02.png",
+      "sha256": "b191b905a31d4bd221e4fa065d1de3844818284817d2a8c71b6c5a3418ac0d69",
+      "bytes": 2628,
+      "width": 43,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/gear/reel_03.png",
+      "sha256": "4186e006857a96960c34f9d4f5eb7ff3625964775bdd5320d68dfe8f7060f0c2",
+      "bytes": 2603,
+      "width": 43,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/gear/reel_sheet.png",
+      "sha256": "7ea3ab67d3e316eab969991a5f553ed67a212631dc82a995003fb20f86db587e",
+      "bytes": 9833,
+      "width": 172,
+      "height": 37
+    },
+    {
+      "path": "assets/pixel2d/gear/rod.png",
+      "sha256": "86288f015838c9223de15bb7c35cd2d619ec8eb2344479a2c0d8510774391e0e",
+      "bytes": 5216,
+      "width": 58,
+      "height": 51
+    },
+    {
+      "path": "assets/pixel2d/water/wave_strip.png",
+      "sha256": "07791df4629408ca570437dc99f606b9cdf9a174dd6647b588b2e41ed99f904d",
+      "bytes": 28630,
+      "width": 377,
+      "height": 49
+    },
+    {
+      "path": "assets/pixel2d/backgrounds/stage_beach.png",
+      "sha256": "508847055aefa3bcfce7d9bde178262c66c8dfe7bcc2668621151bcacd3ea01f",
+      "bytes": 1447040,
+      "width": 1672,
+      "height": 941,
+      "source": "Built-in image_gen, independently generated for SakanaZukan, 2026-12-13",
+      "creator": "AI-generated artwork directed by the user",
+      "generated": true,
+      "changes": "New independent pixel-art stage background. No raster cropping or painting; game actor and gear are separate runtime sprites.",
+      "generationPrompt": "Use case: stylized-concept. Create ONE production background for a Japanese pixel-art fishing game. WIDE LANDSCAPE 16:9 composition. Genuine hand-placed-looking retro 2D square-pixel art, a consistent coarse grid corresponding to about 480 by 270 logical pixels, crisp hard stair-stepped silhouettes, flat clusters of 3–5 shade colors per material, restrained 64-color palette. NO painterly texture, blur, airbrush, antialiasing, photorealism, glossy 3D, letters, numbers, UI, borders, logos or watermarks. This is a side-on cutaway showing sky and the water column simultaneously. Keep the center and right underwater area largely open for animated fish. No people, fishing rods, fishing lines, hooks, fixed foreground fish or large animals: those are rendered separately by the game. All important composition placements below are fractions of the entire canvas. SUNNY SANDY BEACH. Bright sky with block clouds, far coast at 25% height. Pale warm sand enters from the left edge and slopes down toward the right. A walkable horizontal sand shelf at x=14%, y=28% for the animated angler; leave this spot empty. Cutaway water boundary at y=35%, small pixel wave foam, beautiful turquoise shallows and deeper teal water below, a few rocks and tufts of eelgrass along bottom corners. Keep central underwater zone empty. Entire image uses the same crisp coarse square-pixel grid."
+    },
+    {
+      "path": "assets/pixel2d/backgrounds/stage_deep_sea.png",
+      "sha256": "6c8f2236d0ad9b7aa53d3d2960dca8d0244ec7833d566e2ee2805bc7767c1ae2",
+      "bytes": 1274020,
+      "width": 1672,
+      "height": 941,
+      "source": "Built-in image_gen, independently generated for SakanaZukan, 2026-12-13",
+      "creator": "AI-generated artwork directed by the user",
+      "generated": true,
+      "changes": "New independent pixel-art stage background. No raster cropping or painting; game actor and gear are separate runtime sprites.",
+      "generationPrompt": "Use case: stylized-concept. Create ONE production background for a Japanese pixel-art fishing game. WIDE LANDSCAPE 16:9 composition. Genuine hand-placed-looking retro 2D square-pixel art, a consistent coarse grid corresponding to about 480 by 270 logical pixels, crisp hard stair-stepped silhouettes, flat clusters of 3–5 shade colors per material, restrained 64-color palette. NO painterly texture, blur, airbrush, antialiasing, photorealism, glossy 3D, letters, numbers, UI, borders, logos or watermarks. This is a side-on cutaway showing sky and the water column simultaneously. Keep the center and right underwater area largely open for animated fish. No people, fishing rods, fishing lines, hooks, fixed foreground fish or large animals: those are rendered separately by the game. All important composition placements below are fractions of the entire canvas. NIGHT OFFSHORE BOAT FISHING above the deep sea. No shore, cliffs, pier or jetty anywhere. Indigo starry night sky, small pale moon, dark low clouds on the distant horizon at 23% of image height. A small sturdy side-view fishing motorboat faces right and occupies x=4% to 36% of the canvas. Empty horizontal deck at y=32.8%, specifically leave the deck around x=19% clear so the game can place an animated angler there. Hull extends to y=39%, a little cabin near the left stern and a warm amber lantern. Sea surface/cutaway water boundary is at y=34.5%. The boat floats at this boundary. Below the surface: deep midnight blue water gets darker with depth; sparse small blue glints and sparse rock forms at the bottom corners only. Moon highlights on small square-pixel waves. Mood calm, adventurous, readable at night, no horror. Large open water across center and right."
+    },
+    {
+      "path": "assets/pixel2d/backgrounds/stage_offshore.png",
+      "sha256": "24da165c17847f0ad3648efb02d91351aac1dc442fbe2f48110c0b2c4bc79550",
+      "bytes": 1661403,
+      "width": 1672,
+      "height": 941,
+      "source": "User-provided SakanaZukan_2D_stages_for_Codex, 2026-12-12",
+      "creator": "User-provided AI-generated artwork (as described in STAGES_PROMPT.md)"
+    },
+    {
+      "path": "assets/pixel2d/backgrounds/stage_rocky_shore.png",
+      "sha256": "22200184979112ef4e1eae60c8249cf6c66cff37663e9c7a1d3d7faad1dd51b0",
+      "bytes": 1414085,
+      "width": 1672,
+      "height": 941,
+      "source": "Built-in image_gen, independently generated for SakanaZukan, 2026-12-13",
+      "creator": "AI-generated artwork directed by the user",
+      "generated": true,
+      "changes": "New independent pixel-art stage background. No raster cropping or painting; game actor and gear are separate runtime sprites.",
+      "generationPrompt": "Use case: stylized-concept. Create ONE production background for a Japanese pixel-art fishing game. WIDE LANDSCAPE 16:9 composition. Genuine hand-placed-looking retro 2D square-pixel art, a consistent coarse grid corresponding to about 480 by 270 logical pixels, crisp hard stair-stepped silhouettes, flat clusters of 3–5 shade colors per material, restrained 64-color palette. NO painterly texture, blur, airbrush, antialiasing, photorealism, glossy 3D, letters, numbers, UI, borders, logos or watermarks. This is a side-on cutaway showing sky and the water column simultaneously. Keep the center and right underwater area largely open for animated fish. No people, fishing rods, fishing lines, hooks, fixed foreground fish or large animals: those are rendered separately by the game. All important composition placements below are fractions of the entire canvas. ROCKY COAST FISHING. Blue sky and blocky white clouds over a rugged rocky coast at left, with a very distant headland across the horizon. Gray slate rocks enter from left edge, one clear horizontal rock ledge at x=11%, y=27.5% to support the separately rendered angler. Cutaway water surface at y=33%, foamy waves beside the rock edge. Clear green-blue water column below, submerged rocks and kelp at extreme sides/bottom corners, wide clear center/right for animated fish. Strong chunky square-pixel rock forms, no fine photographic texture."
+    },
+    {
+      "path": "assets/pixel2d/backgrounds/stage_skin_diving.png",
+      "sha256": "65bd7694047829752e489c3feef0953332d2662065e600ef0b43b442389d8ccb",
+      "bytes": 1440193,
+      "width": 1672,
+      "height": 941,
+      "source": "Built-in image_gen, independently generated for SakanaZukan, 2026-12-13",
+      "creator": "AI-generated artwork directed by the user",
+      "generated": true,
+      "changes": "New independent pixel-art stage background. No raster cropping or painting; game actor and gear are separate runtime sprites.",
+      "generationPrompt": "Use case: stylized-concept. Create ONE production background for a Japanese pixel-art fishing game. WIDE LANDSCAPE 16:9 composition. Genuine hand-placed-looking retro 2D square-pixel art, a consistent coarse grid corresponding to about 480 by 270 logical pixels, crisp hard stair-stepped silhouettes, flat clusters of 3–5 shade colors per material, restrained 64-color palette. NO painterly texture, blur, airbrush, antialiasing, photorealism, glossy 3D, letters, numbers, UI, borders, logos or watermarks. This is a side-on cutaway showing sky and the water column simultaneously. Keep the center and right underwater area largely open for animated fish. No people, fishing rods, fishing lines, hooks, fixed foreground fish or large animals: those are rendered separately by the game. All important composition placements below are fractions of the entire canvas. SHALLOW SKIN-DIVING REEF CUTAWAY. Only the upper 29% shows bright sky, a distant low rocky coast and the surface of the sea. Cutaway water boundary exactly y=29%. Most of the image is underwater: clear sunlit turquoise fading to deeper teal; chunky rock shelves, seaweed, small simple pink coral clusters concentrated at far left/far right/bottom 10%. Broad open center and mid-left underwater swimming space for an animated diver; do not paint any diver, spear, human or large fish. A friendly shallow-water exploration environment with coarse hard square pixels."
+    },
+    {
+      "path": "assets/pixel2d/backgrounds/stage_tropical_default.png",
+      "sha256": "accef484f1914dbaa20d699234a211654c4a12187372dd789810fdb197964871",
+      "bytes": 1354590,
+      "width": 1672,
+      "height": 941,
+      "source": "Built-in image_gen, independently generated for SakanaZukan, 2026-12-13",
+      "creator": "AI-generated artwork directed by the user",
+      "generated": true,
+      "changes": "New independent pixel-art stage background. No raster cropping or painting; game actor and gear are separate runtime sprites.",
+      "generationPrompt": "Use case: stylized-concept. Create ONE production background for a Japanese pixel-art fishing game. WIDE LANDSCAPE 16:9 composition. Genuine hand-placed-looking retro 2D square-pixel art, a consistent coarse grid corresponding to about 480 by 270 logical pixels, crisp hard stair-stepped silhouettes, flat clusters of 3–5 shade colors per material, restrained 64-color palette. NO painterly texture, blur, airbrush, antialiasing, photorealism, glossy 3D, letters, numbers, UI, borders, logos or watermarks. This is a side-on cutaway showing sky and the water column simultaneously. Keep the center and right underwater area largely open for animated fish. No people, fishing rods, fishing lines, hooks, fixed foreground fish or large animals: those are rendered separately by the game. All important composition placements below are fractions of the entire canvas. SUNNY HARBOR PIER. Pale blue sky and blocky white clouds above small far green islands at 28% height. A modest concrete harbor seawall with short wooden dock extends from left edge to x=28%; horizontal walking surface at y=32.3%. Leave x=15%, y=32.3% clear for an animated angler. Cutaway water boundary at y=40%. Turquoise water below, cobalt toward bottom, simple rock and seaweed in the bottom corners, small restrained glints. Clear calm water and broad empty center/right. No boat in foreground. Friendly starting fishing place."
+    },
+    {
+      "path": "assets/pixel2d/title/title_screen.png",
+      "sha256": "05a68a8a8d078c07321311b3dc152088fef8422e4849ac18afd2800722e6a569",
+      "bytes": 2282093,
+      "width": 1672,
+      "height": 941,
+      "source": "User-provided SakanaZukan_2D_stages_for_Codex, 2026-12-12",
+      "creator": "User-provided AI-generated artwork (as described in STAGES_PROMPT.md)"
+    },
+    {
+      "path": "assets/pixel2d/diving/catchables/abalone_shell.png",
+      "sha256": "7cbf8151c650a784afe51d7cd0bddb4bddb76e78fa44b1de22ec1f8474f87c74",
+      "bytes": 603033,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/catchables/octopus_common.png",
+      "sha256": "c73ad1864451686fe8b1dbd45a096f78ede98cf26ac32938a8aeda9ca4506ff8",
+      "bytes": 661551,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/catchables/parrotfish_tropical.png",
+      "sha256": "ce3a5df9b662d05c109a9e7d434d313b47d0f8ba0a9d077546d94f45bed0b359",
+      "bytes": 559701,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/catchables/sea_cucumber.png",
+      "sha256": "f474acbef9aee480d6724c3ee6540cabcbf2036e695146f6cda769fcc4d46598",
+      "bytes": 444695,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/catchables/sea_urchin_black.png",
+      "sha256": "eedc9ebda0092b57367c7fa1a2af3b0efe4d0e45c6e4a02aace5f19ab179fd8f",
+      "bytes": 443934,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/catchables/spiny_lobster.png",
+      "sha256": "cb71a0421963b0e2c38ee9a17e05422b592c0b9bcc0d75d3349c940e5a06e17c",
+      "bytes": 555009,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/catchables/turban_shell_sazae.png",
+      "sha256": "c5c7c29b66d9f3d34398348838fc4bce7214ed717972d8ff8339ac6e9f6e5ebf",
+      "bytes": 701534,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/characters/diver_attack.png",
+      "sha256": "487af5981ed35ab1cf4088fb0bdaa1505b7241a71e01d2cc51f7202de356096a",
+      "bytes": 546763,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/characters/diver_idle.png",
+      "sha256": "4f702c3d1ba3b6375fbdc128d2ee4c4ba4836651f4515e714798f48faa6f306b",
+      "bytes": 455470,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/diving/gear/speargun_basic.png",
+      "sha256": "e2218263da2dc3d67385027ac7317b59770a25d2750e2b39403cf5bd2de2ab57",
+      "bytes": 244389,
+      "width": 1254,
+      "height": 1254,
+      "source": "User-provided SakanaZukan_diving_assets_for_Codex, 2026-12-12",
+      "creator": "User-provided artwork; original creator not specified in the supplied pack"
+    },
+    {
+      "path": "assets/pixel2d/backgrounds/stage_offshore_boat.png",
+      "sha256": "6172c621a6d8ed9cbbfe9f6cc748d57efcdbd542eb38f99b519e26462453874e",
+      "bytes": 1317600,
+      "width": 1672,
+      "height": 941,
+      "source": "Built-in image_gen, independently generated for SakanaZukan, 2026-12-13",
+      "creator": "AI-generated artwork directed by the user",
+      "generated": true,
+      "changes": "New independent pixel-art stage background. No raster cropping or painting; game actor and gear are separate runtime sprites.",
+      "generationPrompt": "Use case: stylized-concept. Create ONE production background for a Japanese pixel-art fishing game. WIDE LANDSCAPE 16:9 composition. Genuine hand-placed-looking retro 2D square-pixel art, a consistent coarse grid corresponding to about 480 by 270 logical pixels, crisp hard stair-stepped silhouettes, flat clusters of 3–5 shade colors per material, restrained 64-color palette. NO painterly texture, blur, airbrush, antialiasing, photorealism, glossy 3D, letters, numbers, UI, borders, logos or watermarks. This is a side-on cutaway showing sky and the water column simultaneously. Keep the center and right underwater area largely open for animated fish. No people, fishing rods, fishing lines, hooks, fixed foreground fish or large animals: those are rendered separately by the game. All important composition placements below are fractions of the entire canvas. DAYTIME OFFSHORE BOAT FISHING. Bright blue summer sky, blocky white clouds, low distant islands on the horizon at 23% of image height. A small white-and-blue side-view fishing motorboat faces right and occupies x=4% to 36%. Empty horizontal deck at y=32.8%; keep deck around x=19% clear for an animated angler. Hull bottom at y=39%; little console or cabin toward left stern. Sea surface/cutaway water boundary at y=34.5%; boat floats on it. Below: turquoise at top, cobalt blue deeper, minimal light shafts in stepped flat colors, sparse rocks and seaweed at bottom corners. Clean broad open water across center and right."
+    },
+    {
+      "path": "assets/pixel2d/previews/spot_diving_rocky.png",
+      "sha256": "7a3c0560af09f122bdb8a8e35628b1636d82d429d15e04e5ed454c20b98e2779",
+      "bytes": 1796767,
+      "width": 1672,
+      "height": 941,
+      "generated": true,
+      "usage": "Fishing-spot selection preview",
+      "source": "Independently generated using built-in image_gen at the user’s request, 2026-12-14",
+      "creator": "AI-generated artwork directed by the user",
+      "changes": "New independent pixel-art selection-card scene. Generated PNG bytes unchanged. Runtime scaling only.",
+      "generationPrompt": "Create ONE new wide landscape 16:9 scene for the fishing-spot selection card of a Japanese marine pixel-art game. Detailed crisp 2D retro square-pixel artwork at a logical 480x270 grid, clearly stepped hard edges and chunky readable shapes, flat color clusters and restrained palette. The scene must remain recognizable as a small 220x110 thumbnail. No smooth gradients, blur, painterly texture, photorealism, glossy 3D, text, letters, numbers, UI, borders, logos or watermarks. No characters, hands or rods. Camera is a first-person swimmer fully SUBMERGED among the ROCKS of a temperate Japanese coastal reef, looking through a rugged rocky underwater passage. Thick craggy grey-brown basalt ledges on left and right, big uneven boulders in the close foreground, narrow shaded crevices, sparse olive-green kelp and marine algae, a few tiny purple sea urchins attached to rock. Clear turquoise and jade-green water with shafts of sunlight entering from above through the water, rock shadows and a brighter cobalt-blue opening between distant rocks. Strong immersive rocky depth, viewpoint close to seabed at freediving depth. The rock environment fills at least half the image and feels very different from an open tropical sea panorama. Entire frame is underwater: NO visible sky, coastline above water, sea-surface horizon, boats, pier or tropical coral garden."
+    },
+    {
+      "path": "assets/pixel2d/previews/spot_deep_abyss.png",
+      "sha256": "ee92a6291a820b9cfef074708dfbd05ce551a1981d5726ccd4d85b24bc0ad135",
+      "bytes": 1425126,
+      "width": 1672,
+      "height": 941,
+      "generated": true,
+      "usage": "Fishing-spot selection preview",
+      "source": "Independently generated using built-in image_gen at the user’s request, 2026-12-14",
+      "creator": "AI-generated artwork directed by the user",
+      "changes": "New independent pixel-art selection-card scene. Generated PNG bytes unchanged. Runtime scaling only.",
+      "generationPrompt": "Create ONE new wide landscape 16:9 scene for the fishing-spot selection card of a Japanese marine pixel-art game. Detailed crisp 2D retro square-pixel artwork at a logical 480x270 grid, clearly stepped hard edges and chunky readable shapes, flat color clusters and restrained palette. The scene must remain recognizable as a small 220x110 thumbnail. No smooth gradients, blur, painterly texture, photorealism, glossy 3D, text, letters, numbers, UI, borders, logos or watermarks. No characters, hands or rods. Camera is a deep-sea underwater exploration view close to an ABYSSAL SEAFLOOR. The entire scene is submerged in very dark navy-indigo water. Layered jagged basalt formations descend into a vast dark blue ravine; seabed boulders and fine sediment in the bottom foreground, one small hydrothermal chimney off to the left with a faint pale plume. A few subtle cyan bioluminescent sparks or small distant deep-sea silhouettes create scale, not a starry sky. Sparse cold turquoise-violet rim light makes rock edges and ravine legible at thumbnail size while keeping the water convincingly dark. Strong contrast with the bright shallow rocky freediving scene. NO daylight, sun, moon, stars, sky, water-surface line, ships or pier. This is the dark WORLD UNDER THE OCEAN, not a nighttime view above the surface."
+    },
+    {
+      "path": "assets/pixel2d/previews/spot_offshore_open_ocean.png",
+      "sha256": "eb72ce2a4a0dc603aae85014ec808ec2a3e0b6cfc08d1dd9e25b134b349bbe73",
+      "bytes": 1530421,
+      "width": 1672,
+      "height": 941,
+      "generated": true,
+      "usage": "Fishing-spot selection preview",
+      "source": "Independently generated using built-in image_gen at the user’s request, 2026-12-14",
+      "creator": "AI-generated artwork directed by the user",
+      "changes": "New independent pixel-art selection-card scene. Generated PNG bytes unchanged. Runtime scaling only.",
+      "generationPrompt": "Create ONE new wide landscape 16:9 scene for the fishing-spot selection card of a Japanese marine pixel-art game. Detailed crisp 2D retro square-pixel artwork at a logical 480x270 grid, clearly stepped hard edges and chunky readable shapes, flat color clusters and restrained palette. The scene must remain recognizable as a small 220x110 thumbnail. No smooth gradients, blur, painterly texture, photorealism, glossy 3D, text, letters, numbers, UI, borders, logos or watermarks. No characters, hands or rods. First-person VIEW FROM ON BOARD a small offshore fishing vessel, looking forward over an immense broad empty open ocean toward a straight unbroken distant horizon. The ocean occupies roughly the middle 60 percent of frame, rich cobalt blue and turquoise with layered large horizontal pixel-wave patterns and small white wave crests. The sky occupies the upper 28 percent, expansive bright blue with a few small white cumulus clouds far away. A weathered white boat foredeck and pale rail or gunwale appear only in the lower foreground corners and along the bottom 15 percent, framing the view and clearly establishing that the viewer is standing aboard. Deck tapers forward gently in perspective. Convey vast distance and freedom: NO islands, coastline, cliffs, harbor, coral, visible underwater cutaway or seabed. Do not show an entire boat from the outside. No other large objects blocking the broad sea."
+    }
+  ]
+}

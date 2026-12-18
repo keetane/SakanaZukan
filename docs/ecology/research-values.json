@@ -1,0 +1,2891 @@
+{
+  "checkedAt": "2026-12-12",
+  "scope": "Factual measurements only, not copied species descriptions. Draft observations; reviewed overrides belong in the runtime ecology data.",
+  "records": [
+    {
+      "no": 1,
+      "id": "starfish",
+      "url": "https://www.sealifebase.se/summary/Asterias-amurensis.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "WD"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        76803
+      ]
+    },
+    {
+      "no": 2,
+      "id": "trachurus-japonicus",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=408&genusname=Trachurus&lang=English&speciesname=japonicus",
+      "maximum": {
+        "cm": 50,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 35,
+        "basis": "TL"
+      },
+      "massKg": 0.66,
+      "referenceIds": [
+        56557,
+        40637
+      ]
+    },
+    {
+      "no": 3,
+      "id": "sardinops-melanostictus",
+      "url": "https://www.fishbase.se/summary/Sardinops-sagax.html",
+      "maximum": {
+        "cm": 39.5,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 20,
+        "basis": "SL"
+      },
+      "massKg": 0.486,
+      "referenceIds": [
+        9291,
+        188,
+        6885
+      ]
+    },
+    {
+      "no": 4,
+      "id": "engraulis-japonicus",
+      "url": "https://www.fishbase.se/summary/Engraulis-japonicus.html",
+      "maximum": {
+        "cm": 18,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 14,
+        "basis": "TL"
+      },
+      "massKg": 0.045,
+      "referenceIds": [
+        56527
+      ]
+    },
+    {
+      "no": 5,
+      "id": "etrumeus-micropus",
+      "url": "https://www.fishbase.se/summary/Etrumeus-micropus.html",
+      "maximum": {
+        "cm": 28.3,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        121807
+      ]
+    },
+    {
+      "no": 6,
+      "id": "scomber-japonicus",
+      "url": "https://www.fishbase.se/summary/Scomber-japonicus.html",
+      "maximum": {
+        "cm": 64,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 30,
+        "basis": "FL"
+      },
+      "massKg": 2.9,
+      "referenceIds": [
+        9015,
+        168,
+        26550,
+        35185
+      ]
+    },
+    {
+      "no": 7,
+      "id": "scomber-australasicus",
+      "url": "https://www.fishbase.se/summary/Scomber-australasicus",
+      "maximum": {
+        "cm": 50.2,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 30,
+        "basis": "FL"
+      },
+      "massKg": 1.4,
+      "referenceIds": [
+        137577,
+        168,
+        40637
+      ]
+    },
+    {
+      "no": 8,
+      "id": "konosirus-punctatus",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=408&genusname=Konosirus&lang=English&speciesname=punctatus",
+      "maximum": {
+        "cm": 32,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        593
+      ]
+    },
+    {
+      "no": 9,
+      "id": "sardinella-zunasi",
+      "url": "https://www.fishbase.se/summary/Sardinella-zunasi.html",
+      "maximum": {
+        "cm": 18,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 10,
+        "basis": "SL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        56557,
+        188
+      ]
+    },
+    {
+      "no": 10,
+      "id": "mugil-cephalus",
+      "url": "https://www.fishbase.se/summary/Mugil-cephalus.html",
+      "maximum": {
+        "cm": 100,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 50,
+        "basis": "SL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        2804,
+        7399,
+        28725
+      ]
+    },
+    {
+      "no": 11,
+      "id": "chelon-haematocheilus",
+      "pending": true
+    },
+    {
+      "no": 12,
+      "id": "hyporhamphus-sajori",
+      "url": "https://www.fishbase.se/summary/Hyporhamphus-sajori.html",
+      "maximum": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        637
+      ]
+    },
+    {
+      "no": 13,
+      "id": "tylosurus-crocodilus",
+      "url": "https://www.fishbase.se/summary/Tylosurus-crocodilus.html",
+      "maximum": {
+        "cm": 150,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 90,
+        "basis": "SL"
+      },
+      "massKg": 6.4,
+      "referenceIds": [
+        30573,
+        9682,
+        40637
+      ]
+    },
+    {
+      "no": 14,
+      "id": "cheilopogon-agoo",
+      "url": "https://www.fishbase.se/summary/Cheilopogon-agoo.html",
+      "maximum": {
+        "cm": 35,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 15,
+      "id": "acanthogobius-flavimanus",
+      "url": "https://www.fishbase.se/summary/Acanthogobius-flavimanus.html",
+      "maximum": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 14.5,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        2850,
+        12193
+      ]
+    },
+    {
+      "no": 16,
+      "id": "sillago-japonica",
+      "url": "https://www.fishbase.se/summary/Sillago-japonica.html",
+      "maximum": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 22,
+        "basis": "SL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        6205
+      ]
+    },
+    {
+      "no": 17,
+      "id": "suggrundus-meerdervoortii",
+      "pending": true
+    },
+    {
+      "no": 18,
+      "id": "platycephalus-indicus",
+      "url": "https://www.fishbase.se/summary/Platycephalus-indicus.html",
+      "maximum": {
+        "cm": 100,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 60,
+        "basis": "TL"
+      },
+      "massKg": 3.5,
+      "referenceIds": [
+        7050,
+        3476,
+        40637
+      ]
+    },
+    {
+      "no": 19,
+      "id": "pennahia-argentata",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=704&id=434",
+      "maximum": {
+        "cm": 40,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 20,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        75716,
+        2113
+      ]
+    },
+    {
+      "no": 20,
+      "id": "nibea-mitsukurii",
+      "url": "https://www.fishbase.se/summary/Nibea-mitsukurii.html",
+      "maximum": {
+        "cm": 75,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 21,
+      "id": "acanthopagrus-schlegelii",
+      "url": "https://fishbase.se/summary/6531",
+      "maximum": {
+        "cm": 50,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": 3.2,
+      "referenceIds": [
+        559,
+        40637
+      ]
+    },
+    {
+      "no": 22,
+      "id": "acanthopagrus-latus",
+      "url": "https://www.fishbase.se/summary/Acanthopagrus-latus.html",
+      "maximum": {
+        "cm": 40,
+        "basis": "FL"
+      },
+      "common": null,
+      "massKg": 1.5,
+      "referenceIds": [
+        108874,
+        40637
+      ]
+    },
+    {
+      "no": 23,
+      "id": "rhabdosargus-sarba",
+      "url": "https://www.fishbase.se/summary/Rhabdosargus-sarba.html",
+      "maximum": {
+        "cm": 80,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 45,
+        "basis": "TL"
+      },
+      "massKg": 12,
+      "referenceIds": [
+        3678,
+        1724
+      ]
+    },
+    {
+      "no": 24,
+      "id": "pagrus-major",
+      "url": "https://www.fishbase.se/summary/Pagrus-major.html",
+      "maximum": {
+        "cm": 100,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "massKg": 9.7,
+      "referenceIds": [
+        559,
+        2115,
+        40637,
+        56606
+      ]
+    },
+    {
+      "no": 25,
+      "id": "evynnis-tumifrons",
+      "url": "https://www.fishbase.se/summary/Evynnis-tumifrons.html",
+      "maximum": {
+        "cm": 35,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 20,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        559,
+        2115
+      ]
+    },
+    {
+      "no": 26,
+      "id": "dentex-hypselosomus",
+      "url": "https://www.fishbase.se/summary/Dentex-hypselosomus.html",
+      "maximum": {
+        "cm": 30.8,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        75039
+      ]
+    },
+    {
+      "no": 27,
+      "id": "lateolabrax-japonicus",
+      "url": "https://www.fishbase.se/summary/Lateolabrax-japonicus.html",
+      "maximum": {
+        "cm": 102,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 16.1,
+        "basis": "SL"
+      },
+      "massKg": 8.7,
+      "referenceIds": [
+        40637,
+        35840
+      ]
+    },
+    {
+      "no": 28,
+      "id": "lateolabrax-latus",
+      "url": "https://www.fishbase.se/summary/Lateolabrax-latus.html",
+      "maximum": {
+        "cm": 94,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 9.1,
+      "referenceIds": [
+        40637
+      ]
+    },
+    {
+      "no": 29,
+      "id": "girella-punctata",
+      "url": "https://www.fishbase.se/summary/Girella-punctata.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 30,
+      "id": "girella-leonina",
+      "url": "https://www.fishbase.se/summary/Girella-leonina.html",
+      "maximum": {
+        "cm": 46,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        36349
+      ]
+    },
+    {
+      "no": 31,
+      "id": "ditrema-temminckii",
+      "url": "https://www.fishbase.se/summary/Ditrema-temminckii.html",
+      "maximum": {
+        "cm": 24,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": 0.1442,
+      "referenceIds": [
+        559,
+        121534
+      ]
+    },
+    {
+      "no": 32,
+      "id": "parapristipoma-trilineatum",
+      "url": "https://www.fishbase.se/summary/Parapristipoma-trilineatum.html",
+      "maximum": {
+        "cm": 40,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": 1.1,
+      "referenceIds": [
+        559,
+        40637
+      ]
+    },
+    {
+      "no": 33,
+      "id": "labracoglossa-argentiventris",
+      "url": "https://www.fishbase.se/summary/Labracoglossa-argenteiventris.html",
+      "maximum": {
+        "cm": 20,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 15,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        559,
+        9137
+      ]
+    },
+    {
+      "no": 34,
+      "id": "rhyncopelates-oxyrhynchus",
+      "url": "https://www.fishbase.se/summary/Rhynchopelates-oxyrhynchus.html",
+      "maximum": {
+        "cm": 25,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 35,
+      "id": "microcanthus-strigatus",
+      "url": "https://www.fishbase.se/summary/Microcanthus-strigatus.html",
+      "maximum": {
+        "cm": 16.2,
+        "basis": "FL"
+      },
+      "common": null,
+      "massKg": 0.135,
+      "referenceIds": [
+        131261
+      ]
+    },
+    {
+      "no": 36,
+      "id": "oplegnathus-fasciatus",
+      "url": "https://www.fishbase.se/summary/Oplegnathus-fasciatus.html",
+      "maximum": {
+        "cm": 80,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 6.4,
+      "referenceIds": [
+        559,
+        40637
+      ]
+    },
+    {
+      "no": 37,
+      "id": "oplegnathus-punctatus",
+      "url": "https://fishbase.se/summary/Oplegnathus-punctatus",
+      "maximum": {
+        "cm": 86,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 12.1,
+      "referenceIds": [
+        559,
+        40637
+      ]
+    },
+    {
+      "no": 38,
+      "id": "stephanolepis-cirrhifer",
+      "url": "https://www.fishbase.se/summary/Stephanolepis-cirrhifer.html",
+      "maximum": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 0.0777,
+      "referenceIds": [
+        56557,
+        124713
+      ]
+    },
+    {
+      "no": 39,
+      "id": "thamnaconus-modestus",
+      "url": "https://www.fishbase.se/summary/Thamnaconus-modestus",
+      "maximum": {
+        "cm": 37.4,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 17.5,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        123681,
+        56557
+      ]
+    },
+    {
+      "no": 40,
+      "id": "aluterus-monoceros",
+      "url": "https://www.fishbase.se/summary/Aluterus-monoceros.html",
+      "maximum": {
+        "cm": 76.2,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "massKg": 2.7,
+      "referenceIds": [
+        26340,
+        3467,
+        40637
+      ]
+    },
+    {
+      "no": 41,
+      "id": "takifugu-alboplumbeus",
+      "url": "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=344&id=59620",
+      "maximum": {
+        "cm": 23,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": 0.048380000000000006,
+      "referenceIds": [
+        42715,
+        124712
+      ]
+    },
+    {
+      "no": 42,
+      "id": "diodon-holocanthus",
+      "url": "https://www.fishbase.se/summary/Diodon-holocanthus.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 15,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        7251,
+        55763
+      ]
+    },
+    {
+      "no": 43,
+      "id": "parajulis-poecilepterus",
+      "url": "https://www.fishbase.se/summary/Parajulis-poecilepterus.html",
+      "maximum": {
+        "cm": 34,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 44,
+      "id": "halichoeres-tenuispinis",
+      "url": "https://www.fishbase.se/summary/Halichoeres-tenuispinis.html",
+      "maximum": {
+        "cm": 13.6,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        33416
+      ]
+    },
+    {
+      "no": 45,
+      "id": "thalassoma-cupido",
+      "url": "https://www.fishbase.se/summary/Thalassoma-cupido.html",
+      "maximum": {
+        "cm": 20,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 14,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 46,
+      "id": "semicossyphus-reticulatus",
+      "url": "https://www.fishbase.se/summary/Bodianus-reticulatus.html",
+      "maximum": {
+        "cm": 100,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 14.7,
+      "referenceIds": [
+        559,
+        40637
+      ]
+    },
+    {
+      "no": 47,
+      "id": "pteragogus-aurigarius",
+      "url": "https://www.fishbase.se/summary/Pteragogus-aurigarius.html",
+      "maximum": {
+        "cm": 17,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        42722
+      ]
+    },
+    {
+      "no": 48,
+      "id": "siganus-fuscescens",
+      "url": "https://fishbase.se/Country/CountrySpeciesSummary.php?Country=Philippines&genusname=Siganus&speciesname=fuscescens",
+      "maximum": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 25,
+        "basis": "TL"
+      },
+      "massKg": 1.2,
+      "referenceIds": [
+        9813,
+        131261
+      ]
+    },
+    {
+      "no": 49,
+      "id": "prionurus-scalprum",
+      "url": "https://www.fishbase.se/summary/Prionurus-scalprum.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        9710
+      ]
+    },
+    {
+      "no": 50,
+      "id": "goniistius-zonatus",
+      "url": "https://www.fishbase.se/summary/Goniistius-zonatus.html",
+      "maximum": {
+        "cm": 45,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 51,
+      "id": "goniistius-zebra",
+      "url": "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=392&id=11998",
+      "maximum": {
+        "cm": 22.1,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        28618,
+        559
+      ]
+    },
+    {
+      "no": 52,
+      "id": "sebastiscus-marmoratus",
+      "url": "https://www.fishbase.se/summary/Sebastiscus-marmoratus.html",
+      "maximum": {
+        "cm": 36.2,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 2.8,
+      "referenceIds": [
+        96735,
+        40637
+      ]
+    },
+    {
+      "no": 53,
+      "id": "sebastes-schlegelii",
+      "url": "https://www.fishbase.se/summary/Sebastes-schlegelii.html",
+      "maximum": {
+        "cm": 65,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 3.1,
+      "referenceIds": [
+        56557,
+        40637
+      ]
+    },
+    {
+      "no": 54,
+      "id": "sebastes-pachycephalus",
+      "url": "https://www.fishbase.se/summary/Sebastes-pachycephalus.html",
+      "maximum": {
+        "cm": 42,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 1.6,
+      "referenceIds": [
+        40637
+      ]
+    },
+    {
+      "no": 55,
+      "id": "sebastes-cheni",
+      "pending": true
+    },
+    {
+      "no": 56,
+      "id": "hexagrammos-otakii",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=410&genusname=Hexagrammos&speciesname=otakii",
+      "maximum": {
+        "cm": 57,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 2.4,
+      "referenceIds": [
+        40637
+      ]
+    },
+    {
+      "no": 57,
+      "id": "hexagrammos-agrammus",
+      "url": "https://fishbase.se/country/CountrySpeciesSummary.php?c_code=410&id=8169",
+      "maximum": {
+        "cm": 30,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 58,
+      "id": "epinephelus-akaara",
+      "url": "https://www.fishbase.se/summary/Epinephelus-akaara.html",
+      "maximum": {
+        "cm": 58,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "massKg": 2.5,
+      "referenceIds": [
+        89707,
+        2852,
+        40637
+      ]
+    },
+    {
+      "no": 59,
+      "id": "hyporthodus-septemfasciatus",
+      "url": "https://www.fishbase.se/summary/Hyporthodus-septemfasciatus.html",
+      "maximum": {
+        "cm": 155,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 62.8,
+      "referenceIds": [
+        40637
+      ]
+    },
+    {
+      "no": 60,
+      "id": "epinephelus-bruneus",
+      "url": "https://www.fishbase.se/summary/Epinephelus-bruneus.html",
+      "maximum": {
+        "cm": 136,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 60,
+        "basis": "TL"
+      },
+      "massKg": 33,
+      "referenceIds": [
+        89707,
+        9137,
+        40637
+      ]
+    },
+    {
+      "no": 61,
+      "id": "epinephelus-fasciatus",
+      "url": "https://www.fishbase.se/summary/Epinephelus-fasciatus.html",
+      "maximum": {
+        "cm": 52,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 22,
+        "basis": "TL"
+      },
+      "massKg": 2,
+      "referenceIds": [
+        1238,
+        5450,
+        30874
+      ]
+    },
+    {
+      "no": 62,
+      "id": "epinephelus-areolatus",
+      "url": "https://www.fishbase.se/summary/Epinephelus-areolatus.html",
+      "maximum": {
+        "cm": 53,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 35,
+        "basis": "TL"
+      },
+      "massKg": 2,
+      "referenceIds": [
+        131628,
+        5450,
+        27352
+      ]
+    },
+    {
+      "no": 63,
+      "id": "paralichthys-olivaceus",
+      "url": "https://www.fishbase.se/summary/Paralichthys-olivaceus.html",
+      "maximum": {
+        "cm": 103,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 9.1,
+      "referenceIds": [
+        40637
+      ]
+    },
+    {
+      "no": 64,
+      "id": "pseudopleuronectes-yokohamae",
+      "url": "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=392&id=8170",
+      "maximum": {
+        "cm": 45,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": 1.9,
+      "referenceIds": [
+        559,
+        56370
+      ]
+    },
+    {
+      "no": 65,
+      "id": "platichthys-bicoloratus",
+      "url": "https://www.fishbase.se/summary/Platichthys-bicoloratus.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559,
+        7084
+      ]
+    },
+    {
+      "no": 66,
+      "id": "pseudopleuronectes-herzensteini",
+      "url": "https://www.fishbase.se/summary/Pseudopleuronectes-herzensteini.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 28.5,
+        "basis": "TL"
+      },
+      "massKg": 1.3,
+      "referenceIds": [
+        559,
+        56527
+      ]
+    },
+    {
+      "no": 67,
+      "id": "chelidonichthys-spinosus",
+      "url": "https://www.fishbase.se/summary/Chelidonichthys-spinosus.html",
+      "maximum": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 0.9500000000000001,
+      "referenceIds": [
+        559,
+        40637
+      ]
+    },
+    {
+      "no": 68,
+      "id": "lepidotrigla-microptera",
+      "url": "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=344&id=11938",
+      "maximum": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 69,
+      "id": "zeus-faber",
+      "url": "https://fishbase.se/summary/Zeus_faber.html",
+      "maximum": {
+        "cm": 90,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "massKg": 8,
+      "referenceIds": [
+        6953,
+        35388,
+        5377
+      ]
+    },
+    {
+      "no": 70,
+      "id": "seriola-quinqueradiata",
+      "url": "https://www.fishbase.se/summary/Seriola-quinqueradiata.html",
+      "maximum": {
+        "cm": 150,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 40,
+      "referenceIds": [
+        9988
+      ]
+    },
+    {
+      "no": 71,
+      "id": "seriola-lalandi",
+      "url": "https://www.fishbase.se/summary/SpeciesSummary.php?AT=Ava&ID=382",
+      "maximum": {
+        "cm": 250,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 80,
+        "basis": "TL"
+      },
+      "massKg": 96.8,
+      "referenceIds": [
+        27865,
+        9137,
+        40637,
+        72462
+      ]
+    },
+    {
+      "no": 72,
+      "id": "seriola-dumerili",
+      "url": "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=214&id=1005",
+      "maximum": {
+        "cm": 190,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 100,
+        "basis": "TL"
+      },
+      "massKg": 80.6,
+      "referenceIds": [
+        3397,
+        3197,
+        3287,
+        113943
+      ]
+    },
+    {
+      "no": 73,
+      "id": "pseudocaranx-dentex",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=554&id=1002",
+      "maximum": {
+        "cm": 122,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "massKg": 18.1,
+      "referenceIds": [
+        4887,
+        9258,
+        31614
+      ]
+    },
+    {
+      "no": 74,
+      "id": "caranx-ignobilis",
+      "url": "https://www.fishbase.se/summary/Caranx-ignobilis.html",
+      "maximum": {
+        "cm": 170,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 100,
+        "basis": "TL"
+      },
+      "massKg": 80,
+      "referenceIds": [
+        9710,
+        5213,
+        4795
+      ]
+    },
+    {
+      "no": 75,
+      "id": "katsuwonus-pelamis",
+      "url": "https://www.fishbase.se/Summary/Katsuwonus-pelamis",
+      "maximum": {
+        "cm": 110,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 80,
+        "basis": "FL"
+      },
+      "massKg": 34.5,
+      "referenceIds": [
+        89423,
+        168
+      ]
+    },
+    {
+      "no": 76,
+      "id": "euthynnus-affinis",
+      "url": "https://www.fishbase.se/summary/Euthynnus-affinis.html",
+      "maximum": {
+        "cm": 100,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 60,
+        "basis": "FL"
+      },
+      "massKg": 14,
+      "referenceIds": [
+        168,
+        30874,
+        121508
+      ]
+    },
+    {
+      "no": 77,
+      "id": "scomberomorus-niphonius",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=344&genusname=Scomberomorus&speciesname=niphonius",
+      "maximum": {
+        "cm": 113,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 8,
+      "referenceIds": [
+        116934
+      ]
+    },
+    {
+      "no": 78,
+      "id": "coryphaena-hippurus",
+      "url": "https://www.fishbase.se/summary/Coryphaena-hippurus.html",
+      "maximum": {
+        "cm": 210,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 100,
+        "basis": "TL"
+      },
+      "massKg": 40,
+      "referenceIds": [
+        9846,
+        3390,
+        30874,
+        2885
+      ]
+    },
+    {
+      "no": 79,
+      "id": "trichiurus-japonicus",
+      "url": "https://www.fishbase.se/summary/Trichiurus-japonicus.html",
+      "maximum": {
+        "cm": 213,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        7142
+      ]
+    },
+    {
+      "no": 80,
+      "id": "thunnus-orientalis",
+      "url": "https://www.fishbase.se/summary/Thunnus-orientalis.html",
+      "maximum": {
+        "cm": 300,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 200,
+        "basis": "FL"
+      },
+      "massKg": 450,
+      "referenceIds": [
+        9340,
+        47525,
+        83312
+      ]
+    },
+    {
+      "no": 81,
+      "id": "thunnus-albacares",
+      "url": "https://www.fishbase.se/summary/Thunnus-albacares.html",
+      "maximum": {
+        "cm": 239,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 150,
+        "basis": "FL"
+      },
+      "massKg": 200,
+      "referenceIds": [
+        40637,
+        168,
+        26550,
+        137697
+      ]
+    },
+    {
+      "no": 82,
+      "id": "thunnus-obesus",
+      "url": "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=520&id=146",
+      "maximum": {
+        "cm": 250,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 180,
+        "basis": "FL"
+      },
+      "massKg": 210,
+      "referenceIds": [
+        27000,
+        168,
+        9987,
+        137697
+      ]
+    },
+    {
+      "no": 83,
+      "id": "thunnus-alalunga",
+      "url": "https://www.fishbase.se/summary/Thunnus-alalunga.html",
+      "maximum": {
+        "cm": 140,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 100,
+        "basis": "FL"
+      },
+      "massKg": 60.3,
+      "referenceIds": [
+        3669,
+        9684,
+        40637,
+        72462
+      ]
+    },
+    {
+      "no": 84,
+      "id": "xiphias-gladius",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=233&genusname=Xiphias&lang=English&speciesname=gladius",
+      "maximum": {
+        "cm": 455,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 300,
+        "basis": "TL"
+      },
+      "massKg": 650,
+      "referenceIds": [
+        40637,
+        9354,
+        4689
+      ]
+    },
+    {
+      "no": 85,
+      "id": "beryx-splendens",
+      "url": "https://www.fishbase.se/summary/Beryx-splendens.html",
+      "maximum": {
+        "cm": 70,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "massKg": 4,
+      "referenceIds": [
+        30573,
+        43448,
+        35874
+      ]
+    },
+    {
+      "no": 86,
+      "id": "doederleinia-berycoides",
+      "url": "https://www.fishbase.se/summary/Doederleinia-berycoides.html",
+      "maximum": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        637,
+        9137
+      ]
+    },
+    {
+      "no": 87,
+      "id": "scombrops-boops",
+      "url": "https://www.fishbase.se/summary/Scombrops-boops.html",
+      "maximum": {
+        "cm": 150,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 16.1,
+      "referenceIds": [
+        559,
+        40637
+      ]
+    },
+    {
+      "no": 88,
+      "id": "scombrops-gilberti",
+      "url": "https://www.fishbase.se/summary/Scombrops-gilberti.html",
+      "maximum": {
+        "cm": 120,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 89,
+      "id": "polymixia-japonica",
+      "url": "https://www.fishbase.se/summary/Polymixia-japonica.html",
+      "maximum": {
+        "cm": 30,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 20,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        10919,
+        9137
+      ]
+    },
+    {
+      "no": 90,
+      "id": "branchiostegus-japonicus",
+      "url": "https://www.fishbase.se/summary/Branchiostegus-japonicus.html",
+      "maximum": {
+        "cm": 46,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 35,
+        "basis": "TL"
+      },
+      "massKg": 1.3,
+      "referenceIds": [
+        40637,
+        9137,
+        5878
+      ]
+    },
+    {
+      "no": 91,
+      "id": "nemipterus-virgatus",
+      "url": "https://www.fishbase.se/summary/Nemipterus-virgatus.html",
+      "maximum": {
+        "cm": 35,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 23,
+        "basis": "SL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        3810
+      ]
+    },
+    {
+      "no": 92,
+      "id": "gadus-macrocephalus",
+      "url": "https://www.fishbase.se/summary/Gadus-macrocephalus.html",
+      "maximum": {
+        "cm": 119,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 22.7,
+      "referenceIds": [
+        40637,
+        27436,
+        55701
+      ]
+    },
+    {
+      "no": 93,
+      "id": "gadus-chalcogrammus",
+      "url": "https://www.fishbase.se/summary/Gadus-chalcogrammus.html",
+      "maximum": {
+        "cm": 91,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 3.9,
+      "referenceIds": [
+        2850,
+        56335,
+        55701
+      ]
+    },
+    {
+      "no": 94,
+      "id": "pleurogrammus-azonus",
+      "url": "https://www.fishbase.se/summary/Pleurogrammus-azonus.html",
+      "maximum": {
+        "cm": 62,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 1.8,
+      "referenceIds": [
+        56557,
+        115020,
+        56527
+      ]
+    },
+    {
+      "no": 95,
+      "id": "lophius-litulon",
+      "pending": true
+    },
+    {
+      "no": 96,
+      "id": "sepioteuthis-lessoniana",
+      "url": "https://www.sealifebase.se/summary/Sepioteuthis-lessoniana.html",
+      "maximum": {
+        "cm": 40.1,
+        "basis": "ML"
+      },
+      "common": null,
+      "massKg": 0.0018000000000000002,
+      "referenceIds": [
+        121859,
+        275
+      ]
+    },
+    {
+      "no": 97,
+      "id": "todarodes-pacificus",
+      "url": "https://www.sealifebase.se/summary/Todarodes-pacificus.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "ML"
+      },
+      "common": {
+        "cm": 30,
+        "basis": "ML"
+      },
+      "massKg": 0.5,
+      "referenceIds": [
+        97142,
+        275
+      ]
+    },
+    {
+      "no": 98,
+      "id": "octopus-sinensis",
+      "pending": true
+    },
+    {
+      "no": 99,
+      "id": "panulirus-japonicus",
+      "url": "https://www.sealifebase.se/summary/Panulirus-japonicus.html",
+      "maximum": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 25,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        4
+      ]
+    },
+    {
+      "no": 100,
+      "id": "chionoecetes-opilio",
+      "url": "https://www.sealifebase.se/summary/Chionoecetes-opilio.html",
+      "maximum": {
+        "cm": 13.7,
+        "basis": "CW"
+      },
+      "common": null,
+      "massKg": 0.864,
+      "referenceIds": [
+        127428
+      ]
+    },
+    {
+      "no": 101,
+      "id": "balaenoptera-musculus",
+      "pending": true
+    },
+    {
+      "no": 102,
+      "id": "balaenoptera-physalus",
+      "pending": true
+    },
+    {
+      "no": 103,
+      "id": "megaptera-novaeangliae",
+      "pending": true
+    },
+    {
+      "no": 104,
+      "id": "physeter-macrocephalus",
+      "pending": true
+    },
+    {
+      "no": 105,
+      "id": "balaenoptera-acutorostrata",
+      "pending": true
+    },
+    {
+      "no": 106,
+      "id": "orcinus-orca",
+      "pending": true
+    },
+    {
+      "no": 107,
+      "id": "tursiops-truncatus",
+      "pending": true
+    },
+    {
+      "no": 108,
+      "id": "phocoenoides-dalli",
+      "pending": true
+    },
+    {
+      "no": 109,
+      "id": "delphinapterus-leucas",
+      "pending": true
+    },
+    {
+      "no": 110,
+      "id": "eschrichtius-robustus",
+      "pending": true
+    },
+    {
+      "no": 111,
+      "id": "carcharodon-carcharias",
+      "url": "https://www.fishbase.se/summary/Carcharodon-carcharias.html",
+      "maximum": {
+        "cm": 640,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        12489,
+        31395
+      ]
+    },
+    {
+      "no": 112,
+      "id": "rhincodon-typus",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=840&genusname=Rhincodon&speciesname=typus",
+      "maximum": {
+        "cm": 2000,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 1000,
+        "basis": "TL"
+      },
+      "massKg": 34000,
+      "referenceIds": [
+        48722,
+        12757,
+        116781
+      ]
+    },
+    {
+      "no": 113,
+      "id": "cetorhinus-maximus",
+      "url": "https://www.fishbase.se/summary/SpeciesSummary.php?GenusName=Cetorhinus++&SpeciesName=maximus",
+      "maximum": {
+        "cm": 1520,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 700,
+        "basis": "TL"
+      },
+      "massKg": 4000,
+      "referenceIds": [
+        247,
+        6077,
+        4645
+      ]
+    },
+    {
+      "no": 114,
+      "id": "galeocerdo-cuvier",
+      "url": "https://www.fishbase.se/summary/Galeocerdo-cuvier.html",
+      "maximum": {
+        "cm": 750,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 500,
+        "basis": "TL"
+      },
+      "massKg": 807.4,
+      "referenceIds": [
+        58784,
+        2683,
+        4699,
+        4827
+      ]
+    },
+    {
+      "no": 115,
+      "id": "prionace-glauca",
+      "url": "https://www.fishbase.se/summary/Prionace-glauca",
+      "maximum": {
+        "cm": 400,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 335,
+        "basis": "TL"
+      },
+      "massKg": 205.9,
+      "referenceIds": [
+        35388,
+        5217,
+        40637,
+        27347
+      ]
+    },
+    {
+      "no": 116,
+      "id": "isurus-oxyrinchus",
+      "url": "https://fishbase.se/country/CountrySpeciesSummary.php?c_code=156&genusname=Isurus&speciesname=oxyrinchus",
+      "maximum": {
+        "cm": 445,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 270,
+        "basis": "TL"
+      },
+      "massKg": 505.8,
+      "referenceIds": [
+        106604,
+        5217,
+        4699,
+        86588
+      ]
+    },
+    {
+      "no": 117,
+      "id": "sphyrna-lewini",
+      "url": "https://www.fishbase.se/summary/Sphyrna-lewini.html",
+      "maximum": {
+        "cm": 430,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 360,
+        "basis": "TL"
+      },
+      "massKg": 152.4,
+      "referenceIds": [
+        26938,
+        13562,
+        40637,
+        31395
+      ]
+    },
+    {
+      "no": 118,
+      "id": "alopias-vulpinus",
+      "url": "https://www.fishbase.se/summary/Alopias-vulpinus.html",
+      "maximum": {
+        "cm": 573,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 450,
+        "basis": "TL"
+      },
+      "massKg": 348,
+      "referenceIds": [
+        106604,
+        5217,
+        40637,
+        81241
+      ]
+    },
+    {
+      "no": 119,
+      "id": "mitsukurina-owstoni",
+      "url": "https://www.fishbase.se/summary/Mitsukurina-owstoni.html",
+      "maximum": {
+        "cm": 617,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 200,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        83323,
+        5217
+      ]
+    },
+    {
+      "no": 120,
+      "id": "chlamydoselachus-anguineus",
+      "url": "https://www.fishbase.se/summary/Chlamydoselachus-anguineus.html",
+      "maximum": {
+        "cm": 200,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        26346
+      ]
+    },
+    {
+      "no": 121,
+      "id": "somniosus-microcephalus",
+      "url": "https://www.fishbase.se/summary/Somniosus-microcephalus.html",
+      "maximum": {
+        "cm": 550,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        247,
+        110949
+      ]
+    },
+    {
+      "no": 122,
+      "id": "heterodontus-japonicus",
+      "url": "https://www.fishbase.se/summary/Heterodontus-japonicus.html",
+      "maximum": {
+        "cm": 120,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        247
+      ]
+    },
+    {
+      "no": 123,
+      "id": "mobula-alfredi",
+      "url": "https://www.fishbase.se/summary/Mobula-alfredi.html",
+      "maximum": {
+        "cm": 450,
+        "basis": "WD"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        97313
+      ]
+    },
+    {
+      "no": 124,
+      "id": "anguilla-japonica",
+      "url": "https://fishbase.se/summary/Anguilla_japonica.html",
+      "maximum": {
+        "cm": 150,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 40,
+        "basis": "SL"
+      },
+      "massKg": 1.9,
+      "referenceIds": [
+        9828,
+        35840,
+        82795
+      ]
+    },
+    {
+      "no": 125,
+      "id": "salmo-salar",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=250&genusname=Salmo&speciesname=salar",
+      "maximum": {
+        "cm": 150,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 38,
+        "basis": "TL"
+      },
+      "massKg": 46.8,
+      "referenceIds": [
+        7251,
+        3561,
+        41037,
+        274
+      ]
+    },
+    {
+      "no": 126,
+      "id": "oncorhynchus-keta",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=840&genusname=Oncorhynchus&speciesname=keta",
+      "maximum": {
+        "cm": 100,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 58,
+        "basis": "TL"
+      },
+      "massKg": 18.1,
+      "referenceIds": [
+        559,
+        3561,
+        56631,
+        1998
+      ]
+    },
+    {
+      "no": 127,
+      "id": "oncorhynchus-nerka",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=554&genusname=Oncorhynchus&speciesname=nerka",
+      "maximum": {
+        "cm": 84,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 45,
+        "basis": "TL"
+      },
+      "massKg": 7.7,
+      "referenceIds": [
+        86798,
+        9988,
+        40637,
+        72462
+      ]
+    },
+    {
+      "no": 128,
+      "id": "oncorhynchus-kisutch",
+      "url": "https://www.fishbase.se/summary/Oncorhynchus-kisutch",
+      "maximum": {
+        "cm": 108,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 71,
+        "basis": "TL"
+      },
+      "massKg": 15.2,
+      "referenceIds": [
+        40637,
+        593,
+        36794
+      ]
+    },
+    {
+      "no": 129,
+      "id": "oncorhynchus-tshawytscha",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=840&genusname=Oncorhynchus&speciesname=tshawytscha",
+      "maximum": {
+        "cm": 150,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 70,
+        "basis": "TL"
+      },
+      "massKg": 61.4,
+      "referenceIds": [
+        40637,
+        9258,
+        27547,
+        12193
+      ]
+    },
+    {
+      "no": 130,
+      "id": "oncorhynchus-gorbuscha",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=410&genusname=Oncorhynchus&speciesname=gorbuscha",
+      "maximum": {
+        "cm": 76,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 50.5,
+        "basis": "TL"
+      },
+      "massKg": 7,
+      "referenceIds": [
+        86798,
+        12193,
+        57875,
+        27547
+      ]
+    },
+    {
+      "no": 131,
+      "id": "oncorhynchus-masou",
+      "url": "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=156&id=242",
+      "maximum": {
+        "cm": 79,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 10,
+      "referenceIds": [
+        56527,
+        9988
+      ]
+    },
+    {
+      "no": 132,
+      "id": "oncorhynchus-mykiss",
+      "url": "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html",
+      "maximum": {
+        "cm": 123,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 60,
+        "basis": "TL"
+      },
+      "massKg": 25.9,
+      "referenceIds": [
+        120611,
+        5504,
+        12193
+      ]
+    },
+    {
+      "no": 133,
+      "id": "thunnus-thynnus",
+      "url": "https://www.fishbase.se/summary/Thunnus-thynnus.html",
+      "maximum": {
+        "cm": 458,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 200,
+        "basis": "FL"
+      },
+      "massKg": 684,
+      "referenceIds": [
+        26340,
+        168,
+        5810
+      ]
+    },
+    {
+      "no": 134,
+      "id": "thunnus-maccoyii",
+      "url": "https://www.fishbase.se/summary/Thunnus-maccoyii.html",
+      "maximum": {
+        "cm": 245,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 160,
+        "basis": "FL"
+      },
+      "massKg": 260,
+      "referenceIds": [
+        5203,
+        9684,
+        168
+      ]
+    },
+    {
+      "no": 135,
+      "id": "thunnus-tonggol",
+      "url": "https://www.fishbase.se/summary/Thunnus-tonggol.html",
+      "maximum": {
+        "cm": 145,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 70,
+        "basis": "FL"
+      },
+      "massKg": 35.9,
+      "referenceIds": [
+        40637,
+        168,
+        97108
+      ]
+    },
+    {
+      "no": 136,
+      "id": "thunnus-atlanticus",
+      "url": "https://www.fishbase.se/summary/Thunnus_atlanticus.html",
+      "maximum": {
+        "cm": 108,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 72,
+        "basis": "FL"
+      },
+      "massKg": 20.6,
+      "referenceIds": [
+        40637,
+        168
+      ]
+    },
+    {
+      "no": 137,
+      "id": "scomber-scombrus",
+      "url": "https://www.fishbase.se/summary/Scomber-scombrus.html",
+      "maximum": {
+        "cm": 60,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 30,
+        "basis": "FL"
+      },
+      "massKg": 3.4,
+      "referenceIds": [
+        35388,
+        168,
+        9988,
+        207
+      ]
+    },
+    {
+      "no": 138,
+      "id": "clupea-pallasii",
+      "url": "https://www.fishbase.se/summary/Clupea-pallasii.html",
+      "maximum": {
+        "cm": 46,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 25,
+        "basis": "SL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        27436,
+        188,
+        27547
+      ]
+    },
+    {
+      "no": 139,
+      "id": "scomberomorus-commerson",
+      "url": "https://www.fishbase.se/summary/Scomberomorus-commerson.html",
+      "maximum": {
+        "cm": 240,
+        "basis": "FL"
+      },
+      "common": {
+        "cm": 120,
+        "basis": "TL"
+      },
+      "massKg": 70,
+      "referenceIds": [
+        5765,
+        5450,
+        50580
+      ]
+    },
+    {
+      "no": 140,
+      "id": "acanthocybium-solandri",
+      "url": "https://www.fishbase.se/summary/Acanthocybium-solandri.html",
+      "maximum": {
+        "cm": 250,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 170,
+        "basis": "FL"
+      },
+      "massKg": 83,
+      "referenceIds": [
+        30573,
+        9340,
+        168
+      ]
+    },
+    {
+      "no": 141,
+      "id": "trachurus-murphyi",
+      "url": "https://www.fishbase.se/summary/Trachurus-murphyi.html",
+      "maximum": {
+        "cm": 70,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 45,
+        "basis": "FL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        9283,
+        26956
+      ]
+    },
+    {
+      "no": 142,
+      "id": "mallotus-villosus",
+      "url": "https://www.fishbase.se/summary/Mallotus-villosus.html",
+      "maximum": {
+        "cm": 25.2,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 15,
+        "basis": "TL"
+      },
+      "massKg": 0.052000000000000005,
+      "referenceIds": [
+        11626,
+        4645,
+        56475,
+        72498
+      ]
+    },
+    {
+      "no": 143,
+      "id": "hippoglossus-stenolepis",
+      "url": "https://www.fishbase.se/summary/Hippoglossus-stenolepis.html",
+      "maximum": {
+        "cm": 267,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 363,
+      "referenceIds": [
+        40637,
+        55701
+      ]
+    },
+    {
+      "no": 144,
+      "id": "hippoglossus-hippoglossus",
+      "url": "https://fishbase.se/country/CountrySpeciesSummary.php?c_code=100&id=1371",
+      "maximum": {
+        "cm": 470,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 320,
+      "referenceIds": [
+        7251,
+        173
+      ]
+    },
+    {
+      "no": 145,
+      "id": "reinhardtius-hippoglossoides",
+      "url": "https://www.fishbase.se/summary/Reinhardtius-hippoglossoides.html",
+      "maximum": {
+        "cm": 130,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 56,
+        "basis": "FL"
+      },
+      "massKg": 7,
+      "referenceIds": [
+        80637,
+        55110,
+        173,
+        1
+      ]
+    },
+    {
+      "no": 146,
+      "id": "verasper-moseri",
+      "url": "https://www.fishbase.se/summary/Verasper_moseri.html",
+      "maximum": {
+        "cm": 70,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": 4,
+      "referenceIds": [
+        559,
+        56557
+      ]
+    },
+    {
+      "no": 147,
+      "id": "verasper-variegatus",
+      "url": "https://www.fishbase.se/summary/Verasper-variegatus.html",
+      "maximum": {
+        "cm": 60,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": 4,
+      "referenceIds": [
+        559,
+        56557
+      ]
+    },
+    {
+      "no": 148,
+      "id": "gadus-morhua",
+      "url": "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=428&id=69",
+      "maximum": {
+        "cm": 200,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 100,
+        "basis": "TL"
+      },
+      "massKg": 96,
+      "referenceIds": [
+        1371,
+        9988,
+        173
+      ]
+    },
+    {
+      "no": 149,
+      "id": "dissostichus-eleginoides",
+      "url": "https://www.fishbase.se/summary/Dissostichus-eleginoides.html",
+      "maximum": {
+        "cm": 215,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 70,
+        "basis": "TL"
+      },
+      "massKg": 9.6,
+      "referenceIds": [
+        2121,
+        58336,
+        87879
+      ]
+    },
+    {
+      "no": 150,
+      "id": "anoplopoma-fimbria",
+      "url": "https://www.fishbase.se/summary/Anoplopoma-fimbria.html",
+      "maximum": {
+        "cm": 120,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 80,
+        "basis": "TL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        9988,
+        55701
+      ]
+    },
+    {
+      "no": 151,
+      "id": "sebastolobus-macrochir",
+      "url": "https://www.fishbase.se/summary/Sebastolobus-macrochir.html",
+      "maximum": {
+        "cm": 44,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 26.4,
+        "basis": "SL"
+      },
+      "massKg": 1.2,
+      "referenceIds": [
+        56407,
+        56527
+      ]
+    },
+    {
+      "no": 152,
+      "id": "lophius-piscatorius",
+      "url": "https://www.fishbase.se/summary/SpeciesSummary.php?AT=Anglerfish&ID=716",
+      "maximum": {
+        "cm": 200,
+        "basis": "SL"
+      },
+      "common": {
+        "cm": 100,
+        "basis": "SL"
+      },
+      "massKg": 57.7,
+      "referenceIds": [
+        4712,
+        40637,
+        46508
+      ]
+    },
+    {
+      "no": 153,
+      "id": "lophius-americanus",
+      "url": "https://www.fishbase.se/summary/Lophius-americanus.html",
+      "maximum": {
+        "cm": 120,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 90,
+        "basis": "TL"
+      },
+      "massKg": 22.6,
+      "referenceIds": [
+        7251,
+        3787,
+        40637,
+        796
+      ]
+    },
+    {
+      "no": 154,
+      "id": "regalecus-glesne",
+      "url": "https://www.fishbase.se/summary/Regalecus-glesne.html",
+      "maximum": {
+        "cm": 800,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 300,
+        "basis": "TL"
+      },
+      "massKg": 272,
+      "referenceIds": [
+        92949,
+        9337,
+        6472
+      ]
+    },
+    {
+      "no": 155,
+      "id": "latimeria-chalumnae",
+      "url": "https://www.fishbase.se/summary/Latimeria-chalumnae.html",
+      "maximum": {
+        "cm": 200,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 95,
+      "referenceIds": [
+        30865,
+        26162,
+        124447
+      ]
+    },
+    {
+      "no": 156,
+      "id": "anoplogaster-cornuta",
+      "url": "https://www.fishbase.se/summary/Anoplogaster-cornuta.html",
+      "maximum": {
+        "cm": 18,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        5951
+      ]
+    },
+    {
+      "no": 157,
+      "id": "melanocetus-johnsonii",
+      "url": "https://www.fishbase.se/summary/Melanocetus-johnsonii.html",
+      "maximum": {
+        "cm": 18,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        4491
+      ]
+    },
+    {
+      "no": 158,
+      "id": "chauliodus-sloani",
+      "url": "https://www.fishbase.se/summary/Chauliodus-sloani.html",
+      "maximum": {
+        "cm": 35,
+        "basis": "SL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559
+      ]
+    },
+    {
+      "no": 159,
+      "id": "hoplostethus-atlanticus",
+      "url": "https://www.fishbase.se/summary/Hoplostethus-atlanticus.html",
+      "maximum": {
+        "cm": 75,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 40,
+        "basis": "TL"
+      },
+      "massKg": 7,
+      "referenceIds": [
+        36696,
+        4181,
+        36697,
+        3680
+      ]
+    },
+    {
+      "no": 160,
+      "id": "bathynomus-giganteus",
+      "pending": true
+    },
+    {
+      "no": 161,
+      "id": "architeuthis-dux",
+      "url": "https://www.sealifebase.se/summary/Architeuthis-dux.html",
+      "maximum": {
+        "cm": 2000,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 220,
+      "referenceIds": [
+        122362,
+        101089
+      ]
+    },
+    {
+      "no": 162,
+      "id": "mesocentrotus-nudus",
+      "pending": true
+    },
+    {
+      "no": 163,
+      "id": "strongylocentrotus-intermedius",
+      "pending": true
+    },
+    {
+      "no": 164,
+      "id": "hemicentrotus-pulcherrimus",
+      "pending": true
+    },
+    {
+      "no": 165,
+      "id": "heliocidaris-crassispina",
+      "pending": true
+    },
+    {
+      "no": 166,
+      "id": "mizuhopecten-yessoensis",
+      "url": "https://www.sealifebase.se/summary/Mizuhopecten-yessoensis.html",
+      "maximum": {
+        "cm": 25,
+        "basis": "SHL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": []
+    },
+    {
+      "no": 167,
+      "id": "conger-myriaster",
+      "url": "https://www.fishbase.se/summary/Conger-myriaster.html",
+      "maximum": {
+        "cm": 100,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        559,
+        72462
+      ]
+    },
+    {
+      "no": 168,
+      "id": "saxidomus-purpurata",
+      "pending": true
+    },
+    {
+      "no": 169,
+      "id": "pseudocardium-sachalinense",
+      "pending": true
+    },
+    {
+      "no": 170,
+      "id": "panopea-generosa",
+      "url": "https://www.sealifebase.se/summary/Panopea-generosa.html",
+      "maximum": {
+        "cm": 17.5,
+        "basis": "SHL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        865,
+        8702
+      ]
+    },
+    {
+      "no": 171,
+      "id": "panopea-japonica",
+      "url": "https://www.sealifebase.se/summary/Panopea-japonica.html",
+      "maximum": {
+        "cm": 16,
+        "basis": "SHL"
+      },
+      "common": null,
+      "massKg": 0.8,
+      "referenceIds": [
+        128019
+      ]
+    },
+    {
+      "no": 172,
+      "id": "anadara-broughtonii",
+      "pending": true
+    },
+    {
+      "no": 173,
+      "id": "fulvia-mutica",
+      "pending": true
+    },
+    {
+      "no": 174,
+      "id": "mactra-chinensis",
+      "pending": true
+    },
+    {
+      "no": 175,
+      "id": "meretrix-lusoria",
+      "url": "https://www.sealifebase.se/summary/Meretrix-lusoria.html",
+      "maximum": {
+        "cm": 5,
+        "basis": "ShL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        356
+      ]
+    },
+    {
+      "no": 176,
+      "id": "ruditapes-philippinarum",
+      "url": "https://www.sealifebase.se/summary/Ruditapes-philippinarum.html",
+      "maximum": {
+        "cm": 8,
+        "basis": "SHL"
+      },
+      "common": {
+        "cm": 5,
+        "basis": "SHL"
+      },
+      "massKg": null,
+      "referenceIds": [
+        348,
+        104360
+      ]
+    },
+    {
+      "no": 177,
+      "id": "haliotis-discus",
+      "pending": true
+    },
+    {
+      "no": 178,
+      "id": "haliotis-gigantea",
+      "pending": true
+    },
+    {
+      "no": 179,
+      "id": "turbo-sazae",
+      "pending": true
+    },
+    {
+      "no": 180,
+      "id": "neptunea-polycostata",
+      "pending": true
+    },
+    {
+      "no": 181,
+      "id": "pandalus-eous",
+      "pending": true
+    },
+    {
+      "no": 182,
+      "id": "pandalus-hypsinotus",
+      "url": "https://www.sealifebase.se/summary/Pandalus-hypsinotus.html",
+      "maximum": {
+        "cm": 20.9,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        8
+      ]
+    },
+    {
+      "no": 183,
+      "id": "pandalus-nipponensis",
+      "pending": true
+    },
+    {
+      "no": 184,
+      "id": "marsupenaeus-japonicus",
+      "pending": true
+    },
+    {
+      "no": 185,
+      "id": "penaeus-monodon",
+      "pending": true
+    },
+    {
+      "no": 186,
+      "id": "penaeus-vannamei",
+      "pending": true
+    },
+    {
+      "no": 187,
+      "id": "paralithodes-camtschaticus",
+      "url": "https://www.sealifebase.se/summary/Paralithodes-camtschaticus.html",
+      "maximum": {
+        "cm": 22,
+        "basis": "CL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        78813
+      ]
+    },
+    {
+      "no": 188,
+      "id": "erimacrus-isenbeckii",
+      "pending": true
+    },
+    {
+      "no": 189,
+      "id": "chionoecetes-japonicus",
+      "pending": true
+    },
+    {
+      "no": 190,
+      "id": "portunus-trituberculatus",
+      "pending": true
+    },
+    {
+      "no": 191,
+      "id": "paralithodes-brevipes",
+      "url": "https://www.sealifebase.se/summary/Paralithodes-brevipes.html",
+      "maximum": {
+        "cm": 15.7,
+        "basis": "CW"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        101415
+      ]
+    },
+    {
+      "no": 192,
+      "id": "sepia-esculenta",
+      "pending": true
+    },
+    {
+      "no": 193,
+      "id": "sepia-lycidas",
+      "pending": true
+    },
+    {
+      "no": 194,
+      "id": "dosidicus-gigas",
+      "url": "https://www.sealifebase.se/summary/Dosidicus-gigas.html",
+      "maximum": {
+        "cm": 400,
+        "basis": "TL"
+      },
+      "common": {
+        "cm": 80,
+        "basis": "TL"
+      },
+      "massKg": 3,
+      "referenceIds": [
+        275
+      ]
+    },
+    {
+      "no": 195,
+      "id": "heterololigo-bleekeri",
+      "url": "https://www.sealifebase.se/summary/Heterololigo-bleekeri.html",
+      "maximum": {
+        "cm": 40,
+        "basis": "ML"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        275,
+        126831
+      ]
+    },
+    {
+      "no": 196,
+      "id": "uroteuthis-edulis",
+      "url": "https://www.sealifebase.se/summary/Uroteuthis-edulis.html",
+      "maximum": {
+        "cm": 50,
+        "basis": "ML"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        75927
+      ]
+    },
+    {
+      "no": 197,
+      "id": "enteroctopus-dofleini",
+      "url": "https://www.sealifebase.se/summary/Enteroctopus-dofleini.html",
+      "maximum": {
+        "cm": 300,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 272,
+      "referenceIds": [
+        275,
+        122030
+      ]
+    },
+    {
+      "no": 198,
+      "id": "octopus-vulgaris",
+      "url": "https://www.sealifebase.se/summary/Octopus-vulgaris.html",
+      "maximum": {
+        "cm": 180,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": 10,
+      "referenceIds": [
+        104052,
+        275
+      ]
+    },
+    {
+      "no": 199,
+      "id": "apostichopus-japonicus",
+      "url": "https://www.sealifebase.se/summary/Apostichopus-japonicus.html",
+      "maximum": {
+        "cm": 30,
+        "basis": "TL"
+      },
+      "common": null,
+      "massKg": null,
+      "referenceIds": [
+        101467
+      ]
+    },
+    {
+      "no": 200,
+      "id": "halocynthia-roretzi",
+      "pending": true
+    }
+  ]
+}

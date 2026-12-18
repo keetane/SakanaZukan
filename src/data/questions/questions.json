@@ -1775,840 +1775,1080 @@
     "display": "いるかがゆっくりすすむ",
     "reading": "いるかがゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-011",
     "display": "あおいうみでいるかがゆっくりすすむ",
     "reading": "あおいうみでいるかがゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-001",
     "display": "あさのひかりがうみをてらす。いるかがゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。いるかがゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-014",
     "display": "いるかがげんきにうごく",
     "reading": "いるかがげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-012",
     "display": "あおいうみでいるかがげんきにうごく",
     "reading": "あおいうみでいるかがげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-002",
     "display": "あさのひかりがうみをてらす。いるかがげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。いるかがげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-015",
     "display": "いるかがえさをさがす",
     "reading": "いるかがえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-013",
     "display": "あおいうみでいるかがえさをさがす",
     "reading": "あおいうみでいるかがえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-003",
     "display": "あさのひかりがうみをてらす。いるかがえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。いるかがえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-016",
     "display": "いるかがなかまとあそぶ",
     "reading": "いるかがなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-014",
     "display": "あおいうみでいるかがなかまとあそぶ",
     "reading": "あおいうみでいるかがなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-004",
     "display": "あさのひかりがうみをてらす。いるかがなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。いるかがなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-017",
     "display": "いるかがとおくへむかう",
     "reading": "いるかがとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-015",
     "display": "あおいうみでいるかがとおくへむかう",
     "reading": "あおいうみでいるかがとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-005",
     "display": "あさのひかりがうみをてらす。いるかがとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。いるかがとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-018",
     "display": "かもめがゆっくりすすむ",
     "reading": "かもめがゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-016",
     "display": "あおいうみでかもめがゆっくりすすむ",
     "reading": "あおいうみでかもめがゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-006",
     "display": "あさのひかりがうみをてらす。かもめがゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。かもめがゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-019",
     "display": "かもめがげんきにうごく",
     "reading": "かもめがげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-017",
     "display": "あおいうみでかもめがげんきにうごく",
     "reading": "あおいうみでかもめがげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-007",
     "display": "あさのひかりがうみをてらす。かもめがげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。かもめがげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-020",
     "display": "かもめがえさをさがす",
     "reading": "かもめがえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-018",
     "display": "あおいうみでかもめがえさをさがす",
     "reading": "あおいうみでかもめがえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-008",
     "display": "あさのひかりがうみをてらす。かもめがえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。かもめがえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-021",
     "display": "かもめがなかまとあそぶ",
     "reading": "かもめがなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-019",
     "display": "あおいうみでかもめがなかまとあそぶ",
     "reading": "あおいうみでかもめがなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-009",
     "display": "あさのひかりがうみをてらす。かもめがなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。かもめがなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-022",
     "display": "かもめがとおくへむかう",
     "reading": "かもめがとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-020",
     "display": "あおいうみでかもめがとおくへむかう",
     "reading": "あおいうみでかもめがとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-010",
     "display": "あさのひかりがうみをてらす。かもめがとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。かもめがとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-023",
     "display": "さかながゆっくりすすむ",
     "reading": "さかながゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-021",
     "display": "あおいうみでさかながゆっくりすすむ",
     "reading": "あおいうみでさかながゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-011",
     "display": "あさのひかりがうみをてらす。さかながゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。さかながゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-024",
     "display": "さかながげんきにうごく",
     "reading": "さかながげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-022",
     "display": "あおいうみでさかながげんきにうごく",
     "reading": "あおいうみでさかながげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-012",
     "display": "あさのひかりがうみをてらす。さかながげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。さかながげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-025",
     "display": "さかながえさをさがす",
     "reading": "さかながえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-023",
     "display": "あおいうみでさかながえさをさがす",
     "reading": "あおいうみでさかながえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-013",
     "display": "あさのひかりがうみをてらす。さかながえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。さかながえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-026",
     "display": "さかながなかまとあそぶ",
     "reading": "さかながなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-024",
     "display": "あおいうみでさかながなかまとあそぶ",
     "reading": "あおいうみでさかながなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-014",
     "display": "あさのひかりがうみをてらす。さかながなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。さかながなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-027",
     "display": "さかながとおくへむかう",
     "reading": "さかながとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-025",
     "display": "あおいうみでさかながとおくへむかう",
     "reading": "あおいうみでさかながとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-015",
     "display": "あさのひかりがうみをてらす。さかながとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。さかながとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-028",
     "display": "うみがめがゆっくりすすむ",
     "reading": "うみがめがゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-026",
     "display": "あおいうみでうみがめがゆっくりすすむ",
     "reading": "あおいうみでうみがめがゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-016",
     "display": "あさのひかりがうみをてらす。うみがめがゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。うみがめがゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-029",
     "display": "うみがめがげんきにうごく",
     "reading": "うみがめがげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-027",
     "display": "あおいうみでうみがめがげんきにうごく",
     "reading": "あおいうみでうみがめがげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-017",
     "display": "あさのひかりがうみをてらす。うみがめがげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。うみがめがげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-030",
     "display": "うみがめがえさをさがす",
     "reading": "うみがめがえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-028",
     "display": "あおいうみでうみがめがえさをさがす",
     "reading": "あおいうみでうみがめがえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-018",
     "display": "あさのひかりがうみをてらす。うみがめがえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。うみがめがえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-031",
     "display": "うみがめがなかまとあそぶ",
     "reading": "うみがめがなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-029",
     "display": "あおいうみでうみがめがなかまとあそぶ",
     "reading": "あおいうみでうみがめがなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-019",
     "display": "あさのひかりがうみをてらす。うみがめがなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。うみがめがなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-032",
     "display": "うみがめがとおくへむかう",
     "reading": "うみがめがとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-030",
     "display": "あおいうみでうみがめがとおくへむかう",
     "reading": "あおいうみでうみがめがとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-020",
     "display": "あさのひかりがうみをてらす。うみがめがとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。うみがめがとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-033",
     "display": "くじらがゆっくりすすむ",
     "reading": "くじらがゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-031",
     "display": "あおいうみでくじらがゆっくりすすむ",
     "reading": "あおいうみでくじらがゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-021",
     "display": "あさのひかりがうみをてらす。くじらがゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。くじらがゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-034",
     "display": "くじらがげんきにうごく",
     "reading": "くじらがげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-032",
     "display": "あおいうみでくじらがげんきにうごく",
     "reading": "あおいうみでくじらがげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-022",
     "display": "あさのひかりがうみをてらす。くじらがげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。くじらがげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-035",
     "display": "くじらがえさをさがす",
     "reading": "くじらがえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-033",
     "display": "あおいうみでくじらがえさをさがす",
     "reading": "あおいうみでくじらがえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-023",
     "display": "あさのひかりがうみをてらす。くじらがえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。くじらがえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-036",
     "display": "くじらがなかまとあそぶ",
     "reading": "くじらがなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-034",
     "display": "あおいうみでくじらがなかまとあそぶ",
     "reading": "あおいうみでくじらがなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-024",
     "display": "あさのひかりがうみをてらす。くじらがなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。くじらがなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-037",
     "display": "くじらがとおくへむかう",
     "reading": "くじらがとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-035",
     "display": "あおいうみでくじらがとおくへむかう",
     "reading": "あおいうみでくじらがとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-025",
     "display": "あさのひかりがうみをてらす。くじらがとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。くじらがとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-038",
     "display": "ぺんぎんがゆっくりすすむ",
     "reading": "ぺんぎんがゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-036",
     "display": "あおいうみでぺんぎんがゆっくりすすむ",
     "reading": "あおいうみでぺんぎんがゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-026",
     "display": "あさのひかりがうみをてらす。ぺんぎんがゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。ぺんぎんがゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-039",
     "display": "ぺんぎんがげんきにうごく",
     "reading": "ぺんぎんがげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-037",
     "display": "あおいうみでぺんぎんがげんきにうごく",
     "reading": "あおいうみでぺんぎんがげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-027",
     "display": "あさのひかりがうみをてらす。ぺんぎんがげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。ぺんぎんがげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-040",
     "display": "ぺんぎんがえさをさがす",
     "reading": "ぺんぎんがえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-038",
     "display": "あおいうみでぺんぎんがえさをさがす",
     "reading": "あおいうみでぺんぎんがえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-028",
     "display": "あさのひかりがうみをてらす。ぺんぎんがえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。ぺんぎんがえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-041",
     "display": "ぺんぎんがなかまとあそぶ",
     "reading": "ぺんぎんがなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-039",
     "display": "あおいうみでぺんぎんがなかまとあそぶ",
     "reading": "あおいうみでぺんぎんがなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-029",
     "display": "あさのひかりがうみをてらす。ぺんぎんがなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。ぺんぎんがなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-042",
     "display": "ぺんぎんがとおくへむかう",
     "reading": "ぺんぎんがとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-040",
     "display": "あおいうみでぺんぎんがとおくへむかう",
     "reading": "あおいうみでぺんぎんがとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-030",
     "display": "あさのひかりがうみをてらす。ぺんぎんがとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。ぺんぎんがとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-043",
     "display": "あざらしがゆっくりすすむ",
     "reading": "あざらしがゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-041",
     "display": "あおいうみであざらしがゆっくりすすむ",
     "reading": "あおいうみであざらしがゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-031",
     "display": "あさのひかりがうみをてらす。あざらしがゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。あざらしがゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-044",
     "display": "あざらしがげんきにうごく",
     "reading": "あざらしがげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-042",
     "display": "あおいうみであざらしがげんきにうごく",
     "reading": "あおいうみであざらしがげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-032",
     "display": "あさのひかりがうみをてらす。あざらしがげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。あざらしがげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-045",
     "display": "あざらしがえさをさがす",
     "reading": "あざらしがえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-043",
     "display": "あおいうみであざらしがえさをさがす",
     "reading": "あおいうみであざらしがえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-033",
     "display": "あさのひかりがうみをてらす。あざらしがえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。あざらしがえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-046",
     "display": "あざらしがなかまとあそぶ",
     "reading": "あざらしがなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-044",
     "display": "あおいうみであざらしがなかまとあそぶ",
     "reading": "あおいうみであざらしがなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-034",
     "display": "あさのひかりがうみをてらす。あざらしがなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。あざらしがなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-047",
     "display": "あざらしがとおくへむかう",
     "reading": "あざらしがとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-045",
     "display": "あおいうみであざらしがとおくへむかう",
     "reading": "あおいうみであざらしがとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-035",
     "display": "あさのひかりがうみをてらす。あざらしがとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。あざらしがとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-048",
     "display": "たこがゆっくりすすむ",
     "reading": "たこがゆっくりすすむ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-046",
     "display": "あおいうみでたこがゆっくりすすむ",
     "reading": "あおいうみでたこがゆっくりすすむ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-036",
     "display": "あさのひかりがうみをてらす。たこがゆっくりすすむ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。たこがゆっくりすすむ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-049",
     "display": "たこがげんきにうごく",
     "reading": "たこがげんきにうごく",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-047",
     "display": "あおいうみでたこがげんきにうごく",
     "reading": "あおいうみでたこがげんきにうごく",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-037",
     "display": "あさのひかりがうみをてらす。たこがげんきにうごく。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。たこがげんきにうごく。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-050",
     "display": "たこがえさをさがす",
     "reading": "たこがえさをさがす",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-048",
     "display": "あおいうみでたこがえさをさがす",
     "reading": "あおいうみでたこがえさをさがす",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-038",
     "display": "あさのひかりがうみをてらす。たこがえさをさがす。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。たこがえさをさがす。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-051",
     "display": "たこがなかまとあそぶ",
     "reading": "たこがなかまとあそぶ",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-049",
     "display": "あおいうみでたこがなかまとあそぶ",
     "reading": "あおいうみでたこがなかまとあそぶ",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-039",
     "display": "あさのひかりがうみをてらす。たこがなかまとあそぶ。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。たこがなかまとあそぶ。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp6-extra-052",
     "display": "たこがとおくへむかう",
     "reading": "たこがとおくへむかう",
     "levelId": "JP6",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp6-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp7-extra-050",
     "display": "あおいうみでたこがとおくへむかう",
     "reading": "あおいうみでたこがとおくへむかう",
     "levelId": "JP7",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp7-animal-template",
+    "topic": "sea"
   },
   {
     "id": "jp8-extra-040",
     "display": "あさのひかりがうみをてらす。たこがとおくへむかう。きょうはなににであえるかな。",
     "reading": "あさのひかりがうみをてらす。たこがとおくへむかう。きょうはなににであえるかな。",
     "levelId": "JP8",
-    "inputType": "romaji"
+    "inputType": "romaji",
+    "variationGroup": "jp8-animal-template",
+    "topic": "sea"
   },
   {
     "id": "en1-extra-017",
@@ -4043,741 +4283,5001 @@
     "display": "I like the blue ocean.",
     "reading": "I like the blue ocean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-like the blue ocean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-014",
     "display": "I visit the library.",
     "reading": "I visit the library.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-visit the library.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-015",
     "display": "I study English after school.",
     "reading": "I study English after school.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-study English after school.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-016",
     "display": "I play tennis in the park.",
     "reading": "I play tennis in the park.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-play tennis in the park.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-017",
     "display": "I help our friends.",
     "reading": "I help our friends.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-help our friends.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-018",
     "display": "I watch the stars at night.",
     "reading": "I watch the stars at night.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-watch the stars at night.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-019",
     "display": "I take pictures of nature.",
     "reading": "I take pictures of nature.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-take pictures of nature.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-020",
     "display": "I keep the beach clean.",
     "reading": "I keep the beach clean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-keep the beach clean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-021",
     "display": "I learn about sea animals.",
     "reading": "I learn about sea animals.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-learn about sea animals.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-022",
     "display": "I enjoy reading books.",
     "reading": "I enjoy reading books.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-enjoy reading books.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-023",
     "display": "You like the blue ocean.",
     "reading": "You like the blue ocean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-like the blue ocean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-024",
     "display": "You visit the library.",
     "reading": "You visit the library.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-visit the library.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-025",
     "display": "You study English after school.",
     "reading": "You study English after school.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-study English after school.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-026",
     "display": "You play tennis in the park.",
     "reading": "You play tennis in the park.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-play tennis in the park.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-027",
     "display": "You help our friends.",
     "reading": "You help our friends.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-help our friends.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-028",
     "display": "You watch the stars at night.",
     "reading": "You watch the stars at night.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-watch the stars at night.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-029",
     "display": "You take pictures of nature.",
     "reading": "You take pictures of nature.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-take pictures of nature.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-030",
     "display": "You keep the beach clean.",
     "reading": "You keep the beach clean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-keep the beach clean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-031",
     "display": "You learn about sea animals.",
     "reading": "You learn about sea animals.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-learn about sea animals.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-032",
     "display": "You enjoy reading books.",
     "reading": "You enjoy reading books.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-enjoy reading books.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-033",
     "display": "We like the blue ocean.",
     "reading": "We like the blue ocean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-like the blue ocean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-034",
     "display": "We visit the library.",
     "reading": "We visit the library.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-visit the library.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-035",
     "display": "We study English after school.",
     "reading": "We study English after school.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-study English after school.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-036",
     "display": "We play tennis in the park.",
     "reading": "We play tennis in the park.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-play tennis in the park.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-037",
     "display": "We help our friends.",
     "reading": "We help our friends.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-help our friends.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-038",
     "display": "We watch the stars at night.",
     "reading": "We watch the stars at night.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-watch the stars at night.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-039",
     "display": "We take pictures of nature.",
     "reading": "We take pictures of nature.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-take pictures of nature.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-040",
     "display": "We keep the beach clean.",
     "reading": "We keep the beach clean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-keep the beach clean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-041",
     "display": "We learn about sea animals.",
     "reading": "We learn about sea animals.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-learn about sea animals.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-042",
     "display": "We enjoy reading books.",
     "reading": "We enjoy reading books.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-enjoy reading books.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-043",
     "display": "They like the blue ocean.",
     "reading": "They like the blue ocean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-like the blue ocean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-044",
     "display": "They visit the library.",
     "reading": "They visit the library.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-visit the library.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-045",
     "display": "They study English after school.",
     "reading": "They study English after school.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-study English after school.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-046",
     "display": "They play tennis in the park.",
     "reading": "They play tennis in the park.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-play tennis in the park.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-047",
     "display": "They help our friends.",
     "reading": "They help our friends.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-help our friends.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-048",
     "display": "They watch the stars at night.",
     "reading": "They watch the stars at night.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-watch the stars at night.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-049",
     "display": "They take pictures of nature.",
     "reading": "They take pictures of nature.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-take pictures of nature.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-050",
     "display": "They keep the beach clean.",
     "reading": "They keep the beach clean.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-keep the beach clean.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-051",
     "display": "They learn about sea animals.",
     "reading": "They learn about sea animals.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-learn about sea animals.",
+    "topic": "daily"
   },
   {
     "id": "en3-extra-052",
     "display": "They enjoy reading books.",
     "reading": "They enjoy reading books.",
     "levelId": "EN3",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "en3-enjoy reading books.",
+    "topic": "daily"
   },
   {
     "id": "en5-extra-001",
     "display": "This book is more interesting than I thought.",
     "reading": "This book is more interesting than I thought.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is more interesting than I thought.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-002",
     "display": "This book is important to our town.",
     "reading": "This book is important to our town.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is important to our town.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-003",
     "display": "This book was very popular last summer.",
     "reading": "This book was very popular last summer.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place was very popular last summer.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-004",
     "display": "This book can teach us something new.",
     "reading": "This book can teach us something new.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place can teach us something new.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-005",
     "display": "This book looks different in the morning.",
     "reading": "This book looks different in the morning.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place looks different in the morning.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-006",
     "display": "This book is the best place to start.",
     "reading": "This book is the best place to start.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is the best place to start.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-007",
     "display": "That picture is more interesting than I thought.",
     "reading": "That picture is more interesting than I thought.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is more interesting than I thought.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-008",
     "display": "That picture is important to our town.",
     "reading": "That picture is important to our town.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is important to our town.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-009",
     "display": "That picture was very popular last summer.",
     "reading": "That picture was very popular last summer.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place was very popular last summer.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-010",
     "display": "That picture can teach us something new.",
     "reading": "That picture can teach us something new.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place can teach us something new.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-011",
     "display": "That picture looks different in the morning.",
     "reading": "That picture looks different in the morning.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place looks different in the morning.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-012",
     "display": "That picture is the best place to start.",
     "reading": "That picture is the best place to start.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is the best place to start.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-013",
     "display": "The blue boat is more interesting than I thought.",
     "reading": "The blue boat is more interesting than I thought.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is more interesting than I thought.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-014",
     "display": "The blue boat is important to our town.",
     "reading": "The blue boat is important to our town.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is important to our town.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-015",
     "display": "The blue boat was very popular last summer.",
     "reading": "The blue boat was very popular last summer.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place was very popular last summer.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-016",
     "display": "The blue boat can teach us something new.",
     "reading": "The blue boat can teach us something new.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place can teach us something new.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-017",
     "display": "The blue boat looks different in the morning.",
     "reading": "The blue boat looks different in the morning.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place looks different in the morning.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-018",
     "display": "The blue boat is the best place to start.",
     "reading": "The blue boat is the best place to start.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is the best place to start.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-019",
     "display": "Our school is more interesting than I thought.",
     "reading": "Our school is more interesting than I thought.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is more interesting than I thought.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-020",
     "display": "Our school is important to our town.",
     "reading": "Our school is important to our town.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is important to our town.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-021",
     "display": "Our school was very popular last summer.",
     "reading": "Our school was very popular last summer.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place was very popular last summer.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-022",
     "display": "Our school can teach us something new.",
     "reading": "Our school can teach us something new.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place can teach us something new.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-023",
     "display": "Our school looks different in the morning.",
     "reading": "Our school looks different in the morning.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place looks different in the morning.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-024",
     "display": "Our school is the best place to start.",
     "reading": "Our school is the best place to start.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is the best place to start.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-025",
     "display": "This island is more interesting than I thought.",
     "reading": "This island is more interesting than I thought.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is more interesting than I thought.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-026",
     "display": "This island is important to our town.",
     "reading": "This island is important to our town.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is important to our town.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-027",
     "display": "This island was very popular last summer.",
     "reading": "This island was very popular last summer.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place was very popular last summer.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-028",
     "display": "This island can teach us something new.",
     "reading": "This island can teach us something new.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place can teach us something new.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-029",
     "display": "This island looks different in the morning.",
     "reading": "This island looks different in the morning.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place looks different in the morning.",
+    "topic": "travel"
   },
   {
     "id": "en5-extra-030",
     "display": "This island is the best place to start.",
     "reading": "This island is the best place to start.",
     "levelId": "EN5",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "@place is the best place to start.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-001",
     "display": "I have been to the beach with my family.",
     "reading": "I have been to the beach with my family.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have been to @place with my family.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-002",
     "display": "This is a picture that I took near the beach.",
     "reading": "This is a picture that I took near the beach.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "This is a picture that I took near @place.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-003",
     "display": "Do you know how to get to the beach?",
     "reading": "Do you know how to get to the beach?",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "Do you know how to get to @place?",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-004",
     "display": "I have wanted to visit the beach since last year.",
     "reading": "I have wanted to visit the beach since last year.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have wanted to visit @place since last year.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-005",
     "display": "The people who live near the beach are kind.",
     "reading": "The people who live near the beach are kind.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "The people who live near @place are kind.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-006",
     "display": "We will visit the beach if it is sunny tomorrow.",
     "reading": "We will visit the beach if it is sunny tomorrow.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "We will visit @place if it is sunny tomorrow.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-007",
     "display": "I have been to the library with my family.",
     "reading": "I have been to the library with my family.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have been to @place with my family.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-008",
     "display": "This is a picture that I took near the library.",
     "reading": "This is a picture that I took near the library.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "This is a picture that I took near @place.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-009",
     "display": "Do you know how to get to the library?",
     "reading": "Do you know how to get to the library?",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "Do you know how to get to @place?",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-010",
     "display": "I have wanted to visit the library since last year.",
     "reading": "I have wanted to visit the library since last year.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have wanted to visit @place since last year.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-011",
     "display": "The people who live near the library are kind.",
     "reading": "The people who live near the library are kind.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "The people who live near @place are kind.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-012",
     "display": "We will visit the library if it is sunny tomorrow.",
     "reading": "We will visit the library if it is sunny tomorrow.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "We will visit @place if it is sunny tomorrow.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-013",
     "display": "I have been to the park with my family.",
     "reading": "I have been to the park with my family.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have been to @place with my family.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-014",
     "display": "This is a picture that I took near the park.",
     "reading": "This is a picture that I took near the park.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "This is a picture that I took near @place.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-015",
     "display": "Do you know how to get to the park?",
     "reading": "Do you know how to get to the park?",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "Do you know how to get to @place?",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-016",
     "display": "I have wanted to visit the park since last year.",
     "reading": "I have wanted to visit the park since last year.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have wanted to visit @place since last year.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-017",
     "display": "The people who live near the park are kind.",
     "reading": "The people who live near the park are kind.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "The people who live near @place are kind.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-018",
     "display": "We will visit the park if it is sunny tomorrow.",
     "reading": "We will visit the park if it is sunny tomorrow.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "We will visit @place if it is sunny tomorrow.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-019",
     "display": "I have been to the museum with my family.",
     "reading": "I have been to the museum with my family.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have been to @place with my family.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-020",
     "display": "This is a picture that I took near the museum.",
     "reading": "This is a picture that I took near the museum.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "This is a picture that I took near @place.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-021",
     "display": "Do you know how to get to the museum?",
     "reading": "Do you know how to get to the museum?",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "Do you know how to get to @place?",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-022",
     "display": "I have wanted to visit the museum since last year.",
     "reading": "I have wanted to visit the museum since last year.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have wanted to visit @place since last year.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-023",
     "display": "The people who live near the museum are kind.",
     "reading": "The people who live near the museum are kind.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "The people who live near @place are kind.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-024",
     "display": "We will visit the museum if it is sunny tomorrow.",
     "reading": "We will visit the museum if it is sunny tomorrow.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "We will visit @place if it is sunny tomorrow.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-025",
     "display": "I have been to the station with my family.",
     "reading": "I have been to the station with my family.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have been to @place with my family.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-026",
     "display": "This is a picture that I took near the station.",
     "reading": "This is a picture that I took near the station.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "This is a picture that I took near @place.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-027",
     "display": "Do you know how to get to the station?",
     "reading": "Do you know how to get to the station?",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "Do you know how to get to @place?",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-028",
     "display": "I have wanted to visit the station since last year.",
     "reading": "I have wanted to visit the station since last year.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have wanted to visit @place since last year.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-029",
     "display": "The people who live near the station are kind.",
     "reading": "The people who live near the station are kind.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "The people who live near @place are kind.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-030",
     "display": "We will visit the station if it is sunny tomorrow.",
     "reading": "We will visit the station if it is sunny tomorrow.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "We will visit @place if it is sunny tomorrow.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-031",
     "display": "I have been to the island with my family.",
     "reading": "I have been to the island with my family.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have been to @place with my family.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-032",
     "display": "This is a picture that I took near the island.",
     "reading": "This is a picture that I took near the island.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "This is a picture that I took near @place.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-033",
     "display": "Do you know how to get to the island?",
     "reading": "Do you know how to get to the island?",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "Do you know how to get to @place?",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-034",
     "display": "I have wanted to visit the island since last year.",
     "reading": "I have wanted to visit the island since last year.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "I have wanted to visit @place since last year.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-035",
     "display": "The people who live near the island are kind.",
     "reading": "The people who live near the island are kind.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "The people who live near @place are kind.",
+    "topic": "travel"
   },
   {
     "id": "en6-extra-036",
     "display": "We will visit the island if it is sunny tomorrow.",
     "reading": "We will visit the island if it is sunny tomorrow.",
     "levelId": "EN6",
-    "inputType": "literal"
+    "inputType": "literal",
+    "variationGroup": "We will visit @place if it is sunny tomorrow.",
+    "topic": "travel"
+  },
+  {
+    "id": "jp6-variety-001",
+    "display": "うきがしずんだよ",
+    "reading": "うきがしずんだよ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp6-variety-002",
+    "display": "さおをそっとあげる",
+    "reading": "さおをそっとあげる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp6-variety-003",
+    "display": "かいがらをならべる",
+    "reading": "かいがらをならべる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp6-variety-004",
+    "display": "きょうはしおがひく",
+    "reading": "きょうはしおがひく",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp6-variety-005",
+    "display": "みなとにふねがつく",
+    "reading": "みなとにふねがつく",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp6-variety-006",
+    "display": "いそでやどかりをみた",
+    "reading": "いそでやどかりをみた",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp6-variety-007",
+    "display": "わかばがかぜにゆれる",
+    "reading": "わかばがかぜにゆれる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp6-variety-008",
+    "display": "あめあがりのにじだ",
+    "reading": "あめあがりのにじだ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp6-variety-009",
+    "display": "こえだにとりがとまる",
+    "reading": "こえだにとりがとまる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp6-variety-010",
+    "display": "はっぱのうらをみよう",
+    "reading": "はっぱのうらをみよう",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp6-variety-011",
+    "display": "こおりがとけはじめた",
+    "reading": "こおりがとけはじめた",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp6-variety-012",
+    "display": "くさのにおいがする",
+    "reading": "くさのにおいがする",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp6-variety-013",
+    "display": "めざましよりはやおき",
+    "reading": "めざましよりはやおき",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp6-variety-014",
+    "display": "くつをそろえておく",
+    "reading": "くつをそろえておく",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp6-variety-015",
+    "display": "まどをあけてしんこきゅう",
+    "reading": "まどをあけてしんこきゅう",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp6-variety-016",
+    "display": "かばんにはんかちをいれる",
+    "reading": "かばんにはんかちをいれる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp6-variety-017",
+    "display": "せんたくものがかわいた",
+    "reading": "せんたくものがかわいた",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp6-variety-018",
+    "display": "あかりをけしてねよう",
+    "reading": "あかりをけしてねよう",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp6-variety-019",
+    "display": "やきたてのぱんだ",
+    "reading": "やきたてのぱんだ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp6-variety-020",
+    "display": "おにぎりをにぎろう",
+    "reading": "おにぎりをにぎろう",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp6-variety-021",
+    "display": "みそしるからゆげがでる",
+    "reading": "みそしるからゆげがでる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp6-variety-022",
+    "display": "りんごをはんぶんこ",
+    "reading": "りんごをはんぶんこ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp6-variety-023",
+    "display": "きゅうりをきざむおと",
+    "reading": "きゅうりをきざむおと",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp6-variety-024",
+    "display": "おちゃがちょうどよい",
+    "reading": "おちゃがちょうどよい",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp6-variety-025",
+    "display": "かみをさんかくにおる",
+    "reading": "かみをさんかくにおる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp6-variety-026",
+    "display": "えのぐのいろをまぜる",
+    "reading": "えのぐのいろをまぜる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp6-variety-027",
+    "display": "ちいさなはこをつくる",
+    "reading": "ちいさなはこをつくる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp6-variety-028",
+    "display": "けいとをまるめておく",
+    "reading": "けいとをまるめておく",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp6-variety-029",
+    "display": "ねんどにゆびのあと",
+    "reading": "ねんどにゆびのあと",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp6-variety-030",
+    "display": "はさみはもとにもどす",
+    "reading": "はさみはもとにもどす",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp6-variety-031",
+    "display": "つぎのえきでおりよう",
+    "reading": "つぎのえきでおりよう",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp6-variety-032",
+    "display": "ちずをひろげてそうだん",
+    "reading": "ちずをひろげてそうだん",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp6-variety-033",
+    "display": "とんねるをぬけたよ",
+    "reading": "とんねるをぬけたよ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp6-variety-034",
+    "display": "たびのしゃしんをえらぶ",
+    "reading": "たびのしゃしんをえらぶ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp6-variety-035",
+    "display": "やまみちをいっぽずつ",
+    "reading": "やまみちをいっぽずつ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp6-variety-036",
+    "display": "きっぷをなくさずもつ",
+    "reading": "きっぷをなくさずもつ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp6-variety-037",
+    "display": "なわとびがつづいた",
+    "reading": "なわとびがつづいた",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp6-variety-038",
+    "display": "おにをきめてかくれる",
+    "reading": "おにをきめてかくれる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp6-variety-039",
+    "display": "きのうよりたかくとぶ",
+    "reading": "きのうよりたかくとぶ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp6-variety-040",
+    "display": "ぼーるをよくみてうつ",
+    "reading": "ぼーるをよくみてうつ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp6-variety-041",
+    "display": "かげふみならまけない",
+    "reading": "かげふみならまけない",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp6-variety-042",
+    "display": "かけっこのじゅんばんだ",
+    "reading": "かけっこのじゅんばんだ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp6-variety-043",
+    "display": "じしょでことばをひく",
+    "reading": "じしょでことばをひく",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp6-variety-044",
+    "display": "たねのかずをかぞえる",
+    "reading": "たねのかずをかぞえる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp6-variety-045",
+    "display": "えほんのつづきがきになる",
+    "reading": "えほんのつづきがきになる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp6-variety-046",
+    "display": "ちきゅうぎをまわす",
+    "reading": "ちきゅうぎをまわす",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp6-variety-047",
+    "display": "むずかしいなぞがとけた",
+    "reading": "むずかしいなぞがとけた",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp6-variety-048",
+    "display": "こたえはひとつかな",
+    "reading": "こたえはひとつかな",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp6-variety-049",
+    "display": "てびょうしをあわせる",
+    "reading": "てびょうしをあわせる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp6-variety-050",
+    "display": "たいこのおとがひびく",
+    "reading": "たいこのおとがひびく",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp6-variety-051",
+    "display": "すきなうたをくちずさむ",
+    "reading": "すきなうたをくちずさむ",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp6-variety-052",
+    "display": "ぴあののふたをしめる",
+    "reading": "ぴあののふたをしめる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp6-variety-053",
+    "display": "ふえのおとがとおる",
+    "reading": "ふえのおとがとおる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp6-variety-054",
+    "display": "すずをちいさくならす",
+    "reading": "すずをちいさくならす",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp6-variety-055",
+    "display": "てがみのへんじがきた",
+    "reading": "てがみのへんじがきた",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp6-variety-056",
+    "display": "おさきにどうぞとゆずる",
+    "reading": "おさきにどうぞとゆずる",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp6-variety-057",
+    "display": "いっしょならできそう",
+    "reading": "いっしょならできそう",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp6-variety-058",
+    "display": "こまったらこえをかける",
+    "reading": "こまったらこえをかける",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp6-variety-059",
+    "display": "きみのえがおがうれしい",
+    "reading": "きみのえがおがうれしい",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp6-variety-060",
+    "display": "またあしたあそぼうね",
+    "reading": "またあしたあそぼうね",
+    "levelId": "JP6",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp7-variety-001",
+    "display": "えさをつけなおしたらうきがゆっくりしずんだ",
+    "reading": "えさをつけなおしたらうきがゆっくりしずんだ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp7-variety-002",
+    "display": "ぼうはていのむこうでぎょせんがてをふった",
+    "reading": "ぼうはていのむこうでぎょせんがてをふった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp7-variety-003",
+    "display": "さかなをにがすとみずのなかでぎんいろにひかった",
+    "reading": "さかなをにがすとみずのなかでぎんいろにひかった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp7-variety-004",
+    "display": "ちいさなかいがらにもなみのもようがあるんだね",
+    "reading": "ちいさなかいがらにもなみのもようがあるんだね",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp7-variety-005",
+    "display": "かぜがつよくなるまえにみなとへもどろう",
+    "reading": "かぜがつよくなるまえにみなとへもどろう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp7-variety-006",
+    "display": "ながぐつのそこにすながいっぱいついていた",
+    "reading": "ながぐつのそこにすながいっぱいついていた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp7-variety-007",
+    "display": "はるのかわべでつくしをみつけてしゃがみこんだ",
+    "reading": "はるのかわべでつくしをみつけてしゃがみこんだ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp7-variety-008",
+    "display": "もみじのはっぱがみずたまりにうかんでいる",
+    "reading": "もみじのはっぱがみずたまりにうかんでいる",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp7-variety-009",
+    "display": "かさをとじたらそらにおおきなにじがかかった",
+    "reading": "かさをとじたらそらにおおきなにじがかかった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp7-variety-010",
+    "display": "ゆきのうえについたあしあとをたどってみよう",
+    "reading": "ゆきのうえについたあしあとをたどってみよう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp7-variety-011",
+    "display": "きのかげにすわるとくさのにおいがした",
+    "reading": "きのかげにすわるとくさのにおいがした",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp7-variety-012",
+    "display": "おなじみちでもきせつがかわるとけしきがちがう",
+    "reading": "おなじみちでもきせつがかわるとけしきがちがう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp7-variety-013",
+    "display": "あさのじゅんびがおわったのでほんをすこしよんだ",
+    "reading": "あさのじゅんびがおわったのでほんをすこしよんだ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp7-variety-014",
+    "display": "おふろのまどがくもってそとがみえなくなった",
+    "reading": "おふろのまどがくもってそとがみえなくなった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp7-variety-015",
+    "display": "なくしたくつしたがべっどのしたからでてきた",
+    "reading": "なくしたくつしたがべっどのしたからでてきた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp7-variety-016",
+    "display": "あたらしいせっけんはれもんのかおりがする",
+    "reading": "あたらしいせっけんはれもんのかおりがする",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp7-variety-017",
+    "display": "ほんだなをかたづけていたらなつかしいえがでてきた",
+    "reading": "ほんだなをかたづけていたらなつかしいえがでてきた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp7-variety-018",
+    "display": "よるはめざましをかけてからふとんにはいる",
+    "reading": "よるはめざましをかけてからふとんにはいる",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp7-variety-019",
+    "display": "おなべのふたをあけるとやさいのいいにおいがした",
+    "reading": "おなべのふたをあけるとやさいのいいにおいがした",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp7-variety-020",
+    "display": "あついすーぷはあわてずすこしずつのもう",
+    "reading": "あついすーぷはあわてずすこしずつのもう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp7-variety-021",
+    "display": "たまごをわったらきみがふたつもはいっていた",
+    "reading": "たまごをわったらきみがふたつもはいっていた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp7-variety-022",
+    "display": "おべんとうのふたをあけるのがいちばんたのしみだ",
+    "reading": "おべんとうのふたをあけるのがいちばんたのしみだ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp7-variety-023",
+    "display": "やきいものかわをむくとほくほくのゆげがたった",
+    "reading": "やきいものかわをむくとほくほくのゆげがたった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp7-variety-024",
+    "display": "みんなでつくったぎょうざはかたちもちがっておもしろい",
+    "reading": "みんなでつくったぎょうざはかたちもちがっておもしろい",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp7-variety-025",
+    "display": "はこのふたにほしのしーるをはってかざった",
+    "reading": "はこのふたにほしのしーるをはってかざった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp7-variety-026",
+    "display": "つみきのはしがくずれないようにそっとのせる",
+    "reading": "つみきのはしがくずれないようにそっとのせる",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp7-variety-027",
+    "display": "あおときいろのえのぐをまぜるとなにいろになるかな",
+    "reading": "あおときいろのえのぐをまぜるとなにいろになるかな",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp7-variety-028",
+    "display": "おりがみのかどをそろえるときれいにおれた",
+    "reading": "おりがみのかどをそろえるときれいにおれた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp7-variety-029",
+    "display": "できあがったさくひんにはじぶんのなまえをかく",
+    "reading": "できあがったさくひんにはじぶんのなまえをかく",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp7-variety-030",
+    "display": "あまったぬのでもうひとつふくろをつくってみよう",
+    "reading": "あまったぬのでもうひとつふくろをつくってみよう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp7-variety-031",
+    "display": "しゅっぱつのじかんまでえきでおちゃをのんでまつ",
+    "reading": "しゅっぱつのじかんまでえきでおちゃをのんでまつ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp7-variety-032",
+    "display": "やまのうえからまちをみるといえがおもちゃみたいだ",
+    "reading": "やまのうえからまちをみるといえがおもちゃみたいだ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp7-variety-033",
+    "display": "まがりかどのぱんやさんをめじるしにすすもう",
+    "reading": "まがりかどのぱんやさんをめじるしにすすもう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp7-variety-034",
+    "display": "ばすのまどにうつるけしきをみながらたびのはなしをした",
+    "reading": "ばすのまどにうつるけしきをみながらたびのはなしをした",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp7-variety-035",
+    "display": "はじめてのばしょではちずとまわりのけしきをくらべる",
+    "reading": "はじめてのばしょではちずとまわりのけしきをくらべる",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp7-variety-036",
+    "display": "かえりみちにかぞくへのおみやげをえらんだ",
+    "reading": "かえりみちにかぞくへのおみやげをえらんだ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp7-variety-037",
+    "display": "さいごのいっかいでなわとびのきろくがのびた",
+    "reading": "さいごのいっかいでなわとびのきろくがのびた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp7-variety-038",
+    "display": "かくれんぼのあいずがきこえてそっとかおをだした",
+    "reading": "かくれんぼのあいずがきこえてそっとかおをだした",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp7-variety-039",
+    "display": "しっぱいしてももういちどやってみるとこつがわかる",
+    "reading": "しっぱいしてももういちどやってみるとこつがわかる",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp7-variety-040",
+    "display": "ちーむのみんなでつぎのさくせんをかんがえよう",
+    "reading": "ちーむのみんなでつぎのさくせんをかんがえよう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp7-variety-041",
+    "display": "こまをまわすひものまきかたをおそわった",
+    "reading": "こまをまわすひものまきかたをおそわった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp7-variety-042",
+    "display": "ごーるしたあとでともだちとてをたたきあった",
+    "reading": "ごーるしたあとでともだちとてをたたきあった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp7-variety-043",
+    "display": "ずかんのしゃしんとひろったはねをくらべてみた",
+    "reading": "ずかんのしゃしんとひろったはねをくらべてみた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp7-variety-044",
+    "display": "はてなとおもったことをのーとにかいておこう",
+    "reading": "はてなとおもったことをのーとにかいておこう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp7-variety-045",
+    "display": "じっけんのまえによそうをはなしあうのがたのしい",
+    "reading": "じっけんのまえによそうをはなしあうのがたのしい",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp7-variety-046",
+    "display": "ながさをはかるときはものさしのぜろをあわせる",
+    "reading": "ながさをはかるときはものさしのぜろをあわせる",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp7-variety-047",
+    "display": "としょかんでかりたほんのつづきがまちきれない",
+    "reading": "としょかんでかりたほんのつづきがまちきれない",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp7-variety-048",
+    "display": "あかいほしとあおいほしのちがいをしらべたい",
+    "reading": "あかいほしとあおいほしのちがいをしらべたい",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp7-variety-049",
+    "display": "えんそうがおわるとたいいくかんにはくしゅがひびいた",
+    "reading": "えんそうがおわるとたいいくかんにはくしゅがひびいた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp7-variety-050",
+    "display": "あめのおとにあわせてゆびでつくえをたたいた",
+    "reading": "あめのおとにあわせてゆびでつくえをたたいた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp7-variety-051",
+    "display": "おまつりのたいこがとおくからきこえてきた",
+    "reading": "おまつりのたいこがとおくからきこえてきた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp7-variety-052",
+    "display": "うたのさいごだけみんなでこえをそろえよう",
+    "reading": "うたのさいごだけみんなでこえをそろえよう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp7-variety-053",
+    "display": "しずかなへやでぴあののいちおんがながくのこった",
+    "reading": "しずかなへやでぴあののいちおんがながくのこった",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp7-variety-054",
+    "display": "はじめはちがっていたはやさがだんだんそろってきた",
+    "reading": "はじめはちがっていたはやさがだんだんそろってきた",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp7-variety-055",
+    "display": "おちこんだひにはともだちのてがみをよみかえす",
+    "reading": "おちこんだひにはともだちのてがみをよみかえす",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp7-variety-056",
+    "display": "じぶんとちがういけんにもさいごまでみみをかたむける",
+    "reading": "じぶんとちがういけんにもさいごまでみみをかたむける",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp7-variety-057",
+    "display": "こまっているひとにひとことこえをかけてみよう",
+    "reading": "こまっているひとにひとことこえをかけてみよう",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp7-variety-058",
+    "display": "いっしょにわらったできごとはいつまでもおぼえている",
+    "reading": "いっしょにわらったできごとはいつまでもおぼえている",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp7-variety-059",
+    "display": "ありがとうのきもちをちいさなかーどにかいてわたした",
+    "reading": "ありがとうのきもちをちいさなかーどにかいてわたした",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp7-variety-060",
+    "display": "きょうできたことをおもいだすとあしたもがんばれそうだ",
+    "reading": "きょうできたことをおもいだすとあしたもがんばれそうだ",
+    "levelId": "JP7",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp8-variety-001",
+    "display": "みなとにあつまると、せんちょうがちずをひろげた。きょうはまだいったことのないいりえをめざす。",
+    "reading": "みなとにあつまると、せんちょうがちずをひろげた。きょうはまだいったことのないいりえをめざす。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-002",
+    "display": "ふねのしたをぎんいろのかげがよぎった。いそいでのぞいたけれど、もうあわしかみえなかった。",
+    "reading": "ふねのしたをぎんいろのかげがよぎった。いそいでのぞいたけれど、もうあわしかみえなかった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-003",
+    "display": "うきがぴくりとうごく。いきをひそめてまっていると、こんどはおおきくしずみこんだ。",
+    "reading": "うきがぴくりとうごく。いきをひそめてまっていると、こんどはおおきくしずみこんだ。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-004",
+    "display": "さおのさきからつたわるちからがつよくなる。あわてずにいとをまくと、うろこがひかりはじめた。",
+    "reading": "さおのさきからつたわるちからがつよくなる。あわてずにいとをまくと、うろこがひかりはじめた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-005",
+    "display": "かえりのふねはすこしだけしずかだった。みんなのばけつには、きょうのできごとがつまっていた。",
+    "reading": "かえりのふねはすこしだけしずかだった。みんなのばけつには、きょうのできごとがつまっていた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-006",
+    "display": "はじめてつれたさかなをしゃしんにのこした。みずにはなすと、ひとふりでいわかげへきえていった。",
+    "reading": "はじめてつれたさかなをしゃしんにのこした。みずにはなすと、ひとふりでいわかげへきえていった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-007",
+    "display": "いそにのこったちいさなみずたまりをのぞく。やどかりがせおったかいがらを、ゆっくりはこんでいた。",
+    "reading": "いそにのこったちいさなみずたまりをのぞく。やどかりがせおったかいがらを、ゆっくりはこんでいた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-008",
+    "display": "ひいたなみのあとに、すなのもようがあらわれた。つぎのなみがくるまえにすけっちしておこう。",
+    "reading": "ひいたなみのあとに、すなのもようがあらわれた。つぎのなみがくるまえにすけっちしておこう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-009",
+    "display": "あさからかもめがさわがしい。みなとへいくと、りょうをおえたふねがつぎつぎにもどってきた。",
+    "reading": "あさからかもめがさわがしい。みなとへいくと、りょうをおえたふねがつぎつぎにもどってきた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-010",
+    "display": "くもがひろがり、かぜのむきがかわった。せんちょうのあいずで、はやめにきしへもどることにした。",
+    "reading": "くもがひろがり、かぜのむきがかわった。せんちょうのあいずで、はやめにきしへもどることにした。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-011",
+    "display": "あめのやんだはまべには、だれのあしあともない。さいしょのいっぽをつけるのがすこしもったいない。",
+    "reading": "あめのやんだはまべには、だれのあしあともない。さいしょのいっぽをつけるのがすこしもったいない。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-012",
+    "display": "しおかぜでぬれたちずを、ひなたでかわした。しわになったところにも、きょうのたびがのこっている。",
+    "reading": "しおかぜでぬれたちずを、ひなたでかわした。しわになったところにも、きょうのたびがのこっている。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-013",
+    "display": "すなにうまったびんをみつけた。たからものかとおもったら、なかにはやどかりがすんでいた。",
+    "reading": "すなにうまったびんをみつけた。たからものかとおもったら、なかにはやどかりがすんでいた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-014",
+    "display": "ふるいとうだいのしたでおべんとうをひろげた。とおくをとおるふねにも、ここからてをふってみた。",
+    "reading": "ふるいとうだいのしたでおべんとうをひろげた。とおくをとおるふねにも、ここからてをふってみた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-015",
+    "display": "なみがつれてきたながいながれぎをひろう。みがいてかざれば、うみからのおくりものになりそうだ。",
+    "reading": "なみがつれてきたながいながれぎをひろう。みがいてかざれば、うみからのおくりものになりそうだ。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-016",
+    "display": "ぬれたくつをかわしているあいだに、かいがらをかぞえた。おなじものをさがしても、ひとつずつかたちがちがう。",
+    "reading": "ぬれたくつをかわしているあいだに、かいがらをかぞえた。おなじものをさがしても、ひとつずつかたちがちがう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-017",
+    "display": "ひるすぎにはいりえのみずがすんできた。ふねのうえからでも、そこにゆれるかいそうがみえた。",
+    "reading": "ひるすぎにはいりえのみずがすんできた。ふねのうえからでも、そこにゆれるかいそうがみえた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-018",
+    "display": "すなはまにちいさなあながならんでいる。すこしはなれてまつと、かにがそっとかおをだした。",
+    "reading": "すなはまにちいさなあながならんでいる。すこしはなれてまつと、かにがそっとかおをだした。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-019",
+    "display": "うみべでひろったいしをみずにぬらしてみる。さっきまでなかったような、あざやかなしまがうかびあがった。",
+    "reading": "うみべでひろったいしをみずにぬらしてみる。さっきまでなかったような、あざやかなしまがうかびあがった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp8-variety-020",
+    "display": "わたしたちのつくったすなのしろに、さいごのとうがたった。こわれるまえにみんなでしゃしんをとろう。",
+    "reading": "わたしたちのつくったすなのしろに、さいごのとうがたった。こわれるまえにみんなでしゃしんをとろう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp8-variety-021",
+    "display": "ゆうひをみながらあたたかいおちゃをのんだ。ことばにしなくても、おなじけしきをたのしんでいるとわかった。",
+    "reading": "ゆうひをみながらあたたかいおちゃをのんだ。ことばにしなくても、おなじけしきをたのしんでいるとわかった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp8-variety-022",
+    "display": "ふねのえんじんをとめると、みずのおとがよくきこえる。うみはしずかなのに、おともなくならない。",
+    "reading": "ふねのえんじんをとめると、みずのおとがよくきこえる。うみはしずかなのに、おともなくならない。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp8-variety-023",
+    "display": "よるのみなとにあかりがともった。みなもにうつったひかりが、ふねのゆれにあわせてほどけていく。",
+    "reading": "よるのみなとにあかりがともった。みなもにうつったひかりが、ふねのゆれにあわせてほどけていく。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp8-variety-024",
+    "display": "とうだいのひかりがめぐってくるたび、みんなでかずをかぞえた。とおくのふねにもとどいているだろうか。",
+    "reading": "とうだいのひかりがめぐってくるたび、みんなでかずをかぞえた。とおくのふねにもとどいているだろうか。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp8-variety-025",
+    "display": "ほしをさがしてみあげたら、ふねがすこしゆれた。そらとうみのさかいめが、よるにはふしぎにみえる。",
+    "reading": "ほしをさがしてみあげたら、ふねがすこしゆれた。そらとうみのさかいめが、よるにはふしぎにみえる。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp8-variety-026",
+    "display": "よあけまえのそらは、まだあおではなかった。あかるさがますにつれて、しまのかたちがみえてきた。",
+    "reading": "よあけまえのそらは、まだあおではなかった。あかるさがますにつれて、しまのかたちがみえてきた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp8-variety-027",
+    "display": "みさきへむかうさかみちはながかった。けれど、さいごのまがりかどをこえると、うみがいちどにひらけた。",
+    "reading": "みさきへむかうさかみちはながかった。けれど、さいごのまがりかどをこえると、うみがいちどにひらけた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp8-variety-028",
+    "display": "ちずにないこみちをみつけてわくわくした。かってにすすまず、せんせいにたずねてからあるきだす。",
+    "reading": "ちずにないこみちをみつけてわくわくした。かってにすすまず、せんせいにたずねてからあるきだす。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp8-variety-029",
+    "display": "みなとのあさいちで、いろいろなさかなをみた。おみせのひとが、おなじしゅるいのこどももみせてくれた。",
+    "reading": "みなとのあさいちで、いろいろなさかなをみた。おみせのひとが、おなじしゅるいのこどももみせてくれた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp8-variety-030",
+    "display": "ふねのきっぷにはしまのえがかいてあった。たびがおわっても、しおりとしてつかうつもりだ。",
+    "reading": "ふねのきっぷにはしまのえがかいてあった。たびがおわっても、しおりとしてつかうつもりだ。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp8-variety-031",
+    "display": "いりえのむこうにちいさなしまがみえる。あそこまでのきょりをよそうしてから、ちずではかってみた。",
+    "reading": "いりえのむこうにちいさなしまがみえる。あそこまでのきょりをよそうしてから、ちずではかってみた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp8-variety-032",
+    "display": "かえりのばすで、みんなはすっかりねむっていた。まどのそとでは、さっきのうみがだんだんちいさくなる。",
+    "reading": "かえりのばすで、みんなはすっかりねむっていた。まどのそとでは、さっきのうみがだんだんちいさくなる。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp8-variety-033",
+    "display": "あみのほつれをなおすひとに、むすびかたをおそわった。ゆびをまねしても、はじめはうまくいかなかった。",
+    "reading": "あみのほつれをなおすひとに、むすびかたをおそわった。ゆびをまねしても、はじめはうまくいかなかった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp8-variety-034",
+    "display": "かいがらにちいさなえをかいてならべた。ひとつずつはちがうのに、ならべるとうみのけしきになった。",
+    "reading": "かいがらにちいさなえをかいてならべた。ひとつずつはちがうのに、ならべるとうみのけしきになった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp8-variety-035",
+    "display": "ながれぎといとでかざりをつくった。かぜがふくと、かいがらどうしがかるくふれておとをたてる。",
+    "reading": "ながれぎといとでかざりをつくった。かぜがふくと、かいがらどうしがかるくふれておとをたてる。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp8-variety-036",
+    "display": "すなにえがいたちずへ、ひろったいしをおいた。あしたはこのばしょから、ぼくたちのたんけんがはじまる。",
+    "reading": "すなにえがいたちずへ、ひろったいしをおいた。あしたはこのばしょから、ぼくたちのたんけんがはじまる。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp8-variety-037",
+    "display": "うみのいろをぬろうとして、あおいえのぐをだした。よくみると、みどりやむらさきもまざっている。",
+    "reading": "うみのいろをぬろうとして、あおいえのぐをだした。よくみると、みどりやむらさきもまざっている。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp8-variety-038",
+    "display": "かみのふねをうかべるために、おけにみずをいれた。はまべのたびをおもいだしながら、ふねになまえをつける。",
+    "reading": "かみのふねをうかべるために、おけにみずをいれた。はまべのたびをおもいだしながら、ふねになまえをつける。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp8-variety-039",
+    "display": "えんそくのおべんとうを、みんなでひろげた。しおかぜのなかでたべるおにぎりは、いつもよりおいしくかんじる。",
+    "reading": "えんそくのおべんとうを、みんなでひろげた。しおかぜのなかでたべるおにぎりは、いつもよりおいしくかんじる。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp8-variety-040",
+    "display": "つったさかなのはなしをしながら、ゆうはんのしたくをした。おさらにならぶと、きょうのつりがまたうれしくなった。",
+    "reading": "つったさかなのはなしをしながら、ゆうはんのしたくをした。おさらにならぶと、きょうのつりがまたうれしくなった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp8-variety-041",
+    "display": "あついなつのひ、かきごおりをわけあった。うみをみているあいだに、こおりはすっかりちいさくなった。",
+    "reading": "あついなつのひ、かきごおりをわけあった。うみをみているあいだに、こおりはすっかりちいさくなった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp8-variety-042",
+    "display": "みなとのすーぷには、みたことのないやさいもはいっていた。おみせのひとに、なまえをきいてみよう。",
+    "reading": "みなとのすーぷには、みたことのないやさいもはいっていた。おみせのひとに、なまえをきいてみよう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "play"
+  },
+  {
+    "id": "jp8-variety-043",
+    "display": "あさのいちばでかいものをすませた。ふくろからのぞくねぎが、ふねのはたみたいにゆれている。",
+    "reading": "あさのいちばでかいものをすませた。ふくろからのぞくねぎが、ふねのはたみたいにゆれている。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp8-variety-044",
+    "display": "たびさきでおそわったりょうりを、いえでつくってみた。かおりがたつと、あのひのけしきまでおもいだした。",
+    "reading": "たびさきでおそわったりょうりを、いえでつくってみた。かおりがたつと、あのひのけしきまでおもいだした。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp8-variety-045",
+    "display": "ふたりでかいがらをさがしていると、ともだちがひとつわたしてくれた。わたしのすきないろを、おぼえていてくれたのだ。",
+    "reading": "ふたりでかいがらをさがしていると、ともだちがひとつわたしてくれた。わたしのすきないろを、おぼえていてくれたのだ。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp8-variety-046",
+    "display": "うまくつれずにおちこんでいたら、となりでこえがした。さかなをまつじかんも、つりのたのしみなんだって。",
+    "reading": "うまくつれずにおちこんでいたら、となりでこえがした。さかなをまつじかんも、つりのたのしみなんだって。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp8-variety-047",
+    "display": "みんながかえったあとのはまべで、わすれものをみつけた。あしたとどけるために、なまえをたしかめておいた。",
+    "reading": "みんながかえったあとのはまべで、わすれものをみつけた。あしたとどけるために、なまえをたしかめておいた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp8-variety-048",
+    "display": "あたらしいともだちと、すなのしろをつくった。はじめはちいさなあなだったのに、さいごはまちのようになった。",
+    "reading": "あたらしいともだちと、すなのしろをつくった。はじめはちいさなあなだったのに、さいごはまちのようになった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "learning"
+  },
+  {
+    "id": "jp8-variety-049",
+    "display": "とおくへひっこすともだちに、うみのえをおくった。おなじそらのしたで、またあそべるひをまっている。",
+    "reading": "とおくへひっこすともだちに、うみのえをおくった。おなじそらのしたで、またあそべるひをまっている。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp8-variety-050",
+    "display": "こわくてふねにのれなかったひのことをおもいだす。いまはじぶんから、つぎのたびのそうだんをしている。",
+    "reading": "こわくてふねにのれなかったひのことをおもいだす。いまはじぶんから、つぎのたびのそうだんをしている。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp8-variety-051",
+    "display": "なみのおとをろくおんして、いえでもきいてみた。めをとじると、あしもとにすながあるようなきがした。",
+    "reading": "なみのおとをろくおんして、いえでもきいてみた。めをとじると、あしもとにすながあるようなきがした。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp8-variety-052",
+    "display": "はまべのおまつりでたいこがなった。うみのむこうまでとどくように、みんなでこえをあわせた。",
+    "reading": "はまべのおまつりでたいこがなった。うみのむこうまでとどくように、みんなでこえをあわせた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp8-variety-053",
+    "display": "ふねのうえでうたったうたを、のーとにかいた。つづきのことばは、つぎのたびでかんがえよう。",
+    "reading": "ふねのうえでうたったうたを、のーとにかいた。つづきのことばは、つぎのたびでかんがえよう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp8-variety-054",
+    "display": "かぜでならぶはたがぱたぱたとおとをたてる。はくしゅみたいだねと、となりのともだちがわらった。",
+    "reading": "かぜでならぶはたがぱたぱたとおとをたてる。はくしゅみたいだねと、となりのともだちがわらった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "music"
+  },
+  {
+    "id": "jp8-variety-055",
+    "display": "かいがらをみみにあてて、そっとめをとじた。ほんとうのうみのおとと、ききくらべてみよう。",
+    "reading": "かいがらをみみにあてて、そっとめをとじた。ほんとうのうみのおとと、ききくらべてみよう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp8-variety-056",
+    "display": "うみべでひらかれたえんそうかいにいった。おんがくのあいまにも、なみのひくおとがきこえた。",
+    "reading": "うみべでひらかれたえんそうかいにいった。おんがくのあいまにも、なみのひくおとがきこえた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp8-variety-057",
+    "display": "ずかんにかいてあるとくちょうをたよりに、かいがらをしらべた。よくにていても、ふちのかたちがすこしちがう。",
+    "reading": "ずかんにかいてあるとくちょうをたよりに、かいがらをしらべた。よくにていても、ふちのかたちがすこしちがう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp8-variety-058",
+    "display": "しおがひくじかんを、きのうのきろくとくらべてみた。おなじうみなのに、まいにちじこくがかわるのがふしぎだ。",
+    "reading": "しおがひくじかんを、きのうのきろくとくらべてみた。おなじうみなのに、まいにちじこくがかわるのがふしぎだ。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp8-variety-059",
+    "display": "びょうぶのようなくもをみて、てんきをよそうした。こたえはそのばできめず、あしたのそらもきろくしよう。",
+    "reading": "びょうぶのようなくもをみて、てんきをよそうした。こたえはそのばできめず、あしたのそらもきろくしよう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp8-variety-060",
+    "display": "すいぞくかんでみたさかなを、うみでもみつけたい。まずはどんなばしょにいるのか、しらべることにした。",
+    "reading": "すいぞくかんでみたさかなを、うみでもみつけたい。まずはどんなばしょにいるのか、しらべることにした。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp8-variety-061",
+    "display": "はまべでかぞえたごみのしゅるいを、ひょうにまとめた。すうじにしてみると、おもっていたこととちがっていた。",
+    "reading": "はまべでかぞえたごみのしゅるいを、ひょうにまとめた。すうじにしてみると、おもっていたこととちがっていた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-062",
+    "display": "いきものをみつけたばしょを、ちずにしるしておいた。らいげつもおなじところをみて、ちがいをさがしてみよう。",
+    "reading": "いきものをみつけたばしょを、ちずにしるしておいた。らいげつもおなじところをみて、ちがいをさがしてみよう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-063",
+    "display": "とおくのしぶきをみつけて、みんながたちあがりかけた。せんちょうのこえで、すわったままそうがんきょうをのぞく。",
+    "reading": "とおくのしぶきをみつけて、みんながたちあがりかけた。せんちょうのこえで、すわったままそうがんきょうをのぞく。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-064",
+    "display": "ふねをおりるまえに、わすれものがないかたしかめた。さかなのずかんは、いちばんたいせつにかばんへしまう。",
+    "reading": "ふねをおりるまえに、わすれものがないかたしかめた。さかなのずかんは、いちばんたいせつにかばんへしまう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-065",
+    "display": "みずにうつったくもをみていたら、なみでかたちがくずれた。そらのくもはそのままなのに、ふしぎなきもちになった。",
+    "reading": "みずにうつったくもをみていたら、なみでかたちがくずれた。そらのくもはそのままなのに、ふしぎなきもちになった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-066",
+    "display": "いわのうえのとりは、なみがきてもあわてない。わたしたちははなれたあんぜんなばしょから、しずかにながめた。",
+    "reading": "いわのうえのとりは、なみがきてもあわてない。わたしたちははなれたあんぜんなばしょから、しずかにながめた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp8-variety-067",
+    "display": "はまべにさくはなをみつけて、たちどまった。しゃしんだけとっておけば、あしたもここでさけるだろう。",
+    "reading": "はまべにさくはなをみつけて、たちどまった。しゃしんだけとっておけば、あしたもここでさけるだろう。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-068",
+    "display": "ふねがはしると、うしろにしろいみちがのこる。ふりかえるたびにそのみちはながくなり、やがてうみへとけていく。",
+    "reading": "ふねがはしると、うしろにしろいみちがのこる。ふりかえるたびにそのみちはながくなり、やがてうみへとけていく。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-069",
+    "display": "じぶんのちょうせんを、ちいさなのーとにかいた。つれたかずより、できるようになったことがうれしかった。",
+    "reading": "じぶんのちょうせんを、ちいさなのーとにかいた。つれたかずより、できるようになったことがうれしかった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-070",
+    "display": "かえってからくつのすなをはらった。ゆかにおちたすこしのすなが、たびのおわりをおしえてくれた。",
+    "reading": "かえってからくつのすなをはらった。ゆかにおちたすこしのすなが、たびのおわりをおしえてくれた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-071",
+    "display": "あしたのもちものを、ひとつずつこえにだしてたしかめる。ねるまえから、もうたびははじまっているのかもしれない。",
+    "reading": "あしたのもちものを、ひとつずつこえにだしてたしかめる。ねるまえから、もうたびははじまっているのかもしれない。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-072",
+    "display": "ちいさなふねのもけいに、ぼくたちのはたをつけた。いつかほんもののふねでも、おなじはたをあげてみたい。",
+    "reading": "ちいさなふねのもけいに、ぼくたちのはたをつけた。いつかほんもののふねでも、おなじはたをあげてみたい。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp8-variety-073",
+    "display": "なみがたかくて、きょうのつりはちゅうしになった。そのかわりにみんなで、いままでのしゃしんをならべてたのしんだ。",
+    "reading": "なみがたかくて、きょうのつりはちゅうしになった。そのかわりにみんなで、いままでのしゃしんをならべてたのしんだ。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-074",
+    "display": "おじいさんのふるいしゃしんには、いまよりちいさなみなとがうつっていた。かわったところをさがしながら、むかしのはなしをきく。",
+    "reading": "おじいさんのふるいしゃしんには、いまよりちいさなみなとがうつっていた。かわったところをさがしながら、むかしのはなしをきく。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-075",
+    "display": "ながくまったあとのいっぴきは、あまりおおきくなかった。それでもてのひらには、わすれられないおもさがのこった。",
+    "reading": "ながくまったあとのいっぴきは、あまりおおきくなかった。それでもてのひらには、わすれられないおもさがのこった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-076",
+    "display": "うみべのえきに、あたらしいてがみがとどいていた。まえのたびでなかよくなったひとから、またおいでとあった。",
+    "reading": "うみべのえきに、あたらしいてがみがとどいていた。まえのたびでなかよくなったひとから、またおいでとあった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-077",
+    "display": "なつやすみのさいごに、うみのにっきをよみかえした。はじめのぺーじより、みつけたことばがずいぶんふえていた。",
+    "reading": "なつやすみのさいごに、うみのにっきをよみかえした。はじめのぺーじより、みつけたことばがずいぶんふえていた。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-078",
+    "display": "はまべからもちかえったかいがらを、まどべにおいた。あさのひかりがあたると、ちいさなたびのきおくがよみがえる。",
+    "reading": "はまべからもちかえったかいがらを、まどべにおいた。あさのひかりがあたると、ちいさなたびのきおくがよみがえる。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp8-variety-079",
+    "display": "せんちょうがふねのろーぷをむすびおえた。みんなでありがとうをいうと、つぎはいつくるんだいとわらった。",
+    "reading": "せんちょうがふねのろーぷをむすびおえた。みんなでありがとうをいうと、つぎはいつくるんだいとわらった。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp8-variety-080",
+    "display": "さいごにもういちど、みなとをふりかえった。つぎにくるときは、きょうよりすこしうまくさおをあつかいたい。",
+    "reading": "さいごにもういちど、みなとをふりかえった。つぎにくるときは、きょうよりすこしうまくさおをあつかいたい。",
+    "levelId": "JP8",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "en3-variety-001",
+    "display": "Hold the rod with both hands.",
+    "reading": "Hold the rod with both hands.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en3-variety-002",
+    "display": "A tiny crab hid under a rock.",
+    "reading": "A tiny crab hid under a rock.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en3-variety-003",
+    "display": "Which boat is ours?",
+    "reading": "Which boat is ours?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en3-variety-004",
+    "display": "Wait until the float moves.",
+    "reading": "Wait until the float moves.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en3-variety-005",
+    "display": "Salt water splashed my shoes.",
+    "reading": "Salt water splashed my shoes.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en3-variety-006",
+    "display": "How deep is this water?",
+    "reading": "How deep is this water?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en3-variety-007",
+    "display": "Leaves covered the narrow path.",
+    "reading": "Leaves covered the narrow path.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en3-variety-008",
+    "display": "It stopped raining at noon.",
+    "reading": "It stopped raining at noon.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en3-variety-009",
+    "display": "A bright rainbow appeared.",
+    "reading": "A bright rainbow appeared.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en3-variety-010",
+    "display": "Listen! A bird is singing.",
+    "reading": "Listen! A bird is singing.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en3-variety-011",
+    "display": "The snow melted before lunch.",
+    "reading": "The snow melted before lunch.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en3-variety-012",
+    "display": "Why do leaves change color?",
+    "reading": "Why do leaves change color?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en3-variety-013",
+    "display": "My socks do not match today.",
+    "reading": "My socks do not match today.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en3-variety-014",
+    "display": "Please leave the window open.",
+    "reading": "Please leave the window open.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en3-variety-015",
+    "display": "Where did I put my glasses?",
+    "reading": "Where did I put my glasses?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en3-variety-016",
+    "display": "There is no milk in the fridge.",
+    "reading": "There is no milk in the fridge.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en3-variety-017",
+    "display": "We woke up before the alarm.",
+    "reading": "We woke up before the alarm.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en3-variety-018",
+    "display": "Do not forget your umbrella.",
+    "reading": "Do not forget your umbrella.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en3-variety-019",
+    "display": "This soup smells wonderful.",
+    "reading": "This soup smells wonderful.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en3-variety-020",
+    "display": "Could I have another slice?",
+    "reading": "Could I have another slice?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en3-variety-021",
+    "display": "Mix the eggs in a small bowl.",
+    "reading": "Mix the eggs in a small bowl.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en3-variety-022",
+    "display": "Who ate the last cookie?",
+    "reading": "Who ate the last cookie?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en3-variety-023",
+    "display": "Let the bread cool first.",
+    "reading": "Let the bread cool first.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en3-variety-024",
+    "display": "Dinner will be ready soon.",
+    "reading": "Dinner will be ready soon.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en3-variety-025",
+    "display": "Fold the paper in half.",
+    "reading": "Fold the paper in half.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en3-variety-026",
+    "display": "I made this box myself.",
+    "reading": "I made this box myself.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en3-variety-027",
+    "display": "Try a different shade of blue.",
+    "reading": "Try a different shade of blue.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en3-variety-028",
+    "display": "These scissors cut very well.",
+    "reading": "These scissors cut very well.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en3-variety-029",
+    "display": "What can we build with this?",
+    "reading": "What can we build with this?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en3-variety-030",
+    "display": "The paint is still wet.",
+    "reading": "The paint is still wet.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en3-variety-031",
+    "display": "Our train leaves at nine.",
+    "reading": "Our train leaves at nine.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en3-variety-032",
+    "display": "Turn left after the bridge.",
+    "reading": "Turn left after the bridge.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en3-variety-033",
+    "display": "Is this seat taken?",
+    "reading": "Is this seat taken?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en3-variety-034",
+    "display": "We got off at the wrong stop.",
+    "reading": "We got off at the wrong stop.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en3-variety-035",
+    "display": "Keep your ticket in your bag.",
+    "reading": "Keep your ticket in your bag.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en3-variety-036",
+    "display": "I can see our hotel from here.",
+    "reading": "I can see our hotel from here.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en3-variety-037",
+    "display": "Catch the ball with both hands.",
+    "reading": "Catch the ball with both hands.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en3-variety-038",
+    "display": "Let us try one more time.",
+    "reading": "Let us try one more time.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en3-variety-039",
+    "display": "You jumped higher than me!",
+    "reading": "You jumped higher than me!",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en3-variety-040",
+    "display": "Whose turn is it now?",
+    "reading": "Whose turn is it now?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en3-variety-041",
+    "display": "Our team won by one point.",
+    "reading": "Our team won by one point.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en3-variety-042",
+    "display": "The kite flew over the hill.",
+    "reading": "The kite flew over the hill.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en3-variety-043",
+    "display": "Check the answer on page ten.",
+    "reading": "Check the answer on page ten.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en3-variety-044",
+    "display": "I have a question for you.",
+    "reading": "I have a question for you.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en3-variety-045",
+    "display": "This word has two meanings.",
+    "reading": "This word has two meanings.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en3-variety-046",
+    "display": "Can you explain that again?",
+    "reading": "Can you explain that again?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en3-variety-047",
+    "display": "We counted every seed.",
+    "reading": "We counted every seed.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en3-variety-048",
+    "display": "The story ends with a surprise.",
+    "reading": "The story ends with a surprise.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en3-variety-049",
+    "display": "Clap your hands to the beat.",
+    "reading": "Clap your hands to the beat.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en3-variety-050",
+    "display": "Someone is playing the piano.",
+    "reading": "Someone is playing the piano.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en3-variety-051",
+    "display": "That song makes me smile.",
+    "reading": "That song makes me smile.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en3-variety-052",
+    "display": "Can you hear the distant drum?",
+    "reading": "Can you hear the distant drum?",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en3-variety-053",
+    "display": "The room became silent.",
+    "reading": "The room became silent.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en3-variety-054",
+    "display": "Sing the last line together.",
+    "reading": "Sing the last line together.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en3-variety-055",
+    "display": "Thank you for waiting for me.",
+    "reading": "Thank you for waiting for me.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en3-variety-056",
+    "display": "You look happier today.",
+    "reading": "You look happier today.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en3-variety-057",
+    "display": "Let me carry that for you.",
+    "reading": "Let me carry that for you.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en3-variety-058",
+    "display": "We shared the last orange.",
+    "reading": "We shared the last orange.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en3-variety-059",
+    "display": "Your letter arrived yesterday.",
+    "reading": "Your letter arrived yesterday.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en3-variety-060",
+    "display": "I hope we meet again soon.",
+    "reading": "I hope we meet again soon.",
+    "levelId": "EN3",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en5-variety-001",
+    "display": "The fisherman showed me how to tie a strong knot.",
+    "reading": "The fisherman showed me how to tie a strong knot.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en5-variety-002",
+    "display": "We stayed on shore because the waves were too high.",
+    "reading": "We stayed on shore because the waves were too high.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en5-variety-003",
+    "display": "Please put the small fish back into the water.",
+    "reading": "Please put the small fish back into the water.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en5-variety-004",
+    "display": "How long does it take to reach the lighthouse?",
+    "reading": "How long does it take to reach the lighthouse?",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en5-variety-005",
+    "display": "I was watching the float when my hat blew away.",
+    "reading": "I was watching the float when my hat blew away.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en5-variety-006",
+    "display": "There were fewer boats in the harbor than yesterday.",
+    "reading": "There were fewer boats in the harbor than yesterday.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en5-variety-007",
+    "display": "After the rain, we found fresh tracks in the mud.",
+    "reading": "After the rain, we found fresh tracks in the mud.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en5-variety-008",
+    "display": "The tree outside my window is taller than our house.",
+    "reading": "The tree outside my window is taller than our house.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en5-variety-009",
+    "display": "It became cold before we reached the top of the hill.",
+    "reading": "It became cold before we reached the top of the hill.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en5-variety-010",
+    "display": "Which season do you like best, and why?",
+    "reading": "Which season do you like best, and why?",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en5-variety-011",
+    "display": "Look carefully, and you may find a nest in the branches.",
+    "reading": "Look carefully, and you may find a nest in the branches.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en5-variety-012",
+    "display": "The garden looks brighter after a night of rain.",
+    "reading": "The garden looks brighter after a night of rain.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en5-variety-013",
+    "display": "I could not find my keys until I cleaned my desk.",
+    "reading": "I could not find my keys until I cleaned my desk.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en5-variety-014",
+    "display": "My brother usually gets home earlier than I do.",
+    "reading": "My brother usually gets home earlier than I do.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en5-variety-015",
+    "display": "Would you mind closing the door quietly?",
+    "reading": "Would you mind closing the door quietly?",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en5-variety-016",
+    "display": "Before you go to bed, check tomorrow's timetable.",
+    "reading": "Before you go to bed, check tomorrow's timetable.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en5-variety-017",
+    "display": "It is important to keep the things we use every day tidy.",
+    "reading": "It is important to keep the things we use every day tidy.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en5-variety-018",
+    "display": "The clock in the kitchen is five minutes fast.",
+    "reading": "The clock in the kitchen is five minutes fast.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en5-variety-019",
+    "display": "This bread tastes better when it is still warm.",
+    "reading": "This bread tastes better when it is still warm.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en5-variety-020",
+    "display": "We need two more eggs to make the cake.",
+    "reading": "We need two more eggs to make the cake.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en5-variety-021",
+    "display": "Could you pass me the bowl next to the salt?",
+    "reading": "Could you pass me the bowl next to the salt?",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en5-variety-022",
+    "display": "I learned to cook this dish from my grandmother.",
+    "reading": "I learned to cook this dish from my grandmother.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en5-variety-023",
+    "display": "Do not add any sugar until the fruit is soft.",
+    "reading": "Do not add any sugar until the fruit is soft.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en5-variety-024",
+    "display": "Cooking together is more fun than eating alone.",
+    "reading": "Cooking together is more fun than eating alone.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en5-variety-025",
+    "display": "The first model broke, so we made a stronger one.",
+    "reading": "The first model broke, so we made a stronger one.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en5-variety-026",
+    "display": "You can make green by mixing blue and yellow.",
+    "reading": "You can make green by mixing blue and yellow.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en5-variety-027",
+    "display": "There is not enough space for another shelf here.",
+    "reading": "There is not enough space for another shelf here.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en5-variety-028",
+    "display": "My sister taught me to sew a button on my coat.",
+    "reading": "My sister taught me to sew a button on my coat.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en5-variety-029",
+    "display": "Try folding the corners before you use the glue.",
+    "reading": "Try folding the corners before you use the glue.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en5-variety-030",
+    "display": "I felt proud when I finished my first wooden box.",
+    "reading": "I felt proud when I finished my first wooden box.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en5-variety-031",
+    "display": "We missed the bus, but another one came soon.",
+    "reading": "We missed the bus, but another one came soon.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en5-variety-032",
+    "display": "If you get lost, ask someone at the station for help.",
+    "reading": "If you get lost, ask someone at the station for help.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en5-variety-033",
+    "display": "Our room was small, but we could see the whole bay.",
+    "reading": "Our room was small, but we could see the whole bay.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en5-variety-034",
+    "display": "Remember to bring a jacket even if it is sunny.",
+    "reading": "Remember to bring a jacket even if it is sunny.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en5-variety-035",
+    "display": "The trip cost less than we had expected.",
+    "reading": "The trip cost less than we had expected.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en5-variety-036",
+    "display": "We took a different road on the way home.",
+    "reading": "We took a different road on the way home.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en5-variety-037",
+    "display": "At first I could not ride, but now I can go alone.",
+    "reading": "At first I could not ride, but now I can go alone.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en5-variety-038",
+    "display": "Our team kept trying until the final whistle.",
+    "reading": "Our team kept trying until the final whistle.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en5-variety-039",
+    "display": "Please wait behind the line until your name is called.",
+    "reading": "Please wait behind the line until your name is called.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en5-variety-040",
+    "display": "Running slowly at first helped me finish the race.",
+    "reading": "Running slowly at first helped me finish the race.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en5-variety-041",
+    "display": "You do not have to win to enjoy playing a game.",
+    "reading": "You do not have to win to enjoy playing a game.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en5-variety-042",
+    "display": "Nobody knew where the missing ball had gone.",
+    "reading": "Nobody knew where the missing ball had gone.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en5-variety-043",
+    "display": "Reading the instructions first saved us a lot of time.",
+    "reading": "Reading the instructions first saved us a lot of time.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en5-variety-044",
+    "display": "Could you tell me what this word means?",
+    "reading": "Could you tell me what this word means?",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en5-variety-045",
+    "display": "We wrote down our ideas before starting the experiment.",
+    "reading": "We wrote down our ideas before starting the experiment.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en5-variety-046",
+    "display": "The answer was different from what I had imagined.",
+    "reading": "The answer was different from what I had imagined.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en5-variety-047",
+    "display": "You will understand it better if you draw a picture.",
+    "reading": "You will understand it better if you draw a picture.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en5-variety-048",
+    "display": "Asking questions is a good way to learn something new.",
+    "reading": "Asking questions is a good way to learn something new.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en5-variety-049",
+    "display": "The concert started later than we had planned.",
+    "reading": "The concert started later than we had planned.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en5-variety-050",
+    "display": "I was nervous, but the first note sounded clear.",
+    "reading": "I was nervous, but the first note sounded clear.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en5-variety-051",
+    "display": "Let us practice the difficult part once more.",
+    "reading": "Let us practice the difficult part once more.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en5-variety-052",
+    "display": "She can play the same tune without looking at the music.",
+    "reading": "She can play the same tune without looking at the music.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en5-variety-053",
+    "display": "Everyone stopped talking when the singer appeared.",
+    "reading": "Everyone stopped talking when the singer appeared.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en5-variety-054",
+    "display": "Hearing that song always reminds me of our school trip.",
+    "reading": "Hearing that song always reminds me of our school trip.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en5-variety-055",
+    "display": "I am glad that you told me how you really felt.",
+    "reading": "I am glad that you told me how you really felt.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en5-variety-056",
+    "display": "We may disagree, but we can still listen to each other.",
+    "reading": "We may disagree, but we can still listen to each other.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en5-variety-057",
+    "display": "He lent me his umbrella because I had forgotten mine.",
+    "reading": "He lent me his umbrella because I had forgotten mine.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en5-variety-058",
+    "display": "A short message can make someone's day much better.",
+    "reading": "A short message can make someone's day much better.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en5-variety-059",
+    "display": "Let me know if there is anything I can do to help.",
+    "reading": "Let me know if there is anything I can do to help.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en5-variety-060",
+    "display": "We promised to keep in touch after moving away.",
+    "reading": "We promised to keep in touch after moving away.",
+    "levelId": "EN5",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en6-variety-001",
+    "display": "While we were waiting for a bite, a seal appeared beside the boat.",
+    "reading": "While we were waiting for a bite, a seal appeared beside the boat.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en6-variety-002",
+    "display": "The shell that I found yesterday has a tiny hole near its edge.",
+    "reading": "The shell that I found yesterday has a tiny hole near its edge.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en6-variety-003",
+    "display": "Have you ever seen the harbor before the fishing boats return?",
+    "reading": "Have you ever seen the harbor before the fishing boats return?",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en6-variety-004",
+    "display": "Our captain asked us to remain seated until the boat had stopped.",
+    "reading": "Our captain asked us to remain seated until the boat had stopped.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en6-variety-005",
+    "display": "I wonder why the water looks green here but blue beyond the rocks.",
+    "reading": "I wonder why the water looks green here but blue beyond the rocks.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en6-variety-006",
+    "display": "Although we caught nothing, we went home with a story to tell.",
+    "reading": "Although we caught nothing, we went home with a story to tell.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en6-variety-007",
+    "display": "By the time the clouds cleared, the mountain tops were covered in snow.",
+    "reading": "By the time the clouds cleared, the mountain tops were covered in snow.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en6-variety-008",
+    "display": "The path which used to be muddy is now covered with fallen leaves.",
+    "reading": "The path which used to be muddy is now covered with fallen leaves.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en6-variety-009",
+    "display": "If we walk quietly, we might hear the birds before we see them.",
+    "reading": "If we walk quietly, we might hear the birds before we see them.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en6-variety-010",
+    "display": "I have kept a weather diary since my grandfather gave me a notebook.",
+    "reading": "I have kept a weather diary since my grandfather gave me a notebook.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en6-variety-011",
+    "display": "No matter how often I visit this forest, I always notice something new.",
+    "reading": "No matter how often I visit this forest, I always notice something new.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en6-variety-012",
+    "display": "We decided to leave the flowers where they were growing.",
+    "reading": "We decided to leave the flowers where they were growing.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en6-variety-013",
+    "display": "It was not until evening that I realized I had left my bag on the train.",
+    "reading": "It was not until evening that I realized I had left my bag on the train.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en6-variety-014",
+    "display": "The neighbor who lives upstairs helped us carry the heavy boxes.",
+    "reading": "The neighbor who lives upstairs helped us carry the heavy boxes.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en6-variety-015",
+    "display": "I have been looking for a quiet place where I can read after school.",
+    "reading": "I have been looking for a quiet place where I can read after school.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en6-variety-016",
+    "display": "Instead of buying a new desk, we repaired the one we already had.",
+    "reading": "Instead of buying a new desk, we repaired the one we already had.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en6-variety-017",
+    "display": "My morning goes more smoothly when I pack my bag the night before.",
+    "reading": "My morning goes more smoothly when I pack my bag the night before.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en6-variety-018",
+    "display": "Could you remind me to water the plants while my parents are away?",
+    "reading": "Could you remind me to water the plants while my parents are away?",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en6-variety-019",
+    "display": "This is the recipe that my mother wrote down when she was my age.",
+    "reading": "This is the recipe that my mother wrote down when she was my age.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en6-variety-020",
+    "display": "The bread had already been sliced by the time we set the table.",
+    "reading": "The bread had already been sliced by the time we set the table.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en6-variety-021",
+    "display": "Even though the cake did not rise, everyone asked for another piece.",
+    "reading": "Even though the cake did not rise, everyone asked for another piece.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en6-variety-022",
+    "display": "I did not know how much work went into the meals we eat every day.",
+    "reading": "I did not know how much work went into the meals we eat every day.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en6-variety-023",
+    "display": "We have tried several ways of cooking the vegetables from our garden.",
+    "reading": "We have tried several ways of cooking the vegetables from our garden.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en6-variety-024",
+    "display": "What I enjoy most about cooking is sharing the result with my family.",
+    "reading": "What I enjoy most about cooking is sharing the result with my family.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en6-variety-025",
+    "display": "The shelf we built last weekend is strong enough to hold all my books.",
+    "reading": "The shelf we built last weekend is strong enough to hold all my books.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en6-variety-026",
+    "display": "After trying three designs, we finally found one that would stand up.",
+    "reading": "After trying three designs, we finally found one that would stand up.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en6-variety-027",
+    "display": "I have never made anything this large without someone helping me.",
+    "reading": "I have never made anything this large without someone helping me.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en6-variety-028",
+    "display": "What seemed like a mistake became the most interesting part of the picture.",
+    "reading": "What seemed like a mistake became the most interesting part of the picture.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en6-variety-029",
+    "display": "Before throwing the jar away, think about what else it could be used for.",
+    "reading": "Before throwing the jar away, think about what else it could be used for.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en6-variety-030",
+    "display": "She showed us a simple tool which made the difficult job much easier.",
+    "reading": "She showed us a simple tool which made the difficult job much easier.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en6-variety-031",
+    "display": "We were about to leave when someone noticed that a ticket was missing.",
+    "reading": "We were about to leave when someone noticed that a ticket was missing.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en6-variety-032",
+    "display": "The town where my father grew up has changed since our last visit.",
+    "reading": "The town where my father grew up has changed since our last visit.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en6-variety-033",
+    "display": "If I had more time, I would like to follow the river all the way to the sea.",
+    "reading": "If I had more time, I would like to follow the river all the way to the sea.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en6-variety-034",
+    "display": "We asked a woman at the bus stop whether we were on the right side of the road.",
+    "reading": "We asked a woman at the bus stop whether we were on the right side of the road.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en6-variety-035",
+    "display": "Traveling by train allowed us to see places we would otherwise have missed.",
+    "reading": "Traveling by train allowed us to see places we would otherwise have missed.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en6-variety-036",
+    "display": "I will never forget the moment when the whole bay came into view.",
+    "reading": "I will never forget the moment when the whole bay came into view.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en6-variety-037",
+    "display": "The player who missed the first shot scored the winning point in the end.",
+    "reading": "The player who missed the first shot scored the winning point in the end.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en6-variety-038",
+    "display": "I have practiced every afternoon, but there is still a lot I want to improve.",
+    "reading": "I have practiced every afternoon, but there is still a lot I want to improve.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en6-variety-039",
+    "display": "We learned that helping each other mattered more than finishing first.",
+    "reading": "We learned that helping each other mattered more than finishing first.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en6-variety-040",
+    "display": "As soon as the whistle blew, the crowd began to cheer for both teams.",
+    "reading": "As soon as the whistle blew, the crowd began to cheer for both teams.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en6-variety-041",
+    "display": "It took me several attempts to understand why my kite kept falling.",
+    "reading": "It took me several attempts to understand why my kite kept falling.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en6-variety-042",
+    "display": "Winning was exciting, but I was prouder of how calmly we had played.",
+    "reading": "Winning was exciting, but I was prouder of how calmly we had played.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "play"
+  },
+  {
+    "id": "en6-variety-043",
+    "display": "The more carefully we observed, the more questions we wanted to ask.",
+    "reading": "The more carefully we observed, the more questions we wanted to ask.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en6-variety-044",
+    "display": "I used to avoid difficult books, but now I enjoy working out new words.",
+    "reading": "I used to avoid difficult books, but now I enjoy working out new words.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en6-variety-045",
+    "display": "Our teacher encouraged us to explain not only the answer but also our reasons.",
+    "reading": "Our teacher encouraged us to explain not only the answer but also our reasons.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en6-variety-046",
+    "display": "Nobody expected the second experiment to give such a different result.",
+    "reading": "Nobody expected the second experiment to give such a different result.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en6-variety-047",
+    "display": "What surprised me was how much I could remember after teaching someone else.",
+    "reading": "What surprised me was how much I could remember after teaching someone else.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en6-variety-048",
+    "display": "Keep a note of anything you do not understand so that you can ask about it later.",
+    "reading": "Keep a note of anything you do not understand so that you can ask about it later.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "learning"
+  },
+  {
+    "id": "en6-variety-049",
+    "display": "The music reminded her of the summer when we first learned to sail.",
+    "reading": "The music reminded her of the summer when we first learned to sail.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en6-variety-050",
+    "display": "I had heard the tune before, but I could not remember where or when.",
+    "reading": "I had heard the tune before, but I could not remember where or when.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en6-variety-051",
+    "display": "Everyone in the hall grew quiet as the youngest musician stepped forward.",
+    "reading": "Everyone in the hall grew quiet as the youngest musician stepped forward.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en6-variety-052",
+    "display": "We have been practicing together for weeks, and our timing is finally right.",
+    "reading": "We have been practicing together for weeks, and our timing is finally right.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en6-variety-053",
+    "display": "The applause lasted so long that the performers returned for another song.",
+    "reading": "The applause lasted so long that the performers returned for another song.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en6-variety-054",
+    "display": "It is amazing how a familiar song can bring back a forgotten memory.",
+    "reading": "It is amazing how a familiar song can bring back a forgotten memory.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "music"
+  },
+  {
+    "id": "en6-variety-055",
+    "display": "The friend who gave me this notebook now lives on the other side of the world.",
+    "reading": "The friend who gave me this notebook now lives on the other side of the world.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en6-variety-056",
+    "display": "I wish I had thanked you properly when you helped me that day.",
+    "reading": "I wish I had thanked you properly when you helped me that day.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en6-variety-057",
+    "display": "Even if we cannot agree on everything, we can try to understand each other.",
+    "reading": "Even if we cannot agree on everything, we can try to understand each other.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en6-variety-058",
+    "display": "What seemed like a small kindness made a bigger difference than I knew.",
+    "reading": "What seemed like a small kindness made a bigger difference than I knew.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en6-variety-059",
+    "display": "We promised that distance would not stop us from sharing our stories.",
+    "reading": "We promised that distance would not stop us from sharing our stories.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "en6-variety-060",
+    "display": "When I read your letter again, I realized how much had changed in one year.",
+    "reading": "When I read your letter again, I realized how much had changed in one year.",
+    "levelId": "EN6",
+    "inputType": "literal",
+    "topic": "friendship"
+  },
+  {
+    "id": "jp3-variety-001",
+    "display": "いぬ",
+    "reading": "いぬ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp3-variety-002",
+    "display": "うし",
+    "reading": "うし",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp3-variety-003",
+    "display": "くま",
+    "reading": "くま",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp3-variety-004",
+    "display": "しか",
+    "reading": "しか",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp3-variety-005",
+    "display": "りす",
+    "reading": "りす",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp3-variety-006",
+    "display": "わに",
+    "reading": "わに",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp3-variety-007",
+    "display": "かめ",
+    "reading": "かめ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp3-variety-008",
+    "display": "とら",
+    "reading": "とら",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp3-variety-009",
+    "display": "さる",
+    "reading": "さる",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp3-variety-010",
+    "display": "ぞう",
+    "reading": "ぞう",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp3-variety-011",
+    "display": "かさ",
+    "reading": "かさ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp3-variety-012",
+    "display": "くつ",
+    "reading": "くつ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp3-variety-013",
+    "display": "かぎ",
+    "reading": "かぎ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp3-variety-014",
+    "display": "いす",
+    "reading": "いす",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp3-variety-015",
+    "display": "まど",
+    "reading": "まど",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp3-variety-016",
+    "display": "みち",
+    "reading": "みち",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp3-variety-017",
+    "display": "はし",
+    "reading": "はし",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp3-variety-018",
+    "display": "まち",
+    "reading": "まち",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp3-variety-022",
+    "display": "いけ",
+    "reading": "いけ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp3-variety-023",
+    "display": "くも",
+    "reading": "くも",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp3-variety-027",
+    "display": "あき",
+    "reading": "あき",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp3-variety-028",
+    "display": "ふゆ",
+    "reading": "ふゆ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp3-variety-029",
+    "display": "もち",
+    "reading": "もち",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp3-variety-030",
+    "display": "こめ",
+    "reading": "こめ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp3-variety-031",
+    "display": "まめ",
+    "reading": "まめ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp3-variety-032",
+    "display": "なす",
+    "reading": "なす",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp3-variety-033",
+    "display": "なし",
+    "reading": "なし",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp3-variety-034",
+    "display": "うめ",
+    "reading": "うめ",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp3-variety-035",
+    "display": "くり",
+    "reading": "くり",
+    "levelId": "JP3",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp4-variety-001",
+    "display": "たまねぎ",
+    "reading": "たまねぎ",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp4-variety-002",
+    "display": "じゃがいも",
+    "reading": "じゃがいも",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp4-variety-003",
+    "display": "さつまいも",
+    "reading": "さつまいも",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp4-variety-004",
+    "display": "ほうれんそう",
+    "reading": "ほうれんそう",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp4-variety-005",
+    "display": "とうもろこし",
+    "reading": "とうもろこし",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp4-variety-006",
+    "display": "いちごあめ",
+    "reading": "いちごあめ",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp4-variety-007",
+    "display": "おべんとう",
+    "reading": "おべんとう",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp4-variety-008",
+    "display": "あさごはん",
+    "reading": "あさごはん",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp4-variety-009",
+    "display": "ゆうごはん",
+    "reading": "ゆうごはん",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp4-variety-010",
+    "display": "たまごやき",
+    "reading": "たまごやき",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp4-variety-011",
+    "display": "かんらんしゃ",
+    "reading": "かんらんしゃ",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp4-variety-012",
+    "display": "じてんしゃ",
+    "reading": "じてんしゃ",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp4-variety-013",
+    "display": "しょうぼうしゃ",
+    "reading": "しょうぼうしゃ",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp4-variety-014",
+    "display": "おうだんほどう",
+    "reading": "おうだんほどう",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp4-variety-015",
+    "display": "どうぶつえん",
+    "reading": "どうぶつえん",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp4-variety-017",
+    "display": "てんぼうだい",
+    "reading": "てんぼうだい",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp4-variety-018",
+    "display": "うんどうかい",
+    "reading": "うんどうかい",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp4-variety-019",
+    "display": "たんじょうび",
+    "reading": "たんじょうび",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp4-variety-020",
+    "display": "こいのぼり",
+    "reading": "こいのぼり",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp4-variety-021",
+    "display": "たけとんぼ",
+    "reading": "たけとんぼ",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp4-variety-022",
+    "display": "かみひこうき",
+    "reading": "かみひこうき",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp4-variety-023",
+    "display": "こもりうた",
+    "reading": "こもりうた",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp4-variety-024",
+    "display": "さかあがり",
+    "reading": "さかあがり",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp4-variety-025",
+    "display": "たからさがし",
+    "reading": "たからさがし",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp4-variety-026",
+    "display": "まつぼっくり",
+    "reading": "まつぼっくり",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp4-variety-027",
+    "display": "いちょうなみき",
+    "reading": "いちょうなみき",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp4-variety-029",
+    "display": "ほくとしちせい",
+    "reading": "ほくとしちせい",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp4-variety-030",
+    "display": "ゆきだるま",
+    "reading": "ゆきだるま",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp4-variety-031",
+    "display": "おとしもの",
+    "reading": "おとしもの",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp4-variety-032",
+    "display": "わすれもの",
+    "reading": "わすれもの",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp4-variety-033",
+    "display": "ものがたり",
+    "reading": "ものがたり",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp4-variety-034",
+    "display": "えにっき",
+    "reading": "えにっき",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp4-variety-035",
+    "display": "おてがみ",
+    "reading": "おてがみ",
+    "levelId": "JP4",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp5-variety-001",
+    "display": "きゃべつ",
+    "reading": "きゃべつ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp5-variety-002",
+    "display": "きゅうり",
+    "reading": "きゅうり",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp5-variety-003",
+    "display": "きょくち",
+    "reading": "きょくち",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp5-variety-004",
+    "display": "しゃぼん",
+    "reading": "しゃぼん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp5-variety-005",
+    "display": "しゅりけん",
+    "reading": "しゅりけん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp5-variety-006",
+    "display": "しょっき",
+    "reading": "しょっき",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "sea"
+  },
+  {
+    "id": "jp5-variety-007",
+    "display": "ちゃわん",
+    "reading": "ちゃわん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp5-variety-008",
+    "display": "ちゅうもん",
+    "reading": "ちゅうもん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp5-variety-010",
+    "display": "にゅうがく",
+    "reading": "にゅうがく",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp5-variety-011",
+    "display": "ひゃくにん",
+    "reading": "ひゃくにん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp5-variety-012",
+    "display": "りょひ",
+    "reading": "りょひ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "nature"
+  },
+  {
+    "id": "jp5-variety-013",
+    "display": "りゅっく",
+    "reading": "りゅっく",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp5-variety-014",
+    "display": "ぎゃくてん",
+    "reading": "ぎゃくてん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp5-variety-015",
+    "display": "ぎゅうどん",
+    "reading": "ぎゅうどん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp5-variety-016",
+    "display": "ぎょくざ",
+    "reading": "ぎょくざ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp5-variety-018",
+    "display": "じゅんばん",
+    "reading": "じゅんばん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "daily"
+  },
+  {
+    "id": "jp5-variety-019",
+    "display": "じょぎんぐ",
+    "reading": "じょぎんぐ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp5-variety-020",
+    "display": "びゃくや",
+    "reading": "びゃくや",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp5-variety-022",
+    "display": "ぴょこぴょこ",
+    "reading": "ぴょこぴょこ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp5-variety-023",
+    "display": "がっき",
+    "reading": "がっき",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "food"
+  },
+  {
+    "id": "jp5-variety-025",
+    "display": "こっぷ",
+    "reading": "こっぷ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp5-variety-026",
+    "display": "さっか",
+    "reading": "さっか",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp5-variety-027",
+    "display": "すてっぷ",
+    "reading": "すてっぷ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp5-variety-028",
+    "display": "てっぽう",
+    "reading": "てっぽう",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp5-variety-030",
+    "display": "ほっとけーき",
+    "reading": "ほっとけーき",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "craft"
+  },
+  {
+    "id": "jp5-variety-031",
+    "display": "やっとこ",
+    "reading": "やっとこ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp5-variety-032",
+    "display": "らっぱ",
+    "reading": "らっぱ",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp5-variety-033",
+    "display": "ろけっと",
+    "reading": "ろけっと",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp5-variety-034",
+    "display": "わっか",
+    "reading": "わっか",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "jp5-variety-035",
+    "display": "いっぽん",
+    "reading": "いっぽん",
+    "levelId": "JP5",
+    "inputType": "romaji",
+    "topic": "travel"
+  },
+  {
+    "id": "en2-variety-001",
+    "display": "backpack",
+    "reading": "backpack",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en2-variety-002",
+    "display": "blanket",
+    "reading": "blanket",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en2-variety-003",
+    "display": "calendar",
+    "reading": "calendar",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en2-variety-004",
+    "display": "chimney",
+    "reading": "chimney",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en2-variety-005",
+    "display": "curtain",
+    "reading": "curtain",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en2-variety-006",
+    "display": "drawer",
+    "reading": "drawer",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "sea"
+  },
+  {
+    "id": "en2-variety-007",
+    "display": "envelope",
+    "reading": "envelope",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en2-variety-008",
+    "display": "feather",
+    "reading": "feather",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en2-variety-009",
+    "display": "firework",
+    "reading": "firework",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en2-variety-010",
+    "display": "footprint",
+    "reading": "footprint",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en2-variety-011",
+    "display": "fountain",
+    "reading": "fountain",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en2-variety-012",
+    "display": "giraffe",
+    "reading": "giraffe",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "nature"
+  },
+  {
+    "id": "en2-variety-013",
+    "display": "hamster",
+    "reading": "hamster",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en2-variety-014",
+    "display": "hedgehog",
+    "reading": "hedgehog",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en2-variety-015",
+    "display": "helmet",
+    "reading": "helmet",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en2-variety-016",
+    "display": "ladder",
+    "reading": "ladder",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en2-variety-017",
+    "display": "lantern",
+    "reading": "lantern",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en2-variety-018",
+    "display": "magnet",
+    "reading": "magnet",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "daily"
+  },
+  {
+    "id": "en2-variety-019",
+    "display": "marble",
+    "reading": "marble",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en2-variety-020",
+    "display": "mittens",
+    "reading": "mittens",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en2-variety-021",
+    "display": "necklace",
+    "reading": "necklace",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en2-variety-022",
+    "display": "pebble",
+    "reading": "pebble",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en2-variety-023",
+    "display": "pillow",
+    "reading": "pillow",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en2-variety-024",
+    "display": "popcorn",
+    "reading": "popcorn",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "food"
+  },
+  {
+    "id": "en2-variety-025",
+    "display": "scissors",
+    "reading": "scissors",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en2-variety-026",
+    "display": "shoelace",
+    "reading": "shoelace",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en2-variety-027",
+    "display": "sketchbook",
+    "reading": "sketchbook",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en2-variety-028",
+    "display": "suitcase",
+    "reading": "suitcase",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en2-variety-029",
+    "display": "sunflower",
+    "reading": "sunflower",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en2-variety-030",
+    "display": "tadpole",
+    "reading": "tadpole",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "craft"
+  },
+  {
+    "id": "en2-variety-031",
+    "display": "telescope",
+    "reading": "telescope",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en2-variety-032",
+    "display": "thunder",
+    "reading": "thunder",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en2-variety-034",
+    "display": "waterfall",
+    "reading": "waterfall",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "travel"
+  },
+  {
+    "id": "en2-variety-035",
+    "display": "whistle",
+    "reading": "whistle",
+    "levelId": "EN2",
+    "inputType": "literal",
+    "topic": "travel"
   }
 ]

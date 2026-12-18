@@ -105,13 +105,6 @@ export function KeyboardGuide({
           </span>
         ))}
       </div>
-      {nextKeys.length > 1 && (
-        <p className="keyboard-alternatives">
-          {t("別の入力もOK：{v0}（枠線のキーも使えます）", {
-            v0: nextKeys.map((k) => (k === " " ? t("空白") : k)).join(" / "),
-          })}
-        </p>
-      )}
     </div>
   );
 }

@@ -1,0 +1,1810 @@
+{
+  "checkedAt": "2026-12-13",
+  "scope": "Bilingual habitat and species episodes edited against recorded source profiles; editorial source review, not independent expert validation of every published measurement. Unknown masses and scientific estimates retain explicit labels. IDs, game statistics and saves unchanged.",
+  "species": 214,
+  "rewrittenEpisodeNumbers": [
+    3,
+    4,
+    6,
+    7,
+    11,
+    12,
+    13,
+    15,
+    23,
+    24,
+    25,
+    35,
+    36,
+    37,
+    39,
+    40,
+    53,
+    54,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    64,
+    65,
+    69,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    91,
+    93,
+    94,
+    114,
+    120,
+    128,
+    129,
+    133,
+    134,
+    135,
+    136,
+    137,
+    141,
+    142,
+    143,
+    144,
+    145,
+    148,
+    149,
+    150,
+    151,
+    154,
+    156,
+    159,
+    160,
+    165,
+    178,
+    184,
+    188,
+    190,
+    194,
+    196,
+    197,
+    44,
+    204
+  ],
+  "taxonomyCorrection": {
+    "no": 44,
+    "acceptedScientificName": "Hemiulis bleekeri",
+    "source": "https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf"
+  },
+  "jellyCorrection": {
+    "no": 204,
+    "species": "Aurelia aurita",
+    "source": "https://kamo-kurage.jp/shonaikurage/mizukuragenoissyu/",
+    "removed": "Tokyo Bay measurements from a different modern taxon"
+  },
+  "records": [
+    {
+      "no": 1,
+      "fishId": "starfish",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 2,
+      "fishId": "trachurus-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 3,
+      "fishId": "sardinops-melanostictus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 4,
+      "fishId": "engraulis-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 5,
+      "fishId": "etrumeus-micropus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 6,
+      "fishId": "scomber-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 7,
+      "fishId": "scomber-australasicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 8,
+      "fishId": "konosirus-punctatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 9,
+      "fishId": "sardinella-zunasi",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 10,
+      "fishId": "mugil-cephalus",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 11,
+      "fishId": "chelon-haematocheilus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 12,
+      "fishId": "hyporhamphus-sajori",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 13,
+      "fishId": "tylosurus-crocodilus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 14,
+      "fishId": "cheilopogon-agoo",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 15,
+      "fishId": "acanthogobius-flavimanus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 16,
+      "fishId": "sillago-japonica",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 17,
+      "fishId": "suggrundus-meerdervoortii",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": false
+    },
+    {
+      "no": 18,
+      "fishId": "platycephalus-indicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 19,
+      "fishId": "pennahia-argentata",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 20,
+      "fishId": "nibea-mitsukurii",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 21,
+      "fishId": "acanthopagrus-schlegelii",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 22,
+      "fishId": "acanthopagrus-latus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 23,
+      "fishId": "rhabdosargus-sarba",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 24,
+      "fishId": "pagrus-major",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 25,
+      "fishId": "evynnis-tumifrons",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 26,
+      "fishId": "dentex-hypselosomus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 27,
+      "fishId": "lateolabrax-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 28,
+      "fishId": "lateolabrax-latus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 29,
+      "fishId": "girella-punctata",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 30,
+      "fishId": "girella-leonina",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 31,
+      "fishId": "ditrema-temminckii",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 32,
+      "fishId": "parapristipoma-trilineatum",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 33,
+      "fishId": "labracoglossa-argentiventris",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 34,
+      "fishId": "rhyncopelates-oxyrhynchus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 35,
+      "fishId": "microcanthus-strigatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 36,
+      "fishId": "oplegnathus-fasciatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 37,
+      "fishId": "oplegnathus-punctatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 38,
+      "fishId": "stephanolepis-cirrhifer",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 39,
+      "fishId": "thamnaconus-modestus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 40,
+      "fishId": "aluterus-monoceros",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 41,
+      "fishId": "takifugu-alboplumbeus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 42,
+      "fishId": "diodon-holocanthus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 43,
+      "fishId": "parajulis-poecilepterus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 44,
+      "fishId": "halichoeres-tenuispinis",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 45,
+      "fishId": "thalassoma-cupido",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 46,
+      "fishId": "semicossyphus-reticulatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 47,
+      "fishId": "pteragogus-aurigarius",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 48,
+      "fishId": "siganus-fuscescens",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 49,
+      "fishId": "prionurus-scalprum",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 50,
+      "fishId": "goniistius-zonatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 51,
+      "fishId": "goniistius-zebra",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 52,
+      "fishId": "sebastiscus-marmoratus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 53,
+      "fishId": "sebastes-schlegelii",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 54,
+      "fishId": "sebastes-pachycephalus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 55,
+      "fishId": "sebastes-cheni",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 56,
+      "fishId": "hexagrammos-otakii",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 57,
+      "fishId": "hexagrammos-agrammus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 58,
+      "fishId": "epinephelus-akaara",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 59,
+      "fishId": "hyporthodus-septemfasciatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 60,
+      "fishId": "epinephelus-bruneus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 61,
+      "fishId": "epinephelus-fasciatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 62,
+      "fishId": "epinephelus-areolatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 63,
+      "fishId": "paralichthys-olivaceus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 64,
+      "fishId": "pseudopleuronectes-yokohamae",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 65,
+      "fishId": "platichthys-bicoloratus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 66,
+      "fishId": "pseudopleuronectes-herzensteini",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 67,
+      "fishId": "chelidonichthys-spinosus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 68,
+      "fishId": "lepidotrigla-microptera",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 69,
+      "fishId": "zeus-faber",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 70,
+      "fishId": "seriola-quinqueradiata",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 71,
+      "fishId": "seriola-lalandi",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 72,
+      "fishId": "seriola-dumerili",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 73,
+      "fishId": "pseudocaranx-dentex",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 74,
+      "fishId": "caranx-ignobilis",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 75,
+      "fishId": "katsuwonus-pelamis",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 76,
+      "fishId": "euthynnus-affinis",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 77,
+      "fishId": "scomberomorus-niphonius",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 78,
+      "fishId": "coryphaena-hippurus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 79,
+      "fishId": "trichiurus-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 80,
+      "fishId": "thunnus-orientalis",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 81,
+      "fishId": "thunnus-albacares",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 82,
+      "fishId": "thunnus-obesus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 83,
+      "fishId": "thunnus-alalunga",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 84,
+      "fishId": "xiphias-gladius",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 85,
+      "fishId": "beryx-splendens",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 86,
+      "fishId": "doederleinia-berycoides",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 87,
+      "fishId": "scombrops-boops",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 88,
+      "fishId": "scombrops-gilberti",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 89,
+      "fishId": "polymixia-japonica",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 90,
+      "fishId": "branchiostegus-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 91,
+      "fishId": "nemipterus-virgatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 92,
+      "fishId": "gadus-macrocephalus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 93,
+      "fishId": "gadus-chalcogrammus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 94,
+      "fishId": "pleurogrammus-azonus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 95,
+      "fishId": "lophius-litulon",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 96,
+      "fishId": "sepioteuthis-lessoniana",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 97,
+      "fishId": "todarodes-pacificus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 98,
+      "fishId": "octopus-sinensis",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 99,
+      "fishId": "panulirus-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 100,
+      "fishId": "chionoecetes-opilio",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 101,
+      "fishId": "balaenoptera-musculus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 102,
+      "fishId": "balaenoptera-physalus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 103,
+      "fishId": "megaptera-novaeangliae",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 104,
+      "fishId": "physeter-macrocephalus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 105,
+      "fishId": "balaenoptera-acutorostrata",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 106,
+      "fishId": "orcinus-orca",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 107,
+      "fishId": "tursiops-truncatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 108,
+      "fishId": "phocoenoides-dalli",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 109,
+      "fishId": "delphinapterus-leucas",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 110,
+      "fishId": "eschrichtius-robustus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 111,
+      "fishId": "carcharodon-carcharias",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 112,
+      "fishId": "rhincodon-typus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 113,
+      "fishId": "cetorhinus-maximus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 114,
+      "fishId": "galeocerdo-cuvier",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 115,
+      "fishId": "prionace-glauca",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 116,
+      "fishId": "isurus-oxyrinchus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 117,
+      "fishId": "sphyrna-lewini",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 118,
+      "fishId": "alopias-vulpinus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 119,
+      "fishId": "mitsukurina-owstoni",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 120,
+      "fishId": "chlamydoselachus-anguineus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 121,
+      "fishId": "somniosus-microcephalus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 122,
+      "fishId": "heterodontus-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 123,
+      "fishId": "mobula-alfredi",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 124,
+      "fishId": "anguilla-japonica",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 125,
+      "fishId": "salmo-salar",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 126,
+      "fishId": "oncorhynchus-keta",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 127,
+      "fishId": "oncorhynchus-nerka",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 128,
+      "fishId": "oncorhynchus-kisutch",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 129,
+      "fishId": "oncorhynchus-tshawytscha",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 130,
+      "fishId": "oncorhynchus-gorbuscha",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 131,
+      "fishId": "oncorhynchus-masou",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 132,
+      "fishId": "oncorhynchus-mykiss",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 133,
+      "fishId": "thunnus-thynnus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 134,
+      "fishId": "thunnus-maccoyii",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 135,
+      "fishId": "thunnus-tonggol",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 136,
+      "fishId": "thunnus-atlanticus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 137,
+      "fishId": "scomber-scombrus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 138,
+      "fishId": "clupea-pallasii",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 139,
+      "fishId": "scomberomorus-commerson",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 140,
+      "fishId": "acanthocybium-solandri",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 141,
+      "fishId": "trachurus-murphyi",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 142,
+      "fishId": "mallotus-villosus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 143,
+      "fishId": "hippoglossus-stenolepis",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 144,
+      "fishId": "hippoglossus-hippoglossus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 145,
+      "fishId": "reinhardtius-hippoglossoides",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 146,
+      "fishId": "verasper-moseri",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 147,
+      "fishId": "verasper-variegatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 148,
+      "fishId": "gadus-morhua",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 149,
+      "fishId": "dissostichus-eleginoides",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 150,
+      "fishId": "anoplopoma-fimbria",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 151,
+      "fishId": "sebastolobus-macrochir",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 152,
+      "fishId": "lophius-piscatorius",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 153,
+      "fishId": "lophius-americanus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 154,
+      "fishId": "regalecus-glesne",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 155,
+      "fishId": "latimeria-chalumnae",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 156,
+      "fishId": "anoplogaster-cornuta",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 157,
+      "fishId": "melanocetus-johnsonii",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 158,
+      "fishId": "chauliodus-sloani",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 159,
+      "fishId": "hoplostethus-atlanticus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 160,
+      "fishId": "bathynomus-giganteus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 161,
+      "fishId": "architeuthis-dux",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 162,
+      "fishId": "mesocentrotus-nudus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 163,
+      "fishId": "strongylocentrotus-intermedius",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 164,
+      "fishId": "hemicentrotus-pulcherrimus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 165,
+      "fishId": "heliocidaris-crassispina",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 166,
+      "fishId": "mizuhopecten-yessoensis",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 167,
+      "fishId": "conger-myriaster",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 168,
+      "fishId": "saxidomus-purpurata",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": false
+    },
+    {
+      "no": 169,
+      "fishId": "pseudocardium-sachalinense",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 170,
+      "fishId": "panopea-generosa",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 171,
+      "fishId": "panopea-japonica",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 172,
+      "fishId": "anadara-broughtonii",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 173,
+      "fishId": "fulvia-mutica",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 174,
+      "fishId": "mactra-chinensis",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 175,
+      "fishId": "meretrix-lusoria",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 176,
+      "fishId": "ruditapes-philippinarum",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 177,
+      "fishId": "haliotis-discus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 178,
+      "fishId": "haliotis-gigantea",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 179,
+      "fishId": "turbo-sazae",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 180,
+      "fishId": "neptunea-polycostata",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 181,
+      "fishId": "pandalus-eous",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 182,
+      "fishId": "pandalus-hypsinotus",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 183,
+      "fishId": "pandalus-nipponensis",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 184,
+      "fishId": "marsupenaeus-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 185,
+      "fishId": "penaeus-monodon",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 186,
+      "fishId": "penaeus-vannamei",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 187,
+      "fishId": "paralithodes-camtschaticus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 188,
+      "fishId": "erimacrus-isenbeckii",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 189,
+      "fishId": "chionoecetes-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": false
+    },
+    {
+      "no": 190,
+      "fishId": "portunus-trituberculatus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 191,
+      "fishId": "paralithodes-brevipes",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 192,
+      "fishId": "sepia-esculenta",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 193,
+      "fishId": "sepia-lycidas",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 194,
+      "fishId": "dosidicus-gigas",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 195,
+      "fishId": "heterololigo-bleekeri",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 196,
+      "fishId": "uroteuthis-edulis",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 197,
+      "fishId": "enteroctopus-dofleini",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 198,
+      "fishId": "octopus-vulgaris",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 199,
+      "fishId": "apostichopus-japonicus",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 200,
+      "fishId": "halocynthia-roretzi",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 201,
+      "fishId": "otodus-megalodon",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 202,
+      "fishId": "dactylioceras-commune",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": false
+    },
+    {
+      "no": 203,
+      "fishId": "clione-limacina",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": false
+    },
+    {
+      "no": 204,
+      "fishId": "aurelia-aurita",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": false
+    },
+    {
+      "no": 205,
+      "fishId": "chelonia-mydas",
+      "habitat": true,
+      "episode": true,
+      "sources": 1,
+      "massConfirmed": true
+    },
+    {
+      "no": 206,
+      "fishId": "mola-mola",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 207,
+      "fishId": "hypselodoris-festiva",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": false
+    },
+    {
+      "no": 208,
+      "fishId": "gymnothorax-kidako",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": false
+    },
+    {
+      "no": 209,
+      "fishId": "sphyraena-barracuda",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 210,
+      "fishId": "hapalochlaena-lunulata",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 211,
+      "fishId": "pseudocarcinus-gigas",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 212,
+      "fishId": "mytilus-galloprovincialis",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": true
+    },
+    {
+      "no": 213,
+      "fishId": "magallana-gigas",
+      "habitat": true,
+      "episode": true,
+      "sources": 2,
+      "massConfirmed": true
+    },
+    {
+      "no": 214,
+      "fishId": "helicoprion-sp",
+      "habitat": true,
+      "episode": true,
+      "sources": 3,
+      "massConfirmed": false
+    }
+  ]
+}

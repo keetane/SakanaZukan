@@ -6,7 +6,7 @@ export const initialScore = (): Score => ({
   combo: 0,
   maxCombo: 0,
 });
-export function scoreKey(s: Score, correct: boolean): Score {
+export function scoreKey(s: Score, correct: boolean, completed = false, clean = true): Score {
   if (!correct)
     return {
       ...s,
@@ -14,13 +14,13 @@ export function scoreKey(s: Score, correct: boolean): Score {
       combo: 0,
       points: Math.max(0, s.points - 1),
     };
-  const combo = s.combo + 1;
+  const combo = s.combo + (completed && clean ? 1 : 0);
   return {
     ...s,
     correct: s.correct + 1,
     combo,
     maxCombo: Math.max(s.maxCombo, combo),
-    points: s.points + 1 + (combo % 10 === 0 ? 5 : 0),
+    points: s.points + 1 + (completed && clean && combo > 0 && combo % 10 === 0 ? 5 : 0),
   };
 }
 export function metrics(

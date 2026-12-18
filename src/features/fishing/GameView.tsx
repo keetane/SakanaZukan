@@ -1,3 +1,4 @@
+import {isPixelSpot} from "../../rendering/pixel2d/animation";
 import { useI18n } from "../../i18n/context";
 import { useEffect, useRef, useState } from "react";
 import { FishingGame } from "./game";
@@ -6,7 +7,7 @@ import { combineKeys } from "../statistics/aggregate";
 import { ImmersiveScene } from "../../rendering/immersive/ImmersiveScene";
 import { RenderingSettings } from "../settings/RenderingSettings";
 import type { Quality } from "../../rendering/immersive/QualityManager";
-import { FishArtwork } from "../credits/Artwork";
+import divingArt from "../../data/pixelDiving.json";
 import { FishImage } from "../encyclopedia/Encyclopedia";
 import { fishById } from "./catch";
 import { KeyboardGuide } from "../typing/KeyboardGuide";
@@ -34,6 +35,8 @@ export function GameView({
   );
   const [, render] = useState(0);
   const [quality,setQuality]=useState<Quality>(profile.settings.renderQuality ?? "auto"),[reduced,setReduced]=useState(profile.settings.reducedMotion ?? false),[mediaReduced,setMediaReduced]=useState(()=>matchMedia('(prefers-reduced-motion: reduce)').matches),[sceneReady,setSceneReady]=useState(false),[manualPause,setManualPause]=useState(false),[sceneIssue,setSceneIssue]=useState(false),[retry,setRetry]=useState(0);
+  const [startCue,setStartCue]=useState(false);
+  const startCueTimer=useRef<number | undefined>(undefined);
   const interrupted=useRef(false);
   useEffect(()=>{const media=matchMedia('(prefers-reduced-motion: reduce)'),change=()=>{sceneFault();setSceneReady(false);setMediaReduced(media.matches);};media.addEventListener('change',change);return()=>media.removeEventListener('change',change);},[]);
   const startReady=()=>{setSceneReady(true);if(!interrupted.current && game.phase==='idle'){game.start();if(document.hidden || !document.hasFocus()){interrupted.current=true;game.deactivate();setManualPause(true);}else{audio.current?.start();audio.current?.effect(options.spotId==='diving'?'splash':'cast');}render(n=>n+1);}};
@@ -92,6 +95,7 @@ export function GameView({
     document.addEventListener("visibilitychange", visibility);
     if (document.hidden || !document.hasFocus()) pause();
     return () => {
+      window.clearTimeout(startCueTimer.current);
       cancelAnimationFrame(frame);
       window.removeEventListener("blur", pause);
       window.removeEventListener("focus", activate);
@@ -119,7 +123,7 @@ export function GameView({
     render((n) => n + 1);
   };
   return (
-    <main className="game-main immersive-game" id="main">
+    <main className={`game-main immersive-game ${options.spotId==='diving'?'diving-game':''} ${isPixelSpot(options.spotId)?"pixel-game":""}`} id="main" data-reduced-motion={reduced || mediaReduced}>
       <div className="game-bar">
         <div>
           <span className="eyebrow">{options.spotId === "diving" ? "FREEDIVING" : "FISHING NOW"}</span>
@@ -133,9 +137,11 @@ export function GameView({
             </strong>
             <small>{t("秒")}</small>
           </span>
+          <span className="top-points"><strong>{game.score.points}</strong><small>{t("点")}</small></span>
+          <span className="top-accuracy"><strong>{m.accuracy.toFixed(1)}%</strong><small>{t("正解率")}</small></span>
           <span>
-            <strong>{game.score.combo}</strong>
-            <small>{t("コンボ")}</small>
+            <strong key={game.score.combo} className="question-combo">{game.score.combo}</strong>
+            <small>{t("問題コンボ")}</small>
           </span>
           <button
             className="button secondary"
@@ -149,13 +155,18 @@ export function GameView({
       </div>
       <div className="game-sea">
         <ImmersiveScene spot={options.spotId} quality={quality} reducedMotion={reduced || mediaReduced} retry={retry}
-          read={()=>({phase:game.phase,points:game.score.points,correct:game.score.correct,incorrect:game.score.incorrect,combo:game.score.combo,reel:game.reel,completedQuestions:game.completedQuestions,paused:game.paused || interrupted.current || document.hidden})}
+          read={()=>({phase:game.phase,points:game.score.points,correct:game.score.correct,incorrect:game.score.incorrect,combo:game.score.combo,reel:game.reel,completedQuestions:game.completedQuestions,previewFishId:game.previewCatch?.fishId,catchFishId:game.session?.catch.fishId,paused:game.paused || interrupted.current || document.hidden})}
           onReady={startReady} onFault={sceneFault}/>
         <div className="world-vignette" aria-hidden="true"/>
         <div className="sea-status">
           {labels[game.phase]}
         </div>
-        {options.spotId==='diving' && playing && game.glimpse && <div key={game.completedQuestions} className="diving-glimpse" style={{animationDuration:`${config.feedback.glimpseMs}ms`}} data-testid="diving-glimpse" data-fish-id={game.glimpse.fishId} aria-label={t("岩かげに生き物を発見！")}><figure className="fish-art"><FishArtwork fish={fishById.get(game.glimpse.fishId)!} label={t("岩かげに生き物を発見！")}/></figure><span>{t("岩かげに生き物を発見！")}</span></div>}
+        {!manualPause && !game.paused && !interrupted.current && (game.phase === 'ready' || playing && startCue) && <div className={`start-signal ${game.phase === 'ready' ? 'is-ready' : 'is-started'}`} role="status" aria-live="polite" aria-atomic="true" data-testid="start-signal" data-state={game.phase === 'ready' ? 'ready' : 'started'}>
+          <span className="start-signal-flag" aria-hidden="true">⚑</span>
+          <strong>{t(game.phase === 'ready' ? '準備OK' : 'スタート！')}</strong>
+          {game.phase === 'ready' && <span>{t('最初の文字を打つとはじまります')}</span>}
+        </div>}
+        {options.spotId==='diving' && playing && game.glimpse && <div key={game.completedQuestions} className="diving-glimpse diving-sprite-glimpse" style={{animationDuration:`${config.feedback.glimpseMs}ms`}} data-testid="diving-glimpse" data-fish-id={game.glimpse.fishId} aria-label={t("岩かげに生き物を発見！")}><span>{t("岩かげに生き物を発見！")}</span></div>}
         {playing && game.comboBadge > 0 && (
           <div className="combo-badge">
             {game.comboBadge} COMBO! <small>{t("ボーナス +5")}</small>
@@ -163,7 +174,8 @@ export function GameView({
         )}
       </div>
       {game.phase === "landing" && <button className="button landing-skip" onClick={()=>{game.skipLanding();render(n=>n+1);}}>{t("釣果を見る")}</button>}
-      {game.phase === "landing" && game.session && <div className="catch-reveal" style={{animationDuration:`${config.animationMs.landingLift}ms`}} data-testid="catch-reveal" data-fish-id={game.session.catch.fishId}><FishImage fish={fishById.get(game.session.catch.fishId)!} showCredit={false}/></div>}
+      {game.phase === "landing" && game.session && <div className={`catch-reveal ${options.spotId==='diving'?'diving-catch-reveal':''}`} style={{animationDelay:options.spotId==='diving'?`${divingArt.timing.revealDelayMs}ms`:undefined,animationDuration:`${config.animationMs.landingLift}ms`}} data-testid="catch-reveal" data-fish-id={game.session.catch.fishId}><FishImage fish={fishById.get(game.session.catch.fishId)!} pixel showCredit={false}/></div>}
+      <div className="immersive-input-stack">
       <div className="immersive-controls">
       <div className="live-stats">
         <span>
@@ -203,20 +215,21 @@ export function GameView({
         onKeyDown={(e) => {
           if (e.target !== e.currentTarget) return;
           const previousQuestions = game.completedQuestions;
-          const previousPoints = game.score.points;
+          const beginning = game.phase !== "playing";
+          const previousCombo = game.score.combo;
           const result = game.key(e.nativeEvent);
           if (result) {
+            const bonus = game.score.combo > previousCombo && game.score.combo > 0 && game.score.combo % 10 === 0;
             e.preventDefault();
-            if(options.spotId!=="diving" || result==="incorrect" || game.score.combo%10===0) audio.current?.effect(
-              result === "incorrect"
-                ? "miss"
-                : game.score.combo % 10 === 0
-                  ? "combo"
-                  : "reel",
-            );
-            if(options.spotId==="diving" && game.completedQuestions>previousQuestions && game.score.combo%10!==0) audio.current?.effect("splash");
-            if (options.spotId!=="diving" && result === "incorrect" && previousPoints > 0) audio.current?.reelActivity(true);
-            if (options.spotId!=="diving" && result === "correct" && game.score.combo % 10 === 0) audio.current?.reelActivity();
+            if (beginning) {
+              audio.current?.effect('start');
+              setStartCue(true);
+              window.clearTimeout(startCueTimer.current);
+              startCueTimer.current=window.setTimeout(() => setStartCue(false), 1200);
+            }
+            audio.current?.effect(result === 'correct' ? 'reel' : 'miss');
+            if (bonus) audio.current?.effect('combo');
+            if(options.spotId==='diving' && game.completedQuestions>previousQuestions && !bonus) audio.current?.effect('splash');
             render((n) => n + 1);
           }
         }}
@@ -283,12 +296,13 @@ export function GameView({
           layout={profile.settings.keyboardLayout}
         /></div>
       )}
+      </div>
       {(game.paused || sceneIssue || manualPause) && (
         <Modal title={t("ひと休みしよう")}>
           {sceneIssue && <p role="status">{t("描画を中断しました。表示の準備ができたら、つづけるを選んでください。")}</p>}
           <RenderingSettings quality={quality} reducedMotion={reduced} onQuality={q=>{setSceneReady(false);setQuality(q);}} onReduced={v=>{if((v || mediaReduced)!==(reduced || mediaReduced))setSceneReady(false);setReduced(v);}}/>
           <p>{t("残り時間は止まっています。準備ができたら再開しよう。")}</p>
-          <button className="text-button" disabled={!sceneReady} onClick={()=>{setSceneReady(false);setRetry(n=>n+1);}}>{t("3D表示を再試行")}</button>
+          <button className="text-button" disabled={!sceneReady} onClick={()=>{setSceneReady(false);setRetry(n=>n+1);}}>{t(isPixelSpot(options.spotId)?"2D表示を再試行":"3D表示を再試行")}</button>
           <div className="stack">
             <button
               className="button primary"

@@ -1,3 +1,4 @@
+import { RarityBadge } from "../features/encyclopedia/RarityBadge";
 import { createI18n } from "../i18n/core";
 import { LanguagePicker } from "../i18n/LanguagePicker";
 import { I18nContext, useI18n } from "../i18n/context";
@@ -37,7 +38,7 @@ import { Encyclopedia, FishImage } from "../features/encyclopedia/Encyclopedia";
 import { Statistics } from "../features/statistics/Statistics";
 import { GameView } from "../features/fishing/GameView";
 import { fishById, spotSpecies } from "../features/fishing/catch";
-import { SeaScene } from "../rendering/SeaScene";
+import pixelConfig from "../data/pixel2d.json";
 import { Modal } from "../components/Modal";
 import { Icon } from "../components/Icon";
 import { Credits } from "../features/credits/Credits";
@@ -458,6 +459,8 @@ export function App() {
                 label={t("ことばを巻いて、まだ見ぬ一匹に。")}
                 button={t("釣りにでかける")}
                 disabled={locked}
+                onCollection={() => navigate("encyclopedia")}
+                onRecords={() => navigate("statistics")}
               />
               <div className="home-stats">
                 {[
@@ -475,7 +478,7 @@ export function App() {
                   ],
                   [
                     "chart",
-                    t("最高のコンボ"),
+                    t("最高のコンボ（問題）"),
                     aggregate(profile.sessions).maxCombo,
                     t("回"),
                   ],
@@ -925,52 +928,16 @@ export function App() {
     </I18nContext.Provider>
   );
 }
-function Hero({
-  onStart,
-  label,
-  button,
-  disabled = false,
-}: {
-  onStart: () => void;
-  label: string;
-  button: string;
-  disabled?: boolean;
-}) {
-  const { t } = useI18n();
-  return (
-    <section className="hero">
-      <SeaScene decorative />
-      <div className="hero-shade" />
-      <div className="hero-copy">
-        <span className="hero-label">
-          <i />
-          {label}
-        </span>
-        <h2>
-          {t("ひと文字で、")}
-          <br />
-          {t("海がひろがる。")}
-        </h2>
-        <p>
-          {t("キーボードを打って、リールを巻こう。")}
-          <br />
-          {t("まだ見ぬ一匹が、あなたを待っています。")}
-        </p>
-        <button
-          className="button coral large"
-          onClick={onStart}
-          disabled={disabled}
-        >
-          <Icon name="anchor" size={22} />
-          {button}
-        </button>
-        <small>{t("30秒からの、小さな冒険。")}</small>
-      </div>
-      <div className="hero-coordinate">
-        THE OCEAN IS YOUR CLASSROOM <span>{t("01 · はじまりの防波堤")}</span>
-      </div>
-    </section>
-  );
+function Hero({onStart,label,button,disabled=false,onCollection,onRecords}:{onStart:()=>void;label:string;button:string;disabled?:boolean;onCollection?:()=>void;onRecords?:()=>void}) {
+  const {t}=useI18n();
+  return <section className="hero title-hero" data-testid="title-hero">
+    <img className="title-art" src={`${import.meta.env.BASE_URL}assets/pixel2d/title/title_screen.png`} alt="SakanaZukan" width="1672" height="941"/>
+    <div className="title-actions"><p>{label}</p><div className="title-buttons">
+      <button className="button coral" onClick={onStart} disabled={disabled}>{button}</button>
+      {onCollection&&<button className="button secondary" onClick={onCollection} disabled={disabled}>{t("図鑑をひらく")}</button>}
+      {onRecords&&<button className="button secondary" onClick={onRecords} disabled={disabled}>{t("きろくを見る")}</button>}
+    </div></div>
+  </section>;
 }
 function ProfileEditor({
   profile,
@@ -1111,7 +1078,7 @@ function Setup({
                 }
               >
                 <div className="spot-preview">
-                  <SeaScene decorative spotId={s.id as SpotId} />
+                  <img className="spot-pixel-preview" src={`${import.meta.env.BASE_URL}assets/pixel2d/${pixelConfig.stages[s.id as SpotId].preview}?v=${pixelConfig.stages[s.id as SpotId].previewVersion}`} alt="" width={pixelConfig.width} height={pixelConfig.height} draggable={false} />
                   {!open && (
                     <span className="spot-lock">
                       <Icon name="lock" />
@@ -1325,11 +1292,8 @@ function Result({
               <span className="best">{t("レベル別スコア新記録")}</span>
             )}
           </div>
-          <FishImage fish={f} showCredit={false} />
-          <div className="rarity">
-            {"★".repeat(f.rarity)}
-            {"☆".repeat(5 - f.rarity)}
-          </div>
+          <FishImage fish={f} pixel showCredit={false} />
+          <RarityBadge fish={f} />
           <div className="catch-name">
             <h2>{fishName(f)}</h2>
             <button type="button" className="artwork-source-link" aria-haspopup="dialog" onClick={() => setShowSource(true)}>{t("出典")}</button>
@@ -1365,7 +1329,7 @@ function Result({
               [t("誤入力数"), s.incorrect],
               [t("正解率"), `${s.accuracy.toFixed(1)}%`],
               ["CPM", s.cpm.toFixed(1)],
-              [t("最大コンボ"), s.maxCombo],
+              [t(s.comboUnit === "question" ? "最大コンボ（問題）" : "旧最大コンボ（文字）"), s.maxCombo],
             ].map(([label, value]) => (
               <div key={label}>
                 <span>{label}</span>
@@ -1416,7 +1380,7 @@ function Result({
           {t("図鑑を見る")}
         </button>
       </div>
-      {showSource && <ArtworkSourceDialog fish={f} onClose={() => setShowSource(false)} />}
+      {showSource && <ArtworkSourceDialog fish={f} pixel onClose={() => setShowSource(false)} />}
     </main>
   );
 }

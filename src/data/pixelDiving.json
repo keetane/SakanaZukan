@@ -1,0 +1,215 @@
+{
+  "assets": {
+    "abalone_shell": {
+      "path": "diving/catchables/abalone_shell.png",
+      "viewport": [
+        204,
+        318,
+        844,
+        634
+      ]
+    },
+    "octopus_common": {
+      "path": "diving/catchables/octopus_common.png",
+      "viewport": [
+        189,
+        260,
+        863,
+        744
+      ]
+    },
+    "parrotfish_tropical": {
+      "path": "diving/catchables/parrotfish_tropical.png",
+      "viewport": [
+        148,
+        337,
+        944,
+        555
+      ]
+    },
+    "sea_cucumber": {
+      "path": "diving/catchables/sea_cucumber.png",
+      "viewport": [
+        107,
+        453,
+        1041,
+        396
+      ]
+    },
+    "sea_urchin_black": {
+      "path": "diving/catchables/sea_urchin_black.png",
+      "viewport": [
+        253,
+        336,
+        727,
+        632
+      ]
+    },
+    "spiny_lobster": {
+      "path": "diving/catchables/spiny_lobster.png",
+      "viewport": [
+        119,
+        344,
+        1111,
+        538
+      ]
+    },
+    "turban_shell_sazae": {
+      "path": "diving/catchables/turban_shell_sazae.png",
+      "viewport": [
+        187,
+        244,
+        831,
+        777
+      ]
+    },
+    "diver_attack": {
+      "path": "diving/characters/diver_attack.png",
+      "viewport": [
+        120,
+        399,
+        1014,
+        554
+      ]
+    },
+    "diver_idle": {
+      "path": "diving/characters/diver_idle.png",
+      "viewport": [
+        237,
+        358,
+        779,
+        559
+      ]
+    },
+    "speargun_basic": {
+      "path": "diving/gear/speargun_basic.png",
+      "viewport": [
+        176,
+        501,
+        945,
+        340
+      ]
+    }
+  },
+  "pose": {
+    "idle": "diver_idle",
+    "attack": "diver_attack",
+    "gear": "speargun_basic",
+    "embeddedAttackSpear": true,
+    "idleHand": [
+      0.76,
+      0.8
+    ],
+    "attackTip": [
+      0.99,
+      0.62
+    ],
+    "attackTipWithoutSpear": [
+      0.6,
+      0.7
+    ],
+    "gearGrip": [
+      0.1,
+      0.49
+    ],
+    "gearTip": [
+      0.99,
+      0.43
+    ],
+    "idleAnchor": [
+      0.73,
+      0.6
+    ],
+    "attackAnchor": [
+      0.55,
+      0.5
+    ],
+    "attackWidthRatio": 1.6,
+    "gearWidth": 200
+  },
+  "layout": {
+    "diverX": 0.61,
+    "diverY": 0.58,
+    "diverWidth": 310,
+    "targetX": 0.84,
+    "targetY": 0.65,
+    "targetWidth": 125,
+    "approachX": 0.035,
+    "missRetreat": 40,
+    "compactDiverX": 0.69,
+    "compactMinWidth": 1000,
+    "compactMaxWidth": 1320
+  },
+  "timing": {
+    "thrustStart": 0.25,
+    "contact": 0.65,
+    "recoverEnd": 1.5,
+    "revealDelayMs": 850
+  },
+  "ambient": [
+    {
+      "asset": "sea_urchin_black",
+      "x": 0.9,
+      "y": 0.84,
+      "width": 55
+    },
+    {
+      "asset": "spiny_lobster",
+      "x": 0.79,
+      "y": 0.87,
+      "width": 90
+    },
+    {
+      "asset": "abalone_shell",
+      "x": 0.65,
+      "y": 0.89,
+      "width": 65
+    },
+    {
+      "asset": "octopus_common",
+      "x": 0.96,
+      "y": 0.69,
+      "width": 65
+    },
+    {
+      "asset": "turban_shell_sazae",
+      "x": 0.91,
+      "y": 0.91,
+      "width": 65
+    },
+    {
+      "asset": "sea_cucumber",
+      "x": 0.74,
+      "y": 0.93,
+      "width": 80
+    },
+    {
+      "asset": "parrotfish_tropical",
+      "x": 0.8,
+      "y": 0.43,
+      "width": 95
+    }
+  ],
+  "bySpecies": {
+    "mesocentrotus-nudus": "sea_urchin_black",
+    "strongylocentrotus-intermedius": "sea_urchin_black",
+    "hemicentrotus-pulcherrimus": "sea_urchin_black",
+    "heliocidaris-crassispina": "sea_urchin_black",
+    "haliotis-discus": "abalone_shell",
+    "haliotis-gigantea": "abalone_shell",
+    "octopus-sinensis": "octopus_common",
+    "octopus-vulgaris": "octopus_common",
+    "enteroctopus-dofleini": "octopus_common",
+    "turbo-sazae": "turban_shell_sazae",
+    "neptunea-polycostata": "turban_shell_sazae",
+    "apostichopus-japonicus": "sea_cucumber",
+    "panulirus-japonicus": "spiny_lobster"
+  },
+  "genericFishIds": [
+    "sebastiscus-marmoratus",
+    "epinephelus-akaara",
+    "stephanolepis-cirrhifer"
+  ],
+  "genericShell": "abalone_shell",
+  "genericFish": "parrotfish_tropical"
+}

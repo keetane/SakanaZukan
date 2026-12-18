@@ -57,12 +57,12 @@
   {
     "id": "deep",
     "name": "深海",
-    "subtitle": "船からねらう深い海",
-    "description": "船の下の暗い海。ふしぎな生き物を探そう。",
+    "subtitle": "光の届かない海へ",
+    "description": "船の下に広がる暗い深海。ふしぎな生き物を探そう。",
     "captures": 120,
     "species": 45,
-    "sky": "#91afcd",
-    "sea": "#31597e",
-    "deep": "#172f50"
+    "sky": "#07142b",
+    "sea": "#123956",
+    "deep": "#04152f"
   }
 ]

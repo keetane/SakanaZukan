@@ -16,7 +16,7 @@ async function start(page: Page, language: "ja" | "en" = "ja") {
   if (await keyboard.isVisible()) await keyboard.click();
   await expect(page.getByTestId("assessment-ready")).toBeVisible();
   await expect(page.getByTestId("assessment-input")).toBeFocused();
-  await expect(page.locator(".immersive-scene")).toHaveAttribute("data-renderer","3d");
+  await expect(page.locator(".immersive-scene")).toHaveAttribute("data-renderer","2d");
   await page.clock.pauseAt(await page.evaluate(()=>Date.now()+1000));
 }
 async function type(page: Page, count: number) {

@@ -1,0 +1,3775 @@
+{
+  "starfish": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは腕を含む幅 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum width of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本などの北太平洋沿岸。湾や浅い海の砂・泥・岩の底。",
+      "en": "Coastal North Pacific, including Japan; sandy, muddy and rocky seabeds in bays and shallow water."
+    },
+    "episode": {
+      "ja": "腕の裏には小さな管足が並びます。とげだけで歩くのではなく、この足も使って移動します。",
+      "en": "Tiny tube feet line the undersides of the arms and help it move across the seabed."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Asterias-amurensis.html"
+    ]
+  },
+  "trachurus-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸から沖合を群れで泳ぎます。",
+      "en": "Northwestern Pacific, including waters around Japan; schools in coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "体の横の「ぜいご」は、かたいうろこが並んだもの。イワシとの見分けの手がかりです。",
+      "en": "The hard scutes along its side are modified scales—a useful clue for telling it apart from sardines."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=408&genusname=Trachurus&lang=English&speciesname=japonicus"
+    ]
+  },
+  "sardinops-melanostictus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 39.5 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 39.5 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海の沿岸から沖合。季節や成長に合わせて群れで移動します。",
+      "en": "Coastal and offshore waters around Japan; schools move with season and growth."
+    },
+    "episode": {
+      "ja": "小さな甲殻類や植物プランクトンを食べ、沿岸で大きな群れをつくります。卵は海中を漂いながら発生します。",
+      "en": "It gathers in large coastal schools and eats plankton. Its eggs develop while drifting in the water."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sardinops-sagax.html"
+    ]
+  },
+  "engraulis-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 18 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 18 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海を含む北西太平洋。沿岸の表層付近。",
+      "en": "Northwestern Pacific, including Japan; mainly near the surface in coastal waters."
+    },
+    "episode": {
+      "ja": "海面近くで群れをつくり、カイアシ類などを食べます。春から夏には、岸に近い北の海へ移動する群れもあります。",
+      "en": "It schools near the surface and eats copepods and other plankton. Some schools move northward and closer to shore in spring and summer."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Engraulis-japonicus.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "etrumeus-micropus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 28.3 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 28.3 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋の沿岸。表層で群れをつくります。",
+      "en": "Coastal northwestern Pacific, including Japan; schools in upper waters."
+    },
+    "episode": {
+      "ja": "目をおおう透明な部分があり、うるんだように見える大きな目が名前の手がかりです。",
+      "en": "A transparent covering over the eyes helps give them the moist-looking appearance reflected in its Japanese name."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Etrumeus-micropus.html"
+    ]
+  },
+  "scomber-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 64 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 64 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海を含む太平洋。沿岸から沖合の表層や中層。",
+      "en": "Pacific waters, including Japan; upper and middle waters from the coast to offshore."
+    },
+    "episode": {
+      "ja": "似た大きさの個体が群れをつくります。群れで移動する習性は、体長が数cmの小さいころから見られます。",
+      "en": "Fish of similar size school together. Schooling begins when the young are only a few centimetres long."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Scomber-japonicus.html"
+    ]
+  },
+  "scomber-australasicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 50.2 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 50.2 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの暖かい海。沿岸から沖合の表層や中層。",
+      "en": "Warm waters including those around Japan; upper and middle waters along coasts and offshore."
+    },
+    "episode": {
+      "ja": "小さな甲殻類をこし取って食べ、大きくなると小魚も捕らえます。マアジやイワシと混じる群れもあります。",
+      "en": "It filters small crustaceans from the water, and larger fish also catch small fishes. Schools may mix with jack mackerels and sardines."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Scomber-australasicus"
+    ]
+  },
+  "konosirus-punctatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 32 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 32 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの東アジア沿岸。内湾や河口付近。",
+      "en": "East Asian coasts, including Japan; bays and waters near estuaries."
+    },
+    "episode": {
+      "ja": "寿司の「コハダ」は、この魚の若いころの呼び名です。育つと呼び名が変わります。",
+      "en": "Kohada in sushi is a young dotted gizzard shad. Its Japanese market name changes as it grows."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=408&genusname=Konosirus&lang=English&speciesname=punctatus"
+    ]
+  },
+  "sardinella-zunasi": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 18 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 18 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。内湾や河口に近い浅い海。",
+      "en": "Northwestern Pacific, including Japan; shallow bays and coastal waters near estuaries."
+    },
+    "episode": {
+      "ja": "コノシロに似ていますが、背びれの長い糸状部分はありません。背びれを見比べると違いが分かります。",
+      "en": "Unlike dotted gizzard shad, it has no long trailing dorsal-fin ray. Comparing the fins helps reveal the difference."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sardinella-zunasi.html"
+    ]
+  },
+  "mugil-cephalus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 100 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 100 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本の沿岸や河口。若い魚は川に入ることもあります。",
+      "en": "Japanese coasts and estuaries; young fish may also enter rivers."
+    },
+    "episode": {
+      "ja": "水の中の小さな生き物や藻類などを食べます。海と川が出会う場所にも、暮らしを支える食べ物があります。",
+      "en": "It eats algae and small organisms. The meeting place of river and sea provides food as well as shelter."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Mugil-cephalus.html"
+    ]
+  },
+  "chelon-haematocheilus": {
+    "biology": {
+      "ja": "川や沿岸で育ち、産卵のため海へ移動します。",
+      "en": "It migrates to sea to reproduce."
+    },
+    "habitat": {
+      "ja": "東アジアの沿岸、内湾や河口。汽水域にも入ります。",
+      "en": "East Asian coasts, bays and estuaries; also enters brackish water."
+    },
+    "episode": {
+      "ja": "若い魚は川でも育ち、繁殖時には海へ移動します。産んだ卵は物に付着せず、水中を漂います。",
+      "en": "Young fish can grow in rivers before moving to sea to breed. The eggs drift freely rather than attaching to objects."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Chelon-haematocheilus.html"
+    ]
+  },
+  "hyporhamphus-sajori": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の水面近く。",
+      "en": "Northwestern Pacific, including Japan; near the surface of coastal waters."
+    },
+    "episode": {
+      "ja": "表層を小さな群れで泳ぎ、主に動物プランクトンを食べます。細長い下あごだけが前へ伸びています。",
+      "en": "Small schools swim near the surface and mainly eat zooplankton. Only the lower jaw extends into a long beak."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Hyporhamphus-sajori.html"
+    ]
+  },
+  "tylosurus-crocodilus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 150 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 150 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "暖かい海の沿岸から外洋。水面付近。",
+      "en": "Warm coastal and open seas; near the surface."
+    },
+    "episode": {
+      "ja": "水面近くで小魚を捕らえます。卵の表面には細い糸があり、水中の物に絡んで付着します。鋭い口先には注意が必要です。",
+      "en": "It hunts fishes near the surface. Fine threads on its eggs attach them to submerged objects. Its sharp beak can cause injury."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Tylosurus-crocodilus.html"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "cheilopogon-agoo": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 35 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 35 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。暖かい海の表層。",
+      "en": "Northwestern Pacific, including Japan; upper waters of warm seas."
+    },
+    "episode": {
+      "ja": "胸びれを翼のように使って滑空します。鳥のように翼をはばたいて飛ぶわけではありません。",
+      "en": "It glides using enlarged fins as wings; it does not flap them like a bird."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Cheilopogon-agoo.html"
+    ]
+  },
+  "acanthogobius-flavimanus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの内湾、干潟、河口の砂泥底。",
+      "en": "East Asian bays, tidal flats and estuaries, including Japan; sandy or muddy bottoms."
+    },
+    "episode": {
+      "ja": "冬から早春にかけて産卵します。海底につくる巣穴には、Y字に分かれた形のものがあります。",
+      "en": "It spawns from winter to early spring. Its nests in the seabed can branch into a Y shape."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Acanthogobius-flavimanus.html"
+    ]
+  },
+  "sillago-japonica": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海など東アジア沿岸の浅い砂底。",
+      "en": "Shallow sandy bottoms along East Asian coasts, including Japan."
+    },
+    "episode": {
+      "ja": "砂の上で目立ちにくい淡い色をしています。背景の色と体の色を一緒に見ると、隠れやすさが分かります。",
+      "en": "Its pale color blends with sand. Compare the fish with the seabed rather than viewing its color alone."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sillago-japonica.html"
+    ]
+  },
+  "suggrundus-meerdervoortii": {
+    "biology": {
+      "ja": "海底付近で生活する魚類です。",
+      "en": "Near the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本から台湾にかけての浅い海。湾や河口周辺の砂泥底。",
+      "en": "Shallow seas from Japan to Taiwan; sandy and muddy bottoms in bays and near estuaries."
+    },
+    "episode": {
+      "ja": "釣りで「メゴチ」と呼ばれる魚には別の仲間もいます。同じ呼び名でも学名を確かめると区別できます。",
+      "en": "Anglers also use the name megochi for other fishes. Scientific names help distinguish animals sharing a common name."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Suggrundus-meerdervoortii.html"
+    ]
+  },
+  "platycephalus-indicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 100 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 100 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の沿岸。浅い砂や泥の海底。",
+      "en": "Indo-West Pacific coasts; shallow sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "平たい頭と上向きの目に注目。海底に伏せながら、上を通る獲物を待つのに合った形です。",
+      "en": "Its flattened head and high-set eyes suit waiting on the seabed for passing prey."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Platycephalus-indicus.html"
+    ]
+  },
+  "pennahia-argentata": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の砂泥底。",
+      "en": "Northwestern Pacific, including Japan; coastal sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "浮き袋に関わる筋肉を使って音を出します。魚の世界にも、音を使う生き物がいます。",
+      "en": "Muscles associated with its swim bladder produce sounds—a reminder that fishes can have voices too."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=704&id=434"
+    ]
+  },
+  "nibea-mitsukurii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 75 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 75 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本などの北西太平洋沿岸。砂や泥の海底。",
+      "en": "Coastal northwestern Pacific, including Japan; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "シログチと同じニベ科です。顔つきや体の模様を並べて、似ているところと違うところを探してみましょう。",
+      "en": "Compare it with silver croaker: both are croakers, but their markings and head shapes differ."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Nibea-mitsukurii.html"
+    ]
+  },
+  "acanthopagrus-schlegelii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海など東アジアの沿岸。内湾、河口、岩や砂の底。",
+      "en": "East Asian coasts, including Japan; bays, estuaries and rocky or sandy bottoms."
+    },
+    "episode": {
+      "ja": "かたい歯は、貝や甲殻類などを食べるのに役立ちます。小魚を追う魚とは歯の形も違います。",
+      "en": "Strong teeth help handle shellfish and crustaceans. Compare them with the teeth of a fish-chasing predator."
+    },
+    "sources": [
+      "https://fishbase.se/summary/6531"
+    ]
+  },
+  "acanthopagrus-latus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の沿岸。河口や内湾の砂泥底。",
+      "en": "Indo-West Pacific coasts; estuaries and bays over sand and mud."
+    },
+    "episode": {
+      "ja": "クロダイによく似ています。黄色い腹びれやしりびれに注目して、見分けを楽しみましょう。",
+      "en": "It resembles black seabream. The yellow pelvic and anal fins are useful features to compare."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Acanthopagrus-latus.html"
+    ]
+  },
+  "rhabdosargus-sarba": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 80 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 80 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋。沿岸の砂底や内湾、河口付近。",
+      "en": "Indo-West Pacific; coastal sand bottoms, bays and waters near estuaries."
+    },
+    "episode": {
+      "ja": "小さいころは河口で育ち、成長すると深い場所へ移動します。貝などの底生動物を食べ、植物も利用します。",
+      "en": "Juveniles use estuaries and move deeper as they grow. It eats bottom-dwelling animals, especially mollusks, and also consumes plants."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Rhabdosargus-sarba.html"
+    ]
+  },
+  "pagrus-major": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 100 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 100 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。岩場や砂底の周辺。",
+      "en": "Northwestern Pacific, including Japan; around rocky and sandy seabeds."
+    },
+    "episode": {
+      "ja": "成魚は産卵期に浅い場所へ移動します。海底の甲殻類や貝、ゴカイなどを食べるほか、小魚も捕らえます。",
+      "en": "Adults move into shallower water to spawn. They eat crustaceans, mollusks, worms and other bottom animals, as well as fishes."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Pagrus-major.html"
+    ]
+  },
+  "evynnis-tumifrons": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 35 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 35 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の砂や泥の海底。",
+      "en": "Northwestern Pacific, including Japan; coastal sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "砂泥底で貝や甲殻類などの小動物を食べます。えらぶたの赤い縁は、よく似たマダイとの見分けの目印です。",
+      "en": "It eats bottom-dwelling invertebrates on muddy and sandy ground. A red edge on the gill cover distinguishes it from red sea bream."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Evynnis-tumifrons.html"
+    ]
+  },
+  "dentex-hypselosomus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 30.8 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 30.8 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海から東シナ海など。やや深い砂泥底。",
+      "en": "Waters around Japan and the East China Sea; sandy and muddy bottoms below the shallows."
+    },
+    "episode": {
+      "ja": "マダイやチダイと似ていますが、体の黄色みが目印。似た仲間を比べると色の違いが見えてきます。",
+      "en": "Yellow tones are a useful clue when comparing it with other seabreams."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Dentex-hypselosomus.html"
+    ]
+  },
+  "lateolabrax-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 102 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 102 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸、内湾や河口。川に入ることもあります。",
+      "en": "Northwestern Pacific, including Japan; coasts, bays and estuaries, sometimes rivers."
+    },
+    "episode": {
+      "ja": "セイゴ、フッコ、スズキなど、育つにつれて呼び名が変わります。呼び名は地域によっても違います。",
+      "en": "Japanese names such as seigo, fukko and suzuki change with growth and also vary by region."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Lateolabrax-japonicus.html"
+    ]
+  },
+  "lateolabrax-latus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 94 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 94 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの沿岸。波の当たる岩礁。",
+      "en": "East Asian coasts, including Japan; rocky shores exposed to surf."
+    },
+    "episode": {
+      "ja": "スズキと比べて体の高さや尾の付け根を見てみましょう。似ている魚ほど、形の細部が手がかりになります。",
+      "en": "Compare its body depth and tail base with Japanese seabass; small details help separate similar species."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Lateolabrax-latus.html"
+    ]
+  },
+  "girella-punctata": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの東アジア沿岸。岩礁や海藻のある場所。",
+      "en": "East Asian coasts, including Japan; rocky reefs and seaweed beds."
+    },
+    "episode": {
+      "ja": "岩場の海藻も食べる魚です。鋭い歯で小魚を追う魚とは、口の使い方が違います。",
+      "en": "Seaweed is part of its diet. Its way of feeding differs from that of predators chasing small fishes."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Girella-punctata.html"
+    ]
+  },
+  "girella-leonina": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 46 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 46 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。外海に面した岩礁。",
+      "en": "Northwestern Pacific, including Japan; rocky reefs facing the open sea."
+    },
+    "episode": {
+      "ja": "メジナと尾びれを見比べてみましょう。尾の切れ込みの深さも見分けの手がかりです。",
+      "en": "Compare the tail with a largescale blackfish; the deeper fork is a useful clue."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Girella-leonina.html"
+    ]
+  },
+  "ditrema-temminckii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 24 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 24 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。海藻のある浅い沿岸。",
+      "en": "Northwestern Pacific, including Japan; shallow coastal seaweed beds."
+    },
+    "episode": {
+      "ja": "おなかの中で育った子どもを産みます。すべての魚が卵を海中に放つわけではありません。",
+      "en": "It gives birth to developed young. Not every fish releases eggs into the water."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Ditrema-temminckii.html"
+    ]
+  },
+  "parapristipoma-trilineatum": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の岩礁。",
+      "en": "Northwestern Pacific, including Japan; coastal rocky reefs."
+    },
+    "episode": {
+      "ja": "子どもの黄色いしまは、成長すると目立ちにくくなります。大人と子どもの姿を比べてみましょう。",
+      "en": "Yellow stripes become less conspicuous with growth. Compare young fish with adults."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Parapristipoma-trilineatum.html"
+    ]
+  },
+  "labracoglossa-argentiventris": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 20 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 20 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本の暖かい沿岸。岩礁の周りの中層。",
+      "en": "Warm Japanese coastal waters; midwater around rocky reefs."
+    },
+    "episode": {
+      "ja": "黄色い帯と黄色い尾に注目。青い海の中では、群れ全体が同じ向きに輝いて見えることがあります。",
+      "en": "Look for the yellow stripe and tail, especially when a school turns together."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Labracoglossa-argenteiventris.html"
+    ]
+  },
+  "rhyncopelates-oxyrhynchus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 25 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 25 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。浅い内湾や河口。",
+      "en": "Northwestern Pacific, including Japan; shallow bays and estuaries."
+    },
+    "episode": {
+      "ja": "イサキと名前が似ていますが、しまの色や並び方は違います。名前だけでなく姿も比べてみましょう。",
+      "en": "Its Japanese name resembles that of chicken grunt, but the stripes differ in color and arrangement."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Rhynchopelates-oxyrhynchus.html"
+    ]
+  },
+  "microcanthus-strigatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 16.2 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 16.2 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "西太平洋などの暖かい沿岸。浅い岩礁。",
+      "en": "Warm coastal waters of the western Pacific and nearby regions; shallow rocky reefs."
+    },
+    "episode": {
+      "ja": "昼は岩の張り出しや洞窟の下に群れることがあります。幼魚は小さな甲殻類や藻類を食べます。",
+      "en": "Schools may gather beneath ledges or in caves during the day. Juveniles eat small crustaceans and algae."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Microcanthus-strigatus.html"
+    ]
+  },
+  "oplegnathus-fasciatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 80 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 80 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の岩礁。",
+      "en": "Northwestern Pacific, including Japan; coastal rocky reefs."
+    },
+    "episode": {
+      "ja": "幼魚は流れ藻の周りでも暮らします。成長すると岩礁にすみ、くちばし状の歯で硬い餌を砕きます。",
+      "en": "Juveniles associate with drifting seaweed. Older fish live on rocky reefs and crush hard food with their beak-like teeth."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Oplegnathus-fasciatus.html"
+    ]
+  },
+  "oplegnathus-punctatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 86 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 86 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の暖かい海。岩礁やサンゴ礁。",
+      "en": "Warm Indo-West Pacific waters; rocky and coral reefs."
+    },
+    "episode": {
+      "ja": "子どもは流れ藻の周りにも集まります。成長すると岩礁やサンゴ礁で暮らし、黒い点模様の体になります。",
+      "en": "Young fish associate with drifting seaweed. As they grow, they inhabit rocky and coral reefs and develop their spotted appearance."
+    },
+    "sources": [
+      "https://fishbase.se/summary/Oplegnathus-punctatus"
+    ]
+  },
+  "stephanolepis-cirrhifer": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。海藻のある岩場や砂底。",
+      "en": "Northwestern Pacific, including Japan; rocky and sandy areas near seaweed."
+    },
+    "episode": {
+      "ja": "小さな口をよく見てみましょう。大きな口で丸のみする魚とは違い、餌をついばむのに向いた形です。",
+      "en": "Its small mouth suits picking at food, unlike the wide mouths of gulping predators."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Stephanolepis-cirrhifer.html"
+    ]
+  },
+  "thamnaconus-modestus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 37.4 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 37.4 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の岩礁や砂泥底。",
+      "en": "Northwestern Pacific, including Japan; coastal reefs and sandy or muddy bottoms."
+    },
+    "episode": {
+      "ja": "幼魚は流れ藻を隠れ場所にします。小さな口でプランクトンを食べる、顔の長いカワハギの仲間です。",
+      "en": "Juveniles shelter among drifting seaweed. This long-faced filefish feeds on plankton through its small mouth."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thamnaconus-modestus"
+    ]
+  },
+  "aluterus-monoceros": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 76.2 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 76.2 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "暖かいインド洋・太平洋など。沿岸の岩礁や外洋の表層。",
+      "en": "Warm Indian and Pacific waters and other tropical seas; coastal reefs and open upper waters."
+    },
+    "episode": {
+      "ja": "幼魚は漂流物や大きなクラゲの周りで見られます。成魚も流れ藻の下に群れることがあり、海底の小動物を食べます。",
+      "en": "Juveniles associate with floating objects and large jellyfish. Adults may school beneath drifting weed and feed on bottom-dwelling organisms."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Aluterus-monoceros.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "takifugu-alboplumbeus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 23 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 23 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの浅い沿岸。砂底、岩場や河口周辺。",
+      "en": "Shallow East Asian coasts, including Japan; sand, rocks and waters near estuaries."
+    },
+    "episode": {
+      "ja": "毒をもつ魚です。海で見つけても、さわったり食べたりせず、離れた場所から観察しましょう。",
+      "en": "This fish is poisonous. Observe it without touching or eating it."
+    },
+    "sources": [
+      "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=344&id=59620"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "diodon-holocanthus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の暖かい海。沿岸の岩礁やサンゴ礁。",
+      "en": "Warm seas worldwide; coastal rocky and coral reefs."
+    },
+    "episode": {
+      "ja": "ふだんは寝ているとげが、体をふくらませると立ちます。名前どおり千本あるわけではありません。",
+      "en": "Its spines stand up when the body inflates. The Japanese name's “thousand needles” is not a literal count."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Diodon-holocanthus.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "parajulis-poecilepterus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 34 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 34 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。砂地の混じる岩礁や海藻の周辺。",
+      "en": "Northwestern Pacific, including Japan; rocky and weedy areas with patches of sand."
+    },
+    "episode": {
+      "ja": "夜や危険なときには砂にもぐります。休む場所にも、その魚ならではの工夫があります。",
+      "en": "It buries itself in sand to rest at night or hide from danger."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Parajulis-poecilepterus.html"
+    ]
+  },
+  "halichoeres-tenuispinis": {
+    "biology": {
+      "ja": "ホンベラに適用する学名は2026年の国内分類研究に基づきます。旧名と同じ文字列の別種の数値は使っていません。",
+      "en": "Identification follows the 2026 Japanese taxonomic study; measurements of the distinct species previously sharing its name are not substituted."
+    },
+    "habitat": {
+      "ja": "日本と朝鮮半島南部の温帯の沿岸。浅い岩礁や海藻のある場所に暮らします。",
+      "en": "Temperate coastal waters of Japan and southern Korea, on shallow rocky reefs and among seaweed."
+    },
+    "episode": {
+      "ja": "雌雄で色が異なり、メスからオスへ性転換します。2026年の国内分類研究では、ホンベラに適用する学名をHemiulis bleekeriとしています。",
+      "en": "Color differs between sexes, and females can change into males. A 2026 Japanese taxonomic study applies the name Hemiulis bleekeri to this species."
+    },
+    "sources": [
+      "https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf"
+    ]
+  },
+  "thalassoma-cupido": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 20 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 20 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの暖かい沿岸。浅い岩礁。",
+      "en": "Warm coastal waters around Japan and nearby regions; shallow rocky reefs."
+    },
+    "episode": {
+      "ja": "緑や赤の線を一本ずつ追ってみましょう。鮮やかな体の中にも、規則的な模様が見つかります。",
+      "en": "Trace the green and red lines: the bright colors form an organized pattern."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thalassoma-cupido.html"
+    ]
+  },
+  "semicossyphus-reticulatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 100 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 100 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。岩礁や海藻のある海底。",
+      "en": "Northwestern Pacific, including Japan; rocky and seaweed-covered seabeds."
+    },
+    "episode": {
+      "ja": "大きなオスの頭にはこぶが発達します。子どもの姿だけでは、同じ魚と気づきにくいこともあります。",
+      "en": "Large males develop a forehead hump. Juveniles can look surprisingly different."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Bodianus-reticulatus.html"
+    ]
+  },
+  "pteragogus-aurigarius": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 17 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 17 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。浅い岩場や海藻の多い海底。",
+      "en": "Northwestern Pacific, including Japan; shallow rocky bottoms with abundant seaweed."
+    },
+    "episode": {
+      "ja": "ベラの仲間でも色や形はさまざま。キュウセンやニシキベラと姿を比べてみましょう。",
+      "en": "Wrasses come in many colors and shapes. Compare it with multicolorfin rainbowfish and Cupid wrasse."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Pteragogus-aurigarius.html"
+    ]
+  },
+  "siganus-fuscescens": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "西太平洋の暖かい沿岸。岩礁や海藻のある浅い海。",
+      "en": "Warm western Pacific coasts; shallow reefs and seaweed habitats."
+    },
+    "episode": {
+      "ja": "ひれのとげには毒があります。海で見つけたら、手でつかまず観察しましょう。",
+      "en": "Its fin spines are venomous. Observe a living rabbitfish without handling it."
+    },
+    "sources": [
+      "https://fishbase.se/Country/CountrySpeciesSummary.php?Country=Philippines&genusname=Siganus&speciesname=fuscescens"
+    ],
+    "danger": {
+      "ja": "毒を持つとげなどに注意。野外では触らずに観察しましょう。",
+      "en": "Venomous structures can cause injury. Observe without touching."
+    }
+  },
+  "prionurus-scalprum": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。岩礁の浅い海。",
+      "en": "Northwestern Pacific, including Japan; shallow rocky reefs."
+    },
+    "episode": {
+      "ja": "尾の付け根の硬い突起が見分けの手がかり。海で見つけても、突起には触らないようにしましょう。",
+      "en": "Hard plates near the tail base help identify it. Do not touch these projections on a live fish."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Prionurus-scalprum.html"
+    ],
+    "danger": {
+      "ja": "毒を持つとげなどに注意。野外では触らずに観察しましょう。",
+      "en": "Venomous structures can cause injury. Observe without touching."
+    }
+  },
+  "goniistius-zonatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 45 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 45 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の岩礁。",
+      "en": "Northwestern Pacific, including Japan; coastal rocky reefs."
+    },
+    "episode": {
+      "ja": "斜めのしまだけでなく、尾びれの白い点も見てみましょう。違う場所の模様を組み合わせると見分けやすくなります。",
+      "en": "Look at the white tail spots as well as the diagonal bands; several features together make a better identification."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Goniistius-zonatus.html"
+    ]
+  },
+  "goniistius-zebra": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 22.1 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 22.1 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の岩礁。",
+      "en": "Northwestern Pacific, including Japan; coastal rocky reefs."
+    },
+    "episode": {
+      "ja": "タカノハダイと似ていますが、唇の色や尾の模様を比べると違いが見つかります。",
+      "en": "Compare the lips and tail pattern with those of a spottedtail morwong."
+    },
+    "sources": [
+      "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=392&id=11998"
+    ]
+  },
+  "sebastiscus-marmoratus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 36.2 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 36.2 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。浅い岩場や岩のすき間。",
+      "en": "Northwestern Pacific, including Japan; shallow rocks and crevices."
+    },
+    "episode": {
+      "ja": "体のまだら模様は岩の背景にまぎれます。輪郭を探すつもりで見ると見つけやすくなります。",
+      "en": "Its mottled body blends with rock. Try looking for an outline rather than a single color."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sebastiscus-marmoratus.html"
+    ],
+    "danger": {
+      "ja": "毒を持つとげなどに注意。野外では触らずに観察しましょう。",
+      "en": "Venomous structures can cause injury. Observe without touching."
+    }
+  },
+  "sebastes-schlegelii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 65 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 65 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の岩場。",
+      "en": "Northwestern Pacific, including Japan; coastal rocky habitats."
+    },
+    "episode": {
+      "ja": "卵を海中に放つのではなく、子どもを産みます。幼魚は流れ藻の周りにも集まり、成長すると岩場で暮らします。",
+      "en": "It gives birth to young rather than releasing eggs into the water. Juveniles associate with drifting seaweed before settling on rocky ground."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sebastes-schlegelii.html"
+    ]
+  },
+  "sebastes-pachycephalus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 42 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 42 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。岸に近い浅い岩場。",
+      "en": "Northwestern Pacific, including Japan; shallow rocky shores."
+    },
+    "episode": {
+      "ja": "浅い岩礁で暮らし、子どもを産みます。まだら模様は岩のすき間に伏せた体を目立ちにくくします。",
+      "en": "It lives on shallow rocky reefs and gives birth to young. Its mottled pattern makes it difficult to see among rocks."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sebastes-pachycephalus.html"
+    ]
+  },
+  "sebastes-cheni": {
+    "biology": {
+      "ja": "大きな目を持つメバル類。卵を体内で育てて仔魚を産みます。",
+      "en": "A large-eyed rockfish that gives birth to larvae."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの沿岸。岩礁や海藻の周辺。",
+      "en": "East Asian coasts, including Japan; around rocky reefs and seaweed."
+    },
+    "episode": {
+      "ja": "卵を放つのではなく子どもを産みます。大きな目や、上を向いて餌を待つ姿も観察のポイントです。",
+      "en": "It gives birth to young. Large eyes and an upward-facing waiting posture are also worth watching."
+    },
+    "sources": [
+      "https://www.chikyu.ac.jp/CAPABILITY/img/books/hazu.pdf"
+    ]
+  },
+  "hexagrammos-otakii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 57 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 57 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。岩場や海藻のある海底。",
+      "en": "Northwestern Pacific, including Japan; rocky seabeds and seaweed habitats."
+    },
+    "episode": {
+      "ja": "秋から冬に岩へ卵のかたまりを産みつけます。オスがその場に残り、卵を守ります。",
+      "en": "It lays egg masses on rocks in autumn and early winter. The male stays to guard the eggs."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=410&genusname=Hexagrammos&speciesname=otakii"
+    ]
+  },
+  "hexagrammos-agrammus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。浅い岩場や海藻帯。",
+      "en": "Northwestern Pacific, including Japan; shallow rocky shores and seaweed beds."
+    },
+    "episode": {
+      "ja": "海藻の生えた沿岸で暮らし、幼魚は流れ藻にもつきます。海藻は小さな魚の隠れ場所にもなります。",
+      "en": "It inhabits coastal seaweed beds, and juveniles also associate with drifting weed. Seaweed provides cover for the young fish."
+    },
+    "sources": [
+      "https://fishbase.se/country/CountrySpeciesSummary.php?c_code=410&id=8169"
+    ]
+  },
+  "epinephelus-akaara": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 58 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 58 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。岩礁や岩のすき間。",
+      "en": "Northwestern Pacific, including Japan; rocky reefs and crevices."
+    },
+    "episode": {
+      "ja": "幼魚はとくに浅い岩場に見られます。成長した魚は、より深い岩礁も利用します。",
+      "en": "Juveniles are often found on very shallow rocky reefs. Older fish also use deeper reef habitat."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Epinephelus-akaara.html"
+    ]
+  },
+  "hyporthodus-septemfasciatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 155 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 155 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸から沖合の岩礁。",
+      "en": "Northwestern Pacific, including Japan; rocky reefs along coasts and offshore."
+    },
+    "episode": {
+      "ja": "岩場で魚や甲殻類を捕らえて食べます。若いころの横帯は、成長すると目立ちにくくなることがあります。",
+      "en": "It catches fishes and crustaceans around rocky reefs. The dark bars of young fish may become less distinct as they grow."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Hyporthodus-septemfasciatus.html"
+    ]
+  },
+  "epinephelus-bruneus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 136 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 136 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。岩礁や大きな岩の周辺。",
+      "en": "Northwestern Pacific, including Japan; rocky reefs and large boulders."
+    },
+    "episode": {
+      "ja": "大きな口は獲物を取り込むのに役立ちます。カワハギの小さな口と比べてみましょう。",
+      "en": "Compare its large gulping mouth with the small picking mouth of a filefish."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Epinephelus-bruneus.html"
+    ]
+  },
+  "epinephelus-fasciatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 52 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 52 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から太平洋の暖かい海。岩礁やサンゴ礁。",
+      "en": "Warm Indo-Pacific waters; rocky and coral reefs."
+    },
+    "episode": {
+      "ja": "魚やエビ、カニなどを捕らえて食べます。同じ種類でも、海域によってよく食べる餌の組み合わせが違います。",
+      "en": "It eats fishes, shrimps and crabs. The balance of prey in its diet differs among regions."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Epinephelus-fasciatus.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "epinephelus-areolatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 53 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 53 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋。岩礁やサンゴ礁と、その近くの砂地。",
+      "en": "Indo-West Pacific; reefs and nearby sandy areas."
+    },
+    "episode": {
+      "ja": "岩礁近くの砂泥底や海草の生える場所で暮らします。魚に加え、エビやカニなども捕らえます。",
+      "en": "It inhabits sediment and seagrass near rocky reefs. Its prey includes fishes, prawns and crabs."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Epinephelus-areolatus.html"
+    ]
+  },
+  "paralichthys-olivaceus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 103 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 103 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の砂や泥の海底。",
+      "en": "Northwestern Pacific, including Japan; coastal sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "生まれたころは目が左右にあります。成長すると片側の目が移動し、海底で暮らす姿になります。",
+      "en": "Young larvae have an eye on each side. One eye moves across as they develop into bottom-dwelling flatfish."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Paralichthys-olivaceus.html"
+    ]
+  },
+  "pseudopleuronectes-yokohamae": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 45 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 45 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。内湾や沿岸の砂泥底。",
+      "en": "Northwestern Pacific, including Japan; sandy and muddy bottoms in bays and along coasts."
+    },
+    "episode": {
+      "ja": "砂泥底で、主にゴカイなどの多毛類を食べます。体を平たくして海底に伏せる暮らしに適応しています。",
+      "en": "It mainly eats polychaete worms on sandy and muddy bottoms. Its flattened body is suited to resting on the seabed."
+    },
+    "sources": [
+      "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=392&id=8170"
+    ]
+  },
+  "platichthys-bicoloratus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。浅い砂泥底や河口周辺。",
+      "en": "Northwestern Pacific, including Japan; shallow sandy and muddy bottoms and estuarine areas."
+    },
+    "episode": {
+      "ja": "体の表面に石のような硬い骨質板があります。砂泥底に伏せて暮らす、カレイの仲間です。",
+      "en": "Hard bony plates on its body resemble small stones. This flatfish lives close to sandy and muddy seabeds."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Platichthys-bicoloratus.html"
+    ]
+  },
+  "pseudopleuronectes-herzensteini": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北西太平洋の冷たい沿岸。砂や泥の海底。",
+      "en": "Cool northwestern Pacific coasts; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "平たい魚でも模様や輪郭はさまざま。マコガレイやイシガレイと比べてみましょう。",
+      "en": "Compare its outline and markings with those of marbled and stone flounders."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Pseudopleuronectes-herzensteini.html"
+    ]
+  },
+  "chelidonichthys-spinosus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。砂や泥の海底。",
+      "en": "Northwestern Pacific, including Japan; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "胸びれから分かれた指のような部分で、海底を探ります。ひれは泳ぐ以外にも使われます。",
+      "en": "Detached finger-like rays help explore the bottom. Fins can do more than propel a fish."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Chelidonichthys-spinosus.html"
+    ]
+  },
+  "lepidotrigla-microptera": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸の砂泥底。",
+      "en": "Northwestern Pacific, including Japan; coastal sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "ホウボウと同じ仲間です。頭の形や胸びれを比べて、共通点を探してみましょう。",
+      "en": "Compare the head and pectoral fins with those of redwing searobin; both are gurnards."
+    },
+    "sources": [
+      "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=344&id=11938"
+    ]
+  },
+  "zeus-faber": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 90 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 90 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "大西洋、地中海やインド洋・西太平洋の一部。沿岸の海底付近。",
+      "en": "Atlantic, Mediterranean and parts of the Indo-West Pacific; near coastal seabeds."
+    },
+    "episode": {
+      "ja": "ふだんは単独で海底近くに暮らし、群れで泳ぐ小魚などを食べます。体の横の丸い黒斑が「的」に見立てられています。",
+      "en": "Usually solitary near the seabed, it mainly eats schooling fishes. Its round flank spot resembles an archery target."
+    },
+    "sources": [
+      "https://fishbase.se/summary/Zeus_faber.html"
+    ]
+  },
+  "seriola-quinqueradiata": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 150 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 150 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸から沖合を回遊。",
+      "en": "Northwestern Pacific, including Japan; migrating between coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "ワカシ、イナダ、ワラサ、ブリなど、成長で呼び名が変わります。地域で名前の並び方も異なります。",
+      "en": "Its Japanese growth-stage names vary by region; wakashi, inada, warasa and buri are one sequence."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Seriola-quinqueradiata.html"
+    ]
+  },
+  "seriola-lalandi": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 250 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 250 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温暖な海。沿岸や沖の岩礁周辺。",
+      "en": "Warm-temperate seas worldwide; coastal and offshore reefs."
+    },
+    "episode": {
+      "ja": "成魚は単独や小さな群れで行動し、小魚やイカ、甲殻類を食べます。岩礁や島の周りにも現れます。",
+      "en": "Adults occur alone or in small groups and eat fishes, squid and crustaceans. They also visit reefs and islands."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/SpeciesSummary.php?AT=Ava&ID=382"
+    ]
+  },
+  "seriola-dumerili": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 190 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 190 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温暖な海。沿岸や沖合の岩礁周辺。",
+      "en": "Warm seas worldwide; coastal and offshore reefs."
+    },
+    "episode": {
+      "ja": "小さな幼魚は沖の漂流物や流れ藻につきます。成魚は深い岩礁で魚を追い、湾内に入ることもあります。",
+      "en": "Small juveniles associate with offshore debris and floating plants. Adults hunt fishes around deeper reefs and sometimes enter bays."
+    },
+    "sources": [
+      "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=214&id=1005"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "pseudocaranx-dentex": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 122 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 122 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温暖な海。沿岸の砂底や岩礁周辺。",
+      "en": "Warm-temperate seas worldwide; coastal sand bottoms and reefs."
+    },
+    "episode": {
+      "ja": "泳ぎながらプランクトンを取り込み、海底の小動物も吸い込んで食べます。群れは表層から海底近くまで利用します。",
+      "en": "It filters plankton while swimming and also sucks up bottom invertebrates. Schools use surface, mid-water and near-bottom habitats."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=554&id=1002"
+    ]
+  },
+  "caranx-ignobilis": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 170 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 170 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から太平洋の暖かい海。沿岸の岩礁やサンゴ礁。",
+      "en": "Warm Indo-Pacific waters; coastal rocky and coral reefs."
+    },
+    "episode": {
+      "ja": "大きな成魚は単独で見られることもあります。魚や甲殻類を捕らえ、幼魚は河口の水域も利用します。",
+      "en": "Large adults may occur alone and hunt fishes and crustaceans. Juveniles also use estuarine waters."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Caranx-ignobilis.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "katsuwonus-pelamis": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 110 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 110 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の海。主に外洋の表層。",
+      "en": "Tropical and temperate seas worldwide; mainly upper open-ocean waters."
+    },
+    "episode": {
+      "ja": "海面近くに大きな群れをつくり、魚や甲殻類、イカなどを食べます。海鳥の集まりが、その下の群れを探す手がかりになることもあります。",
+      "en": "It schools near the surface and eats fishes, crustaceans and squid. Feeding seabirds can indicate a school below."
+    },
+    "sources": [
+      "https://www.fishbase.se/Summary/Katsuwonus-pelamis"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "euthynnus-affinis": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 100 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 100 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の暖かい海。沿岸から沖合。",
+      "en": "Warm Indo-West Pacific waters; coastal and offshore seas."
+    },
+    "episode": {
+      "ja": "小魚やイカ、甲殻類を食べる捕食者です。同じくらいの大きさのサバ科の魚と、種類が混じった群れをつくります。",
+      "en": "It hunts small fishes, squid and crustaceans. Mixed schools can include other scombrids of similar size."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Euthynnus-affinis.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "scomberomorus-niphonius": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 113 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 113 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸から沖合の表層。",
+      "en": "Northwestern Pacific, including Japan; upper coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "瀬戸内海では春に産卵のため、秋には餌を求めて移動します。鋭い歯で小魚を捕らえます。",
+      "en": "In Japan’s Inland Sea it migrates to spawn in spring and to feed in autumn. It catches small fishes with sharp teeth."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=344&genusname=Scomberomorus&speciesname=niphonius"
+    ]
+  },
+  "coryphaena-hippurus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 210 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 210 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の暖かい海。外洋の水面付近。",
+      "en": "Warm seas worldwide; near the open-ocean surface."
+    },
+    "episode": {
+      "ja": "流れ藻や漂流物の周りに集まることがあります。成長が速く、魚やイカ、甲殻類など幅広い餌を食べます。",
+      "en": "It gathers around drifting objects and grows rapidly. Its varied diet includes fishes, squid and crustaceans."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Coryphaena-hippurus.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "trichiurus-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 213 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 213 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸から沖合の中層・海底付近。",
+      "en": "Northwestern Pacific, including Japan; coastal and offshore midwater and near-bottom waters."
+    },
+    "episode": {
+      "ja": "銀色の体は刀のように細長い形。尾びれのある魚と、体の後ろの形を比べてみましょう。",
+      "en": "Its silvery body tapers like a blade. Compare its rear end with a fish that has a broad tail fin."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Trichiurus-japonicus.html"
+    ]
+  },
+  "thunnus-orientalis": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 300 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 300 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋。日本近海を含む沿岸から外洋を回遊。",
+      "en": "North Pacific; migrates through coastal and open waters, including those around Japan."
+    },
+    "episode": {
+      "ja": "似た大きさで群れをつくり、小魚やイカなどを捕らえます。季節によって沖から沿岸へ近づくこともあります。",
+      "en": "It schools by size and preys on fishes and squid. Some populations approach the coast seasonally."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thunnus-orientalis.html"
+    ]
+  },
+  "thunnus-albacares": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 239 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 239 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・亜熱帯の海。主に外洋。",
+      "en": "Tropical and subtropical seas worldwide; mainly open ocean."
+    },
+    "episode": {
+      "ja": "漂流物やイルカの群れに伴うことがあります。魚、イカ、甲殻類を追い、温度や酸素の条件に応じた深さを使います。",
+      "en": "It may associate with floating objects or dolphins. It hunts fishes, squid and crustaceans at depths suited to local temperature and oxygen conditions."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thunnus-albacares.html"
+    ]
+  },
+  "thunnus-obesus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 250 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 250 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の海。外洋で、深い層にも潜ります。",
+      "en": "Tropical and temperate seas worldwide; open ocean, also entering deep layers."
+    },
+    "episode": {
+      "ja": "若い魚は表層でほかのマグロと群れることがありますが、成魚は深い層も利用します。昼も夜も魚やイカなどを食べます。",
+      "en": "Young fish may school with other tunas near the surface; adults also use deeper water. They feed by day and night."
+    },
+    "sources": [
+      "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=520&id=146"
+    ]
+  },
+  "thunnus-alalunga": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 140 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 140 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温帯・熱帯の海。外洋を回遊。",
+      "en": "Temperate and tropical seas worldwide; migrates in the open ocean."
+    },
+    "episode": {
+      "ja": "暖かい水と冷たい水が接する場所に集まることがあります。ほかのマグロやカツオと混じった群れもつくります。",
+      "en": "It can concentrate where warmer and cooler waters meet. Schools may mix with other tunas and skipjack."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thunnus-alalunga.html"
+    ]
+  },
+  "xiphias-gladius": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 455 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 455 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の海。外洋の表層から深い層。",
+      "en": "Tropical and temperate seas worldwide; from upper open waters into deeper layers."
+    },
+    "episode": {
+      "ja": "剣のような上あごを使って獲物を打ちます。海面近くから深い層まで魚やイカを探し、季節に応じて移動します。",
+      "en": "It strikes prey with its sword-like bill. It forages across a wide range of depths and migrates seasonally."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=233&genusname=Xiphias&lang=English&speciesname=gladius"
+    ]
+  },
+  "beryx-splendens": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 70 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 70 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温帯・亜熱帯の海。大陸斜面や海山周辺の深場。",
+      "en": "Temperate and subtropical seas worldwide; deep slopes and seamounts."
+    },
+    "episode": {
+      "ja": "海山や海底の尾根の周りにも暮らします。魚や甲殻類、イカを食べ、夜は海底から離れて泳ぐことがあります。",
+      "en": "It lives around seamounts and ridges, eating fishes, crustaceans and squid. At night it may move farther above the seabed."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Beryx-splendens.html"
+    ]
+  },
+  "doederleinia-berycoides": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。深い砂泥底。",
+      "en": "Northwestern Pacific, including Japan; deep sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "大きな甲殻類や軟体動物を食べます。口の中が黒いことから「のどぐろ」とも呼ばれます。",
+      "en": "It eats large crustaceans and mollusks. Its dark mouth gives it the Japanese nickname nodoguro, meaning black throat."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Doederleinia-berycoides.html"
+    ]
+  },
+  "scombrops-boops": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 150 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 150 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などのインド洋・西太平洋。大きな魚は深い岩場。",
+      "en": "Indo-West Pacific, including Japan; larger fish inhabit deep rocky areas."
+    },
+    "episode": {
+      "ja": "若いころは浅場、成魚は深い岩場で見られます。魚や甲殻類、イカを食べ、成長とともに暮らす深さが変わります。",
+      "en": "Young fish use shallow water, while adults inhabit deeper rocky areas. They eat fishes, crustaceans and squid."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Scombrops-boops.html"
+    ]
+  },
+  "scombrops-gilberti": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 120 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 120 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。深い岩礁や大陸斜面。",
+      "en": "Northwestern Pacific, including Japan; deep rocky reefs and continental slopes."
+    },
+    "episode": {
+      "ja": "ムツに似ていても別の種類です。よく似た魚を区別するために、図鑑では学名も使います。",
+      "en": "It is a different species from gnomefish. Scientific names help separate similar-looking fishes."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Scombrops-gilberti.html"
+    ]
+  },
+  "polymixia-japonica": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。深い砂泥底。",
+      "en": "Northwestern Pacific, including Japan; deep sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "あごの二本のひげに注目。体の色だけでなく、口の周りにも見分ける手がかりがあります。",
+      "en": "Look for the two chin barbels; the area around the mouth provides identification clues."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Polymixia-japonica.html"
+    ]
+  },
+  "branchiostegus-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 46 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 46 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。砂や泥の海底。",
+      "en": "Northwestern Pacific, including Japan; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "海底に穴を掘って暮らします。岩のすき間を使う魚とは、すみかの作り方が違います。",
+      "en": "It digs a burrow in the seabed rather than simply sheltering in a rock crevice."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Branchiostegus-japonicus.html"
+    ]
+  },
+  "nemipterus-virgatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 35 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 35 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの西太平洋。沿岸の砂泥底。",
+      "en": "Western Pacific, including Japan; coastal sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "魚、甲殻類、イカなどを食べます。幼魚は成魚より浅い砂泥底に多く見られます。",
+      "en": "It eats fishes, crustaceans and cephalopods. Juveniles generally occur on shallower sediment than adults."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Nemipterus-virgatus.html"
+    ]
+  },
+  "gadus-macrocephalus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 119 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 119 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。主に海底付近。",
+      "en": "Cold North Pacific waters; mainly near the seabed."
+    },
+    "episode": {
+      "ja": "あごの一本のひげが目印。スケトウダラと、ひげの長さや体の形を比べてみましょう。",
+      "en": "The single chin barbel is a useful clue. Compare it and the body shape with walleye pollock."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Gadus-macrocephalus.html"
+    ]
+  },
+  "gadus-chalcogrammus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 91 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 91 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。沖合の中層や海底付近。",
+      "en": "Cold North Pacific waters; offshore midwater and near-bottom habitats."
+    },
+    "episode": {
+      "ja": "ふだんは海底近くに多いものの、時刻に合わせて深さを変えることがあります。卵巣は「たらこ」、身はすり身にも利用されます。",
+      "en": "Usually found near the bottom, it also makes daily vertical movements. Its roe and flesh are familiar foods."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Gadus-chalcogrammus.html"
+    ]
+  },
+  "pleurogrammus-azonus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 62 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 62 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本北部などの北西太平洋。沿岸の岩礁や沖合。",
+      "en": "Northwestern Pacific, including northern Japan; coastal reefs and offshore waters."
+    },
+    "episode": {
+      "ja": "幼魚は海面近くで大きな群れをつくり、成魚は海底近くで暮らします。同じ種類でも成長すると使う場所が変わります。",
+      "en": "Juveniles form large schools near the surface, while adults live close to the bottom. Habitat changes as the fish grows."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Pleurogrammus-azonus.html"
+    ]
+  },
+  "lophius-litulon": {
+    "biology": {
+      "ja": "海底付近で生活する魚類です。",
+      "en": "Near the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。砂泥底の浅場から深場。",
+      "en": "Northwestern Pacific, including Japan; sandy and muddy bottoms from shelf waters to deeper areas."
+    },
+    "episode": {
+      "ja": "この図鑑の学名はキアンコウに対応します。頭の釣りざおのような突起で、獲物を誘います。",
+      "en": "The scientific name here identifies yellow goosefish, called kiankou in Japan. A rod-like head appendage lures prey."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Lophius-litulon.html"
+    ]
+  },
+  "sepioteuthis-lessoniana": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは外套長 40.1 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum mantle length of 40.1 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の暖かい海。浅い沿岸や海藻の周辺。",
+      "en": "Warm Indo-West Pacific waters; shallow coasts and areas around seaweed."
+    },
+    "episode": {
+      "ja": "胴を囲む大きなひれが目印。細長いひれのヤリイカと見比べると、輪郭が違います。",
+      "en": "Its broad fins surround much of the mantle. Compare the outline with spear squid."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Sepioteuthis-lessoniana.html"
+    ]
+  },
+  "todarodes-pacificus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは外套長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum mantle length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸から沖合を回遊。",
+      "en": "Northwestern Pacific, including Japan; migrates between coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "腕が八本、長い触腕が二本あります。「十本の足」と呼ぶときにも、役割の違う部分が含まれています。",
+      "en": "It has eight arms and two longer feeding tentacles; the ten appendages do not all serve the same role."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Todarodes-pacificus.html"
+    ]
+  },
+  "octopus-sinensis": {
+    "biology": {
+      "ja": "吸盤のある8本の腕で移動し、甲殻類や貝類を捕食します。",
+      "en": "Eight sucker-bearing arms help it move and catch crustaceans and molluscs."
+    },
+    "habitat": {
+      "ja": "日本近海などの東アジア沿岸。岩場や岩のすき間。",
+      "en": "East Asian coasts, including Japan; rocky bottoms and crevices."
+    },
+    "episode": {
+      "ja": "骨のない柔らかな体で、狭いすき間にも入ります。腕の吸盤も観察してみましょう。",
+      "en": "Its soft, boneless body fits into crevices. Take a close look at the arm suckers too."
+    },
+    "sources": [
+      "https://www.env.go.jp/water/heisa/heisa_net/setouchiNet/seto/g1/g1chapter1/ikimono/tako.html"
+    ]
+  },
+  "panulirus-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。暖かい沿岸の岩礁。",
+      "en": "Northwestern Pacific, including Japan; warm coastal rocky reefs."
+    },
+    "episode": {
+      "ja": "大きなはさみを持つロブスターとは違い、長い触角が目立ちます。頭の周りを比べてみましょう。",
+      "en": "Unlike clawed lobsters, it is especially notable for long antennae rather than large claws."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Panulirus-japonicus.html"
+    ]
+  },
+  "chionoecetes-opilio": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは甲幅 13.7 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum carapace width of 13.7 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋や北大西洋の冷たい海。砂や泥の海底。",
+      "en": "Cold North Pacific and North Atlantic waters; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "脚を広げた長さと甲らの幅は別の測り方です。大きさを見るときは、どの部分の数値か確かめましょう。",
+      "en": "Leg span and carapace width measure different things. Check which part a size value describes."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Chionoecetes-opilio.html"
+    ]
+  },
+  "balaenoptera-musculus": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "北極海を除く世界の海。餌場と繁殖海域を移動します。",
+      "en": "Oceans worldwide except the Arctic; travels between feeding and breeding areas."
+    },
+    "episode": {
+      "ja": "とても大きな体でも、主な餌は小さなオキアミ。口の中のひげ板で、海水からこし取ります。",
+      "en": "Despite its enormous size, it mainly eats tiny krill, filtering them from seawater with baleen."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Balaenoptera-musculus.html"
+    ]
+  },
+  "balaenoptera-physalus": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "世界の海。沿岸から外洋の深い水域。",
+      "en": "Oceans worldwide; from coastal waters to the deep open sea."
+    },
+    "episode": {
+      "ja": "下あごの色は左右対称ではなく、右側が白く、左側が暗い色です。",
+      "en": "The lower jaw is asymmetrical in color: pale on the right and dark on the left."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Balaenoptera-physalus.html"
+    ]
+  },
+  "megaptera-novaeangliae": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "世界の海。餌の多い高緯度の海と、暖かい繁殖海域を往復。",
+      "en": "Oceans worldwide; migrates between productive higher latitudes and warm breeding waters."
+    },
+    "episode": {
+      "ja": "長い胸びれが特徴です。学名の属名Megapteraにも「大きな翼」という意味があります。",
+      "en": "Its long pectoral fins inspired the genus name Megaptera, meaning “large wing.”"
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Megaptera-novaeangliae.html"
+    ]
+  },
+  "physeter-macrocephalus": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "世界の深い海。赤道付近から高緯度まで。",
+      "en": "Deep oceans worldwide, from equatorial to high-latitude waters."
+    },
+    "episode": {
+      "ja": "歯を持つクジラでは最大の種類です。音の反響を使って、暗い海の獲物を探します。",
+      "en": "The largest toothed whale uses echoes to help find prey in dark water."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Physeter-macrocephalus.html"
+    ]
+  },
+  "balaenoptera-acutorostrata": {
+    "biology": {
+      "ja": "大陸棚上の沿岸の海中で生活する哺乳類です。",
+      "en": "Coastal waters above the continental shelf are part of its habitat."
+    },
+    "habitat": {
+      "ja": "北半球を中心とした海。沿岸から外洋。",
+      "en": "Seas mainly in the Northern Hemisphere; coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "とがった口先と、胸びれの白い帯が手がかり。遠くからでも見える特徴を探してみましょう。",
+      "en": "A pointed snout and white flipper bands are useful identification clues."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Balaenoptera-acutorostrata.html"
+    ]
+  },
+  "orcinus-orca": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "世界の海。冷たい海から暖かい海、沿岸から外洋。",
+      "en": "Oceans worldwide, from cold to warm seas and from coasts to offshore waters."
+    },
+    "episode": {
+      "ja": "イルカの仲間では最大です。群れによってよく食べる餌が違い、家族で協力して狩りをします。",
+      "en": "The largest dolphin hunts cooperatively; preferred prey differs between populations."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Orcinus-orca.html"
+    ]
+  },
+  "tursiops-truncatus": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "世界の温帯・熱帯の海。湾や河口、沿岸から外洋。",
+      "en": "Temperate and tropical seas worldwide; bays, estuaries, coasts and open waters."
+    },
+    "episode": {
+      "ja": "音の反響を使って獲物を探します。群れで魚を追い込むなど、協力することもあります。",
+      "en": "It uses echolocation to locate prey and may cooperate with others to herd fishes."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Tursiops-truncatus.html"
+    ]
+  },
+  "phocoenoides-dalli": {
+    "biology": {
+      "ja": "海中を泳ぐ・漂う水域で生活する哺乳類です。",
+      "en": "The water column are part of its habitat."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。日本北部やアラスカなどの沿岸から沖合。",
+      "en": "Cool North Pacific waters, including northern Japan and Alaska; coastal and offshore areas."
+    },
+    "episode": {
+      "ja": "速く泳いで浮上すると、尾羽のような水しぶきができます。しぶきも観察の手がかりです。",
+      "en": "Fast surfacing can create a distinctive rooster-tail spray—another clue to its identity."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Phocoenoides-dalli.html"
+    ]
+  },
+  "delphinapterus-leucas": {
+    "biology": {
+      "ja": "海中を泳ぐ・漂う水域で生活する哺乳類です。",
+      "en": "The water column are part of its habitat."
+    },
+    "habitat": {
+      "ja": "北極海と、その周辺の北の海。沿岸や河口にも入ります。",
+      "en": "Arctic and neighboring northern seas; also uses coasts and estuaries."
+    },
+    "episode": {
+      "ja": "多彩な鳴き声から「海のカナリア」と呼ばれます。白い色だけでなく音も特徴です。",
+      "en": "Its many vocalizations have earned it the nickname “canary of the sea.”"
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Delphinapterus-leucas.html"
+    ]
+  },
+  "eschrichtius-robustus": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "北太平洋。沿岸を長い距離移動します。",
+      "en": "North Pacific; makes long coastal migrations."
+    },
+    "episode": {
+      "ja": "海底の泥などを口に取り込み、小さな生き物をひげ板でこし取って食べます。",
+      "en": "It takes in bottom sediment and filters out small animals with its baleen."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Eschrichtius-robustus.html"
+    ]
+  },
+  "carcharodon-carcharias": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 640 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 640 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温帯を中心とした海。沿岸や外洋。",
+      "en": "Mainly temperate seas worldwide; coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "何列もの歯があり、失った歯は後ろから補われます。水族館の標本なら安全に観察できます。",
+      "en": "Rows of replacement teeth move forward as teeth are lost. Museum specimens offer a safe close look."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Carcharodon-carcharias.html"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "rhincodon-typus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 2000 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 2000 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・暖温帯の海。沿岸や外洋。",
+      "en": "Tropical and warm-temperate seas worldwide; coastal and open waters."
+    },
+    "episode": {
+      "ja": "大きなサメですが、小さなプランクトンなどをこし取って食べます。大きな口と餌の大きさは同じではありません。",
+      "en": "This huge shark filter-feeds on small organisms; a large mouth does not necessarily mean large prey."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=840&genusname=Rhincodon&speciesname=typus"
+    ]
+  },
+  "cetorhinus-maximus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 1520 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 1520 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温帯・冷温帯の海。沿岸から外洋。",
+      "en": "Temperate and cool-temperate seas worldwide; coasts and offshore waters."
+    },
+    "episode": {
+      "ja": "口を開けて泳ぎ、えらの部分でプランクトンをこし取ります。ジンベエザメとも食べ方を比べてみましょう。",
+      "en": "It swims with its mouth open and filters plankton at the gills. Compare this with whale shark feeding."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/SpeciesSummary.php?GenusName=Cetorhinus++&SpeciesName=maximus"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "galeocerdo-cuvier": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 750 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 750 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・亜熱帯の海。沿岸や外洋。",
+      "en": "Tropical and subtropical seas worldwide; coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "若い魚の縞模様は、成長すると薄くなります。沿岸から河口まで幅広い場所を利用するサメです。",
+      "en": "The bars of young fish fade as they grow. This shark uses varied coastal habitats, including estuaries."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Galeocerdo-cuvier.html"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "prionace-glauca": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 400 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 400 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の海。主に外洋。",
+      "en": "Tropical and temperate seas worldwide; mainly open ocean."
+    },
+    "episode": {
+      "ja": "長い胸びれが目立ちます。ずんぐりしたネコザメとは、輪郭が大きく違います。",
+      "en": "Its long pectoral fins contrast with the stocky shape of a bullhead shark."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Prionace-glauca"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "isurus-oxyrinchus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 445 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 445 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の海。主に外洋。",
+      "en": "Tropical and temperate seas worldwide; mainly open ocean."
+    },
+    "episode": {
+      "ja": "とがった鼻先と細身の体に注目。速く泳ぐ魚の流線形を、マグロとも比べてみましょう。",
+      "en": "Compare its pointed snout and streamlined body with those of fast-swimming tunas."
+    },
+    "sources": [
+      "https://fishbase.se/country/CountrySpeciesSummary.php?c_code=156&genusname=Isurus&speciesname=oxyrinchus"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "sphyrna-lewini": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 430 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 430 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・暖温帯の海。沿岸から沖合。",
+      "en": "Tropical and warm-temperate seas worldwide; coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "大きく広がった頭の両端に目があります。ほかのサメと目の位置を比べてみましょう。",
+      "en": "Its eyes sit near the ends of the expanded head. Compare their positions with other sharks."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sphyrna-lewini.html"
+    ]
+  },
+  "alopias-vulpinus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 573 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 573 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温帯・亜熱帯の海。沿岸から外洋。",
+      "en": "Temperate and subtropical seas worldwide; coastal and open waters."
+    },
+    "episode": {
+      "ja": "長い尾びれを使って小魚をたたき、捕まえます。尾は泳ぐ以外にも役立ちます。",
+      "en": "Its long tail can strike and stun small fishes; a tail can do more than propel an animal."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Alopias-vulpinus.html"
+    ]
+  },
+  "mitsukurina-owstoni": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 617 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 617 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "大西洋・インド洋・太平洋の深い海。大陸斜面など。",
+      "en": "Deep Atlantic, Indian and Pacific waters; continental slopes and similar habitats."
+    },
+    "episode": {
+      "ja": "口を前に大きく突き出して獲物を捕まえます。長い鼻先だけでなく、あごの動きも特徴です。",
+      "en": "It can project its jaws forward to seize prey; the unusual snout is only part of the story."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Mitsukurina-owstoni.html"
+    ]
+  },
+  "chlamydoselachus-anguineus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 200 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 200 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "大西洋・太平洋などの深い海。主に大陸斜面。",
+      "en": "Deep Atlantic and Pacific waters and other regions; mainly continental slopes."
+    },
+    "episode": {
+      "ja": "深い海でイカや魚、ほかのサメを食べます。細長い体と、首を囲むひだのようなえらが特徴です。",
+      "en": "It eats squid, fishes and other sharks in deep water. Its elongated body and frilled gills distinguish it from most sharks."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Chlamydoselachus-anguineus.html"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "somniosus-microcephalus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 550 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 550 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北大西洋や北極域の冷たい海。沿岸から深海。",
+      "en": "Cold North Atlantic and Arctic waters; coastal waters and deep sea."
+    },
+    "episode": {
+      "ja": "とても長生きするサメとして研究されています。ただし、個体の年齢は見た目だけでは分かりません。",
+      "en": "Scientists study its exceptional longevity, but a shark's age cannot be read from appearance alone."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Somniosus-microcephalus.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "heterodontus-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 120 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 120 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本など北西太平洋の沿岸。岩場や砂地の海底。",
+      "en": "Northwestern Pacific coasts, including Japan; rocky and sandy bottoms."
+    },
+    "episode": {
+      "ja": "前の歯と奥の歯は形が違い、硬い餌を砕く歯もあります。全部の歯が鋭い三角形ではありません。",
+      "en": "Front and rear teeth differ; broad rear teeth help crush hard food rather than all being sharp triangles."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Heterodontus-japonicus.html"
+    ],
+    "danger": {
+      "ja": "かみつきや鋭い体の一部によるけがの危険が報告されています。",
+      "en": "Injuries from bites or sharp body structures have been reported."
+    }
+  },
+  "mobula-alfredi": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは腕を含む幅 450 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum width of 450 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から太平洋の暖かい海。サンゴ礁や島の周辺。",
+      "en": "Warm Indo-Pacific waters; around coral reefs and islands."
+    },
+    "episode": {
+      "ja": "翼のような胸びれを動かして泳ぎ、プランクトンを食べます。サメに近い仲間です。",
+      "en": "It swims with wing-like pectoral fins and eats plankton. Rays and sharks are relatives."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Mobula-alfredi.html"
+    ]
+  },
+  "anguilla-japonica": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 150 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 150 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "東アジアの川や河口、沿岸。産卵は西部北太平洋。",
+      "en": "East Asian rivers, estuaries and coasts; spawns in the western North Pacific."
+    },
+    "episode": {
+      "ja": "川で成長し、産卵のため遠い海へ向かいます。サケとは海と川の使い方が逆です。",
+      "en": "It grows in fresh or coastal waters and heads to the ocean to spawn—the reverse of a salmon's journey."
+    },
+    "sources": [
+      "https://fishbase.se/summary/Anguilla_japonica.html"
+    ]
+  },
+  "salmo-salar": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 150 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 150 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北大西洋と、そこへ流れ込む川。養殖による分布もあります。",
+      "en": "North Atlantic and rivers draining into it; also farmed beyond its native range."
+    },
+    "episode": {
+      "ja": "川で育って海へ下り、繁殖時に川へ戻ります。暮らしの中で塩分の違う水を行き来します。",
+      "en": "It grows in rivers, travels to sea and returns to spawn, moving between waters of different salinity."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=250&genusname=Salmo&speciesname=salar"
+    ]
+  },
+  "oncorhynchus-keta": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 100 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 100 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋と、その沿岸の川。",
+      "en": "North Pacific and rivers along its coasts."
+    },
+    "episode": {
+      "ja": "海から川に戻って産卵します。秋の川で観察する場合も、近づきすぎず遡上を見守りましょう。",
+      "en": "It returns from sea to rivers to spawn. Observe a spawning migration without disturbing it."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=840&genusname=Oncorhynchus&speciesname=keta"
+    ]
+  },
+  "oncorhynchus-nerka": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 84 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 84 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋と周辺の川や湖。",
+      "en": "North Pacific and surrounding rivers and lakes."
+    },
+    "episode": {
+      "ja": "産卵期の赤い体と、海での銀色の姿は大きく違います。同じ個体でも生活の段階で変わります。",
+      "en": "Spawning red and ocean silver are very different looks for the same species."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=554&genusname=Oncorhynchus&speciesname=nerka"
+    ]
+  },
+  "oncorhynchus-kisutch": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 108 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 108 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋と周辺の川。",
+      "en": "North Pacific and surrounding rivers."
+    },
+    "episode": {
+      "ja": "幼魚は川で昆虫などを食べて育ち、海に下ると餌も変わります。成魚は繁殖のため、生まれた川へ戻ります。",
+      "en": "Young fish eat insects in rivers; their diet changes after entering the sea. Adults return to their natal rivers to breed."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Oncorhynchus-kisutch"
+    ]
+  },
+  "oncorhynchus-tshawytscha": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 150 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 150 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋と周辺の川。",
+      "en": "North Pacific and surrounding rivers."
+    },
+    "episode": {
+      "ja": "川から海へ下る時期には個体差があります。川では昆虫などを、海では魚や甲殻類などを食べます。",
+      "en": "The time spent in rivers before entering the sea varies. Young fish eat insects; marine fish eat fishes and crustaceans."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=840&genusname=Oncorhynchus&speciesname=tshawytscha"
+    ]
+  },
+  "oncorhynchus-gorbuscha": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 76 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 76 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋と周辺の川。",
+      "en": "North Pacific and surrounding rivers."
+    },
+    "episode": {
+      "ja": "産卵期のオスの背中には大きな盛り上がりができます。英語でもhumpback salmonと呼ばれます。",
+      "en": "Spawning males develop a pronounced hump, giving rise to the name humpback salmon."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=410&genusname=Oncorhynchus&speciesname=gorbuscha"
+    ]
+  },
+  "oncorhynchus-masou": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 79 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 79 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本などの北西太平洋と周辺の川。",
+      "en": "Northwestern Pacific, including Japan, and nearby rivers."
+    },
+    "episode": {
+      "ja": "海に下るものだけでなく、川に残って暮らすものもいます。一種類でも生活の仕方は一つではありません。",
+      "en": "Some migrate to sea while others remain in fresh water. A species may have more than one way of life."
+    },
+    "sources": [
+      "https://www.fishbase.se/country/CountrySpeciesSummary.php?c_code=156&id=242"
+    ]
+  },
+  "oncorhynchus-mykiss": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 123 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 123 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "もともとは北太平洋沿岸の川など。各地で養殖され、海で育てるものもいます。",
+      "en": "Native to North Pacific freshwater systems; widely farmed, including in seawater."
+    },
+    "episode": {
+      "ja": "「トラウトサーモン」は流通で使われる呼び名です。海で育てられたニジマスも含まれます。",
+      "en": "Trout salmon is a market name that includes rainbow trout raised in seawater."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html"
+    ]
+  },
+  "thunnus-thynnus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 458 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 458 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北大西洋と地中海。沿岸から外洋を回遊。",
+      "en": "North Atlantic and Mediterranean; migrates through coastal and open waters."
+    },
+    "episode": {
+      "ja": "目で獲物を探し、イワシ類などの群れる小魚やイカを追います。太平洋のクロマグロとは別の種類です。",
+      "en": "It is a visual hunter of schooling fishes and squid. It is a separate species from Pacific bluefin tuna."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thunnus-thynnus.html"
+    ]
+  },
+  "thunnus-maccoyii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 245 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 245 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "主に南半球の温帯の海。繁殖海域へも回遊。",
+      "en": "Mainly temperate Southern Hemisphere seas; also migrates to spawning waters."
+    },
+    "episode": {
+      "ja": "成魚は主に外洋を泳ぎます。魚やイカ、甲殻類だけでなく、ゼラチン質のサルパなども食べます。",
+      "en": "Adults mainly inhabit the open ocean. Their broad diet includes fishes, squid, crustaceans and gelatinous salps."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thunnus-maccoyii.html"
+    ]
+  },
+  "thunnus-tonggol": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 145 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 145 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の暖かい海。主に沿岸・大陸棚。",
+      "en": "Warm Indo-West Pacific waters; mainly coastal and continental-shelf seas."
+    },
+    "episode": {
+      "ja": "沿岸性のマグロですが、濁りが強い水や塩分の低い河口は避ける傾向があります。魚やエビなどを食べます。",
+      "en": "This coastal tuna tends to avoid very turbid and low-salinity estuarine water. It feeds on fishes and crustaceans."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thunnus-tonggol.html"
+    ]
+  },
+  "thunnus-atlanticus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 108 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 108 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "西部大西洋の暖かい海。沿岸から沖合。",
+      "en": "Warm western Atlantic waters; coastal and offshore seas."
+    },
+    "episode": {
+      "ja": "カツオと大きな混群をつくることがあります。海面近くの魚から深い層の魚、イカや甲殻類まで食べます。",
+      "en": "It may form large mixed schools with skipjack. Its prey includes surface and deeper fishes, squid and crustaceans."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Thunnus_atlanticus.html"
+    ]
+  },
+  "scomber-scombrus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 60 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 60 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北大西洋と周辺の海。沿岸から沖合の表層・中層。",
+      "en": "North Atlantic and neighboring seas; upper and middle waters from coasts to offshore."
+    },
+    "episode": {
+      "ja": "冬は深めの場所で過ごし、春には沿岸へ近づきます。主に昼間にプランクトンや小魚を食べます。",
+      "en": "It overwinters in deeper water and approaches the coast in spring. Feeding on plankton and small fishes mainly occurs by day."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Scomber-scombrus.html"
+    ]
+  },
+  "clupea-pallasii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 46 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 46 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい沿岸や沖合。産卵時は浅い沿岸へ。",
+      "en": "Cool North Pacific coastal and offshore waters; uses shallow coasts for spawning."
+    },
+    "episode": {
+      "ja": "「数の子」はニシンの卵です。魚そのものの姿と、食品としての名前をつなげてみましょう。",
+      "en": "Kazunoko is herring roe. Try connecting the whole animal with familiar food names."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Clupea-pallasii.html"
+    ]
+  },
+  "scomberomorus-commerson": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは尾叉長 240 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum fork length of 240 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の暖かい海。沿岸から沖合。",
+      "en": "Warm Indo-West Pacific waters; coastal and offshore seas."
+    },
+    "episode": {
+      "ja": "細かな横しまをサワラの模様と比べてみましょう。模様の向きや数は観察の手がかりになります。",
+      "en": "Compare the narrow bars with the markings of Japanese Spanish mackerel."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Scomberomorus-commerson.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "acanthocybium-solandri": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 250 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 250 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・亜熱帯の海。外洋や島の周辺。",
+      "en": "Tropical and subtropical seas worldwide; open waters and around islands."
+    },
+    "episode": {
+      "ja": "細長い体でもサワラとは別の属です。体の形と学名の両方を比べると関係が見えてきます。",
+      "en": "Its narrow body resembles a Spanish mackerel's, but it belongs to a different genus."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Acanthocybium-solandri.html"
+    ],
+    "danger": {
+      "ja": "食べることで中毒を起こす危険が報告されています。",
+      "en": "Poisoning from eating this species has been reported."
+    }
+  },
+  "trachurus-murphyi": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 70 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 70 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "主に南太平洋。沿岸から沖合の表層・中層。",
+      "en": "Mainly South Pacific; upper and middle coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "沿岸から外洋まで群れで移動し、魚の仔魚や小さな甲殻類を食べます。日本のマアジと同じアジ属です。",
+      "en": "Schools range from coastal to offshore waters and feed on fish larvae and small crustaceans. It belongs to the same genus as Japanese jack mackerel."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Trachurus-murphyi.html"
+    ]
+  },
+  "mallotus-villosus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 25.2 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 25.2 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北極域、北大西洋や北太平洋の冷たい海。",
+      "en": "Cold Arctic, North Atlantic and North Pacific waters."
+    },
+    "episode": {
+      "ja": "成熟すると産卵のため大群で岸へ近づきます。粘着性のある卵を産み、ふだんはプランクトンや小魚を食べます。",
+      "en": "Large mature schools approach shore to spawn adhesive eggs. Their diet includes planktonic crustaceans and small fishes."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Mallotus-villosus.html"
+    ]
+  },
+  "hippoglossus-stenolepis": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 267 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 267 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。砂や泥の海底。",
+      "en": "Cool North Pacific waters; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "幼魚は岸に近い浅場を使い、成長すると深い場所も利用します。魚、カニ、貝、イカなどを食べる大型のカレイです。",
+      "en": "Young fish use shallow coastal water and move deeper as they grow. This large flatfish eats fishes, crabs, clams and squid."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Hippoglossus-stenolepis.html"
+    ]
+  },
+  "hippoglossus-hippoglossus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 470 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 470 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北大西洋の冷たい海。主に海底付近。",
+      "en": "Cool North Atlantic waters; mainly near the seabed."
+    },
+    "episode": {
+      "ja": "主に魚を食べますが、イカや大型の甲殻類も捕らえます。成長や成熟が遅く、漁獲の影響を受けやすい魚です。",
+      "en": "It mainly eats fishes, with squid and large crustaceans as additional prey. Slow growth and late maturity increase its vulnerability to fishing."
+    },
+    "sources": [
+      "https://fishbase.se/country/CountrySpeciesSummary.php?c_code=100&id=1371"
+    ]
+  },
+  "reinhardtius-hippoglossoides": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 130 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 130 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北大西洋や北太平洋などの冷たく深い海。",
+      "en": "Cold, deep North Atlantic and North Pacific waters and neighboring seas."
+    },
+    "episode": {
+      "ja": "冷たい海底近くに暮らし、ときには海底から離れて泳ぎます。魚や深海のエビなどを捕らえて食べます。",
+      "en": "It inhabits cold bottom water but also swims above the seabed. It preys on fishes and deep-water shrimps."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Reinhardtius-hippoglossoides.html"
+    ]
+  },
+  "verasper-moseri": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 70 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 70 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本北部などの北西太平洋。沿岸の砂や砂礫の海底。",
+      "en": "Northwestern Pacific, including northern Japan; coastal sand and gravel bottoms."
+    },
+    "episode": {
+      "ja": "ひれの帯模様が目印。丸い点のあるホシガレイと見比べてみましょう。",
+      "en": "Banded fins are a clue. Compare them with the spotted fins of spotted halibut."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Verasper_moseri.html"
+    ]
+  },
+  "verasper-variegatus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 60 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 60 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。浅い砂泥底や河口周辺。",
+      "en": "Northwestern Pacific, including Japan; shallow sandy and muddy bottoms and estuarine areas."
+    },
+    "episode": {
+      "ja": "ひれの黒い点を探してみましょう。マツカワと似た輪郭でも、模様には違いがあります。",
+      "en": "Look for dark fin spots. Its outline resembles barfin flounder, but the patterns differ."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Verasper-variegatus.html"
+    ]
+  },
+  "gadus-morhua": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 200 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 200 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北大西洋と周辺の冷たい海。主に大陸棚の海底付近。",
+      "en": "Cold North Atlantic and neighboring seas; mainly near continental-shelf bottoms."
+    },
+    "episode": {
+      "ja": "若い魚は海草や岩のある浅場で外敵を避けます。成魚は深く冷たい海へ移り、魚や無脊椎動物を食べます。",
+      "en": "Juveniles shelter among seagrass and rocks in shallow water. Adults use deeper, cooler habitats and eat fishes and invertebrates."
+    },
+    "sources": [
+      "https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=428&id=69"
+    ]
+  },
+  "dissostichus-eleginoides": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 215 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 215 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "南米南部や南極周辺の島々に近い冷たい海。深い海底付近。",
+      "en": "Cold seas near southern South America and subantarctic islands; near deep seabeds."
+    },
+    "episode": {
+      "ja": "成長に伴って、千mを超す深さへ移動する個体もあります。幼魚と成魚では、暮らす水深が大きく違います。",
+      "en": "Some fish move deeper than a thousand metres as they grow. Juveniles and adults can occupy very different depths."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Dissostichus-eleginoides.html"
+    ]
+  },
+  "anoplopoma-fimbria": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 120 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 120 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。大きな魚は深い海底付近。",
+      "en": "Cold North Pacific waters; adults mainly near deep seabeds."
+    },
+    "episode": {
+      "ja": "生まれた年の幼魚は沿岸の表層でも見られます。成魚は深い泥底に多く、甲殻類やゴカイ、小魚などを食べます。",
+      "en": "Young-of-the-year fish occur near the surface and coast. Adults favour deep muddy bottoms and eat crustaceans, worms and fishes."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Anoplopoma-fimbria.html"
+    ]
+  },
+  "sebastolobus-macrochir": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 44 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 44 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本北部などの北西太平洋。大陸斜面の深い海底。",
+      "en": "Northwestern Pacific, including northern Japan; deep continental-slope bottoms."
+    },
+    "episode": {
+      "ja": "急な海底斜面や起伏の大きい場所に多く見られます。卵は、ゼラチン質に包まれたかたまりとして海中に放たれます。",
+      "en": "It occurs around steep slopes and rugged seabeds. Eggs are released within floating gelatinous masses."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Sebastolobus-macrochir.html"
+    ]
+  },
+  "lophius-piscatorius": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 200 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 200 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北東大西洋、地中海など。砂や泥の海底。",
+      "en": "Northeastern Atlantic, Mediterranean and nearby seas; sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "頭の突起を餌のように動かし、近づいた獲物を捕まえます。自分から追いかけるだけが狩りではありません。",
+      "en": "It moves a head lure to attract prey. Hunting does not always mean chasing."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/SpeciesSummary.php?AT=Anglerfish&ID=716"
+    ]
+  },
+  "lophius-americanus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 120 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 120 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北西大西洋。沿岸から大陸斜面の海底。",
+      "en": "Northwestern Atlantic; seabeds from coastal waters to the continental slope."
+    },
+    "episode": {
+      "ja": "平たい体と大きな口をもつ待ち伏せ型の魚です。ニシアンコウと生息する海を比べてみましょう。",
+      "en": "This ambush predator has a flattened body and huge mouth. Compare its ocean with that of European anglerfish."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Lophius-americanus.html"
+    ]
+  },
+  "regalecus-glesne": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 800 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 800 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温帯・熱帯の海。主に外洋の中層や深い層。",
+      "en": "Temperate and tropical seas worldwide; mainly midwater and deeper open-ocean layers."
+    },
+    "episode": {
+      "ja": "長い体の後部を自ら切り離し、その傷が治った個体が知られています。残った体の長さだけでは、生前の全長を判断できません。",
+      "en": "Individuals can shed part of the rear body and survive with a healed stump. A specimen’s remaining length may not show its original size."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Regalecus-glesne.html"
+    ]
+  },
+  "latimeria-chalumnae": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 200 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 200 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "アフリカ東岸やコモロ諸島などの西部インド洋。深い岩場。",
+      "en": "Western Indian Ocean, including the Comoros and eastern African coasts; deep rocky habitats."
+    },
+    "episode": {
+      "ja": "「生きた化石」と呼ばれますが、現在も暮らしている魚です。肉厚なひれが見た目の大きな特徴です。",
+      "en": "Often called a living fossil, it is a living species today. Fleshy-based fins are a key visible feature."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Latimeria-chalumnae.html"
+    ]
+  },
+  "anoplogaster-cornuta": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 18 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 18 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の深い海。外洋の中層から深層。",
+      "en": "Deep tropical and temperate seas worldwide; open-ocean midwater and deeper layers."
+    },
+    "episode": {
+      "ja": "幼魚は主に甲殻類を食べ、成魚は魚を多く食べます。大きな牙を持ちますが、体そのものは小型です。",
+      "en": "Juveniles mainly eat crustaceans, while adults favour fishes. Despite its formidable teeth, this is a small-bodied fish."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Anoplogaster-cornuta.html"
+    ]
+  },
+  "melanocetus-johnsonii": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 18 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 18 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の海。外洋の深い水中。",
+      "en": "Tropical and temperate seas worldwide; deep open water."
+    },
+    "episode": {
+      "ja": "雌雄の大きさが大きく違い、釣りざおのような突起は雌にあります。示した最大の長さは雌の記録です。",
+      "en": "Females and males differ greatly in size. The lure and the listed maximum length refer to females."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Melanocetus-johnsonii.html"
+    ]
+  },
+  "chauliodus-sloani": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは標準体長 35 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum standard length of 35 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の深い海。外洋の中層や深層。",
+      "en": "Deep tropical and temperate seas worldwide; open-ocean middle and deeper layers."
+    },
+    "episode": {
+      "ja": "細長い歯と、体の発光器が特徴です。暗い海の生き物にも、光を作るものがいます。",
+      "en": "Long teeth and light organs are distinctive. Some animals in the dark ocean make their own light."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Chauliodus-sloani.html"
+    ]
+  },
+  "hoplostethus-atlanticus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 75 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 75 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の温帯の深い海。大陸斜面や海山周辺。",
+      "en": "Deep temperate seas worldwide; continental slopes and seamounts."
+    },
+    "episode": {
+      "ja": "成長がとても遅く、長生きする魚です。冷たい深海で甲殻類や魚、イカを食べ、産卵時に密な群れをつくることがあります。",
+      "en": "It grows very slowly and is exceptionally long-lived. It eats crustaceans, fishes and squid and may form dense spawning aggregations."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Hoplostethus-atlanticus.html"
+    ]
+  },
+  "bathynomus-giganteus": {
+    "biology": {
+      "ja": "海底付近で生活するその他です。",
+      "en": "Near the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "西部大西洋などの深い海。主に海底。",
+      "en": "Deep western Atlantic and related waters; mainly on the seabed."
+    },
+    "episode": {
+      "ja": "大きな餌を切り取れる口と、ふくらむ消化管を持ちます。深海に沈んだ動物の死骸などを利用する掃除屋と考えられています。",
+      "en": "Its mouthparts cut large food pieces and its gut can expand. It is thought to scavenge animal remains reaching the deep seabed."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Bathynomus-giganteus.html"
+    ]
+  },
+  "architeuthis-dux": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 2000 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 2000 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "世界の海の深い水中。",
+      "en": "Deep waters in oceans worldwide."
+    },
+    "episode": {
+      "ja": "八本の腕とは別に、とても長い二本の触腕があります。大きさを見るときは、触腕を含むかも確かめましょう。",
+      "en": "Two very long feeding tentacles extend beyond the eight arms. Check whether a length includes them."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Architeuthis-dux.html"
+    ]
+  },
+  "mesocentrotus-nudus": {
+    "biology": {
+      "ja": "管足で移動するウニ。海藻を食べ、長いとげを持ちます。",
+      "en": "A sea urchin that moves with tube feet, grazes algae and bears long spines."
+    },
+    "habitat": {
+      "ja": "日本の北部を中心とした沿岸。岩場や海藻のある海底。",
+      "en": "Mainly northern Japanese coasts; rocky seabeds and seaweed habitats."
+    },
+    "episode": {
+      "ja": "長いとげの間に小さな管足があります。ウニも、じっとした石ではなく動く生き物です。",
+      "en": "Small tube feet extend between the spines. A sea urchin is a moving animal, not a spiny stone."
+    },
+    "sources": [
+      "https://www.hro.or.jp/upload/36097/o7u1kr0000000789.pdf"
+    ]
+  },
+  "strongylocentrotus-intermedius": {
+    "biology": {
+      "ja": "短いとげを密に持つウニ。産卵する時期は海域により異なります。",
+      "en": "A densely short-spined urchin whose spawning season varies between regions."
+    },
+    "habitat": {
+      "ja": "北海道などの北の沿岸。浅い岩礁や転石のある海底。",
+      "en": "Northern coasts including Hokkaido; shallow rocky reefs and boulder bottoms."
+    },
+    "episode": {
+      "ja": "卵を産む季節は海域で違います。日本海側とオホーツク海・太平洋側では時期が異なります。",
+      "en": "Spawning season varies by region, differing between the Sea of Japan and the Okhotsk and Pacific coasts."
+    },
+    "sources": [
+      "https://www.pref.hokkaido.lg.jp/sr/gid/fis083.html"
+    ]
+  },
+  "hemicentrotus-pulcherrimus": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本の沿岸。浅い岩場や石の下。",
+      "en": "Japanese coasts; shallow rocks and spaces beneath stones."
+    },
+    "episode": {
+      "ja": "とげが取れた殻は淡い緑色です。外側のとげと、その中の殻は色も形も違います。",
+      "en": "The bare test is pale green. The spines and the shell beneath differ in appearance."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Hemicentrotus-pulcherrimus.html"
+    ]
+  },
+  "heliocidaris-crassispina": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本などの暖かい沿岸。浅い岩場。",
+      "en": "Warm coastal waters around Japan and nearby regions; shallow rocky habitats."
+    },
+    "episode": {
+      "ja": "主に藻類を食べます。波のある浅い岩場で、岩のすき間や石の下に集まることがあります。",
+      "en": "It mainly grazes on algae. Groups occur in cracks and beneath boulders on shallow rocky shores exposed to waves."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Heliocidaris-crassispina.html"
+    ]
+  },
+  "mizuhopecten-yessoensis": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは殻長 25 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum shell length of 25 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北西太平洋の冷たい海。沿岸の砂礫底など。",
+      "en": "Cold northwestern Pacific waters; coastal sand and gravel bottoms."
+    },
+    "episode": {
+      "ja": "殻を開け閉めして水を押し出し、泳ぐことがあります。貝でも動かない種類ばかりではありません。",
+      "en": "It can swim by clapping its valves and jetting water. Not every shellfish stays still."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Mizuhopecten-yessoensis.html"
+    ]
+  },
+  "conger-myriaster": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 100 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 100 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。砂泥底や岩のすき間。",
+      "en": "Northwestern Pacific, including Japan; sandy and muddy bottoms and rocky shelters."
+    },
+    "episode": {
+      "ja": "ウナギに似ていますが、別の仲間です。体の横に並ぶ白い点を観察してみましょう。",
+      "en": "It is not a freshwater eel. Look for the rows of pale pores along its body."
+    },
+    "sources": [
+      "https://www.fishbase.se/summary/Conger-myriaster.html"
+    ]
+  },
+  "saxidomus-purpurata": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの沿岸。浅い砂や砂礫の海底。",
+      "en": "East Asian coasts, including Japan; shallow sandy and gravelly bottoms."
+    },
+    "episode": {
+      "ja": "「大アサリ」と呼ばれても、アサリが大きくなったものではありません。別の種類です。",
+      "en": "The market name “large asari” does not mean a grown-up Manila clam; it is a different species."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Saxidomus-purpurata.html"
+    ]
+  },
+  "pseudocardium-sachalinense": {
+    "biology": {
+      "ja": "厚い殻を持つ二枚貝で、成貝は砂中に体を埋めます。",
+      "en": "A thick-shelled bivalve that lives buried in sand."
+    },
+    "habitat": {
+      "ja": "北海道など北日本の沿岸。浅い砂底。",
+      "en": "Northern Japanese coasts, including Hokkaido; shallow sandy bottoms."
+    },
+    "episode": {
+      "ja": "「ホッキガイ」は流通でよく使われる名で、標準和名はウバガイ。呼び名を知ると資料も探しやすくなります。",
+      "en": "Hokki is the familiar market name; the standard Japanese name is ubagai. Both can help you find information."
+    },
+    "sources": [
+      "https://www.pref.hokkaido.lg.jp/sr/gid/fis064.html"
+    ]
+  },
+  "panopea-generosa": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは殻長 17.5 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum shell length of 17.5 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北米西岸の北東太平洋。砂や泥の海底。",
+      "en": "Northeastern Pacific along western North America; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "長い水管を伸ばします。殻の長さと、水管を含めた見た目の長さは同じではありません。",
+      "en": "A long siphon reaches out from the shell. Shell length differs from the animal's extended overall length."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Panopea-generosa.html"
+    ]
+  },
+  "panopea-japonica": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは殻長 16 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum shell length of 16 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。砂や泥の海底。",
+      "en": "Northwestern Pacific, including Japan; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "砂の深いところから水管を伸ばします。図鑑の大きさは、長い水管ではなく殻の長さです。",
+      "en": "It extends siphons from within the sediment. The size listed here measures the shell, not the siphons."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Panopea-japonica.html"
+    ]
+  },
+  "anadara-broughtonii": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの沿岸。内湾などのやわらかい泥底。",
+      "en": "East Asian coasts, including Japan; soft muddy bottoms in bays and coastal waters."
+    },
+    "episode": {
+      "ja": "若い時期には足糸で物に付着し、成長すると海底で暮らすようになります。",
+      "en": "Young individuals attach by threads before adopting life on the seabed as they grow."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Anadara-broughtonii.html"
+    ]
+  },
+  "fulvia-mutica": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本近海などの東アジア沿岸。内湾の砂泥底。",
+      "en": "East Asian coasts, including Japan; sandy and muddy bottoms in bays."
+    },
+    "episode": {
+      "ja": "幼生は水中を漂い、やがて海底に落ち着きます。大人の貝と幼生では暮らし方が違います。",
+      "en": "Larvae drift in the water before settling on the seabed. Young shellfish do not always live like adults."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Fulvia-mutica.html"
+    ]
+  },
+  "mactra-chinensis": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの沿岸。浅い砂底。",
+      "en": "East Asian coasts, including Japan; shallow sandy bottoms."
+    },
+    "episode": {
+      "ja": "寿司の「アオヤギ」は、この貝の足の部分の呼び名です。殻の姿と食材の名前をつなげてみましょう。",
+      "en": "Aoyagi in sushi names the muscular foot of this clam. Connect the shell with the food name."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Mactra-chinensis.html"
+    ]
+  },
+  "meretrix-lusoria": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさはShL 5 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum ShL of 5 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの沿岸。河口に近い干潟や浅い砂泥底。",
+      "en": "East Asian coasts, including Japan; tidal flats and shallow sand or mud near estuaries."
+    },
+    "episode": {
+      "ja": "二枚の殻が合わさっています。巻き貝のサザエと、殻のつくりを比べてみましょう。",
+      "en": "Its two valves contrast with the single coiled shell of a turban snail."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Meretrix-lusoria.html"
+    ]
+  },
+  "ruditapes-philippinarum": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは殻長 8 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum shell length of 8 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "東アジア沿岸が原産。ほかの海域にも移入され、干潟や浅い砂泥底に生息。",
+      "en": "Native to East Asian coasts and introduced elsewhere; tidal flats and shallow sandy or muddy bottoms."
+    },
+    "episode": {
+      "ja": "同じ種類でも殻の模様はさまざま。色が違うだけで別の種類とは限りません。",
+      "en": "Shell patterns vary widely within the species; different colors need not mean different species."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Ruditapes-philippinarum.html"
+    ]
+  },
+  "haliotis-discus": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本など東アジアの沿岸。浅い岩礁や海藻のある場所。",
+      "en": "East Asian coasts, including Japan; shallow rocky reefs and seaweed habitats."
+    },
+    "episode": {
+      "ja": "殻には呼吸に関わる穴が並んでいます。平たい殻の縁に沿って、穴の列を探してみましょう。",
+      "en": "A row of respiratory holes runs along the shell. Try finding it in the photograph."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Haliotis-discus.html"
+    ]
+  },
+  "haliotis-gigantea": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本などの暖かい沿岸。岩礁の海底。",
+      "en": "Warm coasts around Japan and nearby regions; rocky seabeds."
+    },
+    "episode": {
+      "ja": "褐藻などの海藻を食べます。殻に並ぶ穴は、水の流れを通して呼吸するために役立ちます。",
+      "en": "It feeds on brown seaweeds. The row of shell holes allows water flow associated with respiration."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Haliotis-gigantea.html"
+    ]
+  },
+  "turbo-sazae": {
+    "biology": {
+      "ja": "硬い殻とふたを持つ巻き貝。夜に海藻を求めて動きます。",
+      "en": "A hard-shelled gastropod with an operculum that grazes algae at night."
+    },
+    "habitat": {
+      "ja": "日本などの沿岸。岩場や海藻のある浅い海。",
+      "en": "Coasts around Japan and nearby regions; shallow rocky, seaweed-covered habitats."
+    },
+    "episode": {
+      "ja": "殻の入り口を硬いふたで閉じます。二枚貝とは違う、巻き貝の体の守り方です。",
+      "en": "A hard operculum closes the shell opening—a different kind of protection from a clam's paired valves."
+    },
+    "sources": [
+      "https://www.pref.kyoto.jp/kaiyo2/sazae.html"
+    ]
+  },
+  "neptunea-polycostata": {
+    "biology": {
+      "ja": "大きな巻き貝で、発達した巻いた殻を持ちます。",
+      "en": "A large marine whelk with a strongly developed coiled shell."
+    },
+    "habitat": {
+      "ja": "北海道など北の海。沿岸から沖合の海底。",
+      "en": "Northern waters including Hokkaido; coastal and offshore seabeds."
+    },
+    "episode": {
+      "ja": "「ツブ」と呼ばれる巻き貝には何種類もあります。食品の名前が一つの種類だけを指すとは限りません。",
+      "en": "Several whelks are sold as tsubu. A food name need not refer to just one species."
+    },
+    "sources": [
+      "https://www.hro.or.jp/fisheries/h3mfcd0000000gsj/o7u1kr000000019q/o7u1kr000000d4fu/o7u1kr0000007ffo.html"
+    ]
+  },
+  "pandalus-eous": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。深い海底付近。",
+      "en": "Cold North Pacific waters; near deep seabeds."
+    },
+    "episode": {
+      "ja": "若いときはオスとして成熟し、その後メスになる生活史をもちます。",
+      "en": "It first matures as a male and later changes to a female."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Pandalus-eous.html"
+    ]
+  },
+  "pandalus-hypsinotus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 20.9 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 20.9 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。主に深い海底付近。",
+      "en": "Cold North Pacific waters; mainly near deep seabeds."
+    },
+    "episode": {
+      "ja": "地域によって「ボタンエビ」とも呼ばれます。この図鑑のボタンエビとは学名が違います。",
+      "en": "In some markets it is called botan-ebi, but it differs from the species separately named that in this guide."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Pandalus-hypsinotus.html"
+    ]
+  },
+  "pandalus-nipponensis": {
+    "biology": {
+      "ja": "成長に伴い雄から雌へ変わる、雄性先熟のエビです。",
+      "en": "A protandrous shrimp that changes from male to female as it grows."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。深い砂泥底。",
+      "en": "Northwestern Pacific, including Japan; deep sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "トヤマエビと共通の流通名で呼ばれることがあります。詳しく区別したいときは学名も確かめましょう。",
+      "en": "It can share a market name with humpback shrimp. Scientific names help make the distinction clear."
+    },
+    "sources": [
+      "https://www.jstage.jst.go.jp/article/suisan1932/15/11/15_11_721/_article/-char/ja"
+    ]
+  },
+  "marsupenaeus-japonicus": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋。浅い砂や砂泥の海底。",
+      "en": "Indo-West Pacific; shallow sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "砂泥底で暮らし、砂にもぐることがあります。貝などの餌を食べるエビで、養殖でも育てられています。",
+      "en": "It lives on sandy and muddy bottoms and can bury in the sediment. Its food includes bivalves, and it is also farmed."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Marsupenaeus-japonicus.html"
+    ]
+  },
+  "penaeus-monodon": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋の暖かい海。沿岸や河口周辺。",
+      "en": "Warm Indo-West Pacific waters; coastal and estuarine areas."
+    },
+    "episode": {
+      "ja": "幼いエビは河口やマングローブの周辺でも育ちます。成長によって利用する場所が変わります。",
+      "en": "Young shrimp use estuaries and mangrove areas; habitat use changes with growth."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Penaeus-monodon.html"
+    ]
+  },
+  "penaeus-vannamei": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "もともとは東部太平洋の暖かい沿岸。各地で養殖。",
+      "en": "Native to warm eastern Pacific coasts; farmed in many other regions."
+    },
+    "episode": {
+      "ja": "世界各地で養殖されるエビです。買う場所と、もともとの生息地は同じとは限りません。",
+      "en": "It is farmed worldwide. Where an animal is sold need not be where it originated."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Penaeus-vannamei.html"
+    ]
+  },
+  "paralithodes-camtschaticus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは甲長 22 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum carapace length of 22 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。沿岸から沖合の海底。",
+      "en": "Cold North Pacific waters; coastal and offshore seabeds."
+    },
+    "episode": {
+      "ja": "名前はカニでも、分類ではヤドカリに近い仲間です。脚の見え方にも違いがあります。",
+      "en": "Despite the name king crab, it is related to hermit crabs. Compare how the legs are arranged."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Paralithodes-camtschaticus.html"
+    ]
+  },
+  "erimacrus-isenbeckii": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい沿岸。砂や砂泥の海底。",
+      "en": "Cold North Pacific coasts; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "砂や泥の海底で暮らします。甲らだけでなく脚にも細かい毛が生え、硬い殻を脱ぐ脱皮を繰り返して成長します。",
+      "en": "It lives on sand and mud. Fine hairs cover both shell and legs, and growth requires repeated moulting."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Erimacrus-isenbeckii.html"
+    ]
+  },
+  "chionoecetes-japonicus": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本海などの深い海底。",
+      "en": "Deep seabeds of the Sea of Japan and nearby waters."
+    },
+    "episode": {
+      "ja": "ゆでる前から赤い体をしています。赤い甲らだからといって、加熱後の姿とは限りません。",
+      "en": "Its body is red even before cooking. Red shell color does not always mean an animal has been cooked."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Chionoecetes-japonicus.html"
+    ]
+  },
+  "portunus-trituberculatus": {
+    "biology": {
+      "ja": "海底近くからその上の海中で生活するその他です。",
+      "en": "Near the seabed and in the water above it are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本近海などの西太平洋沿岸。浅い砂泥底。",
+      "en": "Western Pacific coasts, including Japan; shallow sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "最後の脚が平たいオール状で、泳ぐのに使います。海底では二枚貝や甲殻類、魚などを捕らえます。",
+      "en": "Its last legs are flattened swimming paddles. It hunts bivalves, crustaceans and fishes on the seabed."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Portunus-trituberculatus.html"
+    ]
+  },
+  "paralithodes-brevipes": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは甲幅 15.7 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum carapace width of 15.7 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北海道東部などの北太平洋の冷たい海。岩や砂礫の海底。",
+      "en": "Cold North Pacific waters, including eastern Hokkaido; rocky and gravelly bottoms."
+    },
+    "episode": {
+      "ja": "タラバガニと同じく、ヤドカリに近い仲間です。甲らのとげや輪郭を見比べてみましょう。",
+      "en": "Like red king crab, it is related to hermit crabs. Compare the carapace outline and spines."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Paralithodes-brevipes.html"
+    ]
+  },
+  "sepia-esculenta": {
+    "biology": {
+      "ja": "海の中を回遊します。",
+      "en": "It migrates within the sea."
+    },
+    "habitat": {
+      "ja": "日本近海などの西太平洋。沿岸の砂泥底。",
+      "en": "Western Pacific, including Japan; coastal sandy and muddy bottoms."
+    },
+    "episode": {
+      "ja": "体の中には「甲」と呼ばれる硬い構造があります。細長いイカとは体の支え方も違います。",
+      "en": "An internal cuttlebone supports the body, unlike the thinner internal support of many squids."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Sepia-esculenta.html"
+    ]
+  },
+  "sepia-lycidas": {
+    "biology": {
+      "ja": "海底で生活するその他です。",
+      "en": "On the seabed are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本近海などの西太平洋。砂や泥の海底。",
+      "en": "Western Pacific, including Japan; sandy and muddy seabeds."
+    },
+    "episode": {
+      "ja": "背中に目玉のような模様が出ることがあります。本当の目がどこにあるかも探してみましょう。",
+      "en": "Eye-like markings may appear on its back. Find the real eyes too."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Sepia-lycidas.html"
+    ]
+  },
+  "dosidicus-gigas": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 400 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 400 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "東部太平洋の熱帯・亜熱帯の海。沿岸から外洋の中層。",
+      "en": "Tropical and subtropical eastern Pacific; coastal and open-ocean midwater."
+    },
+    "episode": {
+      "ja": "昼は深く、夜は浅くへと移動します。魚やイカ、甲殻類を活発に捕らえ、共食いすることもあります。",
+      "en": "It moves deeper by day and shallower at night. An active predator of fishes, squid and crustaceans, it can also be cannibalistic."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Dosidicus-gigas.html"
+    ]
+  },
+  "heterololigo-bleekeri": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは外套長 40 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum mantle length of 40 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。沿岸から沖合。",
+      "en": "Northwestern Pacific, including Japan; coastal and offshore waters."
+    },
+    "episode": {
+      "ja": "細長い胴を、槍の先にたとえた名前です。コウイカの丸みのある胴と比べてみましょう。",
+      "en": "Its pointed mantle resembles a spear. Compare it with the broader body of a cuttlefish."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Heterololigo-bleekeri.html"
+    ]
+  },
+  "uroteuthis-edulis": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは外套長 50 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum mantle length of 50 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "インド洋から西太平洋。沿岸から大陸棚の水域。",
+      "en": "Indo-West Pacific; coastal and continental-shelf waters."
+    },
+    "episode": {
+      "ja": "小さいころは甲殻類を、大きくなると魚をよく食べます。寿命はおよそ一年で、海域によって複数の産卵の盛期があります。",
+      "en": "Juveniles favour crustaceans and adults mainly eat fishes. It lives about a year, with several spawning peaks depending on region."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Uroteuthis-edulis.html"
+    ]
+  },
+  "enteroctopus-dofleini": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 300 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 300 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "北太平洋の冷たい海。潮だまりから深い岩場まで。",
+      "en": "Cold North Pacific waters; from tide pools to deep rocky habitats."
+    },
+    "episode": {
+      "ja": "岩穴などをすみかにし、カニや貝をはじめとするさまざまな獲物を食べます。大型でも、ふだんは海底で暮らします。",
+      "en": "It shelters in crevices and caves and eats varied prey, especially crustaceans and mollusks. Even large individuals are primarily bottom-dwelling."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Enteroctopus-dofleini.html"
+    ]
+  },
+  "octopus-vulgaris": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 180 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 180 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "主に東部大西洋と地中海。沿岸の岩場や砂底。",
+      "en": "Mainly eastern Atlantic and Mediterranean; coastal rocky and sandy habitats."
+    },
+    "episode": {
+      "ja": "日本のマダコとは別の種類として扱います。似たタコにも、生息する海や学名の違いがあります。",
+      "en": "It is treated separately from East Asian common octopus. Similar octopuses can have different ranges and scientific names."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Octopus-vulgaris.html"
+    ]
+  },
+  "apostichopus-japonicus": {
+    "biology": {
+      "ja": "資料に記載された最大の大きさは全長 30 cm。計測方法や地域によって値は異なります。",
+      "en": "The source reports a maximum total length of 30 cm. Measurements vary by method and population."
+    },
+    "habitat": {
+      "ja": "日本近海などの北西太平洋。浅い砂泥底や岩礁周辺。",
+      "en": "Northwestern Pacific, including Japan; shallow sand, mud and areas around rocky reefs."
+    },
+    "episode": {
+      "ja": "海底の砂や泥とともに有機物を取り込みます。ウニやヒトデと同じ棘皮動物の仲間です。",
+      "en": "It ingests organic material with seabed sediment. Like sea urchins and sea stars, it is an echinoderm."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Apostichopus-japonicus.html"
+    ]
+  },
+  "halocynthia-roretzi": {
+    "biology": {
+      "ja": "海底などに固着して生活で生活するその他です。",
+      "en": "Attached to the seabed or other substrates are part of its habitat."
+    },
+    "habitat": {
+      "ja": "日本や朝鮮半島などの沿岸。岩や人工物に付着。",
+      "en": "Coasts around Japan and Korea; attached to rocks and other hard surfaces."
+    },
+    "episode": {
+      "ja": "二つの開口部の一方から水を入れ、もう一方から出します。水の中の小さな餌を集めて暮らします。",
+      "en": "Water enters one opening and leaves through another as it collects tiny food particles."
+    },
+    "sources": [
+      "https://www.sealifebase.se/summary/Halocynthia-roretzi.html"
+    ]
+  },
+  "otodus-megalodon": {
+    "biology": {
+      "ja": "軟骨の骨格を持つ絶滅した大型のサメ。体の大きさは歯などの化石から推定されます。",
+      "en": "An extinct giant cartilaginous shark. Body size is estimated from fossils such as teeth."
+    },
+    "habitat": {
+      "ja": "かつての世界各地の海。現在の海には生息していません。",
+      "en": "Ancient seas around the world; it has no living population."
+    },
+    "episode": {
+      "ja": "約360万年前に絶滅したと考えられています。残された大きな歯が、その暮らしを探る手がかりです。",
+      "en": "It is thought to have disappeared about 3.6 million years ago. Its large fossil teeth provide clues to its life."
+    },
+    "sources": [
+      "https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html"
+    ],
+    "extinct": true
+  },
+  "dactylioceras-commune": {
+    "biology": {
+      "ja": "巻いた殻を持つ、絶滅した頭足類。本図鑑ではダクティリオセラス属の1種を代表として掲載しています。",
+      "en": "An extinct shelled cephalopod, represented here by Dactylioceras commune."
+    },
+    "habitat": {
+      "ja": "ジュラ紀の海に生息していました。写真は英国産の化石です。",
+      "en": "Jurassic seas; the reference photograph shows a fossil from Britain."
+    },
+    "episode": {
+      "ja": "アンモナイトの仲間は、イカやタコと同じ頭足類。殻の仕切りも化石を調べる重要な目印です。",
+      "en": "Ammonites belong to the cephalopods, alongside squid and octopuses. Chambers in their shells help us understand their lives."
+    },
+    "sources": [
+      "https://www.nhm.ac.uk/discover/what-is-an-ammonite.html",
+      "https://commons.wikimedia.org/wiki/File:Dactylioceras_commune.jpg"
+    ],
+    "extinct": true
+  },
+  "clione-limacina": {
+    "biology": {
+      "ja": "貝殻を持たず、翼のような足を動かして泳ぐ巻き貝の仲間です。",
+      "en": "A shell-less sea snail that swims using wing-like extensions of its foot."
+    },
+    "habitat": {
+      "ja": "北極海や北大西洋の冷たい海の中層。日本の北太平洋で見られるハダカカメガイC. elegantissimaとは区別されます。",
+      "en": "Cold mid-water habitats of the Arctic and North Atlantic, distinct from C. elegantissima of the North Pacific around Japan."
+    },
+    "episode": {
+      "ja": "「海の天使」と呼ばれますが、小さな巻き貝の仲間を捕らえて食べる捕食者です。",
+      "en": "Despite the name sea angel, it is a predator that eats other small swimming snails."
+    },
+    "sources": [
+      "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-angel"
+    ]
+  },
+  "aurelia-aurita": {
+    "biology": {
+      "ja": "欧州沿岸に分布するミズクラゲ属の一種。日本で一般的なミズクラゲAurelia coeruleaとは区別されます。",
+      "en": "A European coastal moon jelly, distinct from Aurelia coerulea, the species commonly found in Japan."
+    },
+    "habitat": {
+      "ja": "欧州の沿岸水域。泳ぐクラゲのほかに、水中の物へ付着するポリプの時期があります。",
+      "en": "European coastal waters. Its life cycle includes an attached polyp as well as a swimming medusa."
+    },
+    "episode": {
+      "ja": "以前は日本産のミズクラゲにもAurelia auritaという学名が使われました。現在は日本で一般的なA. coeruleaと区別されます。ポリプが分裂して小さなクラゲを送り出します。",
+      "en": "Japanese moon jellies were once called Aurelia aurita, but are now distinguished as A. coerulea. Polyps divide to release young swimming jellies."
+    },
+    "sources": [
+      "https://kamo-kurage.jp/shonaikurage/mizukuragenoissyu/"
+    ],
+    "danger": {
+      "ja": "刺す細胞を持ちます。弱い刺激でも、人によって反応が異なるため触らないでください。",
+      "en": "It has stinging cells. Reactions vary even when the sting is mild; avoid touching."
+    }
+  },
+  "chelonia-mydas": {
+    "biology": {
+      "ja": "空気を呼吸する爬虫類。成長した個体は主に海草や海藻を食べます。",
+      "en": "An air-breathing reptile; adults feed mainly on seagrass and algae."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・亜熱帯の沿岸、海草藻場など。産卵は砂浜で行います。",
+      "en": "Tropical and subtropical coastal seas worldwide, including seagrass beds; females nest on sandy beaches."
+    },
+    "episode": {
+      "ja": "英名のgreenは、甲羅の色ではなく、体の脂肪が緑色を帯びることに由来します。",
+      "en": "Its English name refers to the greenish colour of its body fat rather than its shell."
+    },
+    "sources": [
+      "https://www.fisheries.noaa.gov/species/green-turtle"
+    ]
+  },
+  "mola-mola": {
+    "biology": {
+      "ja": "左右に平たい体と、高い背びれ・しりびれが特徴。尾のように見える後端は舵びれです。",
+      "en": "A laterally flattened fish with tall dorsal and anal fins. Its truncated rear edge is a clavus rather than a typical tail."
+    },
+    "habitat": {
+      "ja": "世界の熱帯・温帯の外洋。水面だけでなく深い海中にも潜ります。",
+      "en": "Tropical and temperate oceans worldwide, moving between the surface and deeper water."
+    },
+    "episode": {
+      "ja": "クラゲだけを食べるわけではありません。イカや小魚、甲殻類なども食べます。",
+      "en": "It eats more than jellyfish: squid, small fishes and crustaceans are also part of its diet."
+    },
+    "sources": [
+      "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish"
+    ]
+  },
+  "hypselodoris-festiva": {
+    "biology": {
+      "ja": "青い体に黄色の縁取りが目立つ、小型の裸鰓類です。背中に触角とえらがあります。",
+      "en": "A small nudibranch with a blue body, yellow margin, rhinophores and a dorsal gill plume."
+    },
+    "habitat": {
+      "ja": "日本の温帯の海。八丈島の海でも観察記録があります。",
+      "en": "Temperate Japanese waters, with observations around Hachijo Island."
+    },
+    "episode": {
+      "ja": "暖かい海だけの生き物ではありません。八丈島では黒潮の流れ方により見られ方が変わります。",
+      "en": "It is a temperate species; around Hachijo Island, sightings vary with the position of the Kuroshio Current."
+    },
+    "sources": [
+      "https://www.tokyo-park.or.jp/park/hachijo/creature/detail/0795.html"
+    ]
+  },
+  "gymnothorax-kidako": {
+    "biology": {
+      "ja": "長い体と強いあごを持ち、魚やタコなどを捕らえる魚です。",
+      "en": "An elongated fish with powerful jaws that catches fishes and octopuses."
+    },
+    "habitat": {
+      "ja": "南日本などの岩礁域。昼間は岩のすき間に隠れていることが多い生き物です。",
+      "en": "Rocky coastal waters, including southern Japan; it often shelters in crevices during the day."
+    },
+    "episode": {
+      "ja": "水族館では、ふだんは岩陰にいても餌の時間には泳ぎ出す姿が見られます。",
+      "en": "In aquariums, a moray sheltering among rocks may swim out when food arrives."
+    },
+    "sources": [
+      "https://pop.kaiyukan.com/area/exhibition/077.html",
+      "https://kuroshio.or.jp/creature/ウツボ/"
+    ],
+    "danger": {
+      "ja": "鋭い歯と強いあごがあり、かまれるとけがをします。触らずに観察しましょう。",
+      "en": "Sharp teeth and powerful jaws can cause bite injuries. Observe without touching."
+    }
+  },
+  "sphyraena-barracuda": {
+    "biology": {
+      "ja": "細長い体と大きな口、鋭い歯を持ち、魚を捕食します。",
+      "en": "An elongated predatory fish with a large mouth and sharp teeth."
+    },
+    "habitat": {
+      "ja": "熱帯・亜熱帯の沿岸やサンゴ礁、その周辺の海。",
+      "en": "Tropical and subtropical coastal seas, including reefs and nearby waters."
+    },
+    "episode": {
+      "ja": "静かに漂っているように見えても、獲物を見つけると素早く加速して捕らえます。",
+      "en": "It may appear to hang almost motionless before accelerating rapidly toward prey."
+    },
+    "sources": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/great-barracuda/"
+    ],
+    "danger": {
+      "ja": "鋭い歯による咬傷が報告されています。近づけたり触れたりしないでください。",
+      "en": "Bite injuries have been reported. Do not approach closely or handle it."
+    }
+  },
+  "hapalochlaena-lunulata": {
+    "biology": {
+      "ja": "小型のタコ。体や腕に青い輪模様が現れ、強い毒を持ちます。",
+      "en": "A small venomous octopus with conspicuous blue rings on its mantle and arms."
+    },
+    "habitat": {
+      "ja": "西太平洋の暖かい海の浅場や岩・サンゴの周辺。",
+      "en": "Shallow warm western Pacific waters, among rocks and coral."
+    },
+    "episode": {
+      "ja": "小さくても危険です。青い輪が目立つ姿は、触ってよいという合図ではありません。",
+      "en": "Its small size does not make it safe to handle; the vivid rings are a warning display."
+    },
+    "sources": [
+      "https://australian.museum/learn/animals/molluscs/blue-lined-octopus/"
+    ],
+    "danger": {
+      "ja": "強い毒を持つ危険なタコです。小さな個体や漂着した個体にも触らないでください。",
+      "en": "A dangerously venomous octopus. Do not touch it, even if small or washed ashore."
+    }
+  },
+  "pseudocarcinus-gigas": {
+    "biology": {
+      "ja": "赤橙色の甲羅と太いはさみを持つ大型のカニ。雄では片方のはさみが大きく発達します。",
+      "en": "A large red-orange crab with robust claws; males develop one especially large claw."
+    },
+    "habitat": {
+      "ja": "オーストラリア南部からタスマニア周辺の、岩や泥のある深い海底。",
+      "en": "Rocky and muddy deep seabeds off southern Australia and Tasmania."
+    },
+    "episode": {
+      "ja": "タラバガニとは別のカニです。ゆっくり成長し、脱皮を繰り返して大きくなります。",
+      "en": "It is distinct from king crabs. It grows slowly and increases in size through successive moults."
+    },
+    "sources": [
+      "https://www.aqwa.com.au/wp-content/uploads/2025/09/AQWA-Fact-Sheet-Giant-Crab.pdf"
+    ]
+  },
+  "mytilus-galloprovincialis": {
+    "biology": {
+      "ja": "黒紫色の薄い殻を持つ二枚貝。足糸と呼ばれる糸で岩や人工物に付着します。",
+      "en": "A bivalve with a thin, dark purple-black shell. Threads called byssus attach it to rocks and artificial surfaces."
+    },
+    "habitat": {
+      "ja": "地中海沿岸が原産。日本でも潮間帯の岩や護岸などに付着して暮らします。",
+      "en": "Native to the Mediterranean coast; also established on intertidal rocks and coastal structures in Japan."
+    },
+    "episode": {
+      "ja": "丈夫な足糸は足から出す糸です。条件に応じて足糸を離し、別の場所に付け直すこともできます。",
+      "en": "The strong attachment threads are made by its foot. It can release them and attach again elsewhere when conditions change."
+    },
+    "sources": [
+      "https://www.nies.go.jp/biodiversity/invasive/DB/detail/70290.html",
+      "https://www.nishi.or.jp/bunka/bunka/kairuikan/nishinomiyanokai/murasakiigai-1.html"
+    ],
+    "searchAliases": [
+      "ムールガイ",
+      "ムラサキイガイ"
+    ]
+  },
+  "magallana-gigas": {
+    "biology": {
+      "ja": "左右で形の異なる2枚の殻を持つ二枚貝。海水をこして植物プランクトンなどを食べます。",
+      "en": "A bivalve with two differently shaped shell valves. It filters food such as phytoplankton from seawater."
+    },
+    "habitat": {
+      "ja": "日本などの沿岸。潮間帯や、潮が引いても水中になる浅場にすみます。",
+      "en": "Coastal waters, including Japan, in intertidal areas and shallow water that remains submerged at low tide."
+    },
+    "episode": {
+      "ja": "幼生のころは海中を漂いますが、成長すると殻や岩に付着し、同じ場所で暮らすようになります。",
+      "en": "The larvae drift in the water. After settling on a shell or rock, the growing oyster stays in one place."
+    },
+    "sources": [
+      "https://www.fisheries.noaa.gov/species/pacific-oyster"
+    ],
+    "searchAliases": [
+      "カキ",
+      "かき",
+      "Crassostrea gigas"
+    ]
+  },
+  "helicoprion-sp": {
+    "biology": {
+      "ja": "ペルム紀の海にいた絶滅した軟骨魚類。下あごの中に渦巻き状の歯列を持ち、現生のギンザメ類に近い仲間と考えられています。",
+      "en": "An extinct Permian cartilaginous fish with a spiral tooth whorl inside the lower jaw, interpreted as a relative of living chimaeras."
+    },
+    "habitat": {
+      "ja": "ペルム紀の海に生息していました。日本でも群馬県などの地層から歯列の化石が見つかっています。",
+      "en": "It lived in Permian seas. Fossil tooth whorls have also been found in Japan, including Gunma Prefecture."
+    },
+    "episode": {
+      "ja": "アンモナイトの殻に似た化石の正体は、つながった歯の列です。2013年のCT研究で下あご内の配置が示されました。全身や体色は推定による復元です。",
+      "en": "Its shell-like fossil is a connected tooth row, not an ammonite shell. A 2013 CT study clarified its position inside the lower jaw. The complete body and colors shown here are a reconstruction."
+    },
+    "sources": [
+      "https://www.um.u-tokyo.ac.jp/UMUTopenlab/library/b_16.html",
+      "https://www.um.u-tokyo.ac.jp/UMUTopenlab/en/library/b_16.html"
+    ],
+    "searchAliases": [
+      "へりこぷりおん",
+      "渦巻きザメ",
+      "うずまきざめ",
+      "buzzsaw shark",
+      "tooth whorl"
+    ],
+    "extinct": true
+  }
+}

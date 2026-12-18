@@ -29,13 +29,14 @@ export function drawCatch(
   level: LevelId,
   spot: SpotId,
   rng = Math.random,
+  excludedIds: readonly string[] = [],
 ): { catchRank: Rank | null; catch: FishCatch } {
   const m = metrics(s, duration);
   const special = s.correct + s.incorrect === 0 || m.accuracy < 10;
   const rank = special ? null : catchRank(level, m.normalizedScore);
   let selected = fishById.get("starfish")!;
   if (rank) {
-    const pool = candidates(spot, rank);
+    const pool = candidates(spot, rank).filter(f => !excludedIds.includes(f.id));
     if (!pool.length) throw new Error("釣果候補がありません");
     const weights = pool.map(
       (f) =>

@@ -1,14 +1,16 @@
 {
-  "title": "User-supplied fishing float icon",
-  "source": "User attachment, image 2, 2026-12-06",
-  "creator": "User supplied; original author not identified",
+  "title": "Caught sea bream — pixel-art fishing icon",
+  "source": "Built-in image_gen, independently generated for SakanaZukan, 2026-12-13",
+  "creator": "AI-generated artwork directed by the user",
   "license": "UNLICENSED",
-  "rights": "Provided for use and publication in this app at the user’s request. The user confirmed GitHub and public website publication permission on 2026-12-07. The project grants no separate reuse license; this image is not CC0. Source ownership was not independently verified.",
-  "sourceSha256": "0776439f0ee797012acdd8abc94a79ce72098a64f19449ab972862655c0cb406",
+  "rights": "Generated, integrated and published in this app at the user’s explicit request on 2026-12-13. No separate reuse license granted by this project; not CC0. No warranty of exclusive copyright in AI-generated material.",
+  "sourceSha256": "fe5c29ef29cf298b30a4f72e28f2dc7170719459621b4dd8772cf59b25d536d2",
   "files": [
     "assets/icons/fishing.png",
     "assets/icons/fishing-favicon.png",
     "assets/icons/fishing-touch.png",
     "assets/icons/Fishing.icns"
-  ]
+  ],
+  "masterSource": "docs/source-assets/fishing-icon-pixel.png",
+  "generationPrompt": "Use case: logo-brand. Create ONE square game app icon in bold crisp 2D retro PIXEL ART, readable at 32 pixels. A single freshly caught RED SEA BREAM is being reeled up out of the ocean on a taut fishing line: rounded pink-orange fish, silver-white belly, short clear fins, dark single-pixel-style eye, tail curved upward, entire fish visible. The fish hangs diagonally in a lively three-quarter pose with its head toward upper right and tail toward lower left; a tiny clearly drawn hook at the mouth and taut line leads toward the top right. No gore or injury. Fish fills about 75% of icon. A few large blocky aqua water splashes below its tail communicate a successful catch. Rich dark navy/teal rounded-square badge behind, clean bright warm fish contrast. Chunky logical 64x64 pixel grid with sharp stepped edges, limited palette, no smooth illustration, blur, gradient, text, labels, logos, border, reels, rods, people or multiple fish. Actual transparency outside the rounded-square badge. Centered generous safe area for app icon rounding."
 }

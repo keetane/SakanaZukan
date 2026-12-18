@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import icon from '../../src/data/appIcon.json';
 describe('provided fishing icon provenance',()=>{
   it('preserves the supplied source and keeps its rights separate from CC0 originals',()=>{
-    const source=readFileSync('docs/source-assets/fishing-icon-supplied.png');
+    const source=readFileSync('docs/source-assets/fishing-icon-pixel.png');
     expect(createHash('sha256').update(source).digest('hex')).toBe(icon.sourceSha256);
     const manifest=JSON.parse(readFileSync('public/ATTRIBUTIONS.json','utf8'));
     expect(manifest.userProvidedAssets.map((a:{path:string})=>a.path)).toEqual(icon.files);

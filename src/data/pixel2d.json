@@ -1,0 +1,185 @@
+{
+  "spotIds": [
+    "pier",
+    "beach",
+    "rocks",
+    "offshore",
+    "deep",
+    "diving"
+  ],
+  "width": 1672,
+  "height": 941,
+  "characterScale": 2.3,
+  "maxPixelRatio": 1.5,
+  "lightFps": 30,
+  "poses": {
+    "idle": [
+      {
+        "foot": [
+          30,
+          64
+        ],
+        "hand": [
+          41,
+          46
+        ]
+      },
+      {
+        "foot": [
+          30,
+          64
+        ],
+        "hand": [
+          41,
+          46
+        ]
+      },
+      {
+        "foot": [
+          30,
+          64
+        ],
+        "hand": [
+          41,
+          46
+        ]
+      },
+      {
+        "foot": [
+          30,
+          64
+        ],
+        "hand": [
+          41,
+          46
+        ]
+      }
+    ],
+    "cast": [
+      {
+        "foot": [
+          29,
+          78
+        ],
+        "hand": [
+          40,
+          59
+        ]
+      },
+      {
+        "foot": [
+          29,
+          78
+        ],
+        "tip": [
+          78,
+          7
+        ]
+      },
+      {
+        "foot": [
+          29,
+          78
+        ],
+        "tip": [
+          83,
+          8
+        ]
+      }
+    ],
+    "pull": [
+      {
+        "foot": [
+          29,
+          70
+        ],
+        "hand": [
+          43,
+          45
+        ]
+      },
+      {
+        "foot": [
+          29,
+          70
+        ],
+        "tip": [
+          58,
+          8
+        ]
+      },
+      {
+        "foot": [
+          29,
+          70
+        ],
+        "tip": [
+          51,
+          3
+        ]
+      }
+    ]
+  },
+  "stages": {
+    "pier": {
+      "background": "backgrounds/stage_tropical_default.png",
+      "waterline": 0.436,
+      "footX": 0.15,
+      "pierTop": 0.3677,
+      "mode": "shore",
+      "rodAngle": 0,
+      "preview": "backgrounds/stage_tropical_default.png",
+      "previewVersion": "accef484f191"
+    },
+    "beach": {
+      "background": "backgrounds/stage_beach.png",
+      "waterline": 0.368,
+      "footX": 0.14,
+      "pierTop": 0.287,
+      "mode": "shore",
+      "rodAngle": 0,
+      "preview": "backgrounds/stage_beach.png",
+      "previewVersion": "508847055aef"
+    },
+    "rocks": {
+      "background": "backgrounds/stage_rocky_shore.png",
+      "waterline": 0.383,
+      "footX": 0.11,
+      "pierTop": 0.3,
+      "mode": "shore",
+      "rodAngle": 0,
+      "preview": "backgrounds/stage_rocky_shore.png",
+      "previewVersion": "222001849791"
+    },
+    "offshore": {
+      "background": "backgrounds/stage_offshore_boat.png",
+      "waterline": 0.395,
+      "footX": 0.19,
+      "pierTop": 0.35,
+      "mode": "boat",
+      "rodAngle": 0,
+      "preview": "previews/spot_offshore_open_ocean.png",
+      "previewVersion": "eb72ce2a4a0d"
+    },
+    "deep": {
+      "background": "backgrounds/stage_deep_sea.png",
+      "waterline": 0.363,
+      "footX": 0.19,
+      "pierTop": 0.328,
+      "mode": "boat",
+      "rodAngle": 0,
+      "preview": "previews/spot_deep_abyss.png",
+      "previewVersion": "ee92a6291a82"
+    },
+    "diving": {
+      "background": "backgrounds/stage_skin_diving.png",
+      "waterline": 0.293,
+      "footX": 0.18,
+      "pierTop": 0.55,
+      "mode": "diving",
+      "rodAngle": 0,
+      "preview": "previews/spot_diving_rocky.png",
+      "previewVersion": "7a3c0560af09"
+    }
+  }
+}

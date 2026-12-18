@@ -56,7 +56,7 @@ run("/usr/bin/swiftc", [
   "-o",
   iconTool,
 ]);
-run(iconTool, [join(root,"docs/source-assets/fishing-icon-supplied.png"), icons, join(working, "Fishing.iconset")]);
+run(iconTool, [join(root,"docs/source-assets/fishing-icon-pixel.png"), icons, join(working, "Fishing.iconset")]);
 run(process.execPath, [join(root,"scripts/generate-notices.mjs")]);
 run(process.execPath, [
   join(root, "node_modules", "vite", "bin", "vite.js"),

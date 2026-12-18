@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-13",
+  "fishId": "helicoprion-sp",
+  "number": 214,
+  "scientificScope": "Genus-level entry Helicoprion sp.; photograph also identified at genus level.",
+  "sources": [
+    "https://www.um.u-tokyo.ac.jp/UMUTopenlab/library/b_16.html",
+    "https://www.um.u-tokyo.ac.jp/UMUTopenlab/en/library/b_16.html",
+    "https://commons.wikimedia.org/wiki/File:Helicoprion_tooth_whorl.jpg"
+  ],
+  "reconstruction": "Tooth whorl located within lower jaw; full body outline and colors are inferred art, not a complete fossil observation.",
+  "referenceMeasurements": "No asserted biological size or mass; reference record left empty rather than treating gameplay estimates as measurements.",
+  "gameplayEstimates": {
+    "lengthCm": [
+      300,
+      800
+    ],
+    "weightKg": [
+      200,
+      1500
+    ],
+    "purpose": "Fictional catch presentation only; not a scientific measurement."
+  },
+  "photoLicense": "CC-BY-2.0",
+  "photoCreator": "James St. John",
+  "pngSha256": "539fdd26fdf33122f3cb65849e20696efe992a09effee611463d20dcd4ed1169",
+  "photoSha256": "e7a7fa91ec6067b8323020a2c3852a8146106d1fe3c195a6391671c237b73c60",
+  "safetyScope": {
+    "01-05": "No keys or paid app API; local static data and original generated artwork.",
+    "06-07": "Local integration; image permissions documented; no publication or permissions change.",
+    "08-14": "No auth, DB, admin, passwords, login or SQL changes. Search remains literal text.",
+    "15-18": "Fixed new local paths; source images inspected; external records treated as data; no external logging.",
+    "19-20": "Authorized local update; backups and hash checks. Only public asset title sent to Commons and a text art prompt to built-in image generation; no code, secrets or user data sent."
+  }
+}

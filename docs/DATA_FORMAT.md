@@ -2,9 +2,9 @@
 
 ## 問題
 
-`src/data/questions/questions.json` に683問を収録しています。
+`src/data/questions/questions.json` に1189問を収録しています。
 
-英語353問の日本語訳は `src/data/questions/meanings.ja.json` に問題ID→訳の対応で保存します。読み/表示/IDや既存問題は変更せず、保存データにも訳は含めません。問題を追加したときは訳も追加し、対応漏れと不明IDを単体テストで拒否します。日本語問題に訳を追加する必要はありません。
+英語567問の日本語訳は `src/data/questions/meanings.ja.json` に問題ID→訳の対応で保存します。読み/表示/IDや既存問題は変更せず、保存データにも訳は含めません。問題を追加したときは訳も追加し、対応漏れと不明IDを単体テストで拒否します。日本語問題に訳を追加する必要はありません。
 
 ```json
 {
@@ -16,7 +16,7 @@
 }
 ```
 
-JP1とEN1–EN6は `literal`、JP2–JP8は `romaji`。同じレベルに複数の問題を用意します。JP1はアルファベット単体です。英文では基本句読点と空白・大文字を出題できます。既存IDを別の問題に転用しません。独自問題集やアップロード機能は初期範囲外です。
+JP1とEN1–EN6は `literal`、JP2–JP8は `romaji`。同じレベルに複数の問題を用意します。JP1はアルファベット単体です。英文では基本句読点と空白・大文字を出題できます。既存IDを別の問題に転用しません。`topic` は話題、`variationGroup` は名詞の置き換えなどによる類似文型の任意タグです。通常モードは一巡内で同じ問題を繰り返さず、直近8問の内容を参照し、同じ問題・似た単語・共通する書き出しや語尾・文型・話題が続きにくい順に選びます。単語の意味のグループと文字列の類似度はローカルで判定します。直前と異なる文型が残っていればそちらを優先し、大きい文型・話題グループは終盤に固まらないよう分散します。候補が似たものだけになった場合は、レベルや出題比率を維持して最も重なりの少ない問題を選びます。苦手練習の重みと既存の問題ID・表示・読みは維持します。独自問題集やアップロード機能は初期範囲外です。
 
 ## 魚
 
@@ -90,10 +90,28 @@ correctKeys/incorrectKeysは未完答問題を含む受理された入力の累�
 
 v4の完答後の上下判定はv3と同じです。criteria.levelIdsに当時のトラック配列（日本語JP1–JP8、英語EN1–EN6）を保存し、この配列で上限・推移・中央値を再計算します。配列は現在の設定の先頭から連続する既知IDだけを許可。v1–3はassessment.jsonのlegacyTracks（JP1–JP7、EN1–EN3）で検証し、昔の上限で連続正解した記録を壊しません。外側のschemaVersion=1、過去の履歴・IDは変更しません。
 
-SpotIdにdivingを追加。diving.jsonのspeciesIdsと魚マスターのspotIdsを対応させ、許可された24種に最低ランクを適用します。沖合/深海の一部の貝類等にもdivingを追加配置しました。通常と同じPlaySessionに終了時の1匹だけ保存し、途中候補・モデル・表示タイマーを保存しません。以前の沖合/深海解放者はdivingも利用可能とし、旧フラグを削除しません。
+SpotIdにdivingを追加。diving.jsonのspeciesIdsと魚マスターのspotIdsを対応させ、許可された24種に最低ランクを適用します。沖合/深海の一部の貝類等にもdivingを追加配置しました。通常と同じPlaySessionに終了時の1匹だけ保存し、途中候補・モデル・表示タイマー・連続出現回避用の直前IDを保存しません。`diving.json` の `encounters` は同一魚種/同一演出PNGの連続出現回避を設定します。以前の沖合/深海解放者はdivingも利用可能とし、旧フラグを削除しません。
 
 コンボと候補の表示時間はsettings.jsonのfeedback.comboMs/feedback.glimpseMs。初期1500/1250msで、キーごとに保存処理は実行しません。
 
 ## 3Dの任意設定（保存形式はv1を維持）
 
 PlayerSettingsに `renderQuality?: "auto" | "high" | "standard" | "light"`、`reducedMotion?: boolean` を追加します。欠落する旧プロフィールをそのまま読み込み、表示時だけauto/falseを適用します。null/未知の品質/boolean以外を拒否し、破損データを消去/上書きしません。既存の設定、プロフィールID、sessions、assessments(v1/v2/v3/v4)、lastLevelId、魚ID、解放状態は保持。GPUリソースや演出状態は保存しません。プレイ中の一時的な品質切替はそのプレイだけに適用し、恒久設定は設定画面で保存します。
+
+## コンボ単位（2026-12-11）
+
+新PlaySessionは`comboUnit: "question"`。省略または`character`は旧文字コンボとして無変換で保持。schemaVersion=1と保存キーを維持し移行は不要。未知の単位は保存検証で拒否。最高値は問題/旧文字を別集計し、履歴にも単位を併記する。図鑑・成績の既存フィールドを削除・換算しない。
+
+## 生態の参考情報（2026-12-13）
+
+`src/data/speciesDetails.json` はゲーム用 `Fish` や `SaveData` と独立した読み取り専用データ。214件を `fishId` で対応付け、プロフィールには保存しない。
+
+- `checkedAt`: 編集時に資料を照合した日。資料自体の更新日や専門家監修の完了を意味しない。
+- `sizes`: `{cm, maxCm?, basis, kind, note?: {ja,en}}`。`kind` は `maximum`（資料が示す最大）、`common`（資料のcommon値）、`reference`（成長・地域・調査個体等の条件付き参考値）、`estimated`（復元研究の推定）。`maxCm`は同じ資料内の範囲の上端で、最大記録という意味ではない。値の測定部位は種間で異なる。空配列は数値未確認。
+- `basis`: TL全長 / SL尾びれを除く体長 / FL尾叉長 / WD,DW体幅 / ML外套長 / SHL,ShL殻長 / SHH殻高 / CL甲長 / CW甲幅 / TDとげを除く殻径 / SCALED被鱗体長。L長さ（資料が部位を特定しない表記） / BH被嚢を含む体高 / SD殻の直径 / BD傘の直径 / AS腕を広げた幅。甲長は種別の注記で測定範囲を補足。
+- `mass`: `{kg?, maxKg?, kind: "published"|"reference"|"common"|"estimated", text?: {ja,en}, note?: {ja,en}}` またはnull。kg未換算の出典原単位はtextで明示。体重の記録と長さは同じ個体とは限らない。`common`は資料の通常・平均的範囲、`estimated`は条件を明示した換算・復元推定。`maxKg`は範囲上端で、必ずしも最大記録ではない。最大全長から体重を計算しない。FishBaseモデルによる追加は資料のcommon TLがある場合だけとし、SL/FL/DWをTLへ無断変換しない。小さい推定値は有効数字2桁に丸める。
+- `massUnconfirmed?: {ja,en}`: 生体重を確認できない理由。化石・空の殻・乾燥重量・別系統の数値で穴埋めしない。
+- `habitat`, `episode`: 短い日英文。分布全体の網羅ではなく代表的な場所・環境。episodeには根拠のある豆知識と、画像の見比べなど独自の観察提案を含む。
+- `sources`: `{name, url, referenceIds: number[]}`。固定HTTPSリンクのみ。FishBase/SeaLifeBaseのページ内参照番号を保持し、出典と非営利条件をダイアログと同梱権利表示に記載する。
+
+既存の `fish.json.ecologyStatus: review-needed` と分類・ゲームサイズは維持。学名グループの違い（日本のマイワシ/ホンベラなど）は日本の資料を優先し、ゲーム用IDは変えない。体重単位に疑義のある値や古い未検証の巨大記録は採用しない。データを更新したら `npm test`、`npm run build` と `tests/e2e/species-details.spec.ts` を実行する。

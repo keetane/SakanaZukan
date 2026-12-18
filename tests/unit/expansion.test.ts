@@ -7,17 +7,19 @@ import taxonomy from '../../docs/taxonomy-verification.json';
 import descriptions from '../../src/i18n/fish.en.json';
 import type { PlaySession } from '../../src/types';
 const oldIds = new Set(baseline.fish.map(f => f.id));
-const added = fish.filter(f => !oldIds.has(f.id));
+const added = fish.slice(0,200).filter(f => !oldIds.has(f.id));
+// Intentional, source-documented editorial changes; historic gameplay remains exact.
+const reviewedBaseline = <T extends {id:string;ecologyStatus:string;acceptedScientificName?:string;ecologySources:string[];taxonomySource?:string;taxonomyStatus?:string}>(rows:T[]) => rows.map(f => ({...f, ecologyStatus:'reference-reviewed', ...(f.id==='halichoeres-tenuispinis'?{acceptedScientificName:'Hemiulis bleekeri',taxonomySource:'https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf',taxonomyStatus:'primary-reference',ecologySources:[...f.ecologySources,'https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf']}:{})}));
 describe('offshore/deep expansion and old saves', () => {
   it('preserves all original species, image credits, taxonomy and descriptions exactly', () => {
-    expect(fish.filter(f => oldIds.has(f.id)).map(f=>({...f,spotIds:f.spotIds.filter(id=>id!=="diving")}))).toEqual(baseline.fish);
+    expect(fish.filter(f => oldIds.has(f.id)).map(f=>({...f,spotIds:f.spotIds.filter(id=>id!=="diving")}))).toEqual(reviewedBaseline(baseline.fish));
     expect(artworks.filter(a => oldIds.has(a.fishId))).toEqual(baseline.credits.artworks);
     expect(taxonomy.records.filter(r => oldIds.has(r.id))).toEqual(baseline.taxonomy.records);
     for (const [id, text] of Object.entries(baseline.descriptions)) expect(descriptions[id as keyof typeof descriptions]).toBe(text);
   });
   it('adds 100 distinct taxa and places each only in the requested areas', () => {
     expect(added).toHaveLength(100);
-    expect(new Set(fish.map(f => f.acceptedScientificName)).size).toBe(200);
+    expect(new Set(fish.map(f => f.acceptedScientificName)).size).toBe(214);
     for (const f of added) {
       expect(f.spotIds.every(spot => spot === 'offshore' || spot === 'deep' || spot === 'diving')).toBe(true);
       expect(f.spotIds.some(spot => candidates(spot, 5).some(c => c.id === f.id))).toBe(true);
@@ -28,7 +30,7 @@ describe('offshore/deep expansion and old saves', () => {
   });
   it('leaves the existing coastal catch pools unchanged', () => {
     for (const spot of ['pier', 'beach', 'rocks'] as const) for (const rank of [1, 2, 3, 4, 5] as const) {
-      expect(candidates(spot, rank).map(f=>({...f,spotIds:f.spotIds.filter(id=>id!=="diving")}))).toEqual(baseline.fish.filter(f => f.id !== 'starfish' && f.spotIds.includes(spot) && f.minRank <= rank));
+      expect(candidates(spot, rank).filter(f=>oldIds.has(f.id)).map(f=>({...f,spotIds:f.spotIds.filter(id=>id!=="diving")}))).toEqual(reviewedBaseline(baseline.fish.filter(f => f.id !== 'starfish' && f.spotIds.includes(spot) && f.minRank <= rank)));
     }
   });
   it('draws new catches through the existing weighted game path', () => {

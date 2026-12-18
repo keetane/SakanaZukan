@@ -9,6 +9,9 @@ export interface SceneSnapshot {
   combo: number;
   reel: number;
   completedQuestions?: number;
+  /** Ephemeral presentation IDs only; never persisted by a renderer. */
+  previewFishId?: string | null;
+  catchFishId?: string | null;
   paused: boolean;
 }
 const clamp = (n: number, min = 0, max = 1) => Math.max(min, Math.min(max, n));
@@ -27,6 +30,7 @@ export class SceneController {
   reelTarget = 0;
   progress = 0;
   splash = 0;
+  comboPulse = 0;
   impulse = 0;
   private previous: SceneSnapshot | null = null;
   constructor(readonly spot: SpotId, readonly reducedMotion = false) {}
@@ -43,9 +47,10 @@ export class SceneController {
       const correct = snapshot.correct - this.previous.correct;
       const wrong = snapshot.incorrect - this.previous.incorrect;
       this.reelTarget += (snapshot.reel - this.previous.reel) * config.reelRadiansPerKey;
+      if (wrong > 0) this.comboPulse = 0;
       if (correct > 0) this.impulse = clamp(this.impulse + Math.min(correct, 12) * 0.06);
       if (wrong > 0 && this.previous.points > 0) this.impulse = -0.6;
-      if (snapshot.combo >= 10 && Math.floor(snapshot.combo / 10) > Math.floor(this.previous.combo / 10)) this.splash = Math.max(this.splash, .45);
+      if (snapshot.combo >= 10 && Math.floor(snapshot.combo / 10) > Math.floor(this.previous.combo / 10)) { this.splash = Math.max(this.splash, .45); this.comboPulse = 1; }
     } else this.reelTarget = Math.max(0, snapshot.reel) * config.reelRadiansPerKey;
     this.previous = { ...snapshot };
     const a = 1 - Math.exp(-dt * 12);
@@ -54,6 +59,7 @@ export class SceneController {
     const resistance = this.phase === "playing" ? .12 + this.progress * .56 + Math.sin(this.time * 2.3) * .05 : this.phase === "landing" ? .65 : .035;
     this.tension += (clamp(resistance + Math.abs(this.impulse) * .2) - this.tension) * a;
     this.impulse *= Math.exp(-dt * 7);
+    this.comboPulse *= Math.exp(-dt * 3);
     this.splash *= Math.exp(-dt * 2.2);
   }
   get cast() { return this.phase === "casting" ? clamp(this.phaseTime / (timing.animationMs.casting / 1000)) : this.phase === "idle" ? 0 : 1; }

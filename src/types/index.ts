@@ -16,6 +16,7 @@ export type LevelId =
   | "EN6";
 export type SpotId = "pier" | "beach" | "rocks" | "diving" | "offshore" | "deep";
 export type Rank = 1 | 2 | 3 | 4 | 5;
+export type Rarity = Rank | 6;
 export type Mode = "normal" | "weakness";
 export type PracticeMode = Mode | "assessment";
 export interface AssessmentStage {
@@ -67,6 +68,8 @@ export interface Question {
   reading: string;
   levelId: LevelId;
   inputType: "romaji" | "literal";
+  topic?: string;
+  variationGroup?: string;
 }
 export interface KeyStat {
   correct: number;
@@ -98,7 +101,7 @@ export interface Fish {
   scientificName: string;
   category: "魚類" | "哺乳類" | "その他";
   description: string;
-  rarity: Rank;
+  rarity: Rarity;
   spotIds: SpotId[];
   minRank: Rank;
   weight: number;
@@ -110,7 +113,7 @@ export interface Fish {
   assetSource: string;
   assetLicense: string;
   ecologySources: string[];
-  ecologyStatus: "review-needed" | "verified";
+  ecologyStatus: "review-needed" | "reference-reviewed" | "verified";
   acceptedScientificName?: string;
   taxonomyStatus?: string;
   taxonomySource?: string;
@@ -121,6 +124,8 @@ export interface FishCatch {
   weightKg: number;
 }
 export interface PlaySession extends GameOptions, Metrics {
+  /** Absent on historical character-based records; never convert those values. */
+  comboUnit?: "character" | "question";
   id: string;
   endedAt: string;
   localDate: string;

@@ -1,0 +1,2114 @@
+[
+  {
+    "no": 1,
+    "name_ja": "ヒトデ",
+    "name_en": "Northern Pacific sea star",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/001_northern_pacific_sea_star.png",
+    "sheet": 1,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 2,
+    "name_ja": "マアジ",
+    "name_en": "Japanese jack mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/002_japanese_jack_mackerel.png",
+    "sheet": 1,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 3,
+    "name_ja": "マイワシ",
+    "name_en": "Japanese sardine",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/003_japanese_sardine.png",
+    "sheet": 1,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 4,
+    "name_ja": "カタクチイワシ",
+    "name_en": "Japanese anchovy",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/004_japanese_anchovy.png",
+    "sheet": 1,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 5,
+    "name_ja": "ウルメイワシ",
+    "name_en": "Round herring",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/005_round_herring.png",
+    "sheet": 1,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 6,
+    "name_ja": "マサバ",
+    "name_en": "Chub mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/006_chub_mackerel.png",
+    "sheet": 1,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 7,
+    "name_ja": "ゴマサバ",
+    "name_en": "Blue mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/007_blue_mackerel.png",
+    "sheet": 1,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 8,
+    "name_ja": "コノシロ",
+    "name_en": "Dotted gizzard shad",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/008_dotted_gizzard_shad.png",
+    "sheet": 1,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 9,
+    "name_ja": "サッパ",
+    "name_en": "Japanese sardinella",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/009_japanese_sardinella.png",
+    "sheet": 1,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 10,
+    "name_ja": "ボラ",
+    "name_en": "Flathead grey mullet",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/010_flathead_grey_mullet.png",
+    "sheet": 1,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 11,
+    "name_ja": "メナダ",
+    "name_en": "Redlip mullet",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/011_redlip_mullet.png",
+    "sheet": 1,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 12,
+    "name_ja": "サヨリ",
+    "name_en": "Japanese halfbeak",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/012_japanese_halfbeak.png",
+    "sheet": 1,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 13,
+    "name_ja": "ダツ",
+    "name_en": "Hound needlefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/013_hound_needlefish.png",
+    "sheet": 1,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 14,
+    "name_ja": "トビウオ",
+    "name_en": "Japanese flyingfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/014_japanese_flyingfish.png",
+    "sheet": 1,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 15,
+    "name_ja": "マハゼ",
+    "name_en": "Yellowfin goby",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/015_yellowfin_goby.png",
+    "sheet": 1,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 16,
+    "name_ja": "シロギス",
+    "name_en": "Japanese whiting",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/016_japanese_whiting.png",
+    "sheet": 1,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 17,
+    "name_ja": "メゴチ",
+    "name_en": "Big-eyed flathead",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/017_big_eyed_flathead.png",
+    "sheet": 1,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 18,
+    "name_ja": "マゴチ",
+    "name_en": "Bartail flathead",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/018_bartail_flathead.png",
+    "sheet": 1,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 19,
+    "name_ja": "イシモチ",
+    "name_en": "Silver croaker",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/019_silver_croaker.png",
+    "sheet": 1,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 20,
+    "name_ja": "ニベ",
+    "name_en": "Nibe croaker",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/020_nibe_croaker.png",
+    "sheet": 1,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 21,
+    "name_ja": "クロダイ",
+    "name_en": "Blackhead seabream",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/021_blackhead_seabream.png",
+    "sheet": 2,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 22,
+    "name_ja": "キチヌ",
+    "name_en": "Yellowfin seabream",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/022_yellowfin_seabream.png",
+    "sheet": 2,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 23,
+    "name_ja": "ヘダイ",
+    "name_en": "Goldlined seabream",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/023_goldlined_seabream.png",
+    "sheet": 2,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 24,
+    "name_ja": "マダイ",
+    "name_en": "Red seabream",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/024_red_seabream.png",
+    "sheet": 2,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 25,
+    "name_ja": "チダイ",
+    "name_en": "Crimson seabream",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/025_crimson_seabream.png",
+    "sheet": 2,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 26,
+    "name_ja": "キダイ",
+    "name_en": "Yellowback seabream",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/026_yellowback_seabream.png",
+    "sheet": 2,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 27,
+    "name_ja": "スズキ",
+    "name_en": "Japanese seabass",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/027_japanese_seabass.png",
+    "sheet": 2,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 28,
+    "name_ja": "ヒラスズキ",
+    "name_en": "Blackfin seabass",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/028_blackfin_seabass.png",
+    "sheet": 2,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 29,
+    "name_ja": "メジナ",
+    "name_en": "Largescale blackfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/029_largescale_blackfish.png",
+    "sheet": 2,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 30,
+    "name_ja": "クロメジナ",
+    "name_en": "Smallscale blackfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/030_smallscale_blackfish.png",
+    "sheet": 2,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 31,
+    "name_ja": "ウミタナゴ",
+    "name_en": "Surfperch",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/031_surfperch.png",
+    "sheet": 2,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 32,
+    "name_ja": "イサキ",
+    "name_en": "Chicken grunt",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/032_chicken_grunt.png",
+    "sheet": 2,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 33,
+    "name_ja": "タカベ",
+    "name_en": "Yellowstriped butterfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/033_yellowstriped_butterfish.png",
+    "sheet": 2,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 34,
+    "name_ja": "シマイサキ",
+    "name_en": "Terapon perch",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/034_terapon_perch.png",
+    "sheet": 2,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 35,
+    "name_ja": "カゴカキダイ",
+    "name_en": "Stripey",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/035_stripey.png",
+    "sheet": 2,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 36,
+    "name_ja": "イシダイ",
+    "name_en": "Striped beakfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/036_striped_beakfish.png",
+    "sheet": 2,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 37,
+    "name_ja": "イシガキダイ",
+    "name_en": "Spotted knifejaw",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/037_spotted_knifejaw.png",
+    "sheet": 2,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 38,
+    "name_ja": "カワハギ",
+    "name_en": "Threadsail filefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/038_threadsail_filefish.png",
+    "sheet": 2,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 39,
+    "name_ja": "ウマヅラハギ",
+    "name_en": "Black scraper",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/039_black_scraper.png",
+    "sheet": 2,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 40,
+    "name_ja": "ウスバハギ",
+    "name_en": "Unicorn filefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/040_unicorn_filefish.png",
+    "sheet": 2,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 41,
+    "name_ja": "クサフグ",
+    "name_en": "Grass puffer",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/041_grass_puffer.png",
+    "sheet": 3,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 42,
+    "name_ja": "ハリセンボン",
+    "name_en": "Long-spined porcupinefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/042_long_spined_porcupinefish.png",
+    "sheet": 3,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 43,
+    "name_ja": "キュウセン",
+    "name_en": "Multicolorfin rainbowfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/043_multicolorfin_rainbowfish.png",
+    "sheet": 3,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 44,
+    "name_ja": "ホンベラ",
+    "name_en": "Sundara wrasse",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/044_sundara_wrasse.png",
+    "sheet": 3,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 45,
+    "name_ja": "ニシキベラ",
+    "name_en": "Surge wrasse",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/045_surge_wrasse.png",
+    "sheet": 3,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 46,
+    "name_ja": "コブダイ",
+    "name_en": "Asian sheepshead wrasse",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/046_asian_sheepshead_wrasse.png",
+    "sheet": 3,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 47,
+    "name_ja": "オハグロベラ",
+    "name_en": "Cocktail wrasse",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/047_cocktail_wrasse.png",
+    "sheet": 3,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 48,
+    "name_ja": "アイゴ",
+    "name_en": "Mottled spinefoot",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/048_mottled_spinefoot.png",
+    "sheet": 3,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 49,
+    "name_ja": "ニザダイ",
+    "name_en": "Scalpel sawtail",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/049_scalpel_sawtail.png",
+    "sheet": 3,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 50,
+    "name_ja": "タカノハダイ",
+    "name_en": "Spottedtail morwong",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/050_spottedtail_morwong.png",
+    "sheet": 3,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 51,
+    "name_ja": "ミギマキ",
+    "name_en": "Redlip morwong",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/051_redlip_morwong.png",
+    "sheet": 3,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 52,
+    "name_ja": "カサゴ",
+    "name_en": "Marbled rockfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/052_marbled_rockfish.png",
+    "sheet": 3,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 53,
+    "name_ja": "クロソイ",
+    "name_en": "Black rockfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/053_black_rockfish.png",
+    "sheet": 3,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 54,
+    "name_ja": "ムラソイ",
+    "name_en": "Spotbelly rockfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/054_spotbelly_rockfish.png",
+    "sheet": 3,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 55,
+    "name_ja": "シロメバル",
+    "name_en": "White rockfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/055_white_rockfish.png",
+    "sheet": 3,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 56,
+    "name_ja": "アイナメ",
+    "name_en": "Fat greenling",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/056_fat_greenling.png",
+    "sheet": 3,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 57,
+    "name_ja": "クジメ",
+    "name_en": "Spotty-bellied greenling",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/057_spotty_bellied_greenling.png",
+    "sheet": 3,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 58,
+    "name_ja": "キジハタ",
+    "name_en": "Red-spotted grouper",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/058_red_spotted_grouper.png",
+    "sheet": 3,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 59,
+    "name_ja": "マハタ",
+    "name_en": "Sevenband grouper",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/059_sevenband_grouper.png",
+    "sheet": 3,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 60,
+    "name_ja": "クエ",
+    "name_en": "Longtooth grouper",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/060_longtooth_grouper.png",
+    "sheet": 3,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 61,
+    "name_ja": "アカハタ",
+    "name_en": "Blacktip grouper",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/061_blacktip_grouper.png",
+    "sheet": 4,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 62,
+    "name_ja": "オオモンハタ",
+    "name_en": "Areolate grouper",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/062_areolate_grouper.png",
+    "sheet": 4,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 63,
+    "name_ja": "ヒラメ",
+    "name_en": "Bastard halibut",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/063_bastard_halibut.png",
+    "sheet": 4,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 64,
+    "name_ja": "マコガレイ",
+    "name_en": "Marbled flounder",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/064_marbled_flounder.png",
+    "sheet": 4,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 65,
+    "name_ja": "イシガレイ",
+    "name_en": "Stone flounder",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/065_stone_flounder.png",
+    "sheet": 4,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 66,
+    "name_ja": "マガレイ",
+    "name_en": "Yellow striped flounder",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/066_yellow_striped_flounder.png",
+    "sheet": 4,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 67,
+    "name_ja": "ホウボウ",
+    "name_en": "Bluefin searobin",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/067_bluefin_searobin.png",
+    "sheet": 4,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 68,
+    "name_ja": "カナガシラ",
+    "name_en": "Red gurnard",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/068_red_gurnard.png",
+    "sheet": 4,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 69,
+    "name_ja": "マトウダイ",
+    "name_en": "John dory",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/069_john_dory.png",
+    "sheet": 4,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 70,
+    "name_ja": "ブリ",
+    "name_en": "Japanese amberjack",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/070_japanese_amberjack.png",
+    "sheet": 4,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 71,
+    "name_ja": "ヒラマサ",
+    "name_en": "Yellowtail amberjack",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/071_yellowtail_amberjack.png",
+    "sheet": 4,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 72,
+    "name_ja": "カンパチ",
+    "name_en": "Greater amberjack",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/072_greater_amberjack.png",
+    "sheet": 4,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 73,
+    "name_ja": "シマアジ",
+    "name_en": "Striped jack",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/073_striped_jack.png",
+    "sheet": 4,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 74,
+    "name_ja": "ロウニンアジ",
+    "name_en": "Giant trevally",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/074_giant_trevally.png",
+    "sheet": 4,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 75,
+    "name_ja": "カツオ",
+    "name_en": "Skipjack tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/075_skipjack_tuna.png",
+    "sheet": 4,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 76,
+    "name_ja": "スマ",
+    "name_en": "Kawakawa",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/076_kawakawa.png",
+    "sheet": 4,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 77,
+    "name_ja": "サワラ",
+    "name_en": "Japanese Spanish mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/077_japanese_spanish_mackerel.png",
+    "sheet": 4,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 78,
+    "name_ja": "シイラ",
+    "name_en": "Common dolphinfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/078_common_dolphinfish.png",
+    "sheet": 4,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 79,
+    "name_ja": "タチウオ",
+    "name_en": "Largehead hairtail",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/079_largehead_hairtail.png",
+    "sheet": 4,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 80,
+    "name_ja": "クロマグロ",
+    "name_en": "Pacific bluefin tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/080_pacific_bluefin_tuna.png",
+    "sheet": 4,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 81,
+    "name_ja": "キハダ",
+    "name_en": "Yellowfin tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/081_yellowfin_tuna.png",
+    "sheet": 5,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 82,
+    "name_ja": "メバチ",
+    "name_en": "Bigeye tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/082_bigeye_tuna.png",
+    "sheet": 5,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 83,
+    "name_ja": "ビンナガ",
+    "name_en": "Albacore",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/083_albacore.png",
+    "sheet": 5,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 84,
+    "name_ja": "メカジキ",
+    "name_en": "Swordfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/084_swordfish.png",
+    "sheet": 5,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 85,
+    "name_ja": "キンメダイ",
+    "name_en": "Splendid alfonsino",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/085_splendid_alfonsino.png",
+    "sheet": 5,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 86,
+    "name_ja": "アカムツ",
+    "name_en": "Blackthroat seaperch",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/086_blackthroat_seaperch.png",
+    "sheet": 5,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 87,
+    "name_ja": "ムツ",
+    "name_en": "Gnomefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/087_gnomefish.png",
+    "sheet": 5,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 88,
+    "name_ja": "クロムツ",
+    "name_en": "Japanese bluefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/088_japanese_bluefish.png",
+    "sheet": 5,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 89,
+    "name_ja": "ギンメダイ",
+    "name_en": "Silvereye",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/089_silvereye.png",
+    "sheet": 5,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 90,
+    "name_ja": "アカアマダイ",
+    "name_en": "Red tilefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/090_red_tilefish.png",
+    "sheet": 5,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 91,
+    "name_ja": "イトヨリダイ",
+    "name_en": "Golden threadfin bream",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/091_golden_threadfin_bream.png",
+    "sheet": 5,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 92,
+    "name_ja": "マダラ",
+    "name_en": "Pacific cod",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/092_pacific_cod.png",
+    "sheet": 5,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 93,
+    "name_ja": "スケトウダラ",
+    "name_en": "Alaska pollock",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/093_alaska_pollock.png",
+    "sheet": 5,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 94,
+    "name_ja": "ホッケ",
+    "name_en": "Okhotsk atka mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/094_okhotsk_atka_mackerel.png",
+    "sheet": 5,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 95,
+    "name_ja": "アンコウ",
+    "name_en": "Yellow goosefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/095_yellow_goosefish.png",
+    "sheet": 5,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 96,
+    "name_ja": "アオリイカ",
+    "name_en": "Bigfin reef squid",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/096_bigfin_reef_squid.png",
+    "sheet": 5,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 97,
+    "name_ja": "スルメイカ",
+    "name_en": "Japanese flying squid",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/097_japanese_flying_squid.png",
+    "sheet": 5,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 98,
+    "name_ja": "マダコ",
+    "name_en": "Common octopus",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/098_common_octopus.png",
+    "sheet": 5,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 99,
+    "name_ja": "イセエビ",
+    "name_en": "Japanese spiny lobster",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/099_japanese_spiny_lobster.png",
+    "sheet": 5,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 100,
+    "name_ja": "ズワイガニ",
+    "name_en": "Snow crab",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/100_snow_crab.png",
+    "sheet": 5,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 101,
+    "name_ja": "シロナガスクジラ",
+    "name_en": "Blue whale",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/101_blue_whale.png",
+    "sheet": 6,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 102,
+    "name_ja": "ナガスクジラ",
+    "name_en": "Fin whale",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/102_fin_whale.png",
+    "sheet": 6,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 103,
+    "name_ja": "ザトウクジラ",
+    "name_en": "Humpback whale",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/103_humpback_whale.png",
+    "sheet": 6,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 104,
+    "name_ja": "マッコウクジラ",
+    "name_en": "Sperm whale",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/104_sperm_whale.png",
+    "sheet": 6,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 105,
+    "name_ja": "ミンククジラ",
+    "name_en": "Common minke whale",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/105_common_minke_whale.png",
+    "sheet": 6,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 106,
+    "name_ja": "シャチ",
+    "name_en": "Orca",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/106_orca.png",
+    "sheet": 6,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 107,
+    "name_ja": "ハンドウイルカ",
+    "name_en": "Common bottlenose dolphin",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/107_common_bottlenose_dolphin.png",
+    "sheet": 6,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 108,
+    "name_ja": "イシイルカ",
+    "name_en": "Dall's porpoise",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/108_dalls_porpoise.png",
+    "sheet": 6,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 109,
+    "name_ja": "シロイルカ",
+    "name_en": "Beluga",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/109_beluga.png",
+    "sheet": 6,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 110,
+    "name_ja": "コククジラ",
+    "name_en": "Gray whale",
+    "category": "哺乳類",
+    "file": "public/assets/encyclopedia2d_pixel/species/110_gray_whale.png",
+    "sheet": 6,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 111,
+    "name_ja": "ホホジロザメ",
+    "name_en": "Great white shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/111_great_white_shark.png",
+    "sheet": 6,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 112,
+    "name_ja": "ジンベエザメ",
+    "name_en": "Whale shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/112_whale_shark.png",
+    "sheet": 6,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 113,
+    "name_ja": "ウバザメ",
+    "name_en": "Basking shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/113_basking_shark.png",
+    "sheet": 6,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 114,
+    "name_ja": "イタチザメ",
+    "name_en": "Tiger shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/114_tiger_shark.png",
+    "sheet": 6,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 115,
+    "name_ja": "ヨシキリザメ",
+    "name_en": "Blue shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/115_blue_shark.png",
+    "sheet": 6,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 116,
+    "name_ja": "アオザメ",
+    "name_en": "Shortfin mako",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/116_shortfin_mako.png",
+    "sheet": 6,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 117,
+    "name_ja": "シュモクザメ（アカシュモクザメ）",
+    "name_en": "Scalloped hammerhead",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/117_scalloped_hammerhead.png",
+    "sheet": 6,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 118,
+    "name_ja": "オナガザメ（マオナガ）",
+    "name_en": "Common thresher",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/118_common_thresher.png",
+    "sheet": 6,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 119,
+    "name_ja": "ミツクリザメ",
+    "name_en": "Goblin shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/119_goblin_shark.png",
+    "sheet": 6,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 120,
+    "name_ja": "ラブカ",
+    "name_en": "Frilled shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/120_frilled_shark.png",
+    "sheet": 6,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 121,
+    "name_ja": "ニシオンデンザメ",
+    "name_en": "Greenland shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/121_greenland_shark.png",
+    "sheet": 7,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 122,
+    "name_ja": "ネコザメ",
+    "name_en": "Japanese bullhead shark",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/122_japanese_bullhead_shark.png",
+    "sheet": 7,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 123,
+    "name_ja": "ナンヨウマンタ",
+    "name_en": "Reef manta ray",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/123_reef_manta_ray.png",
+    "sheet": 7,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 124,
+    "name_ja": "ニホンウナギ",
+    "name_en": "Japanese eel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/124_japanese_eel.png",
+    "sheet": 7,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 125,
+    "name_ja": "アトランティックサーモン",
+    "name_en": "Atlantic salmon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/125_atlantic_salmon.png",
+    "sheet": 7,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 126,
+    "name_ja": "シロザケ",
+    "name_en": "Chum salmon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/126_chum_salmon.png",
+    "sheet": 7,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 127,
+    "name_ja": "ベニザケ",
+    "name_en": "Sockeye salmon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/127_sockeye_salmon.png",
+    "sheet": 7,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 128,
+    "name_ja": "ギンザケ",
+    "name_en": "Coho salmon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/128_coho_salmon.png",
+    "sheet": 7,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 129,
+    "name_ja": "マスノスケ",
+    "name_en": "Chinook salmon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/129_chinook_salmon.png",
+    "sheet": 7,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 130,
+    "name_ja": "カラフトマス",
+    "name_en": "Pink salmon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/130_pink_salmon.png",
+    "sheet": 7,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 131,
+    "name_ja": "サクラマス",
+    "name_en": "Masu salmon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/131_masu_salmon.png",
+    "sheet": 7,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 132,
+    "name_ja": "ニジマス（トラウトサーモン）",
+    "name_en": "Rainbow trout",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/132_rainbow_trout.png",
+    "sheet": 7,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 133,
+    "name_ja": "タイセイヨウクロマグロ",
+    "name_en": "Atlantic bluefin tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/133_atlantic_bluefin_tuna.png",
+    "sheet": 7,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 134,
+    "name_ja": "ミナミマグロ",
+    "name_en": "Southern bluefin tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/134_southern_bluefin_tuna.png",
+    "sheet": 7,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 135,
+    "name_ja": "コシナガ",
+    "name_en": "Longtail tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/135_longtail_tuna.png",
+    "sheet": 7,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 136,
+    "name_ja": "タイセイヨウマグロ",
+    "name_en": "Blackfin tuna",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/136_blackfin_tuna.png",
+    "sheet": 7,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 137,
+    "name_ja": "タイセイヨウサバ",
+    "name_en": "Atlantic mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/137_atlantic_mackerel.png",
+    "sheet": 7,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 138,
+    "name_ja": "ニシン",
+    "name_en": "Pacific herring",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/138_pacific_herring.png",
+    "sheet": 7,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 139,
+    "name_ja": "ヨコシマサワラ",
+    "name_en": "Narrow-barred Spanish mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/139_narrow_barred_spanish_mackerel.png",
+    "sheet": 7,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 140,
+    "name_ja": "オオサワラ",
+    "name_en": "Wahoo",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/140_wahoo.png",
+    "sheet": 7,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 141,
+    "name_ja": "チリマアジ",
+    "name_en": "Chilean jack mackerel",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/141_chilean_jack_mackerel.png",
+    "sheet": 8,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 142,
+    "name_ja": "カラフトシシャモ",
+    "name_en": "Capelin",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/142_capelin.png",
+    "sheet": 8,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 143,
+    "name_ja": "オヒョウ",
+    "name_en": "Pacific halibut",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/143_pacific_halibut.png",
+    "sheet": 8,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 144,
+    "name_ja": "タイセイヨウオヒョウ",
+    "name_en": "Atlantic halibut",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/144_atlantic_halibut.png",
+    "sheet": 8,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 145,
+    "name_ja": "カラスガレイ",
+    "name_en": "Greenland halibut",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/145_greenland_halibut.png",
+    "sheet": 8,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 146,
+    "name_ja": "マツカワ",
+    "name_en": "Barfin flounder",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/146_barfin_flounder.png",
+    "sheet": 8,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 147,
+    "name_ja": "ホシガレイ",
+    "name_en": "Spotted halibut",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/147_spotted_halibut.png",
+    "sheet": 8,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 148,
+    "name_ja": "タイセイヨウダラ",
+    "name_en": "Atlantic cod",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/148_atlantic_cod.png",
+    "sheet": 8,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 149,
+    "name_ja": "マジェランアイナメ（メロ）",
+    "name_en": "Patagonian toothfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/149_patagonian_toothfish.png",
+    "sheet": 8,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 150,
+    "name_ja": "ギンダラ",
+    "name_en": "Sablefish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/150_sablefish.png",
+    "sheet": 8,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 151,
+    "name_ja": "キチジ（キンキ）",
+    "name_en": "Broadbanded thornyhead",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/151_broadbanded_thornyhead.png",
+    "sheet": 8,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 152,
+    "name_ja": "ニシアンコウ",
+    "name_en": "Angler",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/152_angler.png",
+    "sheet": 8,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 153,
+    "name_ja": "アメリカアンコウ",
+    "name_en": "American anglerfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/153_american_anglerfish.png",
+    "sheet": 8,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 154,
+    "name_ja": "リュウグウノツカイ",
+    "name_en": "Giant oarfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/154_giant_oarfish.png",
+    "sheet": 8,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 155,
+    "name_ja": "シーラカンス（アフリカシーラカンス）",
+    "name_en": "West Indian Ocean coelacanth",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/155_west_indian_ocean_coelacanth.png",
+    "sheet": 8,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 156,
+    "name_ja": "オニキンメ",
+    "name_en": "Common fangtooth",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/156_common_fangtooth.png",
+    "sheet": 8,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 157,
+    "name_ja": "クロアンコウ",
+    "name_en": "Humpback anglerfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/157_humpback_anglerfish.png",
+    "sheet": 8,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 158,
+    "name_ja": "ホウライエソ",
+    "name_en": "Sloane's viperfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/158_sloanes_viperfish.png",
+    "sheet": 8,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 159,
+    "name_ja": "オレンジラフィー",
+    "name_en": "Orange roughy",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/159_orange_roughy.png",
+    "sheet": 8,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 160,
+    "name_ja": "ダイオウグソクムシ",
+    "name_en": "Giant isopod",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/160_giant_isopod.png",
+    "sheet": 8,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 161,
+    "name_ja": "ダイオウイカ",
+    "name_en": "Giant squid",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/161_giant_squid.png",
+    "sheet": 9,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 162,
+    "name_ja": "キタムラサキウニ",
+    "name_en": "Northern sea urchin",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/162_northern_sea_urchin.png",
+    "sheet": 9,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 163,
+    "name_ja": "エゾバフンウニ",
+    "name_en": "Short-spined sea urchin",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/163_short_spined_sea_urchin.png",
+    "sheet": 9,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 164,
+    "name_ja": "バフンウニ",
+    "name_en": "Japanese short-spined sea urchin",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/164_japanese_short_spined_sea_urchin.png",
+    "sheet": 9,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 165,
+    "name_ja": "ムラサキウニ",
+    "name_en": "Purple sea urchin",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/165_purple_sea_urchin.png",
+    "sheet": 9,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 166,
+    "name_ja": "ホタテガイ",
+    "name_en": "Japanese scallop",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/166_japanese_scallop.png",
+    "sheet": 9,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 167,
+    "name_ja": "マアナゴ",
+    "name_en": "Whitespotted conger",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/167_whitespotted_conger.png",
+    "sheet": 9,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 168,
+    "name_ja": "ウチムラサキ（大アサリ）",
+    "name_en": "Purple clam",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/168_purple_clam.png",
+    "sheet": 9,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 169,
+    "name_ja": "ホッキガイ（ウバガイ）",
+    "name_en": "Sakhalin surf clam",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/169_sakhalin_surf_clam.png",
+    "sheet": 9,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 170,
+    "name_ja": "アメリカナミガイ",
+    "name_en": "Pacific geoduck",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/170_pacific_geoduck.png",
+    "sheet": 9,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 171,
+    "name_ja": "ナミガイ（白ミル）",
+    "name_en": "Japanese geoduck",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/171_japanese_geoduck.png",
+    "sheet": 9,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 172,
+    "name_ja": "アカガイ",
+    "name_en": "Ark shell",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/172_ark_shell.png",
+    "sheet": 9,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 173,
+    "name_ja": "トリガイ",
+    "name_en": "Japanese cockle",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/173_japanese_cockle.png",
+    "sheet": 9,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 174,
+    "name_ja": "バカガイ（アオヤギ）",
+    "name_en": "Chinese trough shell",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/174_chinese_trough_shell.png",
+    "sheet": 9,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 175,
+    "name_ja": "ハマグリ",
+    "name_en": "Common orient clam",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/175_common_orient_clam.png",
+    "sheet": 9,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 176,
+    "name_ja": "アサリ",
+    "name_en": "Manila clam",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/176_manila_clam.png",
+    "sheet": 9,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 177,
+    "name_ja": "クロアワビ",
+    "name_en": "Disk abalone",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/177_disk_abalone.png",
+    "sheet": 9,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 178,
+    "name_ja": "メガイアワビ",
+    "name_en": "Giant abalone",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/178_giant_abalone.png",
+    "sheet": 9,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 179,
+    "name_ja": "サザエ",
+    "name_en": "Japanese turban shell",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/179_japanese_turban_shell.png",
+    "sheet": 9,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 180,
+    "name_ja": "エゾボラ（真ツブ）",
+    "name_en": "Ezo neptune whelk",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/180_ezo_neptune_whelk.png",
+    "sheet": 9,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 181,
+    "name_ja": "ホッコクアカエビ（甘エビ）",
+    "name_en": "Alaskan pink shrimp",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/181_alaskan_pink_shrimp.png",
+    "sheet": 10,
+    "row": 1,
+    "col": 1
+  },
+  {
+    "no": 182,
+    "name_ja": "トヤマエビ",
+    "name_en": "Humpback shrimp",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/182_humpback_shrimp.png",
+    "sheet": 10,
+    "row": 1,
+    "col": 2
+  },
+  {
+    "no": 183,
+    "name_ja": "ボタンエビ",
+    "name_en": "Botan shrimp",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/183_botan_shrimp.png",
+    "sheet": 10,
+    "row": 1,
+    "col": 3
+  },
+  {
+    "no": 184,
+    "name_ja": "クルマエビ",
+    "name_en": "Kuruma prawn",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/184_kuruma_prawn.png",
+    "sheet": 10,
+    "row": 1,
+    "col": 4
+  },
+  {
+    "no": 185,
+    "name_ja": "ウシエビ（ブラックタイガー）",
+    "name_en": "Giant tiger prawn",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/185_giant_tiger_prawn.png",
+    "sheet": 10,
+    "row": 1,
+    "col": 5
+  },
+  {
+    "no": 186,
+    "name_ja": "バナメイエビ",
+    "name_en": "Whiteleg shrimp",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/186_whiteleg_shrimp.png",
+    "sheet": 10,
+    "row": 2,
+    "col": 1
+  },
+  {
+    "no": 187,
+    "name_ja": "タラバガニ",
+    "name_en": "Red king crab",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/187_red_king_crab.png",
+    "sheet": 10,
+    "row": 2,
+    "col": 2
+  },
+  {
+    "no": 188,
+    "name_ja": "ケガニ",
+    "name_en": "Horsehair crab",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/188_horsehair_crab.png",
+    "sheet": 10,
+    "row": 2,
+    "col": 3
+  },
+  {
+    "no": 189,
+    "name_ja": "ベニズワイガニ",
+    "name_en": "Red snow crab",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/189_red_snow_crab.png",
+    "sheet": 10,
+    "row": 2,
+    "col": 4
+  },
+  {
+    "no": 190,
+    "name_ja": "ガザミ",
+    "name_en": "Japanese blue crab",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/190_japanese_blue_crab.png",
+    "sheet": 10,
+    "row": 2,
+    "col": 5
+  },
+  {
+    "no": 191,
+    "name_ja": "ハナサキガニ",
+    "name_en": "Hanasaki crab",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/191_hanasaki_crab.png",
+    "sheet": 10,
+    "row": 3,
+    "col": 1
+  },
+  {
+    "no": 192,
+    "name_ja": "コウイカ",
+    "name_en": "Golden cuttlefish",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/192_golden_cuttlefish.png",
+    "sheet": 10,
+    "row": 3,
+    "col": 2
+  },
+  {
+    "no": 193,
+    "name_ja": "カミナリイカ",
+    "name_en": "Kisslip cuttlefish",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/193_kisslip_cuttlefish.png",
+    "sheet": 10,
+    "row": 3,
+    "col": 3
+  },
+  {
+    "no": 194,
+    "name_ja": "アメリカオオアカイカ",
+    "name_en": "Humboldt squid",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/194_humboldt_squid.png",
+    "sheet": 10,
+    "row": 3,
+    "col": 4
+  },
+  {
+    "no": 195,
+    "name_ja": "ヤリイカ",
+    "name_en": "Spear squid",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/195_spear_squid.png",
+    "sheet": 10,
+    "row": 3,
+    "col": 5
+  },
+  {
+    "no": 196,
+    "name_ja": "ケンサキイカ",
+    "name_en": "Swordtip squid",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/196_swordtip_squid.png",
+    "sheet": 10,
+    "row": 4,
+    "col": 1
+  },
+  {
+    "no": 197,
+    "name_ja": "ミズダコ",
+    "name_en": "Giant Pacific octopus",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/197_giant_pacific_octopus.png",
+    "sheet": 10,
+    "row": 4,
+    "col": 2
+  },
+  {
+    "no": 198,
+    "name_ja": "ヨーロッパマダコ",
+    "name_en": "Common octopus",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/198_common_octopus.png",
+    "sheet": 10,
+    "row": 4,
+    "col": 3
+  },
+  {
+    "no": 199,
+    "name_ja": "マナマコ",
+    "name_en": "Japanese sea cucumber",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/199_japanese_sea_cucumber.png",
+    "sheet": 10,
+    "row": 4,
+    "col": 4
+  },
+  {
+    "no": 200,
+    "name_ja": "マボヤ",
+    "name_en": "Sea pineapple",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/200_sea_pineapple.png",
+    "sheet": 10,
+    "row": 4,
+    "col": 5
+  },
+  {
+    "no": 201,
+    "name_ja": "メガロドン",
+    "name_en": "Megalodon",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/201_otodus_megalodon.png",
+    "generated": true
+  },
+  {
+    "no": 202,
+    "name_ja": "アンモナイト",
+    "name_en": "Ammonite",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/202_dactylioceras_commune.png",
+    "generated": true
+  },
+  {
+    "no": 203,
+    "name_ja": "クリオネ",
+    "name_en": "Sea angel",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/203_clione_limacina.png",
+    "generated": true
+  },
+  {
+    "no": 204,
+    "name_ja": "ミズクラゲ",
+    "name_en": "Moon jelly",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/204_aurelia_aurita.png",
+    "generated": true
+  },
+  {
+    "no": 205,
+    "name_ja": "アオウミガメ",
+    "name_en": "Green sea turtle",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/205_chelonia_mydas.png",
+    "generated": true
+  },
+  {
+    "no": 206,
+    "name_ja": "マンボウ",
+    "name_en": "Ocean sunfish",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/206_mola_mola.png",
+    "generated": true
+  },
+  {
+    "no": 207,
+    "name_ja": "アオウミウシ",
+    "name_en": "Blue dorid nudibranch",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/207_hypselodoris_festiva.png",
+    "generated": true
+  },
+  {
+    "no": 208,
+    "name_ja": "ウツボ",
+    "name_en": "Kidako moray",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/208_gymnothorax_kidako.png",
+    "generated": true
+  },
+  {
+    "no": 209,
+    "name_ja": "オニカマス",
+    "name_en": "Great barracuda",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/209_sphyraena_barracuda.png",
+    "generated": true
+  },
+  {
+    "no": 210,
+    "name_ja": "ヒョウモンダコ",
+    "name_en": "Greater blue-ringed octopus",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/210_hapalochlaena_lunulata.png",
+    "generated": true
+  },
+  {
+    "no": 211,
+    "name_ja": "タスマニアンキングクラブ",
+    "name_en": "Tasmanian giant crab",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/211_pseudocarcinus_gigas.png",
+    "generated": true
+  },
+  {
+    "no": 212,
+    "name_ja": "ムール貝（ムラサキイガイ）",
+    "name_en": "Mediterranean mussel",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/212_mytilus_galloprovincialis.png",
+    "generated": true
+  },
+  {
+    "no": 213,
+    "name_ja": "牡蠣（マガキ）",
+    "name_en": "Pacific oyster",
+    "category": "その他",
+    "file": "public/assets/encyclopedia2d_pixel/species/213_magallana_gigas.png",
+    "generated": true
+  },
+  {
+    "no": 214,
+    "name_ja": "ヘリコプリオン",
+    "name_en": "Helicoprion",
+    "category": "魚類",
+    "file": "public/assets/encyclopedia2d_pixel/species/214_helicoprion.png",
+    "generated": true
+  }
+]

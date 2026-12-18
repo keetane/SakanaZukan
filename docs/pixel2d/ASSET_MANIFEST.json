@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "base": "public/assets/pixel2d/",
+  "assets": {
+    "backgrounds/tropical_pier.png": {
+      "width": 1672,
+      "height": 941,
+      "waterline_y": 0.4,
+      "pier_top_y": 0.323,
+      "description": "横視点・海中断面、1ステージ分"
+    },
+    "characters/idle_00.png": {
+      "width": 61,
+      "height": 65,
+      "anchor": "body-left"
+    },
+    "characters/idle_01.png": {
+      "width": 61,
+      "height": 65,
+      "anchor": "body-left"
+    },
+    "characters/idle_02.png": {
+      "width": 61,
+      "height": 65,
+      "anchor": "body-left"
+    },
+    "characters/idle_03.png": {
+      "width": 61,
+      "height": 65,
+      "anchor": "body-left"
+    },
+    "characters/idle_sheet.png": {
+      "width": 244,
+      "height": 65,
+      "frame_width": 61,
+      "frame_height": 65,
+      "frame_count": 4,
+      "frame_order": [
+        "characters/idle_00.png",
+        "characters/idle_01.png",
+        "characters/idle_02.png",
+        "characters/idle_03.png"
+      ],
+      "anchor": "body-left"
+    },
+    "characters/cast_00.png": {
+      "width": 87,
+      "height": 80,
+      "anchor": "body-left"
+    },
+    "characters/cast_01.png": {
+      "width": 87,
+      "height": 80,
+      "anchor": "body-left"
+    },
+    "characters/cast_02.png": {
+      "width": 87,
+      "height": 80,
+      "anchor": "body-left"
+    },
+    "characters/cast_sheet.png": {
+      "width": 261,
+      "height": 80,
+      "frame_width": 87,
+      "frame_height": 80,
+      "frame_count": 3,
+      "frame_order": [
+        "characters/cast_00.png",
+        "characters/cast_01.png",
+        "characters/cast_02.png"
+      ],
+      "anchor": "body-left"
+    },
+    "characters/pull_00.png": {
+      "width": 62,
+      "height": 71,
+      "anchor": "body-left"
+    },
+    "characters/pull_01.png": {
+      "width": 62,
+      "height": 71,
+      "anchor": "body-left"
+    },
+    "characters/pull_02.png": {
+      "width": 62,
+      "height": 71,
+      "anchor": "body-left"
+    },
+    "characters/pull_sheet.png": {
+      "width": 186,
+      "height": 71,
+      "frame_width": 62,
+      "frame_height": 71,
+      "frame_count": 3,
+      "frame_order": [
+        "characters/pull_00.png",
+        "characters/pull_01.png",
+        "characters/pull_02.png"
+      ],
+      "anchor": "body-left"
+    },
+    "fish/blue_00.png": {
+      "width": 79,
+      "height": 43,
+      "anchor": "center"
+    },
+    "fish/blue_01.png": {
+      "width": 79,
+      "height": 43,
+      "anchor": "center"
+    },
+    "fish/blue_02.png": {
+      "width": 79,
+      "height": 43,
+      "anchor": "center"
+    },
+    "fish/blue_sheet.png": {
+      "width": 237,
+      "height": 43,
+      "frame_width": 79,
+      "frame_height": 43,
+      "frame_count": 3,
+      "frame_order": [
+        "fish/blue_00.png",
+        "fish/blue_01.png",
+        "fish/blue_02.png"
+      ],
+      "anchor": "center"
+    },
+    "fish/red_00.png": {
+      "width": 79,
+      "height": 44,
+      "anchor": "center"
+    },
+    "fish/red_01.png": {
+      "width": 79,
+      "height": 44,
+      "anchor": "center"
+    },
+    "fish/red_02.png": {
+      "width": 79,
+      "height": 44,
+      "anchor": "center"
+    },
+    "fish/red_sheet.png": {
+      "width": 237,
+      "height": 44,
+      "frame_width": 79,
+      "frame_height": 44,
+      "frame_count": 3,
+      "frame_order": [
+        "fish/red_00.png",
+        "fish/red_01.png",
+        "fish/red_02.png"
+      ],
+      "anchor": "center"
+    },
+    "fish/yellow_00.png": {
+      "width": 79,
+      "height": 47,
+      "anchor": "center"
+    },
+    "fish/yellow_01.png": {
+      "width": 79,
+      "height": 47,
+      "anchor": "center"
+    },
+    "fish/yellow_02.png": {
+      "width": 79,
+      "height": 47,
+      "anchor": "center"
+    },
+    "fish/yellow_sheet.png": {
+      "width": 237,
+      "height": 47,
+      "frame_width": 79,
+      "frame_height": 47,
+      "frame_count": 3,
+      "frame_order": [
+        "fish/yellow_00.png",
+        "fish/yellow_01.png",
+        "fish/yellow_02.png"
+      ],
+      "anchor": "center"
+    },
+    "fish/flat_00.png": {
+      "width": 80,
+      "height": 44,
+      "anchor": "center"
+    },
+    "fish/flat_01.png": {
+      "width": 80,
+      "height": 44,
+      "anchor": "center"
+    },
+    "fish/flat_02.png": {
+      "width": 80,
+      "height": 44,
+      "anchor": "center"
+    },
+    "fish/flat_sheet.png": {
+      "width": 240,
+      "height": 44,
+      "frame_width": 80,
+      "frame_height": 44,
+      "frame_count": 3,
+      "frame_order": [
+        "fish/flat_00.png",
+        "fish/flat_01.png",
+        "fish/flat_02.png"
+      ],
+      "anchor": "center"
+    },
+    "fish/squid_00.png": {
+      "width": 75,
+      "height": 37,
+      "anchor": "center"
+    },
+    "fish/squid_01.png": {
+      "width": 75,
+      "height": 37,
+      "anchor": "center"
+    },
+    "fish/squid_02.png": {
+      "width": 75,
+      "height": 37,
+      "anchor": "center"
+    },
+    "fish/squid_sheet.png": {
+      "width": 225,
+      "height": 37,
+      "frame_width": 75,
+      "frame_height": 37,
+      "frame_count": 3,
+      "frame_order": [
+        "fish/squid_00.png",
+        "fish/squid_01.png",
+        "fish/squid_02.png"
+      ],
+      "anchor": "center"
+    },
+    "fish/shadow.png": {
+      "width": 79,
+      "height": 43,
+      "anchor": "center",
+      "description": "共通魚影、釣果抽選とは独立"
+    },
+    "gear/reel_00.png": {
+      "width": 43,
+      "height": 37,
+      "anchor": "center"
+    },
+    "gear/reel_01.png": {
+      "width": 43,
+      "height": 37,
+      "anchor": "center"
+    },
+    "gear/reel_02.png": {
+      "width": 43,
+      "height": 37,
+      "anchor": "center"
+    },
+    "gear/reel_03.png": {
+      "width": 43,
+      "height": 37,
+      "anchor": "center"
+    },
+    "gear/reel_sheet.png": {
+      "width": 172,
+      "height": 37,
+      "frame_width": 43,
+      "frame_height": 37,
+      "frame_count": 4,
+      "frame_order": [
+        "gear/reel_00.png",
+        "gear/reel_01.png",
+        "gear/reel_02.png",
+        "gear/reel_03.png"
+      ],
+      "anchor": "center"
+    },
+    "gear/rod.png": {
+      "width": 58,
+      "height": 51,
+      "anchor": "bottom-left"
+    },
+    "gear/bobber.png": {
+      "width": 20,
+      "height": 27,
+      "anchor": "center"
+    },
+    "effects/splash_00.png": {
+      "width": 66,
+      "height": 59,
+      "anchor": "bottom-center"
+    },
+    "effects/splash_01.png": {
+      "width": 66,
+      "height": 59,
+      "anchor": "bottom-center"
+    },
+    "effects/splash_02.png": {
+      "width": 66,
+      "height": 59,
+      "anchor": "bottom-center"
+    },
+    "effects/splash_03.png": {
+      "width": 66,
+      "height": 59,
+      "anchor": "bottom-center"
+    },
+    "effects/splash_sheet.png": {
+      "width": 264,
+      "height": 59,
+      "frame_width": 66,
+      "frame_height": 59,
+      "frame_count": 4,
+      "frame_order": [
+        "effects/splash_00.png",
+        "effects/splash_01.png",
+        "effects/splash_02.png",
+        "effects/splash_03.png"
+      ],
+      "anchor": "bottom-center"
+    },
+    "effects/ripple_00.png": {
+      "width": 68,
+      "height": 32,
+      "anchor": "center"
+    },
+    "effects/ripple_01.png": {
+      "width": 68,
+      "height": 32,
+      "anchor": "center"
+    },
+    "effects/ripple_02.png": {
+      "width": 68,
+      "height": 32,
+      "anchor": "center"
+    },
+    "effects/ripple_03.png": {
+      "width": 68,
+      "height": 32,
+      "anchor": "center"
+    },
+    "effects/ripple_sheet.png": {
+      "width": 272,
+      "height": 32,
+      "frame_width": 68,
+      "frame_height": 32,
+      "frame_count": 4,
+      "frame_order": [
+        "effects/ripple_00.png",
+        "effects/ripple_01.png",
+        "effects/ripple_02.png",
+        "effects/ripple_03.png"
+      ],
+      "anchor": "center"
+    },
+    "effects/bubbles_00.png": {
+      "width": 45,
+      "height": 57,
+      "anchor": "center"
+    },
+    "effects/bubbles_01.png": {
+      "width": 45,
+      "height": 57,
+      "anchor": "center"
+    },
+    "effects/bubbles_02.png": {
+      "width": 45,
+      "height": 57,
+      "anchor": "center"
+    },
+    "effects/bubbles_03.png": {
+      "width": 45,
+      "height": 57,
+      "anchor": "center"
+    },
+    "effects/bubbles_sheet.png": {
+      "width": 180,
+      "height": 57,
+      "frame_width": 45,
+      "frame_height": 57,
+      "frame_count": 4,
+      "frame_order": [
+        "effects/bubbles_00.png",
+        "effects/bubbles_01.png",
+        "effects/bubbles_02.png",
+        "effects/bubbles_03.png"
+      ],
+      "anchor": "center"
+    },
+    "water/wave_strip.png": {
+      "width": 377,
+      "height": 49,
+      "tile_seamless": false,
+      "description": "波の原画。ループはクロスフェードまたはマスクで継ぎ目を隠す"
+    }
+  }
+}

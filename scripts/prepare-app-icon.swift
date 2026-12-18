@@ -34,7 +34,7 @@ func render(_ size: Int, to url: URL) throws {
     guard let context = CGContext(data: nil, width: size, height: size, bitsPerComponent: 8,
         bytesPerRow: 0, space: CGColorSpace(name: CGColorSpace.sRGB)!,
         bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) else { fatalError("Bitmap allocation failed") }
-    context.interpolationQuality = .high
+    context.interpolationQuality = .none
     context.clear(CGRect(x: 0, y: 0, width: size, height: size))
     context.draw(image, in: CGRect(x: 0, y: 0, width: size, height: size))
     guard let scaled = context.makeImage(),

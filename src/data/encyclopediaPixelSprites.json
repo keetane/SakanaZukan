@@ -1,0 +1,2962 @@
+[
+  {
+    "fishId": "starfish",
+    "no": 1,
+    "localPath": "assets/encyclopedia2d_pixel/species/001_northern_pacific_sea_star.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      28,
+      90,
+      220,
+      174
+    ]
+  },
+  {
+    "fishId": "trachurus-japonicus",
+    "no": 2,
+    "localPath": "assets/encyclopedia2d_pixel/species/002_japanese_jack_mackerel.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      8,
+      135,
+      257,
+      129
+    ]
+  },
+  {
+    "fishId": "sardinops-melanostictus",
+    "no": 3,
+    "localPath": "assets/encyclopedia2d_pixel/species/003_japanese_sardine.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      4,
+      145,
+      251,
+      92
+    ]
+  },
+  {
+    "fishId": "engraulis-japonicus",
+    "no": 4,
+    "localPath": "assets/encyclopedia2d_pixel/species/004_japanese_anchovy.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      2,
+      155,
+      250,
+      79
+    ]
+  },
+  {
+    "fishId": "etrumeus-micropus",
+    "no": 5,
+    "localPath": "assets/encyclopedia2d_pixel/species/005_round_herring.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      130,
+      250,
+      117
+    ]
+  },
+  {
+    "fishId": "scomber-japonicus",
+    "no": 6,
+    "localPath": "assets/encyclopedia2d_pixel/species/006_chub_mackerel.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      4,
+      0,
+      260,
+      224
+    ]
+  },
+  {
+    "fishId": "scomber-australasicus",
+    "no": 7,
+    "localPath": "assets/encyclopedia2d_pixel/species/007_blue_mackerel.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      8,
+      95,
+      257,
+      127
+    ]
+  },
+  {
+    "fishId": "konosirus-punctatus",
+    "no": 8,
+    "localPath": "assets/encyclopedia2d_pixel/species/008_dotted_gizzard_shad.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      2,
+      83,
+      260,
+      145
+    ]
+  },
+  {
+    "fishId": "sardinella-zunasi",
+    "no": 9,
+    "localPath": "assets/encyclopedia2d_pixel/species/009_japanese_sardinella.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      99,
+      258,
+      111
+    ]
+  },
+  {
+    "fishId": "mugil-cephalus",
+    "no": 10,
+    "localPath": "assets/encyclopedia2d_pixel/species/010_flathead_grey_mullet.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      93,
+      261,
+      128
+    ]
+  },
+  {
+    "fishId": "chelon-haematocheilus",
+    "no": 11,
+    "localPath": "assets/encyclopedia2d_pixel/species/011_redlip_mullet.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      7,
+      52,
+      257,
+      131
+    ]
+  },
+  {
+    "fishId": "hyporhamphus-sajori",
+    "no": 12,
+    "localPath": "assets/encyclopedia2d_pixel/species/012_japanese_halfbeak.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      9,
+      88,
+      256,
+      60
+    ]
+  },
+  {
+    "fishId": "tylosurus-crocodilus",
+    "no": 13,
+    "localPath": "assets/encyclopedia2d_pixel/species/013_hound_needlefish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      71,
+      264,
+      88
+    ]
+  },
+  {
+    "fishId": "cheilopogon-agoo",
+    "no": 14,
+    "localPath": "assets/encyclopedia2d_pixel/species/014_japanese_flyingfish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      4,
+      21,
+      254,
+      176
+    ]
+  },
+  {
+    "fishId": "acanthogobius-flavimanus",
+    "no": 15,
+    "localPath": "assets/encyclopedia2d_pixel/species/015_yellowfin_goby.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      59,
+      261,
+      116
+    ]
+  },
+  {
+    "fishId": "sillago-japonica",
+    "no": 16,
+    "localPath": "assets/encyclopedia2d_pixel/species/016_japanese_whiting.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      7,
+      27,
+      257,
+      105
+    ]
+  },
+  {
+    "fishId": "suggrundus-meerdervoortii",
+    "no": 17,
+    "localPath": "assets/encyclopedia2d_pixel/species/017_big_eyed_flathead.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      14,
+      21,
+      248,
+      124
+    ]
+  },
+  {
+    "fishId": "platycephalus-indicus",
+    "no": 18,
+    "localPath": "assets/encyclopedia2d_pixel/species/018_bartail_flathead.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      23,
+      264,
+      122
+    ]
+  },
+  {
+    "fishId": "pennahia-argentata",
+    "no": 19,
+    "localPath": "assets/encyclopedia2d_pixel/species/019_silver_croaker.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      11,
+      254,
+      140
+    ]
+  },
+  {
+    "fishId": "nibea-mitsukurii",
+    "no": 20,
+    "localPath": "assets/encyclopedia2d_pixel/species/020_nibe_croaker.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      1,
+      260,
+      157
+    ]
+  },
+  {
+    "fishId": "acanthopagrus-schlegelii",
+    "no": 21,
+    "localPath": "assets/encyclopedia2d_pixel/species/021_blackhead_seabream.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      10,
+      78,
+      254,
+      185
+    ]
+  },
+  {
+    "fishId": "acanthopagrus-latus",
+    "no": 22,
+    "localPath": "assets/encyclopedia2d_pixel/species/022_yellowfin_seabream.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      7,
+      78,
+      254,
+      183
+    ]
+  },
+  {
+    "fishId": "rhabdosargus-sarba",
+    "no": 23,
+    "localPath": "assets/encyclopedia2d_pixel/species/023_goldlined_seabream.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      81,
+      255,
+      177
+    ]
+  },
+  {
+    "fishId": "pagrus-major",
+    "no": 24,
+    "localPath": "assets/encyclopedia2d_pixel/species/024_red_seabream.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      78,
+      265,
+      185
+    ]
+  },
+  {
+    "fishId": "evynnis-tumifrons",
+    "no": 25,
+    "localPath": "assets/encyclopedia2d_pixel/species/025_crimson_seabream.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      1,
+      83,
+      255,
+      177
+    ]
+  },
+  {
+    "fishId": "dentex-hypselosomus",
+    "no": 26,
+    "localPath": "assets/encyclopedia2d_pixel/species/026_yellowback_seabream.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      3,
+      69,
+      261,
+      174
+    ]
+  },
+  {
+    "fishId": "lateolabrax-japonicus",
+    "no": 27,
+    "localPath": "assets/encyclopedia2d_pixel/species/027_japanese_seabass.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      87,
+      265,
+      145
+    ]
+  },
+  {
+    "fishId": "lateolabrax-latus",
+    "no": 28,
+    "localPath": "assets/encyclopedia2d_pixel/species/028_blackfin_seabass.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      7,
+      82,
+      257,
+      159
+    ]
+  },
+  {
+    "fishId": "girella-punctata",
+    "no": 29,
+    "localPath": "assets/encyclopedia2d_pixel/species/029_largescale_blackfish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      70,
+      265,
+      176
+    ]
+  },
+  {
+    "fishId": "girella-leonina",
+    "no": 30,
+    "localPath": "assets/encyclopedia2d_pixel/species/030_smallscale_blackfish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      3,
+      71,
+      259,
+      178
+    ]
+  },
+  {
+    "fishId": "ditrema-temminckii",
+    "no": 31,
+    "localPath": "assets/encyclopedia2d_pixel/species/031_surfperch.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      49,
+      262,
+      174
+    ]
+  },
+  {
+    "fishId": "parapristipoma-trilineatum",
+    "no": 32,
+    "localPath": "assets/encyclopedia2d_pixel/species/032_chicken_grunt.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      52,
+      265,
+      163
+    ]
+  },
+  {
+    "fishId": "labracoglossa-argentiventris",
+    "no": 33,
+    "localPath": "assets/encyclopedia2d_pixel/species/033_yellowstriped_butterfish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      56,
+      264,
+      154
+    ]
+  },
+  {
+    "fishId": "rhyncopelates-oxyrhynchus",
+    "no": 34,
+    "localPath": "assets/encyclopedia2d_pixel/species/034_terapon_perch.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      42,
+      265,
+      174
+    ]
+  },
+  {
+    "fishId": "microcanthus-strigatus",
+    "no": 35,
+    "localPath": "assets/encyclopedia2d_pixel/species/035_stripey.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      10,
+      40,
+      252,
+      182
+    ]
+  },
+  {
+    "fishId": "oplegnathus-fasciatus",
+    "no": 36,
+    "localPath": "assets/encyclopedia2d_pixel/species/036_striped_beakfish.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      17,
+      264,
+      196
+    ]
+  },
+  {
+    "fishId": "oplegnathus-punctatus",
+    "no": 37,
+    "localPath": "assets/encyclopedia2d_pixel/species/037_spotted_knifejaw.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      14,
+      265,
+      197
+    ]
+  },
+  {
+    "fishId": "stephanolepis-cirrhifer",
+    "no": 38,
+    "localPath": "assets/encyclopedia2d_pixel/species/038_threadsail_filefish.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      14,
+      255,
+      194
+    ]
+  },
+  {
+    "fishId": "thamnaconus-modestus",
+    "no": 39,
+    "localPath": "assets/encyclopedia2d_pixel/species/039_black_scraper.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      18,
+      259,
+      185
+    ]
+  },
+  {
+    "fishId": "aluterus-monoceros",
+    "no": 40,
+    "localPath": "assets/encyclopedia2d_pixel/species/040_unicorn_filefish.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      34,
+      264,
+      159
+    ]
+  },
+  {
+    "fishId": "takifugu-alboplumbeus",
+    "no": 41,
+    "localPath": "assets/encyclopedia2d_pixel/species/041_grass_puffer.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      6,
+      100,
+      258,
+      137
+    ]
+  },
+  {
+    "fishId": "diodon-holocanthus",
+    "no": 42,
+    "localPath": "assets/encyclopedia2d_pixel/species/042_long_spined_porcupinefish.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      11,
+      60,
+      251,
+      204
+    ]
+  },
+  {
+    "fishId": "parajulis-poecilepterus",
+    "no": 43,
+    "localPath": "assets/encyclopedia2d_pixel/species/043_multicolorfin_rainbowfish.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      100,
+      264,
+      137
+    ]
+  },
+  {
+    "fishId": "halichoeres-tenuispinis",
+    "no": 44,
+    "localPath": "assets/encyclopedia2d_pixel/species/044_sundara_wrasse.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      1,
+      103,
+      264,
+      132
+    ]
+  },
+  {
+    "fishId": "thalassoma-cupido",
+    "no": 45,
+    "localPath": "assets/encyclopedia2d_pixel/species/045_surge_wrasse.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      2,
+      100,
+      262,
+      134
+    ]
+  },
+  {
+    "fishId": "semicossyphus-reticulatus",
+    "no": 46,
+    "localPath": "assets/encyclopedia2d_pixel/species/046_asian_sheepshead_wrasse.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      66,
+      264,
+      183
+    ]
+  },
+  {
+    "fishId": "pteragogus-aurigarius",
+    "no": 47,
+    "localPath": "assets/encyclopedia2d_pixel/species/047_cocktail_wrasse.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      8,
+      81,
+      255,
+      152
+    ]
+  },
+  {
+    "fishId": "siganus-fuscescens",
+    "no": 48,
+    "localPath": "assets/encyclopedia2d_pixel/species/048_mottled_spinefoot.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      61,
+      261,
+      177
+    ]
+  },
+  {
+    "fishId": "prionurus-scalprum",
+    "no": 49,
+    "localPath": "assets/encyclopedia2d_pixel/species/049_scalpel_sawtail.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      74,
+      264,
+      163
+    ]
+  },
+  {
+    "fishId": "goniistius-zonatus",
+    "no": 50,
+    "localPath": "assets/encyclopedia2d_pixel/species/050_spottedtail_morwong.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      61,
+      264,
+      184
+    ]
+  },
+  {
+    "fishId": "goniistius-zebra",
+    "no": 51,
+    "localPath": "assets/encyclopedia2d_pixel/species/051_redlip_morwong.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      2,
+      38,
+      262,
+      189
+    ]
+  },
+  {
+    "fishId": "sebastiscus-marmoratus",
+    "no": 52,
+    "localPath": "assets/encyclopedia2d_pixel/species/052_marbled_rockfish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      5,
+      49,
+      260,
+      167
+    ]
+  },
+  {
+    "fishId": "sebastes-schlegelii",
+    "no": 53,
+    "localPath": "assets/encyclopedia2d_pixel/species/053_black_rockfish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      1,
+      49,
+      263,
+      167
+    ]
+  },
+  {
+    "fishId": "sebastes-pachycephalus",
+    "no": 54,
+    "localPath": "assets/encyclopedia2d_pixel/species/054_spotbelly_rockfish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      55,
+      265,
+      161
+    ]
+  },
+  {
+    "fishId": "sebastes-cheni",
+    "no": 55,
+    "localPath": "assets/encyclopedia2d_pixel/species/055_white_rockfish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      56,
+      264,
+      160
+    ]
+  },
+  {
+    "fishId": "hexagrammos-otakii",
+    "no": 56,
+    "localPath": "assets/encyclopedia2d_pixel/species/056_fat_greenling.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      55,
+      264,
+      132
+    ]
+  },
+  {
+    "fishId": "hexagrammos-agrammus",
+    "no": 57,
+    "localPath": "assets/encyclopedia2d_pixel/species/057_spotty_bellied_greenling.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      1,
+      59,
+      264,
+      122
+    ]
+  },
+  {
+    "fishId": "epinephelus-akaara",
+    "no": 58,
+    "localPath": "assets/encyclopedia2d_pixel/species/058_red_spotted_grouper.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      45,
+      264,
+      151
+    ]
+  },
+  {
+    "fishId": "hyporthodus-septemfasciatus",
+    "no": 59,
+    "localPath": "assets/encyclopedia2d_pixel/species/059_sevenband_grouper.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      42,
+      263,
+      158
+    ]
+  },
+  {
+    "fishId": "epinephelus-bruneus",
+    "no": 60,
+    "localPath": "assets/encyclopedia2d_pixel/species/060_longtooth_grouper.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      33,
+      264,
+      173
+    ]
+  },
+  {
+    "fishId": "epinephelus-fasciatus",
+    "no": 61,
+    "localPath": "assets/encyclopedia2d_pixel/species/061_blacktip_grouper.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      6,
+      110,
+      258,
+      149
+    ]
+  },
+  {
+    "fishId": "epinephelus-areolatus",
+    "no": 62,
+    "localPath": "assets/encyclopedia2d_pixel/species/062_areolate_grouper.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      6,
+      113,
+      259,
+      145
+    ]
+  },
+  {
+    "fishId": "paralichthys-olivaceus",
+    "no": 63,
+    "localPath": "assets/encyclopedia2d_pixel/species/063_bastard_halibut.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      4,
+      100,
+      260,
+      164
+    ]
+  },
+  {
+    "fishId": "pseudopleuronectes-yokohamae",
+    "no": 64,
+    "localPath": "assets/encyclopedia2d_pixel/species/064_marbled_flounder.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      3,
+      102,
+      260,
+      162
+    ]
+  },
+  {
+    "fishId": "platichthys-bicoloratus",
+    "no": 65,
+    "localPath": "assets/encyclopedia2d_pixel/species/065_stone_flounder.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      102,
+      259,
+      162
+    ]
+  },
+  {
+    "fishId": "pseudopleuronectes-herzensteini",
+    "no": 66,
+    "localPath": "assets/encyclopedia2d_pixel/species/066_yellow_striped_flounder.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      9,
+      70,
+      255,
+      166
+    ]
+  },
+  {
+    "fishId": "chelidonichthys-spinosus",
+    "no": 67,
+    "localPath": "assets/encyclopedia2d_pixel/species/067_bluefin_searobin.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      10,
+      64,
+      255,
+      182
+    ]
+  },
+  {
+    "fishId": "lepidotrigla-microptera",
+    "no": 68,
+    "localPath": "assets/encyclopedia2d_pixel/species/068_red_gurnard.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      8,
+      79,
+      253,
+      153
+    ]
+  },
+  {
+    "fishId": "zeus-faber",
+    "no": 69,
+    "localPath": "assets/encyclopedia2d_pixel/species/069_john_dory.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      40,
+      249,
+      225
+    ]
+  },
+  {
+    "fishId": "seriola-quinqueradiata",
+    "no": 70,
+    "localPath": "assets/encyclopedia2d_pixel/species/070_japanese_amberjack.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      79,
+      262,
+      146
+    ]
+  },
+  {
+    "fishId": "seriola-lalandi",
+    "no": 71,
+    "localPath": "assets/encyclopedia2d_pixel/species/071_yellowtail_amberjack.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      48,
+      264,
+      148
+    ]
+  },
+  {
+    "fishId": "seriola-dumerili",
+    "no": 72,
+    "localPath": "assets/encyclopedia2d_pixel/species/072_greater_amberjack.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      46,
+      265,
+      153
+    ]
+  },
+  {
+    "fishId": "pseudocaranx-dentex",
+    "no": 73,
+    "localPath": "assets/encyclopedia2d_pixel/species/073_striped_jack.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      50,
+      261,
+      146
+    ]
+  },
+  {
+    "fishId": "caranx-ignobilis",
+    "no": 74,
+    "localPath": "assets/encyclopedia2d_pixel/species/074_giant_trevally.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      31,
+      259,
+      173
+    ]
+  },
+  {
+    "fishId": "katsuwonus-pelamis",
+    "no": 75,
+    "localPath": "assets/encyclopedia2d_pixel/species/075_skipjack_tuna.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      43,
+      264,
+      153
+    ]
+  },
+  {
+    "fishId": "euthynnus-affinis",
+    "no": 76,
+    "localPath": "assets/encyclopedia2d_pixel/species/076_kawakawa.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      15,
+      264,
+      144
+    ]
+  },
+  {
+    "fishId": "scomberomorus-niphonius",
+    "no": 77,
+    "localPath": "assets/encyclopedia2d_pixel/species/077_japanese_spanish_mackerel.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      29,
+      265,
+      107
+    ]
+  },
+  {
+    "fishId": "coryphaena-hippurus",
+    "no": 78,
+    "localPath": "assets/encyclopedia2d_pixel/species/078_common_dolphinfish.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      14,
+      264,
+      136
+    ]
+  },
+  {
+    "fishId": "trichiurus-japonicus",
+    "no": 79,
+    "localPath": "assets/encyclopedia2d_pixel/species/079_largehead_hairtail.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      24,
+      254,
+      132
+    ]
+  },
+  {
+    "fishId": "thunnus-orientalis",
+    "no": 80,
+    "localPath": "assets/encyclopedia2d_pixel/species/080_pacific_bluefin_tuna.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      5,
+      264,
+      162
+    ]
+  },
+  {
+    "fishId": "thunnus-albacares",
+    "no": 81,
+    "localPath": "assets/encyclopedia2d_pixel/species/081_yellowfin_tuna.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      18,
+      92,
+      246,
+      170
+    ]
+  },
+  {
+    "fishId": "thunnus-obesus",
+    "no": 82,
+    "localPath": "assets/encyclopedia2d_pixel/species/082_bigeye_tuna.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      96,
+      265,
+      167
+    ]
+  },
+  {
+    "fishId": "thunnus-alalunga",
+    "no": 83,
+    "localPath": "assets/encyclopedia2d_pixel/species/083_albacore.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      3,
+      109,
+      261,
+      142
+    ]
+  },
+  {
+    "fishId": "xiphias-gladius",
+    "no": 84,
+    "localPath": "assets/encyclopedia2d_pixel/species/084_swordfish.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      83,
+      265,
+      181
+    ]
+  },
+  {
+    "fishId": "beryx-splendens",
+    "no": 85,
+    "localPath": "assets/encyclopedia2d_pixel/species/085_splendid_alfonsino.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      92,
+      254,
+      172
+    ]
+  },
+  {
+    "fishId": "doederleinia-berycoides",
+    "no": 86,
+    "localPath": "assets/encyclopedia2d_pixel/species/086_blackthroat_seaperch.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      16,
+      64,
+      248,
+      168
+    ]
+  },
+  {
+    "fishId": "scombrops-boops",
+    "no": 87,
+    "localPath": "assets/encyclopedia2d_pixel/species/087_gnomefish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      61,
+      265,
+      171
+    ]
+  },
+  {
+    "fishId": "scombrops-gilberti",
+    "no": 88,
+    "localPath": "assets/encyclopedia2d_pixel/species/088_japanese_bluefish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      75,
+      264,
+      146
+    ]
+  },
+  {
+    "fishId": "polymixia-japonica",
+    "no": 89,
+    "localPath": "assets/encyclopedia2d_pixel/species/089_silvereye.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      67,
+      265,
+      165
+    ]
+  },
+  {
+    "fishId": "branchiostegus-japonicus",
+    "no": 90,
+    "localPath": "assets/encyclopedia2d_pixel/species/090_red_tilefish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      73,
+      258,
+      159
+    ]
+  },
+  {
+    "fishId": "nemipterus-virgatus",
+    "no": 91,
+    "localPath": "assets/encyclopedia2d_pixel/species/091_golden_threadfin_bream.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      10,
+      10,
+      254,
+      216
+    ]
+  },
+  {
+    "fishId": "gadus-macrocephalus",
+    "no": 92,
+    "localPath": "assets/encyclopedia2d_pixel/species/092_pacific_cod.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      34,
+      265,
+      165
+    ]
+  },
+  {
+    "fishId": "gadus-chalcogrammus",
+    "no": 93,
+    "localPath": "assets/encyclopedia2d_pixel/species/093_alaska_pollock.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      48,
+      261,
+      130
+    ]
+  },
+  {
+    "fishId": "pleurogrammus-azonus",
+    "no": 94,
+    "localPath": "assets/encyclopedia2d_pixel/species/094_okhotsk_atka_mackerel.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      49,
+      265,
+      216
+    ]
+  },
+  {
+    "fishId": "lophius-litulon",
+    "no": 95,
+    "localPath": "assets/encyclopedia2d_pixel/species/095_yellow_goosefish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      15,
+      258,
+      188
+    ]
+  },
+  {
+    "fishId": "sepioteuthis-lessoniana",
+    "no": 96,
+    "localPath": "assets/encyclopedia2d_pixel/species/096_bigfin_reef_squid.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      10,
+      0,
+      254,
+      219
+    ]
+  },
+  {
+    "fishId": "todarodes-pacificus",
+    "no": 97,
+    "localPath": "assets/encyclopedia2d_pixel/species/097_japanese_flying_squid.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      265,
+      223
+    ]
+  },
+  {
+    "fishId": "octopus-sinensis",
+    "no": 98,
+    "localPath": "assets/encyclopedia2d_pixel/species/098_common_octopus.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      264,
+      207
+    ]
+  },
+  {
+    "fishId": "panulirus-japonicus",
+    "no": 99,
+    "localPath": "assets/encyclopedia2d_pixel/species/099_japanese_spiny_lobster.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      265,
+      205
+    ]
+  },
+  {
+    "fishId": "chionoecetes-opilio",
+    "no": 100,
+    "localPath": "assets/encyclopedia2d_pixel/species/100_snow_crab.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      7,
+      261,
+      197
+    ]
+  },
+  {
+    "fishId": "balaenoptera-musculus",
+    "no": 101,
+    "localPath": "assets/encyclopedia2d_pixel/species/101_blue_whale.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      109,
+      138,
+      1039,
+      954
+    ],
+    "displayViewport": [
+      107,
+      136,
+      1043,
+      958
+    ],
+    "contentVersion": "6327ba552007"
+  },
+  {
+    "fishId": "balaenoptera-physalus",
+    "no": 102,
+    "localPath": "assets/encyclopedia2d_pixel/species/102_fin_whale.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      134,
+      152,
+      998,
+      919
+    ],
+    "displayViewport": [
+      132,
+      150,
+      1002,
+      923
+    ],
+    "contentVersion": "abdd08fd113e"
+  },
+  {
+    "fishId": "megaptera-novaeangliae",
+    "no": 103,
+    "localPath": "assets/encyclopedia2d_pixel/species/103_humpback_whale.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      125,
+      110,
+      1020,
+      999
+    ],
+    "displayViewport": [
+      123,
+      108,
+      1024,
+      1003
+    ],
+    "contentVersion": "8ea91a135077"
+  },
+  {
+    "fishId": "physeter-macrocephalus",
+    "no": 104,
+    "localPath": "assets/encyclopedia2d_pixel/species/104_sperm_whale.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      61,
+      113,
+      1134,
+      1034
+    ],
+    "displayViewport": [
+      59,
+      111,
+      1138,
+      1038
+    ],
+    "contentVersion": "a3574fd78ca5"
+  },
+  {
+    "fishId": "balaenoptera-acutorostrata",
+    "no": 105,
+    "localPath": "assets/encyclopedia2d_pixel/species/105_common_minke_whale.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      45,
+      100,
+      1163,
+      1028
+    ],
+    "displayViewport": [
+      43,
+      98,
+      1167,
+      1032
+    ],
+    "contentVersion": "3da0b44babf3"
+  },
+  {
+    "fishId": "orcinus-orca",
+    "no": 106,
+    "localPath": "assets/encyclopedia2d_pixel/species/106_orca.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      58,
+      70,
+      1157,
+      1125
+    ],
+    "displayViewport": [
+      56,
+      68,
+      1161,
+      1129
+    ],
+    "contentVersion": "ed888aa4f752"
+  },
+  {
+    "fishId": "tursiops-truncatus",
+    "no": 107,
+    "localPath": "assets/encyclopedia2d_pixel/species/107_common_bottlenose_dolphin.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      60,
+      105,
+      1147,
+      1066
+    ],
+    "displayViewport": [
+      58,
+      103,
+      1151,
+      1070
+    ],
+    "contentVersion": "48ed1c004318"
+  },
+  {
+    "fishId": "phocoenoides-dalli",
+    "no": 108,
+    "localPath": "assets/encyclopedia2d_pixel/species/108_dalls_porpoise.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      69,
+      114,
+      1134,
+      1056
+    ],
+    "displayViewport": [
+      67,
+      112,
+      1138,
+      1060
+    ],
+    "contentVersion": "dde6814a065b"
+  },
+  {
+    "fishId": "delphinapterus-leucas",
+    "no": 109,
+    "localPath": "assets/encyclopedia2d_pixel/species/109_beluga.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      62,
+      122,
+      1161,
+      1014
+    ],
+    "displayViewport": [
+      60,
+      120,
+      1165,
+      1018
+    ],
+    "contentVersion": "274ec5d59747"
+  },
+  {
+    "fishId": "eschrichtius-robustus",
+    "no": 110,
+    "localPath": "assets/encyclopedia2d_pixel/species/110_gray_whale.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      30,
+      115,
+      1177,
+      1019
+    ],
+    "displayViewport": [
+      28,
+      113,
+      1181,
+      1023
+    ],
+    "contentVersion": "703ab129e828"
+  },
+  {
+    "fishId": "carcharodon-carcharias",
+    "no": 111,
+    "localPath": "assets/encyclopedia2d_pixel/species/111_great_white_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "rhincodon-typus",
+    "no": 112,
+    "localPath": "assets/encyclopedia2d_pixel/species/112_whale_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "cetorhinus-maximus",
+    "no": 113,
+    "localPath": "assets/encyclopedia2d_pixel/species/113_basking_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "galeocerdo-cuvier",
+    "no": 114,
+    "localPath": "assets/encyclopedia2d_pixel/species/114_tiger_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "prionace-glauca",
+    "no": 115,
+    "localPath": "assets/encyclopedia2d_pixel/species/115_blue_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "isurus-oxyrinchus",
+    "no": 116,
+    "localPath": "assets/encyclopedia2d_pixel/species/116_shortfin_mako.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "sphyrna-lewini",
+    "no": 117,
+    "localPath": "assets/encyclopedia2d_pixel/species/117_scalloped_hammerhead.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      13,
+      265,
+      168
+    ]
+  },
+  {
+    "fishId": "alopias-vulpinus",
+    "no": 118,
+    "localPath": "assets/encyclopedia2d_pixel/species/118_common_thresher.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "mitsukurina-owstoni",
+    "no": 119,
+    "localPath": "assets/encyclopedia2d_pixel/species/119_goblin_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "chlamydoselachus-anguineus",
+    "no": 120,
+    "localPath": "assets/encyclopedia2d_pixel/species/120_frilled_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "somniosus-microcephalus",
+    "no": 121,
+    "localPath": "assets/encyclopedia2d_pixel/species/121_greenland_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "heterodontus-japonicus",
+    "no": 122,
+    "localPath": "assets/encyclopedia2d_pixel/species/122_japanese_bullhead_shark.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "mobula-alfredi",
+    "no": 123,
+    "localPath": "assets/encyclopedia2d_pixel/species/123_reef_manta_ray.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      89,
+      247,
+      175
+    ]
+  },
+  {
+    "fishId": "anguilla-japonica",
+    "no": 124,
+    "localPath": "assets/encyclopedia2d_pixel/species/124_japanese_eel.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      135,
+      265,
+      129
+    ]
+  },
+  {
+    "fishId": "salmo-salar",
+    "no": 125,
+    "localPath": "assets/encyclopedia2d_pixel/species/125_atlantic_salmon.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      143,
+      262,
+      118
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-keta",
+    "no": 126,
+    "localPath": "assets/encyclopedia2d_pixel/species/126_chum_salmon.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      3,
+      98,
+      261,
+      120
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-nerka",
+    "no": 127,
+    "localPath": "assets/encyclopedia2d_pixel/species/127_sockeye_salmon.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      1,
+      0,
+      264,
+      216
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-kisutch",
+    "no": 128,
+    "localPath": "assets/encyclopedia2d_pixel/species/128_coho_salmon.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      0,
+      264,
+      216
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-tshawytscha",
+    "no": 129,
+    "localPath": "assets/encyclopedia2d_pixel/species/129_chinook_salmon.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      88,
+      264,
+      127
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-gorbuscha",
+    "no": 130,
+    "localPath": "assets/encyclopedia2d_pixel/species/130_pink_salmon.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      95,
+      262,
+      121
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-masou",
+    "no": 131,
+    "localPath": "assets/encyclopedia2d_pixel/species/131_masu_salmon.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      5,
+      61,
+      259,
+      118
+    ]
+  },
+  {
+    "fishId": "oncorhynchus-mykiss",
+    "no": 132,
+    "localPath": "assets/encyclopedia2d_pixel/species/132_rainbow_trout.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      5,
+      60,
+      260,
+      121
+    ]
+  },
+  {
+    "fishId": "thunnus-thynnus",
+    "no": 133,
+    "localPath": "assets/encyclopedia2d_pixel/species/133_atlantic_bluefin_tuna.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      40,
+      264,
+      157
+    ]
+  },
+  {
+    "fishId": "thunnus-maccoyii",
+    "no": 134,
+    "localPath": "assets/encyclopedia2d_pixel/species/134_southern_bluefin_tuna.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      46,
+      263,
+      146
+    ]
+  },
+  {
+    "fishId": "thunnus-tonggol",
+    "no": 135,
+    "localPath": "assets/encyclopedia2d_pixel/species/135_longtail_tuna.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      38,
+      260,
+      156
+    ]
+  },
+  {
+    "fishId": "thunnus-atlanticus",
+    "no": 136,
+    "localPath": "assets/encyclopedia2d_pixel/species/136_blackfin_tuna.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      6,
+      4,
+      258,
+      151
+    ]
+  },
+  {
+    "fishId": "scomber-scombrus",
+    "no": 137,
+    "localPath": "assets/encyclopedia2d_pixel/species/137_atlantic_mackerel.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      1,
+      28,
+      264,
+      103
+    ]
+  },
+  {
+    "fishId": "clupea-pallasii",
+    "no": 138,
+    "localPath": "assets/encyclopedia2d_pixel/species/138_pacific_herring.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      20,
+      262,
+      109
+    ]
+  },
+  {
+    "fishId": "scomberomorus-commerson",
+    "no": 139,
+    "localPath": "assets/encyclopedia2d_pixel/species/139_narrow_barred_spanish_mackerel.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      24,
+      263,
+      104
+    ]
+  },
+  {
+    "fishId": "acanthocybium-solandri",
+    "no": 140,
+    "localPath": "assets/encyclopedia2d_pixel/species/140_wahoo.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      24,
+      262,
+      104
+    ]
+  },
+  {
+    "fishId": "trachurus-murphyi",
+    "no": 141,
+    "localPath": "assets/encyclopedia2d_pixel/species/141_chilean_jack_mackerel.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      111,
+      264,
+      125
+    ]
+  },
+  {
+    "fishId": "mallotus-villosus",
+    "no": 142,
+    "localPath": "assets/encyclopedia2d_pixel/species/142_capelin.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      10,
+      133,
+      252,
+      78
+    ]
+  },
+  {
+    "fishId": "hippoglossus-stenolepis",
+    "no": 143,
+    "localPath": "assets/encyclopedia2d_pixel/species/143_pacific_halibut.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      2,
+      90,
+      262,
+      166
+    ]
+  },
+  {
+    "fishId": "hippoglossus-hippoglossus",
+    "no": 144,
+    "localPath": "assets/encyclopedia2d_pixel/species/144_atlantic_halibut.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      89,
+      263,
+      167
+    ]
+  },
+  {
+    "fishId": "reinhardtius-hippoglossoides",
+    "no": 145,
+    "localPath": "assets/encyclopedia2d_pixel/species/145_greenland_halibut.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      103,
+      264,
+      142
+    ]
+  },
+  {
+    "fishId": "verasper-moseri",
+    "no": 146,
+    "localPath": "assets/encyclopedia2d_pixel/species/146_barfin_flounder.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      3,
+      49,
+      261,
+      178
+    ]
+  },
+  {
+    "fishId": "verasper-variegatus",
+    "no": 147,
+    "localPath": "assets/encyclopedia2d_pixel/species/147_spotted_halibut.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      53,
+      265,
+      173
+    ]
+  },
+  {
+    "fishId": "gadus-morhua",
+    "no": 148,
+    "localPath": "assets/encyclopedia2d_pixel/species/148_atlantic_cod.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      69,
+      264,
+      134
+    ]
+  },
+  {
+    "fishId": "dissostichus-eleginoides",
+    "no": 149,
+    "localPath": "assets/encyclopedia2d_pixel/species/149_patagonian_toothfish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      77,
+      265,
+      128
+    ]
+  },
+  {
+    "fishId": "anoplopoma-fimbria",
+    "no": 150,
+    "localPath": "assets/encyclopedia2d_pixel/species/150_sablefish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      77,
+      264,
+      119
+    ]
+  },
+  {
+    "fishId": "sebastolobus-macrochir",
+    "no": 151,
+    "localPath": "assets/encyclopedia2d_pixel/species/151_broadbanded_thornyhead.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      19,
+      264,
+      182
+    ]
+  },
+  {
+    "fishId": "lophius-piscatorius",
+    "no": 152,
+    "localPath": "assets/encyclopedia2d_pixel/species/152_angler.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      14,
+      14,
+      251,
+      186
+    ]
+  },
+  {
+    "fishId": "lophius-americanus",
+    "no": 153,
+    "localPath": "assets/encyclopedia2d_pixel/species/153_american_anglerfish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      7,
+      22,
+      257,
+      185
+    ]
+  },
+  {
+    "fishId": "regalecus-glesne",
+    "no": 154,
+    "localPath": "assets/encyclopedia2d_pixel/species/154_giant_oarfish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      0,
+      261,
+      216
+    ]
+  },
+  {
+    "fishId": "latimeria-chalumnae",
+    "no": 155,
+    "localPath": "assets/encyclopedia2d_pixel/species/155_west_indian_ocean_coelacanth.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      22,
+      264,
+      169
+    ]
+  },
+  {
+    "fishId": "anoplogaster-cornuta",
+    "no": 156,
+    "localPath": "assets/encyclopedia2d_pixel/species/156_common_fangtooth.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      5,
+      7,
+      259,
+      163
+    ]
+  },
+  {
+    "fishId": "melanocetus-johnsonii",
+    "no": 157,
+    "localPath": "assets/encyclopedia2d_pixel/species/157_humpback_anglerfish.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      14,
+      0,
+      249,
+      173
+    ]
+  },
+  {
+    "fishId": "chauliodus-sloani",
+    "no": 158,
+    "localPath": "assets/encyclopedia2d_pixel/species/158_sloanes_viperfish.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      264,
+      154
+    ]
+  },
+  {
+    "fishId": "hoplostethus-atlanticus",
+    "no": 159,
+    "localPath": "assets/encyclopedia2d_pixel/species/159_orange_roughy.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      256,
+      166
+    ]
+  },
+  {
+    "fishId": "bathynomus-giganteus",
+    "no": 160,
+    "localPath": "assets/encyclopedia2d_pixel/species/160_giant_isopod.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      13,
+      264,
+      144
+    ]
+  },
+  {
+    "fishId": "architeuthis-dux",
+    "no": 161,
+    "localPath": "assets/encyclopedia2d_pixel/species/161_giant_squid.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      5,
+      264,
+      259
+    ]
+  },
+  {
+    "fishId": "mesocentrotus-nudus",
+    "no": 162,
+    "localPath": "assets/encyclopedia2d_pixel/species/162_northern_sea_urchin.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      265,
+      264
+    ]
+  },
+  {
+    "fishId": "strongylocentrotus-intermedius",
+    "no": 163,
+    "localPath": "assets/encyclopedia2d_pixel/species/163_short_spined_sea_urchin.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      105,
+      264,
+      159
+    ]
+  },
+  {
+    "fishId": "hemicentrotus-pulcherrimus",
+    "no": 164,
+    "localPath": "assets/encyclopedia2d_pixel/species/164_japanese_short_spined_sea_urchin.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      21,
+      105,
+      226,
+      159
+    ]
+  },
+  {
+    "fishId": "heliocidaris-crassispina",
+    "no": 165,
+    "localPath": "assets/encyclopedia2d_pixel/species/165_purple_sea_urchin.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      56,
+      263,
+      208
+    ]
+  },
+  {
+    "fishId": "mizuhopecten-yessoensis",
+    "no": 166,
+    "localPath": "assets/encyclopedia2d_pixel/species/166_japanese_scallop.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      0,
+      264,
+      265
+    ]
+  },
+  {
+    "fishId": "conger-myriaster",
+    "no": 167,
+    "localPath": "assets/encyclopedia2d_pixel/species/167_whitespotted_conger.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      0,
+      265,
+      265
+    ]
+  },
+  {
+    "fishId": "saxidomus-purpurata",
+    "no": 168,
+    "localPath": "assets/encyclopedia2d_pixel/species/168_purple_clam.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      86,
+      263,
+      179
+    ]
+  },
+  {
+    "fishId": "pseudocardium-sachalinense",
+    "no": 169,
+    "localPath": "assets/encyclopedia2d_pixel/species/169_sakhalin_surf_clam.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      1,
+      78,
+      264,
+      187
+    ]
+  },
+  {
+    "fishId": "panopea-generosa",
+    "no": 170,
+    "localPath": "assets/encyclopedia2d_pixel/species/170_pacific_geoduck.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      0,
+      264,
+      265
+    ]
+  },
+  {
+    "fishId": "panopea-japonica",
+    "no": 171,
+    "localPath": "assets/encyclopedia2d_pixel/species/171_japanese_geoduck.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      0,
+      264,
+      251
+    ]
+  },
+  {
+    "fishId": "anadara-broughtonii",
+    "no": 172,
+    "localPath": "assets/encyclopedia2d_pixel/species/172_ark_shell.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      10,
+      38,
+      255,
+      211
+    ]
+  },
+  {
+    "fishId": "fulvia-mutica",
+    "no": 173,
+    "localPath": "assets/encyclopedia2d_pixel/species/173_japanese_cockle.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      16,
+      38,
+      245,
+      208
+    ]
+  },
+  {
+    "fishId": "mactra-chinensis",
+    "no": 174,
+    "localPath": "assets/encyclopedia2d_pixel/species/174_chinese_trough_shell.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      10,
+      53,
+      252,
+      182
+    ]
+  },
+  {
+    "fishId": "meretrix-lusoria",
+    "no": 175,
+    "localPath": "assets/encyclopedia2d_pixel/species/175_common_orient_clam.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      44,
+      255,
+      199
+    ]
+  },
+  {
+    "fishId": "ruditapes-philippinarum",
+    "no": 176,
+    "localPath": "assets/encyclopedia2d_pixel/species/176_manila_clam.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      7,
+      49,
+      243,
+      171
+    ]
+  },
+  {
+    "fishId": "haliotis-discus",
+    "no": 177,
+    "localPath": "assets/encyclopedia2d_pixel/species/177_disk_abalone.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      42,
+      265,
+      193
+    ]
+  },
+  {
+    "fishId": "haliotis-gigantea",
+    "no": 178,
+    "localPath": "assets/encyclopedia2d_pixel/species/178_giant_abalone.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      16,
+      264,
+      228
+    ]
+  },
+  {
+    "fishId": "turbo-sazae",
+    "no": 179,
+    "localPath": "assets/encyclopedia2d_pixel/species/179_japanese_turban_shell.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      13,
+      8,
+      252,
+      241
+    ]
+  },
+  {
+    "fishId": "neptunea-polycostata",
+    "no": 180,
+    "localPath": "assets/encyclopedia2d_pixel/species/180_ezo_neptune_whelk.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      11,
+      7,
+      240,
+      237
+    ]
+  },
+  {
+    "fishId": "pandalus-eous",
+    "no": 181,
+    "localPath": "assets/encyclopedia2d_pixel/species/181_alaskan_pink_shrimp.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      7,
+      64,
+      245,
+      200
+    ]
+  },
+  {
+    "fishId": "pandalus-hypsinotus",
+    "no": 182,
+    "localPath": "assets/encyclopedia2d_pixel/species/182_humpback_shrimp.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      2,
+      64,
+      241,
+      200
+    ]
+  },
+  {
+    "fishId": "pandalus-nipponensis",
+    "no": 183,
+    "localPath": "assets/encyclopedia2d_pixel/species/183_botan_shrimp.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      53,
+      264,
+      211
+    ]
+  },
+  {
+    "fishId": "marsupenaeus-japonicus",
+    "no": 184,
+    "localPath": "assets/encyclopedia2d_pixel/species/184_kuruma_prawn.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      58,
+      265,
+      206
+    ]
+  },
+  {
+    "fishId": "penaeus-monodon",
+    "no": 185,
+    "localPath": "assets/encyclopedia2d_pixel/species/185_giant_tiger_prawn.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      50,
+      256,
+      214
+    ]
+  },
+  {
+    "fishId": "penaeus-vannamei",
+    "no": 186,
+    "localPath": "assets/encyclopedia2d_pixel/species/186_whiteleg_shrimp.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      2,
+      59,
+      262,
+      175
+    ]
+  },
+  {
+    "fishId": "paralithodes-camtschaticus",
+    "no": 187,
+    "localPath": "assets/encyclopedia2d_pixel/species/187_red_king_crab.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      53,
+      262,
+      191
+    ]
+  },
+  {
+    "fishId": "erimacrus-isenbeckii",
+    "no": 188,
+    "localPath": "assets/encyclopedia2d_pixel/species/188_horsehair_crab.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      64,
+      254,
+      165
+    ]
+  },
+  {
+    "fishId": "chionoecetes-japonicus",
+    "no": 189,
+    "localPath": "assets/encyclopedia2d_pixel/species/189_red_snow_crab.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      65,
+      263,
+      168
+    ]
+  },
+  {
+    "fishId": "portunus-trituberculatus",
+    "no": 190,
+    "localPath": "assets/encyclopedia2d_pixel/species/190_japanese_blue_crab.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      64,
+      263,
+      175
+    ]
+  },
+  {
+    "fishId": "paralithodes-brevipes",
+    "no": 191,
+    "localPath": "assets/encyclopedia2d_pixel/species/191_hanasaki_crab.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      7,
+      26,
+      257,
+      187
+    ]
+  },
+  {
+    "fishId": "sepia-esculenta",
+    "no": 192,
+    "localPath": "assets/encyclopedia2d_pixel/species/192_golden_cuttlefish.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      42,
+      261,
+      171
+    ]
+  },
+  {
+    "fishId": "sepia-lycidas",
+    "no": 193,
+    "localPath": "assets/encyclopedia2d_pixel/species/193_kisslip_cuttlefish.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      44,
+      260,
+      173
+    ]
+  },
+  {
+    "fishId": "dosidicus-gigas",
+    "no": 194,
+    "localPath": "assets/encyclopedia2d_pixel/species/194_humboldt_squid.png",
+    "width": 265,
+    "height": 265,
+    "viewport": [
+      0,
+      0,
+      260,
+      242
+    ]
+  },
+  {
+    "fishId": "heterololigo-bleekeri",
+    "no": 195,
+    "localPath": "assets/encyclopedia2d_pixel/species/195_spear_squid.png",
+    "width": 264,
+    "height": 265,
+    "viewport": [
+      0,
+      7,
+      251,
+      222
+    ]
+  },
+  {
+    "fishId": "uroteuthis-edulis",
+    "no": 196,
+    "localPath": "assets/encyclopedia2d_pixel/species/196_swordtip_squid.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      3,
+      2,
+      261,
+      219
+    ]
+  },
+  {
+    "fishId": "enteroctopus-dofleini",
+    "no": 197,
+    "localPath": "assets/encyclopedia2d_pixel/species/197_giant_pacific_octopus.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      265,
+      228
+    ]
+  },
+  {
+    "fishId": "octopus-vulgaris",
+    "no": 198,
+    "localPath": "assets/encyclopedia2d_pixel/species/198_common_octopus.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      7,
+      264,
+      204
+    ]
+  },
+  {
+    "fishId": "apostichopus-japonicus",
+    "no": 199,
+    "localPath": "assets/encyclopedia2d_pixel/species/199_japanese_sea_cucumber.png",
+    "width": 265,
+    "height": 264,
+    "viewport": [
+      0,
+      37,
+      265,
+      164
+    ]
+  },
+  {
+    "fishId": "halocynthia-roretzi",
+    "no": 200,
+    "localPath": "assets/encyclopedia2d_pixel/species/200_sea_pineapple.png",
+    "width": 264,
+    "height": 264,
+    "viewport": [
+      0,
+      0,
+      237,
+      226
+    ]
+  },
+  {
+    "fishId": "otodus-megalodon",
+    "no": 201,
+    "localPath": "assets/encyclopedia2d_pixel/species/201_otodus_megalodon.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "dactylioceras-commune",
+    "no": 202,
+    "localPath": "assets/encyclopedia2d_pixel/species/202_dactylioceras_commune.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "clione-limacina",
+    "no": 203,
+    "localPath": "assets/encyclopedia2d_pixel/species/203_clione_limacina.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "aurelia-aurita",
+    "no": 204,
+    "localPath": "assets/encyclopedia2d_pixel/species/204_aurelia_aurita.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "chelonia-mydas",
+    "no": 205,
+    "localPath": "assets/encyclopedia2d_pixel/species/205_chelonia_mydas.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "mola-mola",
+    "no": 206,
+    "localPath": "assets/encyclopedia2d_pixel/species/206_mola_mola.png",
+    "width": 1254,
+    "height": 1254,
+    "viewport": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "generated": true,
+    "contentBounds": [
+      103,
+      12,
+      989,
+      1226
+    ],
+    "displayViewport": [
+      101,
+      10,
+      993,
+      1230
+    ],
+    "contentVersion": "bf07074253ad"
+  },
+  {
+    "fishId": "hypselodoris-festiva",
+    "no": 207,
+    "localPath": "assets/encyclopedia2d_pixel/species/207_hypselodoris_festiva.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "gymnothorax-kidako",
+    "no": 208,
+    "localPath": "assets/encyclopedia2d_pixel/species/208_gymnothorax_kidako.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "sphyraena-barracuda",
+    "no": 209,
+    "localPath": "assets/encyclopedia2d_pixel/species/209_sphyraena_barracuda.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "hapalochlaena-lunulata",
+    "no": 210,
+    "localPath": "assets/encyclopedia2d_pixel/species/210_hapalochlaena_lunulata.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "pseudocarcinus-gigas",
+    "no": 211,
+    "localPath": "assets/encyclopedia2d_pixel/species/211_pseudocarcinus_gigas.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "mytilus-galloprovincialis",
+    "no": 212,
+    "localPath": "assets/encyclopedia2d_pixel/species/212_mytilus_galloprovincialis.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "magallana-gigas",
+    "no": 213,
+    "localPath": "assets/encyclopedia2d_pixel/species/213_magallana_gigas.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  },
+  {
+    "fishId": "helicoprion-sp",
+    "no": 214,
+    "localPath": "assets/encyclopedia2d_pixel/species/214_helicoprion.png",
+    "width": 320,
+    "height": 320,
+    "viewport": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "generated": true
+  }
+]

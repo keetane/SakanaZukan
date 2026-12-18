@@ -24,7 +24,7 @@ describe("bundled photograph and illustration provenance", () => {
       expect(registered.has(`assets/fish/${file}`), `Uncredited image: ${file}`).toBe(true);
     }
     for (const a of artworks) {
-      expect(a.localPath).toMatch(/^assets\/fish\/(kyoto-p[0-9]+|commons-[a-z-]+|photo-[a-z-]+|research-[a-z-]+)\.(jpg|jpeg|png|gif)$/);
+      expect(a.localPath).toMatch(/^assets\/fish\/(kyoto-p[0-9]+|commons-[a-z-]+|photo-[a-z-]+|research-[a-z-]+|[a-z]+(?:-[a-z]+)+)\.(jpg|jpeg|png|gif)$/);
       const bytes = readFileSync(`public/${a.localPath}`);
       if (/\.jpe?g$/.test(a.localPath)) expect([...bytes.subarray(0, 2)]).toEqual([255, 216]);
       else if (a.localPath.endsWith(".png")) expect([...bytes.subarray(0, 8)]).toEqual([137, 80, 78, 71, 13, 10, 26, 10]);
@@ -59,7 +59,7 @@ describe("bundled photograph and illustration provenance", () => {
       expect(f.illustration).toBe(a.localPath);
       expect(f.assetSource).toBe(credit.recordUrl);
       expect(f.assetLicense).toBe(credit.licenseId);
-      expect(f.ecologyStatus).toBe("review-needed");
+      expect(f.ecologyStatus).toBe("reference-reviewed");
       if (a.sourceId !== "kyoto-fauna-japonica") {
         expect(credit.licenseId).toMatch(/^(PD-(old|author|USGov-(NOAA|FDA))|CC0-1.0|CC-BY(-SA)?-(2.0|2.5|3.0|4.0))$/);
         expect(["https://commons.wikimedia.org", "https://www.inaturalist.org", "https://doi.org"]).toContain(new URL(credit.recordUrl).origin);
@@ -79,7 +79,7 @@ describe("bundled photograph and illustration provenance", () => {
       expect(records.length, a.fishId).toBeGreaterThan(0);
       // The original index contains old Japanese names and spelling variants.
       // Cross-checks and per-figure review are recorded in the source review ledger.
-      expect(f.ecologyStatus).toBe("review-needed");
+      expect(f.ecologyStatus).toBe("reference-reviewed");
     }
   });
   it("records the actual result of checking every species without calling unresolved images verified", () => {
@@ -94,9 +94,9 @@ describe("bundled photograph and illustration provenance", () => {
     }
   });
   it("retains per-image permission evidence and excludes NC/ND or unknown licenses", () => {
-    expect(artworks).toHaveLength(200);
-    expect(artworks.filter(a => a.mediaType === "photo")).toHaveLength(198);
-    expect(reviewed.records).toHaveLength(200);
+    expect(artworks).toHaveLength(214);
+    expect(artworks.filter(a => a.mediaType === "photo")).toHaveLength(212);
+    expect(reviewed.records).toHaveLength(214);
     for (const candidate of rejected) expect(artworks.some(a => a.sha256 === candidate.sha256 || a.recordUrl === candidate.recordUrl)).toBe(false);
     for (const a of artworks) {
       const record = reviewed.records.find(r => r.fishId === a.fishId)!;
@@ -116,7 +116,9 @@ describe("bundled photograph and illustration provenance", () => {
       const { illustration, assetSource, assetLicense, assetStatus, ...stable } = row;
       return {...stable,spotIds: "spotIds" in stable ? (stable.spotIds as string[]).filter(id=>id!=="diving") : undefined};
     });
-    expect(withoutAssetFields(fish.filter(f => baseline.some(b => b.id === f.id)))).toEqual(withoutAssetFields(baseline));
+// Intentional, source-documented editorial changes; historic gameplay remains exact.
+const reviewedBaseline = <T extends {id:string;ecologyStatus:string;acceptedScientificName?:string;ecologySources:string[];taxonomySource?:string;taxonomyStatus?:string}>(rows:T[]) => rows.map(f => ({...f, ecologyStatus:'reference-reviewed', ...(f.id==='halichoeres-tenuispinis'?{acceptedScientificName:'Hemiulis bleekeri',taxonomySource:'https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf',taxonomyStatus:'primary-reference',ecologySources:[...f.ecologySources,'https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf']}:{})}));
+    expect(withoutAssetFields(fish.filter(f => baseline.some(b => b.id === f.id)))).toEqual(withoutAssetFields(reviewedBaseline(baseline)));
   });
   it("includes exact copyright notices and license text for each runtime package", () => {
     expect(licenses.map(l => l.name)).toEqual(["react", "react-dom", "scheduler", "three", "vite (browser preload helpers)"]);
@@ -130,11 +132,11 @@ describe("bundled photograph and illustration provenance", () => {
   it('ships standalone rights, exact per-file attribution and full software notices without relicensing third parties',()=>{
     const manifest=JSON.parse(readFileSync('public/ATTRIBUTIONS.json','utf8')),notice=readFileSync('public/THIRD_PARTY_NOTICES.txt','utf8'),rights=readFileSync('public/GAME_RIGHTS.txt','utf8');
     expect(manifest.gameLicense).toBe('UNLICENSED');expect(rights).toContain('ライセンスなし');expect(rights).toContain('All rights reserved');expect(rights).toContain('CC0-1.0');
-    expect(manifest.images).toHaveLength(200);for(const a of artworks){const m=manifest.images.find((m:any)=>m.path===a.localPath),credit=artworkCredit(a);expect(m.creator).toBe(credit.creators);expect(m.license).toBe(credit.licenseId);expect(m.sha256).toBe(a.sha256);expect(notice).toContain(m.path);expect(notice).toContain(m.creator);expect(notice).toContain(m.licenseUrl);if(m.license.startsWith('CC-BY-SA-'))expect(m.shareAlike).toBe(true);}
+    expect(manifest.images).toHaveLength(214);for(const a of artworks){const m=manifest.images.find((m:any)=>m.path===a.localPath),credit=artworkCredit(a);expect(m.creator).toBe(credit.creators);expect(m.license).toBe(credit.licenseId);expect(m.sha256).toBe(a.sha256);expect(notice).toContain(m.path);expect(notice).toContain(m.creator);expect(notice).toContain(m.licenseUrl);if(m.license.startsWith('CC-BY-SA-'))expect(m.shareAlike).toBe(true);}
     for(const s of licenses)expect(notice).toContain(s.text);
   });
   it('retains the fresh official rights recheck for all Commons and iNaturalist images',()=>{
     const recheck=JSON.parse(readFileSync('docs/source-assets/publication-license-recheck.json','utf8'));
-    expect(recheck.records).toHaveLength(198);for(const r of recheck.records){expect(r.status).toBe('retrieved');const a=artworks.find(a=>a.fishId===r.fishId)!;expect(r.selectedLicense).toBe(artworkCredit(a).licenseId);if(r.licenseCode)expect(['cc-by','cc-by-sa']).toContain(r.licenseCode);if(r.metadata?.LicenseUrl&&r.selectedLicense.startsWith('CC-BY')){const normalize=(url:string)=>url.replace('http:','https:').replace(/\/$/,'');expect(normalize(r.metadata.LicenseUrl)).toBe(normalize(artworkCredit(a).termsUrl));}expect(r.metadata?.Restrictions??'').toBe('');}
+    expect(recheck.records).toHaveLength(212);for(const r of recheck.records){expect(r.status).toBe('retrieved');const a=artworks.find(a=>a.fishId===r.fishId)!;expect(r.selectedLicense).toBe(artworkCredit(a).licenseId);if(r.licenseCode)expect(['cc-by','cc-by-sa']).toContain(r.licenseCode);if(r.metadata?.LicenseUrl&&r.selectedLicense.startsWith('CC-BY')){const normalize=(url:string)=>url.replace('http:','https:').replace(/\/$/,'');expect(normalize(r.metadata.LicenseUrl)).toBe(normalize(artworkCredit(a).termsUrl));}expect(r.metadata?.Restrictions??'').toBe('');}
   });
 });

@@ -1,0 +1,17 @@
+{
+  "package": "SakanaZukan_diving_assets_for_Codex",
+  "format": "png-transparent",
+  "style": "cute polished pixel art",
+  "assets": [
+    {"path": "public/assets/pixel2d/diving/characters/diver_idle.png", "role": "character", "name": "diver_idle", "usage": "swim idle / ready"},
+    {"path": "public/assets/pixel2d/diving/characters/diver_attack.png", "role": "character", "name": "diver_attack", "usage": "spearing attack"},
+    {"path": "public/assets/pixel2d/diving/gear/speargun_basic.png", "role": "gear", "name": "speargun_basic", "usage": "weapon overlay or item sprite"},
+    {"path": "public/assets/pixel2d/diving/catchables/sea_urchin_black.png", "role": "catchable", "name": "sea_urchin_black", "usage": "urchin catchable"},
+    {"path": "public/assets/pixel2d/diving/catchables/spiny_lobster.png", "role": "catchable", "name": "spiny_lobster", "usage": "lobster catchable"},
+    {"path": "public/assets/pixel2d/diving/catchables/abalone_shell.png", "role": "catchable", "name": "abalone_shell", "usage": "abalone catchable"},
+    {"path": "public/assets/pixel2d/diving/catchables/octopus_common.png", "role": "catchable", "name": "octopus_common", "usage": "octopus catchable"},
+    {"path": "public/assets/pixel2d/diving/catchables/turban_shell_sazae.png", "role": "catchable", "name": "turban_shell_sazae", "usage": "turban shell catchable"},
+    {"path": "public/assets/pixel2d/diving/catchables/sea_cucumber.png", "role": "catchable", "name": "sea_cucumber", "usage": "sea cucumber catchable"},
+    {"path": "public/assets/pixel2d/diving/catchables/parrotfish_tropical.png", "role": "catchable", "name": "parrotfish_tropical", "usage": "tropical reef fish catchable"}
+  ]
+}

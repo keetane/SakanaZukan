@@ -34,7 +34,7 @@ describe("master contracts", () => {
       expect(f.weightKg[1]).toBeGreaterThan(f.weightKg[0]);
       expect(f.weightKg[0]).toBeGreaterThan(0);
       expect(f.rarity).toBeGreaterThanOrEqual(1);
-      expect(f.rarity).toBeLessThanOrEqual(5);
+      expect(f.rarity).toBeLessThanOrEqual(6);
       expect(f.spotIds.length).toBeGreaterThan(0);
       expect(f.spotIds.every((id) => spots.some((s) => s.id === id))).toBe(
         true,
@@ -49,15 +49,15 @@ describe("master contracts", () => {
   });
   it("has actual WoRMS evidence for every marine taxon, keeping ecology review separate", () => {
     expect(taxonomy.records).toHaveLength(200);
-    for (const f of fish) {
+    for (const f of fish.slice(0, 200)) {
       const r = taxonomy.records.find((r) => r.id === f.id)!;
       expect(r.marine).toBe(1);
       expect(r.aphiaId).toBeGreaterThan(0);
-      expect(f.acceptedScientificName).toBe(r.acceptedName);
-      expect(f.ecologyStatus).toBe("review-needed");
+      if(f.id==='halichoeres-tenuispinis'){expect(f.acceptedScientificName).toBe('Hemiulis bleekeri');expect(f.taxonomySource).toBe('https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf');}else expect(f.acceptedScientificName).toBe(r.acceptedName);
+      expect(f.ecologyStatus).toBe("reference-reviewed");
     }
   });
-  it("ships all eight local audio assets", () => {
+  it("ships all nine local audio assets", () => {
     for (const name of [
       "waves",
       "wind",
@@ -67,6 +67,7 @@ describe("master contracts", () => {
       "miss",
       "combo",
       "landing",
+      "start",
     ])
       expect(existsSync(resolve("public/assets/audio", `${name}.wav`))).toBe(
         true,

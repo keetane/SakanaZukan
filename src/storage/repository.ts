@@ -80,6 +80,7 @@ function session(v: unknown): v is PlaySession {
     !num(v.accuracy, 0, 100) ||
     !num(v.cpm) ||
     !num(v.normalizedScore) ||
+    (v.comboUnit !== undefined && v.comboUnit !== "character" && v.comboUnit !== "question") ||
     !keyStats(v.keyStats)
   )
     return false;

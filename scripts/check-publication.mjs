@@ -4,7 +4,7 @@ import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 const root='dist',manifest=JSON.parse(readFileSync(join(root,'ATTRIBUTIONS.json'),'utf8'));
 const walk=dir=>readdirSync(dir).flatMap(name=>{const p=join(dir,name);return statSync(p).isDirectory()?walk(p):[p.replace(/^dist\//,'')];});
-const files=walk(root),assets=[...manifest.images,...manifest.environment,...manifest.originalAssets,...(manifest.userProvidedAssets??[])];
+const files=walk(root),assets=[...manifest.images,...manifest.environment,...manifest.originalAssets,...(manifest.userProvidedAssets??[]),...(manifest.providedPixelAssets??[]),...(manifest.encyclopediaPixelAssets??[]),...(manifest.encyclopediaPixelSheets??[])];
 const supplied=['assets/icons/fishing.png','assets/icons/fishing-favicon.png','assets/icons/fishing-touch.png','assets/icons/Fishing.icns'];
 if(JSON.stringify(manifest.userProvidedAssets?.map(a=>a.path))!==JSON.stringify(supplied)||manifest.userProvidedAssets.some(a=>a.license!=='UNLICENSED'||!a.source||!a.sourceSha256||!a.rights))throw Error('Provided icon rights missing or unexpectedly relicensed');
 const expected=new Set(assets.map(f=>f.path));

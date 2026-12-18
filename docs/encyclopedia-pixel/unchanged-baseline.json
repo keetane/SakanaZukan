@@ -1,0 +1,10 @@
+{
+  "src/data/fish.json": "6723e42c7b2845a092267e743d6720fa11ee75e4e014cb90471a73e36382ac51",
+  "src/data/diving.json": "7e2c4a99a77f7ebb9753a11d3b5b4fe59f402d0f74df3ddde3d50af238f009e2",
+  "src/data/scoring.json": "550d12a9379180b1951ab6eeb3f5bbc2ee3a306375a4bbc2b93c8633363e322b",
+  "src/features/fishing/game.ts": "42ff8f4b01122aed2a4ffb061132fb540a3798854162b486f1f51d1f4d18c141",
+  "src/features/fishing/catch.ts": "0ed36a951fcfc95023a9d525fc922c61f14f5e6d036a7e16ce905999290b382b",
+  "src/features/fishing/score.ts": "abb2e413b6deb7474a8991bce5db92d99aa06e038e65047086928c2d3124914d",
+  "src/storage/repository.ts": "29dabb2e864d0d6632a73f8b065d63ed28ecabb1005bef33defa9418d79c3bb1",
+  "src/types/index.ts": "5ac71cc98a49a10e7d2dc6d0d15695a67a8190121df596e49fd38360be050e3b"
+}

@@ -1,0 +1,287 @@
+{
+  "checkedAt": "2026-12-13",
+  "scope": "Readopt 11 previously generated angled sharks; create angled Helicoprion; minimize display padding for these and the existing angled megalodon. Cetaceans and other creatures retain their existing display settings.",
+  "display": "Two source pixels beyond complete non-transparent bounds; rectangular display viewport; no animal pixels cropped.",
+  "files": [
+    {
+      "no": 111,
+      "fishId": "carcharodon-carcharias",
+      "filename": "111_great_white_shark.png",
+      "sha256": "f073ec96c0afc6d47e63d11d205459aa1ab4ac4c0582dd6d953bfb49462ccc8f",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        47,
+        57,
+        223,
+        204
+      ],
+      "displayViewport": [
+        45,
+        55,
+        227,
+        208
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ホホジロザメ / Great white shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Great white shark, powerfully thick gray back, white underside, broad conical snout, triangular dorsal fin and crescent VERTICAL caudal fin. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 112,
+      "fishId": "rhincodon-typus",
+      "filename": "112_whale_shark.png",
+      "sha256": "29d7d2dc79687fecaebefe1121769ffb0de8c969c636eccd2a7f9da85f167a9e",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        52,
+        44,
+        218,
+        216
+      ],
+      "displayViewport": [
+        50,
+        42,
+        222,
+        220
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ジンベエザメ / Whale shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Whale shark, massive broad flat head with wide mouth, thick blue-gray body covered with pale white spots and stripes, broad pectorals, VERTICAL caudal fin. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 113,
+      "fishId": "cetorhinus-maximus",
+      "filename": "113_basking_shark.png",
+      "sha256": "2e257e7c6707de767ad3023e93c5dd9d33ff4f42649e1789ec8b9b32d01c5971",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        52,
+        55,
+        218,
+        220
+      ],
+      "displayViewport": [
+        50,
+        53,
+        222,
+        224
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ウバザメ / Basking shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Basking shark, enormous thick gray-brown body, very large slightly open filter-feeding mouth, huge gill slits, tall dorsal, VERTICAL caudal fin. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 114,
+      "fishId": "galeocerdo-cuvier",
+      "filename": "114_tiger_shark.png",
+      "sha256": "f4120c87ced4d8a8601a2a81d963fe01531d95239a6936472557db8abcea61db",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        59,
+        47,
+        205,
+        206
+      ],
+      "displayViewport": [
+        57,
+        45,
+        209,
+        210
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: イタチザメ / Tiger shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Tiger shark, bulky broad-headed gray shark with darker vertical tiger bars, white belly, VERTICAL caudal fin. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 115,
+      "fishId": "prionace-glauca",
+      "filename": "115_blue_shark.png",
+      "sha256": "c72ecadcbb58175823cce2f34247e7eb081053abd56882fcdb647896e4ecf5c7",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        47,
+        57,
+        223,
+        217
+      ],
+      "displayViewport": [
+        45,
+        55,
+        227,
+        221
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ヨシキリザメ / Blue shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Blue shark, blue upper body and white underside, pointed snout, very long slender pectoral fins, VERTICAL caudal fin; retain natural streamlined proportions while showing substantial body depth. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 116,
+      "fishId": "isurus-oxyrinchus",
+      "filename": "116_shortfin_mako.png",
+      "sha256": "e3ead27de674e488b1c706b281964cc17987f5798e478ba54919a709de07aac4",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        40,
+        43,
+        235,
+        227
+      ],
+      "displayViewport": [
+        38,
+        41,
+        239,
+        231
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: アオザメ / Shortfin mako. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Shortfin mako, muscular deep blue back and white belly, conical pointed snout, short pointed pectoral fins, crescent VERTICAL tail. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 118,
+      "fishId": "alopias-vulpinus",
+      "filename": "118_common_thresher.png",
+      "sha256": "05813c6f183fadbcbe7baba33aea2555d25be0f71973b6d583bacf63fc99eaab",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        45,
+        56,
+        227,
+        206
+      ],
+      "displayViewport": [
+        43,
+        54,
+        231,
+        210
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: オナガザメ（マオナガ） / Common thresher. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Common thresher shark, sturdy gray body, pale belly, extraordinarily elongated upper caudal lobe gently curving upward so ENTIRE tail tip fits. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 119,
+      "fishId": "mitsukurina-owstoni",
+      "filename": "119_goblin_shark.png",
+      "sha256": "69e71ae00cb437710761782319f069f06db0e0e8610d360005a807c8657a4820",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        48,
+        62,
+        219,
+        198
+      ],
+      "displayViewport": [
+        46,
+        60,
+        223,
+        202
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ミツクリザメ / Goblin shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Goblin shark, pink-gray thick body, long flattened blade-like snout, subtle protruding jaws, small dorsal fins and long VERTICAL caudal fin. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 120,
+      "fishId": "chlamydoselachus-anguineus",
+      "filename": "120_frilled_shark.png",
+      "sha256": "8a97f633a88102a1089ddccf4ad1ca722411061b072a6549ef13a257e726977f",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        44,
+        44,
+        226,
+        214
+      ],
+      "displayViewport": [
+        42,
+        42,
+        230,
+        218
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ラブカ / Frilled shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Frilled shark, long eel-like dark brown body, blunt head, distinctive six frilled gill slits, small rear-set fins, gently curved body and full tapering tail; preserve naturally slender species anatomy. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 121,
+      "fishId": "somniosus-microcephalus",
+      "filename": "121_greenland_shark.png",
+      "sha256": "7e0db819f5cf4c278f2ac06a2e5e09ca35824aa8c6ff7ae36d346ff973c8a0a1",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        40,
+        53,
+        231,
+        214
+      ],
+      "displayViewport": [
+        38,
+        51,
+        235,
+        218
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ニシオンデンザメ / Greenland shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Greenland shark, very thick cylindrical mottled brown-gray body, small blunt head, small dorsal fins and VERTICAL tail, naturally heavy proportions. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 122,
+      "fishId": "heterodontus-japonicus",
+      "filename": "122_japanese_bullhead_shark.png",
+      "sha256": "49960493f0e5162b5402606e14fb5b80d055fa4043c937e84e24830eed45ba6d",
+      "mode": "readopted existing three-quarter sprite",
+      "contentBounds": [
+        51,
+        59,
+        219,
+        217
+      ],
+      "displayViewport": [
+        49,
+        57,
+        223,
+        221
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: single transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: ネコザメ / Japanese bullhead shark. Image 2 is COMPOSITION REFERENCE ONLY: hammerhead shark, use its diagonally receding elevated three-quarter viewpoint; never transfer its head shape or anatomy. Redraw Image 1 in that viewpoint. Japanese bullhead shark, stout brown body with dark bands, blunt head, small mouth, two prominent dorsal fins, broad paired pectorals and VERTICAL tail. Camera: elevated FRONT THREE-QUARTER view about 35 degrees above, strongly foreshortened perspective, broad head nearest camera at lower left, substantial deep torso spanning center, tail receding to upper right, both pectoral flippers/fins visibly spread. Clearly show dorsal surface AND side, body width and rounded volume. Make the animal look impressively LARGE and substantial, with the main torso a large visual mass rather than a thin horizontal strip. Match the existing detailed crisp 2D square-pixel retro style, natural species coloration and markings. Square canvas: whole single animal fills roughly 85–90% of width and height, with comfortable transparent space on every side. Every snout, fin, fluke and tail tip stays safely inside the frame. Opaque animal interior, hard clean pixel silhouette and actual alpha transparency outside. No scenery, haze, glow, shadow, check pattern, text, border, detached fragments or other animals. Do not merely rotate the side-view sprite; redraw anatomically correct depth and perspective. Never crop; output one independent animal PNG."
+    },
+    {
+      "no": 201,
+      "fishId": "otodus-megalodon",
+      "filename": "201_otodus_megalodon.png",
+      "sha256": "cbb63934943f2520b514c622333a2822e4daef89c6063cd909b87097b3f21685",
+      "mode": "existing three-quarter sprite, tighter display only",
+      "contentBounds": [
+        52,
+        56,
+        218,
+        217
+      ],
+      "displayViewport": [
+        50,
+        54,
+        222,
+        221
+      ],
+      "displayPadding": 2,
+      "generationPrompt": null
+    },
+    {
+      "no": 214,
+      "fishId": "helicoprion-sp",
+      "filename": "214_helicoprion.png",
+      "sha256": "7ee7969298658d6e871eea832c7716ae7dfe954d12fe6b2680a46d6847dbd322",
+      "mode": "new three-quarter reconstruction",
+      "contentBounds": [
+        6,
+        7,
+        307,
+        302
+      ],
+      "displayViewport": [
+        4,
+        5,
+        311,
+        306
+      ],
+      "displayPadding": 2,
+      "generationPrompt": "Use case: precise-object-edit. Asset type: one transparent pixel-art marine encyclopedia sprite. Image 1 is the EDIT TARGET: the existing Helicoprion reconstruction. Image 2 is CAMERA/COMPOSITION REFERENCE ONLY: the previously generated front-three-quarter great white shark. Preserve the target's Helicoprion identity, blue-gray dorsal coloration, pale belly, distinctive single spiral tooth whorl integrated INSIDE the lower jaw, and crisp square-pixel game-art style. Redraw the entire animal from an elevated FRONT THREE-QUARTER viewpoint, camera roughly 35 degrees above. Broad snout and head nearest the camera at lower left, deep substantial torso in the center, tail receding toward upper right. Show dorsal surface AND the near side, visible body width, two spread pectoral fins, full vertical heterocercal tail and all fin tips. Strong perspective depth and foreshortening as in Image 2; do not simply rotate the side-profile image. The body should look large and imposing and fill most of both canvas dimensions. A slightly open mouth reveals the characteristic coiled tooth row within the lower-jaw oral cavity; preserve this defining feature. Do not copy the great white's ordinary tooth rows. No giant exposed circular saw hanging outside/below the chin, no spiral on the snout or upper jaw, no detached tooth object. Full single animal on a square canvas with only a small SAFE transparent outer margin, about 3 percent on every side; absolutely no cropped snout, fins or tail. Actual alpha transparency outside, opaque animal inside, no background, scenery, shadow, halo, checkerboard drawn into pixels, text, number, border or second animal. Crisp detailed pixel clusters, not smooth 3D rendering. Body form and coloration remain an educational reconstruction."
+    }
+  ],
+  "safetyScope": {
+    "01-05": "No keys or paid app API; existing image assets and one authorized built-in image edit.",
+    "06-07": "Local image changes only; no publishing or permissions changes. Existing photo licenses retained.",
+    "08-14": "No auth, DB, passwords, admin, login or SQL changes.",
+    "15-18": "Fixed local asset paths; current files backed up and guarded by hashes. Images treated as data. No external logging.",
+    "19-20": "User authorized replacements. Only the requested Helicoprion and shark composition references and art prompt sent to built-in image generation; no code, secrets or play records sent."
+  }
+}

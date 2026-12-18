@@ -18,7 +18,7 @@ import spots from "../../src/data/fishingSpots.json";
 import type { LevelId, SpotId, Rank, Score } from "../../src/types";
 const scored = (count: number) =>
   Array.from({ length: count }).reduce<Score>(
-    (s) => scoreKey(s, true),
+    (s) => scoreKey(s, true, true),
     initialScore(),
   );
 describe("ordered scoring", () => {
@@ -70,10 +70,10 @@ describe("ordered scoring", () => {
   });
 });
 describe("fish master and selection", () => {
-  it("has exactly 200 stable unique marine creatures", () => {
-    expect(fish).toHaveLength(200);
-    expect(new Set(fish.map((f) => f.id)).size).toBe(200);
-    expect(new Set(fish.map((f) => f.scientificName)).size).toBe(200);
+  it("has exactly 214 stable unique marine creatures", () => {
+    expect(fish).toHaveLength(214);
+    expect(new Set(fish.map((f) => f.id)).size).toBe(214);
+    expect(new Set(fish.map((f) => f.scientificName)).size).toBe(214);
   });
   it("has an R1 candidate in every spot", () => {
     for (const s of spots)
@@ -186,7 +186,7 @@ describe("game lifecycle and clock", () => {
     expect(game.abort()).toBe(true);
     expect(game.session).toBeNull();
   });
-  it("carries combo across questions and counts partial progress", () => {
+  it("counts single-character JP1 questions as completed questions", () => {
     let now = 0;
     const game = new FishingGame(
       { spotId: "pier", levelId: "JP1", mode: "normal", durationSeconds: 30 },

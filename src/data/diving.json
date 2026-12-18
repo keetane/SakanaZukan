@@ -23,9 +23,28 @@
     "sebastiscus-marmoratus",
     "epinephelus-akaara",
     "stephanolepis-cirrhifer",
-    "octopus-sinensis"
+    "octopus-sinensis",
+    "clione-limacina",
+    "aurelia-aurita",
+    "chelonia-mydas",
+    "mola-mola",
+    "hypselodoris-festiva",
+    "gymnothorax-kidako",
+    "sphyraena-barracuda",
+    "hapalochlaena-lunulata",
+    "mytilus-galloprovincialis",
+    "magallana-gigas"
   ],
+  "encounters": {
+    "avoidConsecutiveSpecies": true,
+    "avoidConsecutiveAppearance": true
+  },
   "cameraHeight": 1.5,
   "maxDepth": 35,
-  "gripView": { "raise": 0.2, "depth": 0.94, "x": 0.59, "screenFraction": 0.72 }
+  "gripView": {
+    "raise": 0.2,
+    "depth": 0.94,
+    "x": 0.59,
+    "screenFraction": 0.72
+  }
 }

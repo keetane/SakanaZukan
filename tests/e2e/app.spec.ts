@@ -2,6 +2,8 @@ import { test, expect, chromium, type Page } from "@playwright/test";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { readFileSync } from "node:fs";
+const fishData = JSON.parse(readFileSync('src/data/fish.json', 'utf8'));
 const KEY = "typing-fishing.save";
 async function createProfile(page: Page, name = "うみまる") {
   await page.goto("./");
@@ -80,6 +82,7 @@ test("profile → cast → full practice → result → collection, no external 
   await expect(page.getByText("このブラウザに保存しました")).toBeVisible();
   expect(await sessions(page)).toBe(1);
   await page.getByRole("button", { name: "図鑑を見る" }).click();
+  await page.getByRole('combobox', { name: '捕獲状況', exact: true }).selectOption('caught');
   await expect(page.getByRole("button", { name: /の詳細/ })).toHaveCount(1);
   await page.getByRole("button", { name: /の詳細/ }).click();
   await expect(page.getByRole("dialog")).toContainText("自己最大");
@@ -136,7 +139,8 @@ test("pause excludes time, ignored keys, abort never stores a run", async ({
   await page.clock.fastForward(70000);
   expect(await page.getByTestId("remaining-time").innerText()).toBe(remaining);
   await page.getByRole("button", { name: "つづける" }).click();
-  await page.clock.runFor(1000);
+  // Include the next RAF after the one-second boundary before reading the HUD.
+  await page.clock.runFor(1100);
   expect(Number(await page.getByTestId("remaining-time").innerText())).toBe(
     Number(remaining) - 1,
   );
@@ -201,7 +205,9 @@ test("high speed English spaces/punctuation keep every key, paste and IME do not
   );
   expect(saved.correct).toBe(count);
   expect(saved.incorrect).toBe(0);
-  expect(saved.maxCombo).toBe(count);
+  expect(saved.maxCombo).toBe(10);
+  expect(saved.comboUnit).toBe("question");
+  expect(saved.points).toBe(count + 5);
 });
 test("profile settings, history, collection stay independent; deletions require confirmation", async ({
   page,
@@ -412,12 +418,12 @@ test("tablet gameplay, guide toggle, US layout and independent sound controls", 
   await page.screenshot({ path: "test-results/game-768.png", fullPage: true });
   expect(await sessions(page)).toBe(0);
 });
-test("reduced motion disables moving scenery", async ({ page }) => {
+test("reduced motion keeps supplied title artwork static", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("./");
   expect(
     await page
-      .locator(".water-texture")
+      .locator(".title-art")
       .evaluate((el) => getComputedStyle(el).animationName),
   ).toBe("none");
 });
@@ -439,7 +445,9 @@ for (const width of [1365, 1024, 768, 390])
     await page.keyboard.type("そら");
     await page.getByRole("button", { name: "この船長ではじめる" }).click();
     await page.getByRole("button", { name: "魚図鑑", exact: true }).click();
-    await expect(page.locator(".fish-card")).toHaveCount(200);
+    await expect(page.locator(".fish-card")).toHaveCount(fishData.length);await expect(page.getByTestId("pixel-fish-artwork")).toHaveCount(0);
+    await page.getByRole("combobox", {name:"捕獲状況",exact:true}).selectOption("unknown");
+    await expect(page.locator(".fish-card")).toHaveCount(fishData.length);
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= window.innerWidth,

@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-13",
+  "scope": "Two coastal bivalves added to existing 211 entries. Original IDs, catches and old species data preserved. New game sizes are estimates; reference size values use individual primary sources.",
+  "species": [
+    {
+      "no": 212,
+      "fishId": "mytilus-galloprovincialis",
+      "filename": "212_mytilus_galloprovincialis.png",
+      "sha256": "db5edbf307b1b29f4ac939e037d660f5d5e10b779822a427e121015f0c205226",
+      "margins": [
+        52,
+        65,
+        48,
+        47
+      ],
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Mytilus_galloprovincialis_0001.jpg",
+      "license": "CC-BY-SA-3.0",
+      "ecologySources": [
+        "https://www.nies.go.jp/biodiversity/invasive/DB/detail/70290.html",
+        "https://www.nishi.or.jp/bunka/bunka/kairuikan/nishinomiyanokai/murasakiigai-1.html"
+      ]
+    },
+    {
+      "no": 213,
+      "fishId": "magallana-gigas",
+      "filename": "213_magallana_gigas.png",
+      "sha256": "4c34d14f1120cf3e729b727e64e29a4647e3af91e30e61096ea03a9055743257",
+      "margins": [
+        47,
+        43,
+        53,
+        70
+      ],
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Magallana_gigas.001_-_Burela.jpg",
+      "license": "CC-BY-SA-4.0",
+      "ecologySources": [
+        "https://www.fisheries.noaa.gov/species/pacific-oyster"
+      ]
+    }
+  ]
+}

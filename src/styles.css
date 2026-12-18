@@ -863,6 +863,14 @@ kbd {
   width: 100%;
   object-fit: cover;
 }
+.spot-pixel-preview {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  image-rendering: pixelated;
+}
 .spot-card.locked .spot-preview {
   filter: saturate(0.2);
 }
@@ -1415,12 +1423,15 @@ kbd {
   flex-direction: column;
   overflow: hidden;
 }
-.fish-card :is(img, .historical-artwork) {
+.fish-card :is(img, .historical-artwork, .pixel-species-art, .unseen-species-art) {
   width: 100%;
   height: 95px;
   object-fit: contain;
   margin: 5px auto 10px;
 }
+.fish-card.image-locked:disabled { opacity: 1; cursor: default; }
+.unseen-species-art { display: grid; place-items: center; border: 1px dashed #b7c7ba; border-radius: 9px; background: #e1e8e2; color: #526b61; font: 600 3.2rem/1 system-ui; }
+.fish-card.unknown.image-locked :is(strong, small) { color: #4b6259; }
 .fish-card strong {
   font-size: 0.9rem;
 }
@@ -1470,7 +1481,7 @@ kbd {
   text-align: center;
   padding: 20px;
 }
-.fish-art :is(img, .historical-artwork) {
+.fish-art :is(img, .historical-artwork, .pixel-species-art) {
   width: 100%;
   max-width: 380px;
   height: 210px;
@@ -1745,7 +1756,7 @@ caption {
   background: none;
   padding: 14px 10px 0;
 }
-.catch-card .fish-art :is(img, .historical-artwork) {
+.catch-card .fish-art :is(img, .historical-artwork, .pixel-species-art) {
   max-width: 570px;
   height: 285px;
 }
@@ -2786,7 +2797,7 @@ caption {
   .fish-card small {
     font-size: 0.65rem;
   }
-  .fish-card :is(img, .historical-artwork) {
+  .fish-card :is(img, .historical-artwork, .pixel-species-art, .unseen-species-art) {
     height: 85px;
   }
   .specimen-no {
@@ -2848,10 +2859,10 @@ caption {
     flex: 1;
     font-size: 0.9rem;
   }
-  .catch-card .fish-art :is(img, .historical-artwork) {
+  .catch-card .fish-art :is(img, .historical-artwork, .pixel-species-art) {
     height: 270px;
   }
-  .fish-art :is(img, .historical-artwork) {
+  .fish-art :is(img, .historical-artwork, .pixel-species-art) {
     height: 170px;
   }
   .modal-inner {
@@ -3208,7 +3219,7 @@ html[lang=en] .key.space{font-size:.75rem}
 /* Encyclopedia details keep long image credits in an accessible dialog. */
 .fish-detail-modal { max-width: 1100px; }
 .fish-detail-modal .fish-art { margin: 20px 0 10px; }
-.fish-detail-modal .fish-art :is(img, .historical-artwork) {
+.fish-detail-modal .fish-art :is(img, .historical-artwork, .pixel-species-art) {
   width: 100%;
   max-width: none;
   height: auto;
@@ -3223,6 +3234,27 @@ html[lang=en] .key.space{font-size:.75rem}
 }
 .fish-detail-meta, .artwork-zoom-toolbar { justify-content: space-between; }
 .fish-detail-meta .rarity { margin: 0; }
+.species-facts { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 16px; }
+.species-facts-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; }
+.species-facts-heading h3 { margin: 0; }
+.species-measurements { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 14px 0; }
+.species-measurements > div { padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: #f0f4e9; min-width: 0; }
+.species-measurements dt { font-weight: 700; margin-bottom: 10px; }
+.species-measurements dd { margin: 0; }
+.species-measurement { display: grid; gap: 4px; margin-top: 12px; overflow-wrap: anywhere; }
+.species-measurement:first-child { margin-top: 0; }
+.species-measurement > span { font-size: .8rem; color: var(--muted); }
+.species-measurement strong { font-size: 1.35rem; line-height: 1.5; }
+.species-measurement p, .species-unconfirmed { margin: 4px 0 0; font-size: .85rem; line-height: 1.7; }
+.species-size-note { line-height: 1.7; }
+.species-story { margin: 22px 0; }
+.species-story h4 { margin: 0 0 6px; color: var(--teal); font-size: .95rem; }
+.species-story p { margin: 0; line-height: 1.9; overflow-wrap: anywhere; }
+.fish-game-records-heading { margin: 28px 0 8px; border-top: 1px solid var(--line); padding-top: 20px; }
+.species-source-list { padding-left: 24px; }
+.species-source-list li { margin: 14px 0; overflow-wrap: anywhere; }
+.species-source-modal p { line-height: 1.8; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .species-measurements { grid-template-columns: 1fr; } }
 .fish-detail-meta .button, .illustration-preview-card > .button { min-height: 44px; padding: 9px 12px; font-size: .85rem; }
 .artwork-source-link {
   min-height: 44px;
@@ -3325,7 +3357,7 @@ body:has(.immersive-game) .site-header .wordmark small {display:none}
 .immersive-game .combo-badge small {color:#f6d17c}
 .catch-reveal {position:absolute;z-index:2;left:50%;top:32%;width:fit-content;max-width:calc(100vw - 48px);transform:translateX(-50%);animation:specimen-lift 1.8s ease-out both;pointer-events:none}
 .catch-reveal .fish-art {margin:0;background:#eff4ef;border-radius:9px;box-shadow:0 20px 60px #06182270;padding:3px;border:1px solid #a3babb;overflow:hidden}
-.catch-reveal .fish-art :is(img,.historical-artwork) {display:block;width:auto;height:auto;max-width:min(480px,calc(100vw - 56px));max-height:min(480px,57svh);border-radius:5px}
+.catch-reveal .fish-art :is(img,.historical-artwork,.pixel-species-art) {display:block;width:auto;height:auto;max-width:min(480px,calc(100vw - 56px));max-height:min(480px,57svh);border-radius:5px}
 @keyframes specimen-lift {0%{opacity:0;transform:translate(-50%,170px) scale(.35)}35%{opacity:1}100%{opacity:1;transform:translate(-50%,-20px) scale(1)}}
 .render-settings {display:grid;gap:12px}.render-settings select{max-width:180px}
 @media(max-width:1000px){.immersive-controls{left:45%;width:min(620px,calc(100% - 32px))}.immersive-game .typing-card h2{font-size:32px}.immersive-game .game-bar{inset:18px 20px auto}.immersive-game .game-bar-stats{gap:12px}}
@@ -3392,3 +3424,147 @@ body:has(.immersive-game) .site-header .wordmark small {display:none}
 .brand-icon img {display:block;width:100%;height:100%;object-fit:contain}
 @media(max-width:1000px){.encyclopedia-layout{grid-template-columns:185px minmax(0,1fr);gap:18px}.encyclopedia-results .fish-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){.encyclopedia-layout{grid-template-columns:minmax(0,1fr);gap:18px}.encyclopedia-filters.filter-bar{position:static}.encyclopedia-results .fish-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Voxel HUD: opaque rectangular surfaces, legible above every sea palette. */
+.immersive-game {--voxel-panel:#183246;--voxel-text:#f5faff;--voxel-correct:#77e3b0;--voxel-error:#ff8d87;--voxel-combo:#ffd54f}
+.immersive-game .world-vignette {display:none}
+.immersive-game .game-bar {text-shadow:none;background:var(--voxel-panel);border:1px solid #789cac;padding:12px 16px;border-radius:4px}
+.immersive-game .game-bar-stats>span:first-child {position:static;transform:none;background:none;border:0;backdrop-filter:none;padding:0}
+.immersive-game .game-bar-stats {gap:24px}
+.immersive-game .game-bar-stats strong {font-size:26px}
+.immersive-game .typing-card,.immersive-game .keyboard-guide,.immersive-game .live-stats,.immersive-game .sea-status {background:var(--voxel-panel);backdrop-filter:none;border-radius:4px;box-shadow:none}
+.immersive-game .typing-card {border-color:#82aabb}
+.immersive-game .typed {color:var(--voxel-correct)}
+.immersive-game .next-char {background:var(--voxel-combo)}
+.immersive-game .typing-miss {border-color:var(--voxel-error)}
+.question-combo {animation:question-combo-pulse .2s ease-out}
+@keyframes question-combo-pulse {from{transform:scale(1.16)}to{transform:scale(1)}}
+@media(max-width:1000px){.immersive-game .game-bar-stats{gap:12px}.immersive-game .game-bar-stats strong{font-size:21px}}
+@media(max-width:600px){.immersive-game .game-bar{flex-wrap:wrap;padding:8px}.immersive-game .game-bar-stats{width:100%;justify-content:space-between;gap:6px}.immersive-game .game-bar-stats>span:nth-child(2){display:flex}.immersive-game .game-bar-stats strong{font-size:18px}.immersive-game .game-bar-stats small{font-size:9px}.immersive-game .sea-status{top:140px}}
+@media(prefers-reduced-motion:reduce){.question-combo{animation:none}}
+.immersive-game .untyped {color:var(--voxel-text);opacity:1}
+.immersive-game[data-reduced-motion="true"] .question-combo {animation:none}
+
+/* Keep the prompt and keyboard in one left-aligned column, clear of the rod. */
+.immersive-game,
+.immersive-game:has(.long-question) {
+  display:flex;flex-direction:column;align-items:flex-start;
+  height:auto;min-height:max(800px,calc(100svh - 72px));padding:210px 24px 18px;
+}
+.immersive-input-stack {
+  position:relative;z-index:3;display:flex;flex-direction:column;gap:12px;
+  width:min(560px,calc(50% - 16px));margin-top:auto;
+}
+.immersive-game .immersive-input-stack .immersive-controls,
+.immersive-game .immersive-input-stack .immersive-keyboard {
+  position:static;inset:auto;transform:none;width:100%;margin:0;
+}
+.immersive-game .immersive-input-stack .keyboard-guide {margin:0}
+@media(max-width:1000px) {
+  .immersive-game,.immersive-game:has(.long-question) {padding-inline:16px}
+  .immersive-input-stack {width:min(520px,calc(50% - 16px))}
+  .immersive-input-stack .keyboard-guide {padding-inline:4px}
+  .immersive-input-stack .key {min-width:0;font-size:9px}
+  .immersive-input-stack .key.space {width:min(270px,100%)}
+}
+@media(max-width:600px) {
+  .immersive-game,.immersive-game:has(.long-question) {
+    min-height:max(820px,calc(100svh - 90px));padding:245px 12px 12px;
+  }
+  .immersive-input-stack {width:100%}
+}
+
+/* Supplied 16:9 pixel art, with the full pier retained at every width. */
+.pixel-game {background:#102d4b;--voxel-panel:#102d4b;--voxel-text:#f6faff;--voxel-correct:#a8eb71;--voxel-error:#ff8b87;--voxel-combo:#ffd65b}
+.pixel-game .game-sea {top:120px;bottom:auto;height:auto;aspect-ratio:1672/941;overflow:hidden}
+.pixel-game .game-bar,.pixel-game .typing-card {border-color:#9edffa}
+.pixel-game .sea-status {top:16px}
+.pixel-scene canvas {pointer-events:none}
+@media(max-width:1000px){
+ .immersive-game.pixel-game,.immersive-game.pixel-game:has(.long-question) {padding:14px 12px 12px;min-height:calc(100svh - 72px)}
+ .pixel-game .game-bar {position:relative;inset:auto;width:100%;margin:0 0 12px}
+ .pixel-game .game-sea {position:relative;inset:auto;width:100%;flex-shrink:0;z-index:0}
+ .pixel-game .immersive-input-stack {width:min(680px,100%);margin-top:16px;align-self:center}
+ .pixel-game .immersive-input-stack .key {min-width:0}
+ .pixel-game .sea-status {top:auto;bottom:8px;font-size:11px;max-width:95%;padding:5px 10px}
+ .pixel-game .combo-badge {top:42%;left:70%;font-size:18px}
+}
+@media(max-width:600px){.pixel-game .game-bar-stats{gap:6px}.pixel-game .scene-notice{font-size:11px;top:10%;padding:8px}.pixel-game .combo-badge{font-size:13px;padding:5px}.pixel-game .typing-card h2{font-size:26px}}
+
+/* Supplied title illustration with real navigation in the empty water area. */
+.hero.title-hero {display:block;position:relative;min-height:0;height:auto;aspect-ratio:1672/941;padding:0;background:#102d4b;overflow:hidden}
+.title-art {position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.title-actions {position:absolute;top:50%;left:50%;transform:translateX(-50%);width:calc(100% - 32px);text-align:center;color:#f6faff}
+.title-actions>p {display:inline-block;background:#102d4bed;padding:8px 18px;border-radius:4px;margin:0 0 14px}
+.title-buttons {display:flex;justify-content:center;gap:12px}
+.title-buttons .button {min-height:48px;padding:12px 18px;font-size:16px}
+.title-buttons .secondary {background:#102d4bed;color:#f6faff;border-color:#9edffa}
+@media(max-width:600px){.title-actions{width:calc(100% - 20px);top:48%}.title-actions>p{font-size:11px;margin-bottom:8px;padding:5px 10px}.title-buttons{gap:6px}.title-buttons .button{min-height:44px;padding:6px 8px;font-size:12px}}
+
+/* Targets are supplied transparent sprites in Canvas; this is the existing DOM announcement. */
+.diving-sprite-glimpse {top:18%;width:auto;max-width:32%;right:6%;animation:none}
+.diving-sprite-glimpse span {border-radius:4px}
+@media(max-width:700px){.diving-sprite-glimpse{top:9%;right:10px;max-width:50%}}
+.immersive-game[data-reduced-motion="true"] .diving-catch-reveal {animation:none;opacity:1}
+@media(max-width:1000px){.pixel-game.diving-game .landing-skip{position:fixed;top:auto;bottom:16px;right:16px}}
+
+/* Fit the full diving scene below the HUD even in wide, short windows. */
+@media(min-width:1001px){
+ .pixel-game.diving-game .game-sea {
+  width:min(100%,calc(max(180px,100svh - 208px) * 1.776833));
+  left:50%;right:auto;transform:translateX(-50%);
+ }
+}
+
+/* Supplied encyclopedia PNGs share one transparent-padding viewport in every view. */
+.pixel-species-art {image-rendering:pixelated;overflow:hidden}
+.pixel-species-art image {image-rendering:pixelated}
+.illustration-preview-card .pixel-species-art {display:block;width:100%;height:165px;background:#f6f8ef}
+.artwork-zoom-canvas .pixel-species-art {display:block;width:100%;height:100%}
+.pixel-artwork-credit {display:grid;gap:8px;overflow-wrap:anywhere}
+
+/* Full species frames keep transparent breathing room and fit on landing. */
+.catch-reveal .fish-art .pixel-species-art {width:min(480px,calc(100vw - 56px));height:auto;max-height:min(360px,50svh)}
+
+/* Read-only catalog cards and the two-image enlargement share existing zoom/pan. */
+.illustration-preview-card figcaption {display:grid;gap:6px}
+.preview-species-name {font-size:1.08rem;overflow-wrap:anywhere}
+.illustration-preview-card .rarity {font-weight:400;font-size:1.1rem}
+.artwork-comparison {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:12px}
+.artwork-comparison figure {display:flex;flex-direction:column;min-width:0;min-height:0;margin:0}
+.artwork-comparison figcaption {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.artwork-comparison h3 {font-size:1rem;margin:0}
+.artwork-comparison .comparison-image {flex:1;min-height:0}
+.artwork-comparison .comparison-image :is(.pixel-species-art,.historical-artwork,img) {display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:700px){.artwork-comparison{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;padding:8px}}
+
+/* Direct species details: stable panels, with no additional zoom dialog. */
+.creature-comparison {padding:0;margin:20px 0;grid-template-rows:auto;align-items:stretch}
+.creature-comparison .comparison-image {height:clamp(270px,36vw,440px);flex:none;background:#edf3f1;border-radius:12px;margin-top:10px;overflow:hidden}
+.creature-comparison .comparison-image :is(.pixel-species-art,.historical-artwork) {height:100%;max-height:none}
+.encyclopedia-filters input[type=search] {width:100%;min-width:0;box-sizing:border-box;min-height:44px;border:1px solid var(--line);border-radius:8px;background:white;padding:10px;font:inherit}
+.fish-card .rarity {display:block;margin:4px 0;font-size:.9rem;letter-spacing:1px}
+.rarity-six {color:#c82d3b}
+.rarity-danger {color:#9c3b30}
+.creature-information {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.creature-information section {padding:16px;border:1px solid var(--line);border-radius:10px;background:#f5f8f1}
+.creature-information h3 {margin:0 0 8px;font-size:1rem}
+.creature-information p {margin:0;line-height:1.8}
+.creature-information section:nth-of-type(3),.creature-danger,.ecology-sources {grid-column:1/-1}
+.creature-danger {padding:12px;border-left:4px solid #b64334;background:#fff0e9}
+.ecology-sources {overflow-wrap:anywhere}
+@media(max-width:700px){.creature-comparison{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:10px}.creature-comparison .comparison-image{height:clamp(170px,40vw,270px)}.creature-comparison figcaption{gap:4px}.creature-comparison h3{font-size:.85rem}.creature-information{grid-template-columns:minmax(0,1fr)}}
+
+@media(max-width:700px){.creature-comparison figcaption{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:40px 44px;gap:4px;align-items:start}.creature-comparison figcaption button{justify-self:start}.creature-comparison h3{line-height:1.4;overflow-wrap:anywhere}}
+
+/* Start feedback is over the sea, so the typing column never moves. */
+.start-signal {position:absolute;z-index:5;left:60%;top:42%;transform:translate(-50%,-50%);display:grid;grid-template-columns:auto auto;align-items:center;justify-content:center;gap:4px 14px;width:min(360px,78%);padding:18px 24px;border:3px solid #ffd65b;border-radius:12px;background:#102d4bf2;color:#fff8dd;text-align:center;pointer-events:none;box-shadow:0 8px 26px #06203a55}
+.start-signal strong {font-size:clamp(26px,4vw,44px);line-height:1.15;white-space:nowrap}
+.start-signal-flag {font-size:40px;line-height:1;color:#ffd65b}
+.start-signal > span:last-child:not(.start-signal-flag) {grid-column:1/-1;font-size:14px;line-height:1.5}
+.start-signal.is-started {background:#fff4c9;color:#123e50;animation:start-signal-appear .22s ease-out both}
+.start-signal.is-started .start-signal-flag {color:#1c7668}
+@keyframes start-signal-appear {from{transform:translate(-50%,-50%) scale(.92)}to{transform:translate(-50%,-50%) scale(1)}}
+@media(max-width:1000px){.start-signal{left:62%;top:44%;padding:10px 14px;gap:2px 8px;max-width:70%}.start-signal strong{font-size:clamp(22px,5vw,36px)}.start-signal-flag{font-size:30px}.start-signal > span:last-child:not(.start-signal-flag){font-size:12px}}
+@media(prefers-reduced-motion:reduce){.start-signal.is-started{animation:none}}
+.immersive-game[data-reduced-motion="true"] .start-signal.is-started {animation:none}

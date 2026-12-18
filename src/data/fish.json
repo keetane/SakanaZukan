@@ -35,7 +35,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Asterias%20amurensis",
       "https://www.sealifebase.se/"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Asterias amurensis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254497"
@@ -72,7 +72,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Trachurus%20japonicus",
       "https://www.fishbase.se/summary/Trachurus-japonicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Trachurus japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273302"
@@ -109,7 +109,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sardinops%20melanostictus",
       "https://www.fishbase.se/summary/Sardinops-melanostictus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sardinops sagax",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=309913"
@@ -146,7 +146,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Engraulis%20japonicus",
       "https://www.fishbase.se/summary/Engraulis-japonicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Engraulis japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219984"
@@ -183,7 +183,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Etrumeus%20micropus",
       "https://www.fishbase.se/summary/Etrumeus-micropus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Etrumeus micropus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217442"
@@ -220,7 +220,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scomber%20japonicus",
       "https://www.fishbase.se/summary/Scomber-japonicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Scomber japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127022"
@@ -256,7 +256,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scomber%20australasicus",
       "https://www.fishbase.se/summary/Scomber-australasicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Scomber australasicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219715"
@@ -293,7 +293,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Konosirus%20punctatus",
       "https://www.fishbase.se/summary/Konosirus-punctatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Konosirus punctatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281225"
@@ -330,7 +330,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sardinella%20zunasi",
       "https://www.fishbase.se/summary/Sardinella-zunasi.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sardinella zunasi",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272277"
@@ -367,7 +367,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Mugil%20cephalus",
       "https://www.fishbase.se/summary/Mugil-cephalus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Mugil cephalus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126983"
@@ -404,7 +404,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Chelon%20haematocheilus",
       "https://www.fishbase.se/summary/Chelon-haematocheilus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Planiliza haematocheilus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273635"
@@ -441,7 +441,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hyporhamphus%20sajori",
       "https://www.fishbase.se/summary/Hyporhamphus-sajori.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hyporhamphus sajori",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272196"
@@ -478,7 +478,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Tylosurus%20crocodilus",
       "https://www.fishbase.se/summary/Tylosurus-crocodilus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Tylosurus crocodilus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159259"
@@ -514,7 +514,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Cheilopogon%20agoo",
       "https://www.fishbase.se/summary/Cheilopogon-agoo.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Cheilopogon agoo",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272149"
@@ -551,7 +551,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Acanthogobius%20flavimanus",
       "https://www.fishbase.se/summary/Acanthogobius-flavimanus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Acanthogobius flavimanus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279475"
@@ -587,7 +587,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sillago%20japonica",
       "https://www.fishbase.se/summary/Sillago-japonica.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sillago japonica",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273944"
@@ -623,7 +623,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Suggrundus%20meerdervoortii",
       "https://www.fishbase.se/summary/Suggrundus-meerdervoortii.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Insidiator meerdervoortii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277605"
@@ -659,7 +659,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Platycephalus%20indicus",
       "https://www.fishbase.se/summary/Platycephalus-indicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Platycephalus indicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127234"
@@ -696,7 +696,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pennahia%20argentata",
       "https://www.fishbase.se/summary/Pennahia-argentata.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pennahia argentata",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282196"
@@ -733,7 +733,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nibea%20mitsukurii",
       "https://www.fishbase.se/summary/Nibea-mitsukurii.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Nibea mitsukurii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281753"
@@ -770,7 +770,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Acanthopagrus%20schlegelii",
       "https://www.fishbase.se/summary/Acanthopagrus-schlegelii.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Acanthopagrus schlegelii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293534"
@@ -807,7 +807,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Acanthopagrus%20latus",
       "https://www.fishbase.se/summary/Acanthopagrus-latus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Acanthopagrus latus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218587"
@@ -844,7 +844,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Rhabdosargus%20sarba",
       "https://www.fishbase.se/summary/Rhabdosargus-sarba.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Rhabdosargus sarba",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218621"
@@ -881,7 +881,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pagrus%20major",
       "https://www.fishbase.se/summary/Pagrus-major.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pagrus major",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273976"
@@ -917,7 +917,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Evynnis%20tumifrons",
       "https://www.fishbase.se/summary/Evynnis-tumifrons.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Evynnis tumifrons",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=398545"
@@ -954,7 +954,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Dentex%20hypselosomus",
       "https://www.fishbase.se/summary/Dentex-hypselosomus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Dentex hypselosomus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1021581"
@@ -991,7 +991,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lateolabrax%20japonicus",
       "https://www.fishbase.se/summary/Lateolabrax-japonicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Lateolabrax japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281275"
@@ -1027,7 +1027,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lateolabrax%20latus",
       "https://www.fishbase.se/summary/Lateolabrax-latus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Lateolabrax latus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281276"
@@ -1064,7 +1064,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Girella%20punctata",
       "https://www.fishbase.se/summary/Girella-punctata.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Girella punctata",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280866"
@@ -1100,7 +1100,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Girella%20leonina",
       "https://www.fishbase.se/summary/Girella-leonina.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Girella leonina",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280862"
@@ -1137,7 +1137,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Ditrema%20temminckii",
       "https://www.fishbase.se/summary/Ditrema-temminckii.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Ditrema temminckii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280570"
@@ -1174,7 +1174,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Parapristipoma%20trilineatum",
       "https://www.fishbase.se/summary/Parapristipoma-trilineatum.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Parapristipoma trilineatum",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273480"
@@ -1210,7 +1210,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Labracoglossa%20argentiventris",
       "https://www.fishbase.se/summary/Labracoglossa-argentiventris.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Labracoglossa argenteiventris",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=314725"
@@ -1247,7 +1247,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Rhyncopelates%20oxyrhynchus",
       "https://www.fishbase.se/summary/Rhyncopelates-oxyrhynchus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Rhynchopelates oxyrhynchus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=401442"
@@ -1284,7 +1284,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Microcanthus%20strigatus",
       "https://www.fishbase.se/summary/Microcanthus-strigatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Microcanthus strigatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=281558"
@@ -1320,7 +1320,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Oplegnathus%20fasciatus",
       "https://www.fishbase.se/summary/Oplegnathus-fasciatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oplegnathus fasciatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277892"
@@ -1356,7 +1356,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Oplegnathus%20punctatus",
       "https://www.fishbase.se/summary/Oplegnathus-punctatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oplegnathus punctatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277894"
@@ -1394,7 +1394,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Stephanolepis%20cirrhifer",
       "https://www.fishbase.se/summary/Stephanolepis-cirrhifer.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Stephanolepis cirrhifer",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275247"
@@ -1431,7 +1431,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thamnaconus%20modestus",
       "https://www.fishbase.se/summary/Thamnaconus-modestus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thamnaconus modestus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=277210"
@@ -1467,7 +1467,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Aluterus%20monoceros",
       "https://www.fishbase.se/summary/Aluterus-monoceros.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Aluterus monoceros",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127407"
@@ -1504,7 +1504,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Takifugu%20alboplumbeus",
       "https://www.fishbase.se/summary/Takifugu-alboplumbeus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Takifugu alboplumbeus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278412"
@@ -1540,7 +1540,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Diodon%20holocanthus",
       "https://www.fishbase.se/summary/Diodon-holocanthus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Diodon holocanthus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127402"
@@ -1577,7 +1577,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Parajulis%20poecilepterus",
       "https://www.fishbase.se/summary/Parajulis-poecilepterus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Parajulis poecilepterus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282049"
@@ -1611,12 +1611,13 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275803",
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Halichoeres%20tenuispinis",
-      "https://www.fishbase.se/summary/Halichoeres-tenuispinis.html"
+      "https://www.fishbase.se/summary/Halichoeres-tenuispinis.html",
+      "https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf"
     ],
-    "ecologyStatus": "review-needed",
-    "taxonomyStatus": "verified-marine",
-    "acceptedScientificName": "Halichoeres tenuispinis",
-    "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275803"
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "acceptedScientificName": "Hemiulis bleekeri",
+    "taxonomySource": "https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2026_069_060.pdf"
   },
   {
     "id": "thalassoma-cupido",
@@ -1649,7 +1650,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thalassoma%20cupido",
       "https://www.fishbase.se/summary/Thalassoma-cupido.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thalassoma cupido",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273578"
@@ -1685,7 +1686,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Semicossyphus%20reticulatus",
       "https://www.fishbase.se/summary/Semicossyphus-reticulatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Bodianus reticulatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282754"
@@ -1721,7 +1722,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pteragogus%20aurigarius",
       "https://www.fishbase.se/summary/Pteragogus-aurigarius.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pteragogus aurigarius",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279209"
@@ -1757,7 +1758,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Siganus%20fuscescens",
       "https://www.fishbase.se/summary/Siganus-fuscescens.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Siganus fuscescens",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273912"
@@ -1793,7 +1794,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Prionurus%20scalprum",
       "https://www.fishbase.se/summary/Prionurus-scalprum.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Prionurus scalprum",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282350"
@@ -1829,7 +1830,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Goniistius%20zonatus",
       "https://www.fishbase.se/summary/Goniistius-zonatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Goniistius zonatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280923"
@@ -1865,7 +1866,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Goniistius%20zebra",
       "https://www.fishbase.se/summary/Goniistius-zebra.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Goniistius zebra",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280922"
@@ -1903,7 +1904,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastiscus%20marmoratus",
       "https://www.fishbase.se/summary/Sebastiscus-marmoratus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sebastiscus marmoratus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282738"
@@ -1940,7 +1941,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastes%20schlegelii",
       "https://www.fishbase.se/summary/Sebastes-schlegelii.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sebastes schlegelii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274849"
@@ -1976,7 +1977,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastes%20pachycephalus",
       "https://www.fishbase.se/summary/Sebastes-pachycephalus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sebastes pachycephalus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293739"
@@ -2013,7 +2014,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sebastes%20cheni",
       "https://www.fishbase.se/summary/Sebastes-cheni.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sebastes cheni",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1398220"
@@ -2050,7 +2051,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hexagrammos%20otakii",
       "https://www.fishbase.se/summary/Hexagrammos-otakii.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hexagrammos otakii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279411"
@@ -2087,7 +2088,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hexagrammos%20agrammus",
       "https://www.fishbase.se/summary/Hexagrammos-agrammus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hexagrammos agrammus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=279410"
@@ -2124,7 +2125,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20akaara",
       "https://www.fishbase.se/summary/Epinephelus-akaara.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Epinephelus akaara",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273833"
@@ -2161,7 +2162,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Hyporthodus%20septemfasciatus",
       "https://www.fishbase.se/summary/Hyporthodus-septemfasciatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hyporthodus septemfasciatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=475102"
@@ -2198,7 +2199,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20bruneus",
       "https://www.fishbase.se/summary/Epinephelus-bruneus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Epinephelus bruneus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273840"
@@ -2234,7 +2235,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20fasciatus",
       "https://www.fishbase.se/summary/Epinephelus-fasciatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Epinephelus fasciatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218207"
@@ -2271,7 +2272,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Epinephelus%20areolatus",
       "https://www.fishbase.se/summary/Epinephelus-areolatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Epinephelus areolatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218204"
@@ -2308,7 +2309,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Paralichthys%20olivaceus",
       "https://www.fishbase.se/summary/Paralichthys-olivaceus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Paralichthys olivaceus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275816"
@@ -2344,7 +2345,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pseudopleuronectes%20yokohamae",
       "https://www.fishbase.se/summary/Pseudopleuronectes-yokohamae.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pseudopleuronectes yokohamae",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275360"
@@ -2380,7 +2381,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Platichthys%20bicoloratus",
       "https://www.fishbase.se/summary/Platichthys-bicoloratus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Platichthys bicoloratus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305689"
@@ -2417,7 +2418,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pseudopleuronectes%20herzensteini",
       "https://www.fishbase.se/summary/Pseudopleuronectes-herzensteini.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pseudopleuronectes herzensteini",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=275357"
@@ -2454,7 +2455,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Chelidonichthys%20spinosus",
       "https://www.fishbase.se/summary/Chelidonichthys-spinosus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Chelidonichthys spinosus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274878"
@@ -2490,7 +2491,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lepidotrigla%20microptera",
       "https://www.fishbase.se/summary/Lepidotrigla-microptera.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Lepidotrigla microptera",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274905"
@@ -2526,7 +2527,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Zeus%20faber",
       "https://www.fishbase.se/summary/Zeus-faber.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Zeus faber",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127427"
@@ -2562,7 +2563,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Seriola%20quinqueradiata",
       "https://www.fishbase.se/summary/Seriola-quinqueradiata.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Seriola quinqueradiata",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276651"
@@ -2598,7 +2599,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Seriola%20lalandi",
       "https://www.fishbase.se/summary/Seriola-lalandi.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Seriola lalandi",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218436"
@@ -2634,7 +2635,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Seriola%20dumerili",
       "https://www.fishbase.se/summary/Seriola-dumerili.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Seriola dumerili",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126816"
@@ -2670,7 +2671,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pseudocaranx%20dentex",
       "https://www.fishbase.se/summary/Pseudocaranx-dentex.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pseudocaranx dentex",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126812"
@@ -2707,7 +2708,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Caranx%20ignobilis",
       "https://www.fishbase.se/summary/Caranx-ignobilis.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Caranx ignobilis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218414"
@@ -2743,7 +2744,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Katsuwonus%20pelamis",
       "https://www.fishbase.se/summary/Katsuwonus-pelamis.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Katsuwonus pelamis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127018"
@@ -2779,7 +2780,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Euthynnus%20affinis",
       "https://www.fishbase.se/summary/Euthynnus-affinis.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Euthynnus affinis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219708"
@@ -2815,7 +2816,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scomberomorus%20niphonius",
       "https://www.fishbase.se/summary/Scomberomorus-niphonius.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Scomberomorus niphonius",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273817"
@@ -2851,7 +2852,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Coryphaena%20hippurus",
       "https://www.fishbase.se/summary/Coryphaena-hippurus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Coryphaena hippurus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126846"
@@ -2888,7 +2889,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Trichiurus%20japonicus",
       "https://www.fishbase.se/summary/Trichiurus-japonicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Trichiurus japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=305414"
@@ -2924,7 +2925,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20orientalis",
       "https://www.fishbase.se/summary/Thunnus-orientalis.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus orientalis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273823"
@@ -2960,7 +2961,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20albacares",
       "https://www.fishbase.se/summary/Thunnus-albacares.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus albacares",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127027"
@@ -2996,7 +2997,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20obesus",
       "https://www.fishbase.se/summary/Thunnus-obesus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus obesus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127028"
@@ -3032,7 +3033,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Thunnus%20alalunga",
       "https://www.fishbase.se/summary/Thunnus-alalunga.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus alalunga",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127026"
@@ -3068,7 +3069,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Xiphias%20gladius",
       "https://www.fishbase.se/summary/Xiphias-gladius.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Xiphias gladius",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127094"
@@ -3104,7 +3105,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Beryx%20splendens",
       "https://www.fishbase.se/summary/Beryx-splendens.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Beryx splendens",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126395"
@@ -3140,7 +3141,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Doederleinia%20berycoides",
       "https://www.fishbase.se/summary/Doederleinia-berycoides.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Doederleinia berycoides",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=280572"
@@ -3176,7 +3177,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scombrops%20boops",
       "https://www.fishbase.se/summary/Scombrops-boops.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Scombrops boops",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220088"
@@ -3212,7 +3213,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Scombrops%20gilberti",
       "https://www.fishbase.se/summary/Scombrops-gilberti.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Scombrops gilberti",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278112"
@@ -3248,7 +3249,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Polymixia%20japonica",
       "https://www.fishbase.se/summary/Polymixia-japonica.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Polymixia japonica",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274320"
@@ -3285,7 +3286,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Branchiostegus%20japonicus",
       "https://www.fishbase.se/summary/Branchiostegus-japonicus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Branchiostegus japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276739"
@@ -3321,7 +3322,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nemipterus%20virgatus",
       "https://www.fishbase.se/summary/Nemipterus-virgatus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Nemipterus virgatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=278133"
@@ -3357,7 +3358,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Gadus%20macrocephalus",
       "https://www.fishbase.se/summary/Gadus-macrocephalus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Gadus macrocephalus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254538"
@@ -3393,7 +3394,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Gadus%20chalcogrammus",
       "https://www.fishbase.se/summary/Gadus-chalcogrammus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Gadus chalcogrammus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=300735"
@@ -3429,7 +3430,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Pleurogrammus%20azonus",
       "https://www.fishbase.se/summary/Pleurogrammus-azonus.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pleurogrammus azonus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282288"
@@ -3465,7 +3466,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Lophius%20litulon",
       "https://www.fishbase.se/summary/Lophius-litulon.html"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Lophius litulon",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=272600"
@@ -3502,7 +3503,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Sepioteuthis%20lessoniana",
       "https://www.sealifebase.se/"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sepioteuthis lessoniana",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220317"
@@ -3539,7 +3540,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Todarodes%20pacificus",
       "https://www.sealifebase.se/"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Todarodes pacificus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342067"
@@ -3577,7 +3578,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Octopus%20sinensis",
       "https://www.sealifebase.se/"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Octopus sinensis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=534443"
@@ -3613,7 +3614,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Panulirus%20japonicus",
       "https://www.sealifebase.se/"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Panulirus japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210356"
@@ -3649,7 +3650,7 @@
       "https://www.marinespecies.org/aphia.php?p=taxlist&tName=Chionoecetes%20opilio",
       "https://www.sealifebase.se/"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Chionoecetes opilio",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107315"
@@ -3683,7 +3684,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137090"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Balaenoptera musculus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137090"
@@ -3717,7 +3718,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137091"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Balaenoptera physalus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137091"
@@ -3751,7 +3752,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137092"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Megaptera novaeangliae",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137092"
@@ -3786,7 +3787,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137119"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Physeter macrocephalus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137119"
@@ -3820,7 +3821,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137087"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Balaenoptera acutorostrata",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137087"
@@ -3854,7 +3855,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137102"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Orcinus orca",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137102"
@@ -3888,7 +3889,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137111"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Tursiops truncatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137111"
@@ -3922,7 +3923,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254987"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Phocoenoides dalli",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254987"
@@ -3956,7 +3957,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137115"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Delphinapterus leucas",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137115"
@@ -3990,7 +3991,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137112"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Eschrichtius robustus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=137112"
@@ -4024,7 +4025,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105838"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Carcharodon carcharias",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105838"
@@ -4058,7 +4059,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105847"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Rhincodon typus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105847"
@@ -4092,7 +4093,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105837"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Cetorhinus maximus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105837"
@@ -4126,7 +4127,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105799"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Galeocerdo cuvier",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105799"
@@ -4160,7 +4161,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105801"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Prionace glauca",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105801"
@@ -4194,7 +4195,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105839"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Isurus oxyrinchus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105839"
@@ -4228,7 +4229,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105816"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sphyrna lewini",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105816"
@@ -4262,7 +4263,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105836"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Alopias vulpinus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105836"
@@ -4296,7 +4297,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105842"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Mitsukurina owstoni",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105842"
@@ -4330,7 +4331,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105831"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Chlamydoselachus anguineus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105831"
@@ -4364,7 +4365,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105919"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Somniosus microcephalus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=105919"
@@ -4398,7 +4399,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276696"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Heterodontus japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=276696"
@@ -4432,7 +4433,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1042871"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Mobula alfredi",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1042871"
@@ -4466,7 +4467,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271705"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Anguilla japonica",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271705"
@@ -4500,7 +4501,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127186"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Salmo salar",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127186"
@@ -4534,7 +4535,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127183"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oncorhynchus keta",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127183"
@@ -4568,7 +4569,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254569"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oncorhynchus nerka",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254569"
@@ -4602,7 +4603,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127184"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oncorhynchus kisutch",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127184"
@@ -4636,7 +4637,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158075"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oncorhynchus tshawytscha",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158075"
@@ -4670,7 +4671,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127182"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oncorhynchus gorbuscha",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127182"
@@ -4704,7 +4705,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293637"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oncorhynchus masou",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=293637"
@@ -4738,7 +4739,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127185"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Oncorhynchus mykiss",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127185"
@@ -4772,7 +4773,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127029"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus thynnus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127029"
@@ -4806,7 +4807,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219720"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus maccoyii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219720"
@@ -4840,7 +4841,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219722"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus tonggol",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219722"
@@ -4874,7 +4875,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159343"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Thunnus atlanticus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159343"
@@ -4908,7 +4909,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127023"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Scomber scombrus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127023"
@@ -4942,7 +4943,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151159"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Clupea pallasii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=151159"
@@ -4976,7 +4977,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127024"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Scomberomorus commerson",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127024"
@@ -5010,7 +5011,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127014"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Acanthocybium solandri",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127014"
@@ -5044,7 +5045,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273303"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Trachurus murphyi",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273303"
@@ -5078,7 +5079,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126735"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Mallotus villosus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126735"
@@ -5112,7 +5113,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274290"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hippoglossus stenolepis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=274290"
@@ -5146,7 +5147,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127138"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hippoglossus hippoglossus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127138"
@@ -5180,7 +5181,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127144"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Reinhardtius hippoglossoides",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127144"
@@ -5214,7 +5215,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283141"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Verasper moseri",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283141"
@@ -5248,7 +5249,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283142"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Verasper variegatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=283142"
@@ -5282,7 +5283,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126436"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Gadus morhua",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126436"
@@ -5316,7 +5317,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=234700"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Dissostichus eleginoides",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=234700"
@@ -5350,7 +5351,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159463"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Anoplopoma fimbria",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159463"
@@ -5384,7 +5385,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282742"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Sebastolobus macrochir",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=282742"
@@ -5418,7 +5419,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126555"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Lophius piscatorius",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126555"
@@ -5452,7 +5453,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159184"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Lophius americanus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=159184"
@@ -5486,7 +5487,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126525"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Regalecus glesne",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126525"
@@ -5498,12 +5499,12 @@
     "scientificName": "Latimeria chalumnae",
     "description": "根元が肉厚なひれを持つ、シーラカンスの仲間です。",
     "category": "魚類",
-    "rarity": 5,
+    "rarity": 6,
     "spotIds": [
       "deep"
     ],
-    "minRank": 4,
-    "weight": 1,
+    "minRank": 5,
+    "weight": 0.15,
     "lengthCm": [
       80,
       190
@@ -5520,7 +5521,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217438"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Latimeria chalumnae",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217438"
@@ -5554,7 +5555,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126393"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Anoplogaster cornuta",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126393"
@@ -5588,7 +5589,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126556"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Melanocetus johnsonii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126556"
@@ -5622,7 +5623,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127338"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Chauliodus sloani",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=127338"
@@ -5656,7 +5657,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126402"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hoplostethus atlanticus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126402"
@@ -5690,7 +5691,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=259252"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Bathynomus giganteus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=259252"
@@ -5702,12 +5703,12 @@
     "scientificName": "Architeuthis dux",
     "description": "とても長い触腕を持つ、大型のイカです。",
     "category": "その他",
-    "rarity": 5,
+    "rarity": 6,
     "spotIds": [
       "deep"
     ],
-    "minRank": 4,
-    "weight": 1,
+    "minRank": 5,
+    "weight": 0.15,
     "lengthCm": [
       300,
       1200
@@ -5724,7 +5725,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342218"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Architeuthis dux",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342218"
@@ -5759,7 +5760,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=591103"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Mesocentrotus nudus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=591103"
@@ -5794,7 +5795,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513570"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Strongylocentrotus intermedius",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513570"
@@ -5829,7 +5830,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513318"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Hemicentrotus pulcherrimus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513318"
@@ -5864,7 +5865,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513312"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Heliocidaris crassispina",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=513312"
@@ -5899,7 +5900,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=393716"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Mizuhopecten yessoensis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=393716"
@@ -5933,7 +5934,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271745"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Conger myriaster",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=271745"
@@ -5968,7 +5969,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=582808"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Saxidomus purpurata",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=582808"
@@ -6003,7 +6004,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1781378"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Spisula sachalinensis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1781378"
@@ -6038,7 +6039,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=545994"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Panopea generosa",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=545994"
@@ -6073,7 +6074,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=766710"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Panopea japonica",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=766710"
@@ -6108,7 +6109,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=504357"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Anadara broughtonii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=504357"
@@ -6143,7 +6144,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=605735"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Fulvia mutica",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=605735"
@@ -6178,7 +6179,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367847"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Mactra chinensis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367847"
@@ -6213,7 +6214,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=397139"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Meretrix lusoria",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=397139"
@@ -6248,7 +6249,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=231750"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Ruditapes philippinarum",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=231750"
@@ -6283,7 +6284,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=397082"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Haliotis discus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=397082"
@@ -6318,7 +6319,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367891"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Haliotis gigantea",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=367891"
@@ -6353,7 +6354,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=994353"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Turbo sazae",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=994353"
@@ -6388,7 +6389,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=458726"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Neptunea polycostata",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=458726"
@@ -6423,7 +6424,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515463"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pandalus eous",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515463"
@@ -6458,7 +6459,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515467"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pandalus hypsinotus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515467"
@@ -6493,7 +6494,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515470"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Pandalus nipponensis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=515470"
@@ -6527,7 +6528,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107102"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Penaeus (Marsupenaeus) japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=107102"
@@ -6561,7 +6562,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210378"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Penaeus (Penaeus) monodon",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=210378"
@@ -6595,7 +6596,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=377748"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Penaeus (Litopenaeus) vannamei",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=377748"
@@ -6629,7 +6630,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=233889"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Paralithodes camtschaticus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=233889"
@@ -6663,7 +6664,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440405"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Erimacrus isenbeckii",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=440405"
@@ -6697,7 +6698,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442163"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Chionoecetes japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=442163"
@@ -6731,7 +6732,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061762"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Portunus trituberculatus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1061762"
@@ -6765,7 +6766,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254494"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Paralithodes brevipes",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254494"
@@ -6799,7 +6800,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342131"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Acanthosepion esculentum",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342131"
@@ -6833,7 +6834,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342149"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Acanthosepion lycidas",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342149"
@@ -6867,7 +6868,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342291"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Dosidicus gigas",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342291"
@@ -6901,7 +6902,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=574562"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Heterololigo bleekeri",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=574562"
@@ -6935,7 +6936,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342409"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Uroteuthis edulis",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342409"
@@ -6969,7 +6970,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342305"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Enteroctopus dofleini",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=342305"
@@ -7003,7 +7004,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Octopus vulgaris",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=140605"
@@ -7038,7 +7039,7 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=241776"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Apostichopus japonicus",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=241776"
@@ -7073,9 +7074,504 @@
     "ecologySources": [
       "https://www.marinespecies.org/aphia.php?p=taxdetails&id=250680"
     ],
-    "ecologyStatus": "review-needed",
+    "ecologyStatus": "reference-reviewed",
     "taxonomyStatus": "verified-marine",
     "acceptedScientificName": "Halocynthia roretzi",
     "taxonomySource": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=250680"
+  },
+  {
+    "id": "otodus-megalodon",
+    "name": "メガロドン",
+    "englishName": "Megalodon",
+    "scientificName": "Otodus megalodon",
+    "acceptedScientificName": "Otodus megalodon",
+    "category": "魚類",
+    "description": "軟骨の骨格を持つ絶滅した大型のサメ。体の大きさは歯などの化石から推定されます。",
+    "rarity": 6,
+    "spotIds": [
+      "offshore",
+      "deep"
+    ],
+    "minRank": 5,
+    "weight": 0.15,
+    "lengthCm": [
+      1000,
+      1800
+    ],
+    "weightKg": [
+      20000,
+      50000
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/otodus-megalodon.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Megalodon_Tooth.jpg",
+    "assetLicense": "CC-BY-SA-4.0",
+    "ecologySources": [
+      "https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html"
+  },
+  {
+    "id": "dactylioceras-commune",
+    "name": "アンモナイト",
+    "englishName": "Ammonite",
+    "scientificName": "Dactylioceras commune",
+    "acceptedScientificName": "Dactylioceras commune",
+    "category": "その他",
+    "description": "巻いた殻を持つ、絶滅した頭足類。本図鑑ではダクティリオセラス属の1種を代表として掲載しています。",
+    "rarity": 6,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 5,
+    "weight": 0.15,
+    "lengthCm": [
+      3,
+      12
+    ],
+    "weightKg": [
+      0.02,
+      0.5
+    ],
+    "measurement": "殻長",
+    "illustration": "assets/fish/dactylioceras-commune.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Dactylioceras_commune.jpg",
+    "assetLicense": "CC-BY-SA-4.0",
+    "ecologySources": [
+      "https://www.nhm.ac.uk/discover/what-is-an-ammonite.html",
+      "https://commons.wikimedia.org/wiki/File:Dactylioceras_commune.jpg"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.nhm.ac.uk/discover/what-is-an-ammonite.html"
+  },
+  {
+    "id": "clione-limacina",
+    "name": "クリオネ",
+    "englishName": "Sea angel",
+    "scientificName": "Clione limacina",
+    "acceptedScientificName": "Clione limacina",
+    "category": "その他",
+    "description": "貝殻を持たず、翼のような足を動かして泳ぐ巻き貝の仲間です。",
+    "rarity": 4,
+    "spotIds": [
+      "diving",
+      "deep"
+    ],
+    "minRank": 4,
+    "weight": 4,
+    "lengthCm": [
+      1,
+      4
+    ],
+    "weightKg": [
+      0.0001,
+      0.003
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/clione-limacina.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Clione_limacina5.jpg",
+    "assetLicense": "PD-USGov-NOAA",
+    "ecologySources": [
+      "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-angel"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/sea-angel"
+  },
+  {
+    "id": "aurelia-aurita",
+    "name": "ミズクラゲ",
+    "englishName": "Moon jelly",
+    "scientificName": "Aurelia aurita",
+    "acceptedScientificName": "Aurelia aurita",
+    "category": "その他",
+    "description": "欧州沿岸に分布するミズクラゲ属の一種。日本で一般的なミズクラゲAurelia coeruleaとは区別されます。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "beach",
+      "diving"
+    ],
+    "minRank": 2,
+    "weight": 4,
+    "lengthCm": [
+      10,
+      40
+    ],
+    "weightKg": [
+      0.1,
+      2
+    ],
+    "measurement": "傘径",
+    "illustration": "assets/fish/aurelia-aurita.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_01.jpg",
+    "assetLicense": "CC-BY-3.0",
+    "ecologySources": [
+      "https://kamo-kurage.jp/shonaikurage/mizukuragenoissyu/"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://kamo-kurage.jp/shonaikurage/mizukuragenoissyu/"
+  },
+  {
+    "id": "chelonia-mydas",
+    "name": "アオウミガメ",
+    "englishName": "Green sea turtle",
+    "scientificName": "Chelonia mydas",
+    "acceptedScientificName": "Chelonia mydas",
+    "category": "その他",
+    "description": "空気を呼吸する爬虫類。成長した個体は主に海草や海藻を食べます。",
+    "rarity": 4,
+    "spotIds": [
+      "diving",
+      "offshore"
+    ],
+    "minRank": 4,
+    "weight": 4,
+    "lengthCm": [
+      70,
+      130
+    ],
+    "weightKg": [
+      70,
+      200
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/chelonia-mydas.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Chelonia_mydas_E.JPG",
+    "assetLicense": "CC-BY-2.5",
+    "ecologySources": [
+      "https://www.fisheries.noaa.gov/species/green-turtle"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.fisheries.noaa.gov/species/green-turtle"
+  },
+  {
+    "id": "mola-mola",
+    "name": "マンボウ",
+    "englishName": "Ocean sunfish",
+    "scientificName": "Mola mola",
+    "acceptedScientificName": "Mola mola",
+    "category": "魚類",
+    "description": "左右に平たい体と、高い背びれ・しりびれが特徴。尾のように見える後端は舵びれです。",
+    "rarity": 4,
+    "spotIds": [
+      "offshore",
+      "diving"
+    ],
+    "minRank": 4,
+    "weight": 4,
+    "lengthCm": [
+      100,
+      300
+    ],
+    "weightKg": [
+      100,
+      1500
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/mola-mola.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Mola_mola_(Mediterranean).jpg",
+    "assetLicense": "CC-BY-SA-4.0",
+    "ecologySources": [
+      "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish"
+  },
+  {
+    "id": "hypselodoris-festiva",
+    "name": "アオウミウシ",
+    "englishName": "Blue dorid nudibranch",
+    "scientificName": "Hypselodoris festiva",
+    "acceptedScientificName": "Hypselodoris festiva",
+    "category": "その他",
+    "description": "青い体に黄色の縁取りが目立つ、小型の裸鰓類です。背中に触角とえらがあります。",
+    "rarity": 3,
+    "spotIds": [
+      "rocks",
+      "diving"
+    ],
+    "minRank": 3,
+    "weight": 4,
+    "lengthCm": [
+      1,
+      4
+    ],
+    "weightKg": [
+      0.001,
+      0.01
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/hypselodoris-festiva.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Hypselodoris_festiva_aoumiusi01.jpg",
+    "assetLicense": "CC-BY-SA-3.0",
+    "ecologySources": [
+      "https://www.tokyo-park.or.jp/park/hachijo/creature/detail/0795.html"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.tokyo-park.or.jp/park/hachijo/creature/detail/0795.html"
+  },
+  {
+    "id": "gymnothorax-kidako",
+    "name": "ウツボ",
+    "englishName": "Kidako moray",
+    "scientificName": "Gymnothorax kidako",
+    "acceptedScientificName": "Gymnothorax kidako",
+    "category": "魚類",
+    "description": "長い体と強いあごを持ち、魚やタコなどを捕らえる魚です。",
+    "rarity": 3,
+    "spotIds": [
+      "rocks",
+      "diving"
+    ],
+    "minRank": 3,
+    "weight": 4,
+    "lengthCm": [
+      40,
+      100
+    ],
+    "weightKg": [
+      0.5,
+      5
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/gymnothorax-kidako.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Gymnothorax_kidako_Minamichita.jpg",
+    "assetLicense": "CC0-1.0",
+    "ecologySources": [
+      "https://pop.kaiyukan.com/area/exhibition/077.html",
+      "https://kuroshio.or.jp/creature/ウツボ/"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://pop.kaiyukan.com/area/exhibition/077.html"
+  },
+  {
+    "id": "sphyraena-barracuda",
+    "name": "オニカマス",
+    "englishName": "Great barracuda",
+    "scientificName": "Sphyraena barracuda",
+    "acceptedScientificName": "Sphyraena barracuda",
+    "category": "魚類",
+    "description": "細長い体と大きな口、鋭い歯を持ち、魚を捕食します。",
+    "rarity": 4,
+    "spotIds": [
+      "offshore",
+      "diving"
+    ],
+    "minRank": 4,
+    "weight": 4,
+    "lengthCm": [
+      70,
+      180
+    ],
+    "weightKg": [
+      3,
+      30
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/sphyraena-barracuda.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Sphyraena_barracuda01.jpg",
+    "assetLicense": "CC-BY-2.5",
+    "ecologySources": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/great-barracuda/"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/great-barracuda/"
+  },
+  {
+    "id": "hapalochlaena-lunulata",
+    "name": "ヒョウモンダコ",
+    "englishName": "Greater blue-ringed octopus",
+    "scientificName": "Hapalochlaena lunulata",
+    "acceptedScientificName": "Hapalochlaena lunulata",
+    "category": "その他",
+    "description": "小型のタコ。体や腕に青い輪模様が現れ、強い毒を持ちます。",
+    "rarity": 5,
+    "spotIds": [
+      "rocks",
+      "diving"
+    ],
+    "minRank": 5,
+    "weight": 4,
+    "lengthCm": [
+      5,
+      15
+    ],
+    "weightKg": [
+      0.01,
+      0.1
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/hapalochlaena-lunulata.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Greater_blue-ringed_octopus_(Hapalochlaena_lunulata).jpg",
+    "assetLicense": "CC-BY-2.0",
+    "ecologySources": [
+      "https://australian.museum/learn/animals/molluscs/blue-lined-octopus/"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://australian.museum/learn/animals/molluscs/blue-lined-octopus/"
+  },
+  {
+    "id": "pseudocarcinus-gigas",
+    "name": "タスマニアンキングクラブ",
+    "englishName": "Tasmanian giant crab",
+    "scientificName": "Pseudocarcinus gigas",
+    "acceptedScientificName": "Pseudocarcinus gigas",
+    "category": "その他",
+    "description": "赤橙色の甲羅と太いはさみを持つ大型のカニ。雄では片方のはさみが大きく発達します。",
+    "rarity": 5,
+    "spotIds": [
+      "deep"
+    ],
+    "minRank": 5,
+    "weight": 4,
+    "lengthCm": [
+      15,
+      46
+    ],
+    "weightKg": [
+      3,
+      18
+    ],
+    "measurement": "甲幅",
+    "illustration": "assets/fish/pseudocarcinus-gigas.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Tasmanian_Giant_Crab.jpg",
+    "assetLicense": "CC-BY-SA-2.0",
+    "ecologySources": [
+      "https://www.aqwa.com.au/wp-content/uploads/2025/09/AQWA-Fact-Sheet-Giant-Crab.pdf"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.aqwa.com.au/wp-content/uploads/2025/09/AQWA-Fact-Sheet-Giant-Crab.pdf"
+  },
+  {
+    "id": "mytilus-galloprovincialis",
+    "name": "ムール貝（ムラサキイガイ）",
+    "englishName": "Mediterranean mussel",
+    "scientificName": "Mytilus galloprovincialis",
+    "acceptedScientificName": "Mytilus galloprovincialis",
+    "category": "その他",
+    "description": "黒紫色の薄い殻を持つ二枚貝。足糸と呼ばれる糸で岩や人工物に付着します。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "rocks",
+      "diving"
+    ],
+    "minRank": 2,
+    "weight": 4,
+    "lengthCm": [
+      3,
+      10
+    ],
+    "weightKg": [
+      0.01,
+      0.15
+    ],
+    "measurement": "殻長",
+    "illustration": "assets/fish/mytilus-galloprovincialis.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Mytilus_galloprovincialis_0001.jpg",
+    "assetLicense": "CC-BY-SA-3.0",
+    "ecologySources": [
+      "https://www.nies.go.jp/biodiversity/invasive/DB/detail/70290.html",
+      "https://www.nishi.or.jp/bunka/bunka/kairuikan/nishinomiyanokai/murasakiigai-1.html"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.nies.go.jp/biodiversity/invasive/DB/detail/70290.html"
+  },
+  {
+    "id": "magallana-gigas",
+    "name": "牡蠣（マガキ）",
+    "englishName": "Pacific oyster",
+    "scientificName": "Magallana gigas",
+    "acceptedScientificName": "Magallana gigas",
+    "category": "その他",
+    "description": "左右で形の異なる2枚の殻を持つ二枚貝。海水をこして植物プランクトンなどを食べます。",
+    "rarity": 2,
+    "spotIds": [
+      "pier",
+      "rocks",
+      "diving"
+    ],
+    "minRank": 2,
+    "weight": 4,
+    "lengthCm": [
+      4,
+      20
+    ],
+    "weightKg": [
+      0.03,
+      0.5
+    ],
+    "measurement": "殻長",
+    "illustration": "assets/fish/magallana-gigas.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Magallana_gigas.001_-_Burela.jpg",
+    "assetLicense": "CC-BY-SA-4.0",
+    "ecologySources": [
+      "https://www.fisheries.noaa.gov/species/pacific-oyster"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.fisheries.noaa.gov/species/pacific-oyster"
+  },
+  {
+    "id": "helicoprion-sp",
+    "name": "ヘリコプリオン",
+    "englishName": "Helicoprion",
+    "scientificName": "Helicoprion sp.",
+    "acceptedScientificName": "Helicoprion sp.",
+    "category": "魚類",
+    "description": "ペルム紀の海にいた絶滅した軟骨魚類。下あごの中に渦巻き状の歯列を持ち、現生のギンザメ類に近い仲間と考えられています。",
+    "rarity": 6,
+    "spotIds": [
+      "offshore",
+      "deep"
+    ],
+    "minRank": 5,
+    "weight": 1,
+    "lengthCm": [
+      300,
+      800
+    ],
+    "weightKg": [
+      200,
+      1500
+    ],
+    "measurement": "全長",
+    "illustration": "assets/fish/helicoprion-sp.jpg",
+    "assetStatus": "verified",
+    "assetSource": "https://commons.wikimedia.org/wiki/File:Helicoprion_tooth_whorl.jpg",
+    "assetLicense": "CC-BY-2.0",
+    "ecologySources": [
+      "https://www.um.u-tokyo.ac.jp/UMUTopenlab/library/b_16.html",
+      "https://www.um.u-tokyo.ac.jp/UMUTopenlab/en/library/b_16.html"
+    ],
+    "ecologyStatus": "reference-reviewed",
+    "taxonomyStatus": "primary-reference",
+    "taxonomySource": "https://www.um.u-tokyo.ac.jp/UMUTopenlab/library/b_16.html"
   }
 ]

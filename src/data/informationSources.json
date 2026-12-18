@@ -7,5 +7,21 @@
     "doiUrl": "https://doi.org/10.14284/170",
     "terms": "CC BY under the provider's terms of use; see the linked policy. A license version is not inferred from an unspecified CC BY label.",
     "scope": "Names and marine/accepted-status checks for 200 species only; not a redistribution of the entire database. No WoRMS images are used. Descriptions and game size settings are project text/configuration, not copied species descriptions."
+  },
+  {
+    "name": "FishBase",
+    "citation": "Froese, R. and D. Pauly. Editors. 2026. FishBase. www.fishbase.org, version (06/2026). Accessed 2026-12-13. Per-species pages and data-reference IDs are listed in the ecology source dialogs and src/data/speciesDetails.json.",
+    "sourceUrl": "https://www.fishbase.se/",
+    "termsUrl": "https://www.fishbase.se/",
+    "terms": "CC BY-NC 4.0, as stated on the official copyright page. Noncommercial use with source-page backlinks and original reference numbers where available. Images have separate rights; no FishBase images or article paragraphs are added here.",
+    "scope": "Selected factual size, published mass and distribution references for the species guide; independently written short bilingual descriptions and observation prompts. Missing or questionable values are not guessed. Game settings and save records are separate."
+  },
+  {
+    "name": "SeaLifeBase",
+    "citation": "Palomares, M.L.D. and D. Pauly. Editors. 2026. SeaLifeBase. www.sealifebase.org, version (06/2026). Accessed 2026-12-13. Per-species pages and data-reference IDs are listed in the ecology source dialogs and src/data/speciesDetails.json.",
+    "sourceUrl": "https://www.sealifebase.org/",
+    "termsUrl": "https://sealifebase.nrm.se/search.php",
+    "terms": "CC BY-NC 4.0, as stated on the official mirror copyright page. Noncommercial use with source-page backlinks and original reference numbers where available. Images have separate rights; no SeaLifeBase images or article paragraphs are added here.",
+    "scope": "Selected factual measurements and habitat references for marine invertebrates. Primary government, aquarium, museum and NOAA sources supplement or replace uncertain database entries; their exact links remain in the species records."
   }
 ]

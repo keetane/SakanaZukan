@@ -115,7 +115,8 @@ export function Statistics({ profile, onPractice }: { profile: PlayerProfile; on
           [t("累計正解キー"), a.correct, t("回")],
           [t("平均CPM"), a.cpm.toFixed(1), t("正解キー / 分")],
           [t("平均正解率"), a.accuracy.toFixed(1), "%"],
-          [t("最大コンボ"), a.maxCombo, t("回")],
+          [t("最大コンボ（問題）"), a.maxCombo, t("問")],
+          [t("旧最大コンボ（文字）"), a.legacyMaxCombo, t("文字")],
         ].map(([label, value, unit]) => (
           <div className="stat-card" key={label}>
             <span>{label}</span>
@@ -380,7 +381,7 @@ export function Statistics({ profile, onPractice }: { profile: PlayerProfile; on
                   </td>
                   <td>{s.cpm.toFixed(1)}</td>
                   <td>{s.accuracy.toFixed(1)}%</td>
-                  <td>{s.maxCombo}</td>
+                  <td>{s.maxCombo} {t(s.comboUnit === "question" ? "問" : "文字（旧記録）")}</td>
                 </tr>
               ))}
             </tbody>

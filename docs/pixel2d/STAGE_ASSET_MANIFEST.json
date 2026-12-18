@@ -1,0 +1,57 @@
+[
+  {
+    "id": "beach",
+    "label": "砂浜",
+    "path": "public/assets/pixel2d/backgrounds/stage_beach.png",
+    "width": 1672,
+    "height": 941,
+    "approx_waterline_y_ratio": 0.35
+  },
+  {
+    "id": "rocky_shore",
+    "label": "磯",
+    "path": "public/assets/pixel2d/backgrounds/stage_rocky_shore.png",
+    "width": 1672,
+    "height": 941,
+    "approx_waterline_y_ratio": 0.33
+  },
+  {
+    "id": "offshore",
+    "label": "沖合",
+    "path": "public/assets/pixel2d/backgrounds/stage_offshore.png",
+    "width": 1672,
+    "height": 941,
+    "approx_waterline_y_ratio": 0.32
+  },
+  {
+    "id": "deep_sea",
+    "label": "深海",
+    "path": "public/assets/pixel2d/backgrounds/stage_deep_sea.png",
+    "width": 1672,
+    "height": 941,
+    "approx_waterline_y_ratio": 0.1
+  },
+  {
+    "id": "skin_diving",
+    "label": "素潜り",
+    "path": "public/assets/pixel2d/backgrounds/stage_skin_diving.png",
+    "width": 1672,
+    "height": 941,
+    "approx_waterline_y_ratio": 0.29
+  },
+  {
+    "id": "tropical_default",
+    "label": "既存の汎用背景",
+    "path": "public/assets/pixel2d/backgrounds/stage_tropical_default.png",
+    "width": 1672,
+    "height": 941,
+    "approx_waterline_y_ratio": 0.4
+  },
+  {
+    "id": "title",
+    "label": "トップ画面",
+    "path": "public/assets/pixel2d/title/title_screen.png",
+    "width": 1672,
+    "height": 941
+  }
+]

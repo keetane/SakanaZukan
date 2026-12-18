@@ -10,6 +10,7 @@ import type {
 import { PlayClock } from "./clock";
 import { initialScore, metrics, scoreKey } from "./score";
 import { drawCatch, fishById } from "./catch";
+import { drawDivingEncounter } from "./divingEncounter";
 import { TypingEngine, type KeyLike } from "../typing/engine";
 import { QuestionDeck } from "../typing/questions";
 import { localDate } from "../statistics/aggregate";
@@ -22,11 +23,13 @@ export class FishingGame {
   session: PlaySession | null = null;
   reel = 0;
   completedQuestions = 0;
+  private questionHadError = false;
   private comboUntil = 0;
   private comboValue = 0;
   private glimpseUntil = 0;
   previewCatch: import("../../types").FishCatch | null = null;
   private previewRng = createRandomStream();
+  private lastEncounterFishId: string | null = null;
   get comboBadge() { return this.clock.elapsed < this.comboUntil ? this.comboValue : 0; }
   get glimpse() { return this.clock.elapsed < this.glimpseUntil ? this.previewCatch : null; }
   lastCorrect = true;
@@ -85,16 +88,23 @@ export class FishingGame {
       correct: stat.correct + (correct ? 1 : 0),
       incorrect: stat.incorrect + (correct ? 0 : 1),
     };
-    this.score = scoreKey(this.score, correct);
+    if (!correct) {
+      this.questionHadError = true;
+      this.comboUntil = 0;
+      this.comboValue = 0;
+    }
+    this.score = scoreKey(this.score, correct, this.engine.done, !this.questionHadError);
     this.lastCorrect = correct;
     if (correct) this.reel++;
     else if (oldPoints > 0) this.reel--;
-    if(correct && this.score.combo % 10 === 0) {this.comboValue=this.score.combo;this.comboUntil=this.clock.elapsed+config.feedback.comboMs;}
+    if(correct && this.engine.done && !this.questionHadError && this.score.combo > 0 && this.score.combo % 10 === 0) {this.comboValue=this.score.combo;this.comboUntil=this.clock.elapsed+config.feedback.comboMs;}
     if (this.engine.done) {
       this.completedQuestions++;
+      this.questionHadError = false;
       if(this.options.spotId==='diving') {
-        this.previewCatch=drawCatch(this.score,this.options.durationSeconds,this.options.levelId,'diving',this.previewRng).catch;
-        this.glimpseUntil=this.clock.elapsed+config.feedback.glimpseMs;
+        this.previewCatch=drawDivingEncounter(this.score,this.options.durationSeconds,this.options.levelId,this.lastEncounterFishId,this.previewRng);
+        this.glimpseUntil=this.previewCatch?this.clock.elapsed+config.feedback.glimpseMs:0;
+        if(this.previewCatch && this.previewCatch.fishId!=='starfish')this.lastEncounterFishId=this.previewCatch.fishId;
       }
       this.engine = new TypingEngine(this.deck.next());
     }
@@ -158,6 +168,7 @@ export class FishingGame {
       correct: this.score.correct,
       incorrect: this.score.incorrect,
       maxCombo: this.score.maxCombo,
+      comboUnit: "question",
       points: this.score.points,
       keyStats: structuredClone(this.keyStats),
       ...drawCatch(

@@ -1,0 +1,1566 @@
+{
+  "checkedAt": "2026-12-13",
+  "method": "Published common sizes preferred. Conditional mass models only at published common TL; no SL/FL conversion or maximum-length model extrapolation. Regional/sample means explicitly labeled; unknowns kept explicit. Existing non-null mass preserved.",
+  "records": [
+    {
+      "fishId": "acanthogobius-flavimanus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.022,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Acanthogobius-flavimanus.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長14.5cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 14.5 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.00676*TL(cm)^3.02; common TL=14.5; unrounded g=21.740927244856593; two significant figures."
+    },
+    {
+      "fishId": "pennahia-argentata",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.084,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Pennahia-argentata.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長20cmの場合の概算。FishBaseの体長–体重モデルから計算。この種の研究に基づく推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 20 cm in total length, calculated from the FishBase length–weight model. The model uses studies of this species; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.00851*TL(cm)^3.07; common TL=20.0; unrounded g=83.96371518301959; two significant figures."
+    },
+    {
+      "fishId": "evynnis-tumifrons",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.17,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Evynnis-tumifrons.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長20cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 20 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.02455*TL(cm)^2.95; common TL=20.0; unrounded g=169.0791218927528; two significant figures."
+    },
+    {
+      "fishId": "labracoglossa-argentiventris",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.049,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Labracoglossa-argentiventris.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長15cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 15 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.0123*TL(cm)^3.06; common TL=15.0; unrounded g=48.836481181641744; two significant figures."
+    },
+    {
+      "fishId": "thamnaconus-modestus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.063,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Thamnaconus-modestus.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長17.5cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 17.5 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.01318*TL(cm)^2.96; common TL=17.5; unrounded g=62.995283445434296; two significant figures."
+    },
+    {
+      "fishId": "diodon-holocanthus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.12,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Diodon-holocanthus.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長15cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 15 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.05888*TL(cm)^2.8; common TL=15.0; unrounded g=115.61743405882211; two significant figures."
+    },
+    {
+      "fishId": "thalassoma-cupido",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.019,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Thalassoma-cupido.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長14cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 14 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.0049*TL(cm)^3.13; common TL=14.0; unrounded g=18.948587070595774; two significant figures."
+    },
+    {
+      "fishId": "doederleinia-berycoides",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.29,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Doederleinia-berycoides.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長30cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 30 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.01148*TL(cm)^2.98; common TL=30.0; unrounded g=289.5764416365378; two significant figures."
+    },
+    {
+      "fishId": "polymixia-japonica",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.096,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Polymixia-japonica.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長20cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 20 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.01096*TL(cm)^3.03; common TL=20.0; unrounded g=95.92491896962633; two significant figures."
+    },
+    {
+      "fishId": "mitsukurina-owstoni",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 59.0,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Mitsukurina-owstoni.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長200cmの場合の概算。FishBaseの体長–体重モデルから計算。近縁種・体型の情報を含む推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 200 cm in total length, calculated from the FishBase length–weight model. The model includes related taxa/body-shape information; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.00389*TL(cm)^3.12; common TL=200.0; unrounded g=58771.01453595476; two significant figures."
+    },
+    {
+      "fishId": "anoplopoma-fimbria",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 5.4,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Anoplopoma-fimbria.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長80cmの場合の概算。FishBaseの体長–体重モデルから計算。この種の研究に基づく推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 80 cm in total length, calculated from the FishBase length–weight model. The model uses studies of this species; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.01096*TL(cm)^2.99; common TL=80.0; unrounded g=5370.931521836402; two significant figures."
+    },
+    {
+      "fishId": "sphyraena-barracuda",
+      "sizeCm": 140.0,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "common",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Sphyraena-barracuda.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料のcommon length（一般に漁獲・流通する大きさ）。個体群全体の平均ではありません。",
+        "en": "Published common length (commonly caught or marketed size), not a population-wide mean."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "sphyraena-barracuda",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 17.0,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Sphyraena-barracuda.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "全長140cmの場合の概算。FishBaseの体長–体重モデルから計算。この種の研究に基づく推定で、実測の平均体重ではありません。",
+        "en": "Approximation for a fish 140 cm in total length, calculated from the FishBase length–weight model. The model uses studies of this species; this is not a measured mean mass."
+      },
+      "review": "W(g)=0.00851*TL(cm)^2.93; common TL=140.0; unrounded g=16522.840276192936; two significant figures."
+    },
+    {
+      "fishId": "starfish",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.29643,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Shah et al. (2008), Journal of Oleo Science",
+        "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/42753/takahashi_JOS57_477.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "研究に使われた55個体の平均（約296g）。地域・季節で変わる調査例です。",
+        "en": "Mean of 55 study specimens (about 296 g), a sample-specific reference that varies with locality and season."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "mizuhopecten-yessoensis",
+      "sizeCm": 12.61,
+      "maxCm": null,
+      "basis": "SHL",
+      "massKg": 0.2109,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "岩手県水産技術センター（2020年度年報・表1）",
+        "url": "https://www2.suigi.pref.iwate.jp/wp-content/uploads/2021/10/20211008worksreport008.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "大船渡湾の調査個体130個の平均。重さは殻・被嚢を含む全重量で、むき身の重さではありません。",
+        "en": "Mean of 130 study specimens from Ofunato Bay. Whole mass includes shell or tunic, not just edible tissue."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "magallana-gigas",
+      "sizeCm": 13.86,
+      "maxCm": null,
+      "basis": "SHH",
+      "massKg": 0.19569999999999999,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "岩手県水産技術センター（2020年度年報・表1）",
+        "url": "https://www2.suigi.pref.iwate.jp/wp-content/uploads/2021/10/20211008worksreport008.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "大船渡湾の調査個体130個の平均。重さは殻・被嚢を含む全重量で、むき身の重さではありません。",
+        "en": "Mean of 130 study specimens from Ofunato Bay. Whole mass includes shell or tunic, not just edible tissue."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "halocynthia-roretzi",
+      "sizeCm": 11.07,
+      "maxCm": null,
+      "basis": "BH",
+      "massKg": 0.2301,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "岩手県水産技術センター（2020年度年報・表1）",
+        "url": "https://www2.suigi.pref.iwate.jp/wp-content/uploads/2021/10/20211008worksreport008.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "大船渡湾の調査個体130個の平均。重さは殻・被嚢を含む全重量で、むき身の重さではありません。",
+        "en": "Mean of 130 study specimens from Ofunato Bay. Whole mass includes shell or tunic, not just edible tissue."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "mytilus-galloprovincialis",
+      "sizeCm": 7.99,
+      "maxCm": null,
+      "basis": "SHH",
+      "massKg": 0.0465,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "岩手県水産技術センター（2020年度年報・表1）",
+        "url": "https://www2.suigi.pref.iwate.jp/wp-content/uploads/2021/10/20211008worksreport008.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "大船渡湾の調査個体128個の平均。重さは殻・被嚢を含む全重量で、むき身の重さではありません。",
+        "en": "Mean of 128 study specimens from Ofunato Bay. Whole mass includes shell or tunic, not just edible tissue."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "ruditapes-philippinarum",
+      "sizeCm": 3.29,
+      "maxCm": null,
+      "basis": "SHL",
+      "massKg": 0.0066,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "岩手県水産技術センター（2020年度年報・表1）",
+        "url": "https://www2.suigi.pref.iwate.jp/wp-content/uploads/2021/10/20211008worksreport008.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "大船渡湾の調査個体129個の平均。重さは殻・被嚢を含む全重量で、むき身の重さではありません。",
+        "en": "Mean of 129 study specimens from Ofunato Bay. Whole mass includes shell or tunic, not just edible tissue."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "panopea-generosa",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 1,
+      "maxKg": null,
+      "kind": "common",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Fisheries and Oceans Canada",
+        "url": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/geoduck-clam-panope-pac-eng.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "カナダ水産海洋省が示す通常個体の目安。殻を含む重さです。",
+        "en": "Approximate mass of an average clam reported by Fisheries and Oceans Canada, including the shell."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "panopea-generosa",
+      "sizeCm": 13.5,
+      "maxCm": 14,
+      "basis": "SHL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "common",
+      "source": {
+        "name": "University of Michigan, Animal Diversity Web",
+        "url": "https://animaldiversity.org/accounts/Panopea_generosa/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料に示された平均的な殻長の範囲。伸ばした水管の長さは含みません。",
+        "en": "Average shell-length range in the source; the extended siphon is not included."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "anadara-broughtonii",
+      "sizeCm": 6.5,
+      "maxCm": 8,
+      "basis": "SHL",
+      "massKg": 0.08,
+      "maxKg": 0.2,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Marine Drugs (2020)・アカガイ研究",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7142438/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "ロシア・アムール湾で2016〜2017年に採集した研究個体の範囲。重さは殻を含みます。",
+        "en": "Range of study clams collected in Amur Bay, Russia, in 2016–2017; mass includes shells."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "saxidomus-purpurata",
+      "sizeCm": 8.1,
+      "maxCm": null,
+      "basis": "SHL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Dan et al. (2021), Aquatic Animals",
+        "url": "https://www.jstage.jst.go.jp/article/aquaticanimals/AA2021/0/AA2021_AA2021-9/_pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "研究に使われた殻の平均殻長。空の殻の重量を、生きた貝の体重として使っていません。",
+        "en": "Mean shell length of shells used in the study. Empty-shell mass is not used as the living clam’s body mass."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "pseudocardium-sachalinense",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.1979,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Ueda et al. (1982), 日本水産学会誌・表1",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/48/7/48_7_993/_pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "茨城・福島産の研究用個体の平均重量（約198g）。原資料の学名はSpisula sachalinensis。",
+        "en": "Mean whole mass (about 198 g) of study specimens from Ibaraki/Fukushima, reported as Spisula sachalinensis."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "fulvia-mutica",
+      "sizeCm": 8.83,
+      "maxCm": null,
+      "basis": "SHL",
+      "massKg": 0.182,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "京都府海洋センター（2005・交雑試験）",
+        "url": "https://www.pref.kyoto.jp/kaiyo/documents/27-5.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "垂下養殖の交雑群60個体の収穫時平均。全重量（殻付き）の調査例で、天然個体の平均ではありません。",
+        "en": "Harvest mean of 60 suspended-culture hybrid clams; whole mass includes shell. This is not a wild-population mean."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "mactra-chinensis",
+      "sizeCm": 6.2,
+      "maxCm": null,
+      "basis": "SHL",
+      "massKg": 0.031,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Saito (2007), Journal of Chromatography A",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021967307010631",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "東京湾・木更津で採集された生貝67個体の平均。個体群・季節を限定した参考値です。",
+        "en": "Mean of 67 live clams sampled at Kisarazu, Tokyo Bay, a locality- and season-specific reference."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "haliotis-discus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.35,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "東京大学・博士論文（アワビ筋肉のコラーゲン）",
+        "url": "https://repository.dl.itc.u-tokyo.ac.jp/record/5322/files/348105.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "三浦半島沿岸で採集した成貝の平均。殻を含む全重量です。",
+        "en": "Mean mass of adult abalones sampled off the Miura Peninsula, including the shell."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "haliotis-gigantea",
+      "sizeCm": 11.12,
+      "maxCm": null,
+      "basis": "SHL",
+      "massKg": 0.1361,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Gonadal Maturation and Main Spawning Period (2020)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7375981/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "韓国・済州島で2014年に採集した290個体の平均。殻を含む全重量。",
+        "en": "Mean of 290 specimens collected at Jeju Island, Korea, in 2014; total mass includes shell."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "mesocentrotus-nudus",
+      "sizeCm": 5.81,
+      "maxCm": null,
+      "basis": "TD",
+      "massKg": 0.0874,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "日本食品科学工学会誌（2023・表1）",
+        "url": "https://www.jstage.jst.go.jp/article/nskkk/70/10/70_NSKKK-D-23-00005/_pdf/-char/ja",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "研究に用いた216個体の平均。全重量であり、生殖巣だけの重さではありません。",
+        "en": "Mean of 216 study urchins. Whole mass, not gonad mass alone."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "strongylocentrotus-intermedius",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.073,
+      "maxKg": 0.15,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Shibata et al. (2012), The Anatomical Record",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ar.21484",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "函館・臼尻湾で採集した成体5個体の湿重量の範囲。",
+        "en": "Wet-mass range of five adult urchins collected in Usujiri Bay, Hakodate."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "hemicentrotus-pulcherrimus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.0145,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Kurihara et al. (2013), Aquatic Biology",
+        "url": "https://www.int-res.com/articles/ab2013/18/b018p281.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "成体を使った飼育試験の開始時平均。標準的な全個体の平均を示すものではありません。",
+        "en": "Mean initial mass of adults in a rearing experiment, not a mean across all natural populations."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "heliocidaris-crassispina",
+      "sizeCm": 4.87,
+      "maxCm": null,
+      "basis": "TD",
+      "massKg": 0.0427,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "PLOS ONE (2018)・男鹿半島の個体群調査",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6314614/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "男鹿半島で2017年7月に採集した研究個体30個の平均。殻径はとげを除き、重さは全重量です。",
+        "en": "Mean of 30 study urchins collected at Oga Peninsula in July 2017. Test diameter excludes spines; mass is whole-animal mass."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "pandalus-eous",
+      "sizeCm": 2.44,
+      "maxCm": null,
+      "basis": "CL",
+      "massKg": 0.0081,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "北海道・水産資源管理マニュアル（ホッコクアカエビ）",
+        "url": "https://www.pref.hokkaido.lg.jp/fs/9/8/5/5/3/0/5/_/23-33.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "日本海の5歳個体の年齢別参考値。長さは頭胸甲長で、体重は資料の甲長–体重式による計算値です。",
+        "en": "Age-specific reference for five-year-old shrimp in the Sea of Japan. Carapace length; mass calculated using the source’s length–weight equation."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "pandalus-hypsinotus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.03,
+      "maxKg": 0.095,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Okumura et al. (2004), Zoological Science",
+        "url": "https://doi.org/10.2108/zsj.21.1037",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "石川県沖で採集した研究個体。雄30〜45g、抱卵雌46〜95g。北米の小型個体と混ぜず、日本海の例を示しています。",
+        "en": "Study shrimp from off Ishikawa: males 30–45 g, ovigerous females 46–95 g. A Sea of Japan reference, distinct from smaller North American samples."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "pandalus-nipponensis",
+      "sizeCm": 2.6,
+      "maxCm": 4.02,
+      "basis": "CL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Komai (1999), Revision of the genus Pandalus",
+        "url": "https://decapoda.nhm.org/pdfs/25974/25974.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "分類研究の雌標本の範囲。頭胸甲長であり、額角や腹部を含む全長ではありません。",
+        "en": "Range of female specimens in the taxonomic revision. Carapace length, excluding the rostrum and abdomen."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "pandalus-nipponensis",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.019,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "橘水産・駿河湾の魚（2012年2月19日）",
+        "url": "https://www.t-suisan.com/fishday/?m=201202&paged=2",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "駿河湾産の撮影個体（雄）の実測例。種全体の平均や最大値ではありません。",
+        "en": "Measured example of the photographed male from Suruga Bay; neither a species-wide mean nor a maximum."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "penaeus-vannamei",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.03,
+      "maxKg": 0.045,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "FAO・養殖種ファクトシート",
+        "url": "https://www.fao.org/fishery/docs/DOCUMENT/aquaculture/CulturedSpecies/file/en/en_whitelegshrimp.htm",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "FAOが産卵可能な雌について記載する体重範囲。通常の食用出荷サイズとは異なります。",
+        "en": "Mass range described by FAO for spawning females, distinct from typical market harvest size."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "erimacrus-isenbeckii",
+      "sizeCm": 8,
+      "maxCm": null,
+      "basis": "CW",
+      "massKg": 0.615,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Konosu et al. (1978), 日本水産学会誌・表1",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/44/5/44_5_505/_pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "釧路産の雄11個体の平均。雌17個体の平均は甲幅7cm・192g。 1976年の研究個体の参考値です。",
+        "en": "Mean of 11 males from Kushiro. The 17 females averaged 7 cm carapace width and 192 g. A reference from the 1976 study specimens."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "paralithodes-brevipes",
+      "sizeCm": 11.7,
+      "maxCm": null,
+      "basis": "CW",
+      "massKg": 0.86,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Konosu et al. (1978), 日本水産学会誌・表1",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/44/5/44_5_505/_pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "根室産の雄6個体の平均。雌9個体の平均は甲幅10cm・588g。 1976年の研究個体の参考値です。",
+        "en": "Mean of six males from Nemuro. Nine females averaged 10 cm carapace width and 588 g. A reference from the 1976 study specimens."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "paralithodes-camtschaticus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 2.81,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Alaska Department of Fish and Game (2003)",
+        "url": "https://www.adfg.alaska.gov/FedAidPDFs/RIR.1J.2003.25.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "アラスカ南東部の調査で、甲長129mm以上を対象にした平均6.2ポンドをkg換算。漁獲対象の大きさに限定した平均です。",
+        "en": "Converted from the 6.2 lb survey mean for crabs at least 129 mm in carapace length in Southeast Alaska; a size-selected average."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "portunus-trituberculatus",
+      "sizeCm": 13.4,
+      "maxCm": null,
+      "basis": "CW",
+      "massKg": 0.266,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Scientific Reports (2025), hard- and soft-shell crabs",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12052833/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "硬い甲羅の研究個体27個体の平均。脱皮直後の30個体は甲幅13.2cm・251g。",
+        "en": "Mean of 27 hard-shell study crabs. Thirty soft-shell crabs averaged 13.2 cm in width and 251 g."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "sepioteuthis-lessoniana",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.4,
+      "maxKg": 2.2,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Lee et al. (1994), The Biological Bulletin",
+        "url": "https://doi.org/10.2307/1542279",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "飼育試験10回で得られた成体の湿重量の範囲。アオリイカ類には地域・系統による違いがあります。",
+        "en": "Adult wet-mass range from ten culture trials. The bigfin reef squid complex varies among regions and lineages."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "enteroctopus-dofleini",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 20.41,
+      "maxKg": 29.48,
+      "kind": "common",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Alaska Department of Fish and Game",
+        "url": "https://www.adfg.alaska.gov/index.cfm?adfg=giantpacificoctopus.printerfriendly",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料の平均的な45〜65ポンドをkgに換算。腕を含む生体の重さです。",
+        "en": "Source’s average 45–65 lb range converted to kilograms; whole-animal mass includes arms."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "apostichopus-japonicus",
+      "sizeCm": 16,
+      "maxCm": 17,
+      "basis": "TL",
+      "massKg": 0.17,
+      "maxKg": 0.2,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "水産増殖（2007・放流追跡調査）",
+        "url": "https://www.jstage.jst.go.jp/article/aquaculturesci1953/55/3/55_3_355/_article/-char/en",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "佐賀県肥前の放流追跡で、ふ化22か月後に記録された成長の目安。伸縮や体内の水分で値が変わります。",
+        "en": "Growth reference at 22 months after hatching in a Hizen, Saga release study. Contraction and retained water affect measurements."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "architeuthis-dux",
+      "sizeCm": 884,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 240,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "台湾・国立自然科学博物館",
+        "url": "https://www.nmns.edu.tw/en/exhibitions/galleries/global-environment-hall/giant-squid/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "ニュージーランド沖で採集された展示標本の記録。標準的な個体の平均値ではありません。",
+        "en": "Record of the museum specimen collected off New Zealand, not the mean of typical individuals."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "otodus-megalodon",
+      "sizeCm": 1590,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 61560,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "estimated",
+      "source": {
+        "name": "Cooper et al. (2022), Science Advances",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9385135/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "ベルギーの化石標本IRSNB P 9893を使った2022年の3D復元モデル。推定方法に依存する参考値で、成体全体の平均や確定した最大値ではありません。",
+        "en": "2022 3D reconstruction based on fossil IRSNB P 9893. Model-dependent estimate, not an adult-population mean or a definitive maximum."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "dactylioceras-commune",
+      "sizeCm": 5.8,
+      "maxCm": null,
+      "basis": "SD",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Ammonites.org・標本記録",
+        "url": "https://ammonites.org/Fiches/0126.htm",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "フランス・サルト産の掲載標本の殻直径。アンモナイト全種の大きさではありません。",
+        "en": "Shell diameter of the illustrated specimen from Sarthe, France; not a size for all ammonites."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "clione-limacina",
+      "sizeCm": 1.5,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Add-my-Pet / Vrije Universiteit Amsterdam",
+        "url": "https://www.bio.vu.nl/thb/deb/deblab/add_my_pet/entries_web/Clione_limacina/Clione_limacina_res.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料の成熟開始時の全長。北大西洋の系統と、日本でクリオネと呼ばれる別系統では成体サイズが異なります。",
+        "en": "Total length at onset of maturity in the source. North Atlantic and Japanese sea-angel lineages differ in adult size."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "aurelia-aurita",
+      "sizeCm": 16.2,
+      "maxCm": null,
+      "basis": "BD",
+      "massKg": 0.1864,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Omori et al. (1995), ICES Journal of Marine Science",
+        "url": "https://academic.oup.com/icesjms/article/52/3-4/597/841751",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "東京湾の1990〜1992年調査の平均。原論文でA. auritaとされたミズクラゲ類の値で、現在の種区分と一致しない場合があります。",
+        "en": "Mean from the 1990–1992 Tokyo Bay survey, identified as A. aurita in the original study; modern species boundaries may differ."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "chelonia-mydas",
+      "sizeCm": 91.44,
+      "maxCm": 121.92,
+      "basis": "L",
+      "massKg": 136.08,
+      "maxKg": 158.76,
+      "kind": "common",
+      "sizeKind": "common",
+      "source": {
+        "name": "NOAA Fisheries・Green Turtle",
+        "url": "https://www.fisheries.noaa.gov/species/green-turtle",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料の通常の成体：長さ3〜4フィート、体重300〜350ポンドを換算。地域・性別で変わります。",
+        "en": "Typical adult range in the source: length 3–4 ft and mass 300–350 lb, converted to metric. Varies with region and sex."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "mola-mola",
+      "sizeCm": 333,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 1300,
+      "maxKg": null,
+      "kind": "published",
+      "sizeKind": "maximum",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Mola-mola.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "Mola molaとして資料に記載された最大記録。Mola alexandrini（ウシマンボウ）の巨大記録は使っていません。長さと重さは同一個体とは限りません。",
+        "en": "Published maxima for Mola mola; giant Mola alexandrini records are excluded. Length and mass need not be from the same individual."
+      },
+      "review": "Max length : 333 cm TL male/unsexed; (Ref. 26340); max. published weight: 1.3 t (Ref. 132224)\n"
+    },
+    {
+      "fishId": "hypselodoris-festiva",
+      "sizeCm": 2,
+      "maxCm": null,
+      "basis": "L",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "新潟大学・佐渡の海洋生物図鑑",
+        "url": "https://www.sc.niigata-u.ac.jp/sc/sadomarine/marinelife/aoumiushi.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "佐渡の岩礁で撮影された個体の大きさ。最大値ではありません。",
+        "en": "Size of photographed individuals on rocky reefs at Sado, not a maximum."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "gymnothorax-kidako",
+      "sizeCm": 91.5,
+      "maxCm": null,
+      "basis": "SL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "maximum",
+      "source": {
+        "name": "FishBase",
+        "url": "https://www.fishbase.se/summary/Gymnothorax-kidako.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料の最大体長。尾びれを除くSL表記をそのまま採用し、全長とは区別しています。",
+        "en": "Published maximum standard length (SL), kept distinct from total length."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "sphyraena-barracuda",
+      "sizeCm": 200,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "maximum",
+      "source": {
+        "name": "Florida Museum・Great Barracuda",
+        "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/great-barracuda/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料に示された最大の全長。よく見られる大きさとは別です。",
+        "en": "Maximum total length reported by the museum, separate from common size."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "hapalochlaena-lunulata",
+      "sizeCm": 20,
+      "maxCm": null,
+      "basis": "AS",
+      "massKg": 0.01,
+      "maxKg": 0.1,
+      "kind": "reference",
+      "sizeKind": "maximum",
+      "source": {
+        "name": "University of Michigan, Animal Diversity Web",
+        "url": "https://animaldiversity.org/accounts/Hapalochlaena_lunulata/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "重さは資料の範囲。20cmは腕を伸ばした最大の広がりで、胴の長さや標準サイズではありません。",
+        "en": "Mass range in the source. The 20 cm figure is maximum arm spread, not mantle length or typical size."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "pseudocarcinus-gigas",
+      "sizeCm": 46,
+      "maxCm": null,
+      "basis": "CW",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "maximum",
+      "source": {
+        "name": "AQWA・Giant Crab factsheet",
+        "url": "https://www.aqwa.com.au/wp-content/uploads/2025/09/AQWA-Fact-Sheet-Giant-Crab.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料に示された甲幅の最大値。脚を広げた幅ではありません。",
+        "en": "Maximum shell width reported by AQWA, not leg span."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "pseudocarcinus-gigas",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 3.04,
+      "maxKg": 3.14,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "SARDI / PIRSA・2023/24資源調査",
+        "url": "https://pir.sa.gov.au/__data/assets/pdf_file/0009/486018/20250717_-_Giant_Crab_2023_24_Status_Report_-_FINAL_V2.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "南オーストラリアの2023年漁獲規格個体の地区別平均。全成体の最小〜最大の範囲ではありません。",
+        "en": "Zone-specific means of legal-size catches in South Australia in 2023, not minimum-to-maximum masses of all adults."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "helicoprion-sp",
+      "sizeCm": 762,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": null,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "estimated",
+      "source": {
+        "name": "Idaho State University / Idaho Museum of Natural History (2015)",
+        "url": "https://www.isu.edu/news/2015-spring/isu-idaho-museum-of-natural-history-helicoprion-shark-researchers-to-be-featured-on-animal-planets-river-monsters-april-19-may-25.html",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "大学の研究紹介にある成長個体25フィートを換算した復元上の目安。全身化石の実測や、全種・全個体の標準値ではありません。",
+        "en": "Reconstruction reference converted from the university’s 25 ft full-grown animal, not a whole-body fossil measurement or a mean for all species/individuals."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "sardinops-melanostictus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.072,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "水産庁・2024年度沖合漁場整備調査（年齢別平均体重）",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/houkokusho/attach/pdf/R6houkokusho-10.pdf#page=140",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "太平洋系群の3歳魚の平均体重。年齢と海域を限定した参考値です。",
+        "en": "Three-year-old fish in the Pacific stock: age- and stock-specific mean mass, not a species-wide mean."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "etrumeus-micropus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.072,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "水産庁・2024年度沖合漁場整備調査（年齢別平均体重）",
+        "url": "https://www.jfa.maff.go.jp/j/gyoko_gyozyo/g_thema/houkokusho/attach/pdf/R6houkokusho-10.pdf#page=140",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "対馬暖流系群の1歳魚の平均体重。年齢と海域を限定した参考値です。",
+        "en": "One-year-old fish in the Tsushima Warm Current stock: age- and stock-specific mean mass, not a species-wide mean."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "konosirus-punctatus",
+      "sizeCm": 15.03,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.05336,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "The use of otolith shape to identify stocks (2020)",
+        "url": "https://pdfs.semanticscholar.org/29be/a6e96a1f6ec29dbd986041d838a8030890d8.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "青森で2006年5月に採集した21個体の平均。全長と体重の地域別調査例です。",
+        "en": "Mean total length and mass of 21 fish collected at Aomori in May 2006; a regional study example."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "girella-punctata",
+      "sizeCm": 31.5,
+      "maxCm": null,
+      "basis": "SL",
+      "massKg": 0.91,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Lim et al. (2017), JFMSE",
+        "url": "https://english.ksfme.or.kr/_common/do.php?a=full&aidx=11296&b=12&bidx=851",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "形態比較に使われた研究個体50尾の平均。尾びれを除く体長（SL）です。",
+        "en": "Mean of 50 specimens in the morphology study; standard length (SL) excludes the caudal fin."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "girella-leonina",
+      "sizeCm": 34.3,
+      "maxCm": null,
+      "basis": "SL",
+      "massKg": 0.944,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Lim et al. (2017), JFMSE",
+        "url": "https://english.ksfme.or.kr/_common/do.php?a=full&aidx=11296&b=12&bidx=851",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "形態比較に使われた研究個体50尾の平均。尾びれを除く体長（SL）です。",
+        "en": "Mean of 50 specimens in the morphology study; standard length (SL) excludes the caudal fin."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "hexagrammos-agrammus",
+      "sizeCm": 10,
+      "maxCm": 15,
+      "basis": "L",
+      "massKg": 0.02,
+      "maxKg": 0.05,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "中国海洋大学学報・繁殖個体群の比較（2012）",
+        "url": "https://qdhy.cbpt.cnki.net/portal/journal/portal/client/paper/e77602bbe8c1532c56122e0a6e66de48",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "中国・俚島の2010年繁殖個体群で多かった体長・体重の範囲。全地域の平均ではありません。",
+        "en": "Dominant length and mass ranges in the 2010 Lidao reproductive population, China, not an all-region mean."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "lepidotrigla-microptera",
+      "sizeCm": 8.8,
+      "maxCm": 16,
+      "basis": "L",
+      "massKg": 0.02,
+      "maxKg": 0.103,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "日本水産学会誌（1953・ホウボウ科の食性調査）",
+        "url": "https://www.jstage.jst.go.jp/article/suisan1932/19/4/19_4_390/_pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "食性研究に使われた52個体の体長・体重の範囲。成熟した成魚だけの標準値ではありません。",
+        "en": "Length and mass ranges of 52 specimens in a feeding study; not a typical-adult-only range."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "trichiurus-japonicus",
+      "sizeCm": 121.32,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 1.46,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Fisheries and Aquatic Sciences (2025)・雌の成熟比較",
+        "url": "https://www.e-fas.org/archive/view_article?pid=fas-28-11-741",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "研究に使われた成熟雌の平均。未成熟雌（平均全長71.8cm・180g）とは分けた値です。",
+        "en": "Mean of mature females in the study, distinguished from immature females (mean 71.8 cm TL and 180 g)."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "nemipterus-virgatus",
+      "sizeCm": 24.6,
+      "maxCm": 41.2,
+      "basis": "TL",
+      "massKg": 0.096,
+      "maxKg": 0.409,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "東京大学・Quiazon博士論文（2009）",
+        "url": "https://repository.dl.itc.u-tokyo.ac.jp/record/2496/files/h21_Quiazon.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "鹿児島県市来沖で2005年9月に採集した研究個体の全長・体重の範囲。",
+        "en": "Total-length and body-mass ranges of study fish collected off Ichiki, Kagoshima, in September 2005."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "trachurus-murphyi",
+      "sizeCm": 37.1,
+      "maxCm": null,
+      "basis": "FL",
+      "massKg": 0.642,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Chile SUBPESCA / FIPA・最終報告書",
+        "url": "https://www.subpesca.cl/fipa/613/articles-117006_informe_final.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "ペルー・チリ・ニュージーランドの漁獲標本628尾の平均。尾叉長であり、全長とは区別しています。",
+        "en": "Mean of 628 catch samples from Peru, Chile and New Zealand; fork length, distinct from total length."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "clupea-pallasii",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.065,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Fisheries and Oceans Canada・2022年生態系調査",
+        "url": "https://publications.gc.ca/collections/collection_2023/mpo-dfo/Fs97-6-3545-eng.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "バンクーバー島大陸棚調査の計量個体6,135尾の平均。若魚を含む調査全体の参考値で、成魚だけの平均ではありません。",
+        "en": "Mean of 6,135 weighed herring in the Vancouver Island shelf survey. Includes young fish, not an adult-only mean."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "melanocetus-johnsonii",
+      "sizeCm": 15.7,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.29,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Orlov et al. (2015), Polar Research",
+        "url": "https://polarresearch.net/index.php/polar/article/download/3249/pdf_10/",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "ロス海で2014年に記録され、DNAでも同定された1個体の実測値。種全体の標準値ではありません。",
+        "en": "Measured 2014 Ross Sea specimen, with DNA-confirmed identification. A single specimen, not a species-wide typical value."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "carcharodon-carcharias",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 680,
+      "maxKg": 1800,
+      "kind": "common",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Aquarium of the Pacific・Great White Shark",
+        "url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/great_white_shark",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "水族館資料が多くの個体について示す体重の範囲。大きさ・性別によって変わります。",
+        "en": "Mass range reported by the aquarium for most individuals; varies with size and sex."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "chlamydoselachus-anguineus",
+      "sizeCm": 161.9,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 9.14,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "板鰓類研究会報23号・銚子沖のラブカ",
+        "url": "https://jses.info/mngmnt/wp-content/uploads/report/bansai_report_023.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "銚子沖で採集された成熟雌1個体の測定例。最大記録や全個体の平均ではありません。",
+        "en": "Measured example of one mature female from off Choshi, neither a maximum nor a mean across individuals."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "panulirus-japonicus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.3274,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "新潟県水産海洋研究所研究報告10（2025）",
+        "url": "https://www.pref.niigata.lg.jp/uploaded/attachment/432055.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "佐渡で2019年に採集・飼育した雄1個体の飼育開始時の実測例。2023年には422.5gに成長。",
+        "en": "Initial measured mass of one male collected at Sado and reared in 2019; it grew to 422.5 g in 2023."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "meretrix-lusoria",
+      "sizeCm": 3,
+      "maxCm": 5,
+      "basis": "SHL",
+      "massKg": 0.0165,
+      "maxKg": 0.0185,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Frontiers in Marine Science (2021)・成貝の塩分応答",
+        "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.749418/full",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "台湾の養殖場から入手した成貝の研究試料の範囲。殻を含む重さの参考値です。",
+        "en": "Range of adult research clams obtained from a Taiwan aquaculture farm; shell-inclusive reference mass."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "sepia-esculenta",
+      "sizeCm": 17.8,
+      "maxCm": null,
+      "basis": "ML",
+      "massKg": 0.5561,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Fisheries and Aquatic Sciences (2014)・コウイカの音響測定",
+        "url": "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=14544",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "韓国・巨済島沿岸で2010年5月に採集した23個体の平均。長さは外套長（胴）です。",
+        "en": "Mean of 23 cuttlefish collected near Geojedo, Korea, in May 2010; length is mantle length."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "uroteuthis-edulis",
+      "sizeCm": 22.5,
+      "maxCm": null,
+      "basis": "ML",
+      "massKg": 0.221,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Aquatic Biology 24 (2015)・補足表S1",
+        "url": "https://www.int-res.com/fileadmin/articles/suppl/b024p053_supp.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "対馬海峡で2012年6月に採集した成熟雌6個体の平均。同時に採集した成熟雄9個体は平均外套長37.6cm・481g。",
+        "en": "Mean of six mature females from Tsushima Strait in June 2012. Nine mature males in the same sample averaged 37.6 cm mantle length and 481 g."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "mugil-cephalus",
+      "sizeCm": null,
+      "maxCm": null,
+      "basis": "TL",
+      "massKg": 0.266,
+      "maxKg": null,
+      "kind": "reference",
+      "sizeKind": "reference",
+      "source": {
+        "name": "東京都島しょ農林水産総合センター・調査年報",
+        "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/12565/178.pdf",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "定置網調査で成魚として区分された33尾の平均体重。稚魚の値と分けた地域別参考値です。",
+        "en": "Mean mass of 33 fish classified as adults in a fixed-net survey, a local reference kept separate from juvenile measurements."
+      },
+      "review": ""
+    },
+    {
+      "fishId": "mobula-alfredi",
+      "sizeCm": 318,
+      "maxCm": null,
+      "basis": "DW",
+      "massKg": 230.0,
+      "maxKg": null,
+      "kind": "estimated",
+      "sizeKind": "reference",
+      "source": {
+        "name": "Murakumo et al. (2017), BMC Zoology",
+        "url": "https://link.springer.com/article/10.1186/s40850-017-0023-0",
+        "referenceIds": []
+      },
+      "context": {
+        "ja": "資料に登場する成熟雄No6の体盤幅318cmで、同論文の体盤幅–体重式から計算した概算。全長を使った換算ではなく、実測の平均体重でもありません。",
+        "en": "Approximation at the 318 cm disc width of mature male No6, using the paper’s disc-width–mass equation. This uses width, not total length, and is not a measured mean mass."
+      },
+      "review": "W(kg)=0.000013563*DW(cm)^2.889; 18-individual allometry, R²=.973; source specimen No6 DW318cm; two significant figures."
+    }
+  ]
+}

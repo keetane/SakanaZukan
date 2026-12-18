@@ -109,8 +109,8 @@ describe("local display-language support", () => {
         true,
       );
   });
-  it("provides descriptions and English names for all 200 species", () => {
-    expect(Object.keys(englishFishDescriptions)).toHaveLength(200);
+  it("provides descriptions and English names for all 214 species", () => {
+    expect(Object.keys(englishFishDescriptions)).toHaveLength(214);
     for (const f of fish) {
       expect(englishFishDescriptions[f.id]?.length, f.id).toBeGreaterThan(10);
       expect(englishFishDescriptions[f.id]).not.toMatch(

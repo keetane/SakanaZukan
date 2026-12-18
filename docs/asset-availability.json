@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06",
+  "checkedAt": "2026-12-13",
   "scope": "Commons scientific-name and synonym searches, public iNaturalist observations and openly licensed research; bounded search, not proof that other photographs do not exist.",
   "species": [
     {
@@ -391,7 +391,7 @@
     },
     {
       "fishId": "halichoeres-tenuispinis",
-      "scientificName": "Halichoeres tenuispinis",
+      "scientificName": "Hemiulis bleekeri",
       "status": "imported",
       "mediaType": "photo",
       "recordUrl": "https://commons.wikimedia.org/wiki/File:HonBRmesu.jpg",
@@ -1801,6 +1801,132 @@
       "recordUrl": "https://commons.wikimedia.org/wiki/File:Halocynthia_roretzi-Sea_pineapples_at_Tsukiji_Market-01.jpg",
       "checkedAt": "2026-12-06",
       "reasonJa": "作者・再配布条件と種を照合した写真を導入。生態情報とゲーム設定の最終校閲は別途。"
+    },
+    {
+      "fishId": "otodus-megalodon",
+      "scientificName": "Otodus megalodon",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Megalodon_Tooth.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "dactylioceras-commune",
+      "scientificName": "Dactylioceras commune",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Dactylioceras_commune.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "clione-limacina",
+      "scientificName": "Clione limacina",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Clione_limacina5.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "aurelia-aurita",
+      "scientificName": "Aurelia aurita",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_01.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "chelonia-mydas",
+      "scientificName": "Chelonia mydas",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Chelonia_mydas_E.JPG",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "mola-mola",
+      "scientificName": "Mola mola",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Mola_mola_(Mediterranean).jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "hypselodoris-festiva",
+      "scientificName": "Hypselodoris festiva",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Hypselodoris_festiva_aoumiusi01.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "gymnothorax-kidako",
+      "scientificName": "Gymnothorax kidako",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Gymnothorax_kidako_Minamichita.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "sphyraena-barracuda",
+      "scientificName": "Sphyraena barracuda",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Sphyraena_barracuda01.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "hapalochlaena-lunulata",
+      "scientificName": "Hapalochlaena lunulata",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Greater_blue-ringed_octopus_(Hapalochlaena_lunulata).jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "pseudocarcinus-gigas",
+      "scientificName": "Pseudocarcinus gigas",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Tasmanian_Giant_Crab.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "被写体・撮影者・利用条件を確認して写真を導入。絶滅種は化石写真。"
+    },
+    {
+      "fishId": "mytilus-galloprovincialis",
+      "scientificName": "Mytilus galloprovincialis",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Mytilus_galloprovincialis_0001.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "実物の貝・撮影者・利用条件を確認した写真を導入。"
+    },
+    {
+      "fishId": "magallana-gigas",
+      "scientificName": "Magallana gigas",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Magallana_gigas.001_-_Burela.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "実物の貝・撮影者・利用条件を確認した写真を導入。"
+    },
+    {
+      "fishId": "helicoprion-sp",
+      "scientificName": "Helicoprion sp.",
+      "status": "imported",
+      "mediaType": "photo",
+      "recordUrl": "https://commons.wikimedia.org/wiki/File:Helicoprion_tooth_whorl.jpg",
+      "checkedAt": "2026-12-13",
+      "reasonJa": "Helicoprion sp.の歯列化石写真。撮影者・展示標本番号・CC BY 2.0を確認。生体写真とは区別する。"
     }
   ]
 }

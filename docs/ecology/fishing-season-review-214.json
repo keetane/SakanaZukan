@@ -1,0 +1,1880 @@
+{
+  "checkedAt": "2026-12-14",
+  "species": 214,
+  "counts": {
+    "angling": 94,
+    "harvest": 35,
+    "observation": 27,
+    "extinct": 3,
+    "unconfirmed": 55
+  },
+  "scope": "Angling dates, with explicit region/method qualifiers. Spawning dates, food seasons and regulatory opening dates are not substituted. Unknowns remain unconfirmed. No seasonal restrictions added to the game.",
+  "excludedWrongCommonNameSources": [
+    {
+      "no": 13,
+      "reason": "Tylosurus crocodilus differs from Strongylura anastomella."
+    },
+    {
+      "no": 17,
+      "reason": "Suggrundus meerdervoortii differs from Repomucenus dragonets."
+    },
+    {
+      "no": 18,
+      "reason": "Platycephalus indicus is not the unnamed Japanese Platycephalus sp.2."
+    },
+    {
+      "no": 62,
+      "reason": "The source does not provide an angling period."
+    }
+  ],
+  "records": [
+    {
+      "no": 1,
+      "fishId": "starfish",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 2,
+      "fishId": "trachurus-japonicus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/maaji/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "fishId": "sardinops-melanostictus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/maiwashi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "fishId": "engraulis-japonicus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/katakuchiiwashi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "fishId": "etrumeus-micropus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/urumeiwashi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "fishId": "scomber-japonicus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/masaba/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "fishId": "scomber-australasicus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/gomasaba/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "fishId": "konosirus-punctatus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 9,
+      "fishId": "sardinella-zunasi",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/sappa/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "fishId": "mugil-cephalus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/bora/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "fishId": "chelon-haematocheilus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 12,
+      "fishId": "hyporhamphus-sajori",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/sayori/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "fishId": "tylosurus-crocodilus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 14,
+      "fishId": "cheilopogon-agoo",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 15,
+      "fishId": "acanthogobius-flavimanus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/mahaze/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "fishId": "sillago-japonica",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/shirogisu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "fishId": "suggrundus-meerdervoortii",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 18,
+      "fishId": "platycephalus-indicus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 19,
+      "fishId": "pennahia-argentata",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/ishimochi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "fishId": "nibea-mitsukurii",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/nibe/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "fishId": "acanthopagrus-schlegelii",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kurodai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 22,
+      "fishId": "acanthopagrus-latus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kichinu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 23,
+      "fishId": "rhabdosargus-sarba",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/hedai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 24,
+      "fishId": "pagrus-major",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/madai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 25,
+      "fishId": "evynnis-tumifrons",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/hanadai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 26,
+      "fishId": "dentex-hypselosomus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 27,
+      "fishId": "lateolabrax-japonicus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/suzuki/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 28,
+      "fishId": "lateolabrax-latus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/hirasuzuki/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 29,
+      "fishId": "girella-punctata",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/mejina/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 30,
+      "fishId": "girella-leonina",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — メジナ類の釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/mejina/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 31,
+      "fishId": "ditrema-temminckii",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/umitanago/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 32,
+      "fishId": "parapristipoma-trilineatum",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/isaki/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 33,
+      "fishId": "labracoglossa-argentiventris",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/takabe/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 34,
+      "fishId": "rhyncopelates-oxyrhynchus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 35,
+      "fishId": "microcanthus-strigatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kagokakidai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 36,
+      "fishId": "oplegnathus-fasciatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/ishidai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 37,
+      "fishId": "oplegnathus-punctatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/ishigakidai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 38,
+      "fishId": "stephanolepis-cirrhifer",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kawahagi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 39,
+      "fishId": "thamnaconus-modestus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/umadurahagi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 40,
+      "fishId": "aluterus-monoceros",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/usubahagi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 41,
+      "fishId": "takifugu-alboplumbeus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kusafugu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 42,
+      "fishId": "diodon-holocanthus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 43,
+      "fishId": "parajulis-poecilepterus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kyuusen/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 44,
+      "fishId": "halichoeres-tenuispinis",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 45,
+      "fishId": "thalassoma-cupido",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 46,
+      "fishId": "semicossyphus-reticulatus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 47,
+      "fishId": "pteragogus-aurigarius",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/ohagurobera/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 48,
+      "fishId": "siganus-fuscescens",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/aigo/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 49,
+      "fishId": "prionurus-scalprum",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/nizadai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 50,
+      "fishId": "goniistius-zonatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/takanohadai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 51,
+      "fishId": "goniistius-zebra",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 52,
+      "fishId": "sebastiscus-marmoratus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kasago/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 53,
+      "fishId": "sebastes-schlegelii",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kurosoi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 54,
+      "fishId": "sebastes-pachycephalus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "SHIMANO — ムラソイの特徴と釣り方",
+          "url": "https://fish.shimano.com/ja-JP/content/beginners/fish/murasoi/index.html",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 55,
+      "fishId": "sebastes-cheni",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/mebaru/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 56,
+      "fishId": "hexagrammos-otakii",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/ainame/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 57,
+      "fishId": "hexagrammos-agrammus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kujime/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 58,
+      "fishId": "epinephelus-akaara",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kijihata/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 59,
+      "fishId": "hyporthodus-septemfasciatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/mahata/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 60,
+      "fishId": "epinephelus-bruneus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kue/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 61,
+      "fishId": "epinephelus-fasciatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/akahata/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 62,
+      "fishId": "epinephelus-areolatus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 63,
+      "fishId": "paralichthys-olivaceus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/hirame/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 64,
+      "fishId": "pseudopleuronectes-yokohamae",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/makogarei/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 65,
+      "fishId": "platichthys-bicoloratus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/ishigarei/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 66,
+      "fishId": "pseudopleuronectes-herzensteini",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/magarei/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 67,
+      "fishId": "chelidonichthys-spinosus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/houbou/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 68,
+      "fishId": "lepidotrigla-microptera",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kanagashira/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 69,
+      "fishId": "zeus-faber",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/matoudai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 70,
+      "fishId": "seriola-quinqueradiata",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/buri/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 71,
+      "fishId": "seriola-lalandi",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/hiramasa/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 72,
+      "fishId": "seriola-dumerili",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kanpachi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 73,
+      "fishId": "pseudocaranx-dentex",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/shimaaji/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 74,
+      "fishId": "caranx-ignobilis",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/rouninaji/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 75,
+      "fishId": "katsuwonus-pelamis",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/katsuo/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 76,
+      "fishId": "euthynnus-affinis",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/suma/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 77,
+      "fishId": "scomberomorus-niphonius",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/sawara/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 78,
+      "fishId": "coryphaena-hippurus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/shiira/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 79,
+      "fishId": "trichiurus-japonicus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/tachiuo/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 80,
+      "fishId": "thunnus-orientalis",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kuromaguro/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 81,
+      "fishId": "thunnus-albacares",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kihada/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 82,
+      "fishId": "thunnus-obesus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 83,
+      "fishId": "thunnus-alalunga",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 84,
+      "fishId": "xiphias-gladius",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 85,
+      "fishId": "beryx-splendens",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kinmedai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 86,
+      "fishId": "doederleinia-berycoides",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/akamutsu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 87,
+      "fishId": "scombrops-boops",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 88,
+      "fishId": "scombrops-gilberti",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kuromutsu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 89,
+      "fishId": "polymixia-japonica",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 90,
+      "fishId": "branchiostegus-japonicus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/amadai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 91,
+      "fishId": "nemipterus-virgatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/itoyoridai/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 92,
+      "fishId": "gadus-macrocephalus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/madara/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 93,
+      "fishId": "gadus-chalcogrammus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/suketoudara/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 94,
+      "fishId": "pleurogrammus-azonus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/hokke/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 95,
+      "fishId": "lophius-litulon",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 96,
+      "fishId": "sepioteuthis-lessoniana",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/aoriika/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 97,
+      "fishId": "todarodes-pacificus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/surumeika/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 98,
+      "fishId": "octopus-sinensis",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/madako/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 99,
+      "fishId": "panulirus-japonicus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 100,
+      "fishId": "chionoecetes-opilio",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 101,
+      "fishId": "balaenoptera-musculus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 102,
+      "fishId": "balaenoptera-physalus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 103,
+      "fishId": "megaptera-novaeangliae",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 104,
+      "fishId": "physeter-macrocephalus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 105,
+      "fishId": "balaenoptera-acutorostrata",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 106,
+      "fishId": "orcinus-orca",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 107,
+      "fishId": "tursiops-truncatus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 108,
+      "fishId": "phocoenoides-dalli",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 109,
+      "fishId": "delphinapterus-leucas",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 110,
+      "fishId": "eschrichtius-robustus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 111,
+      "fishId": "carcharodon-carcharias",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 112,
+      "fishId": "rhincodon-typus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 113,
+      "fishId": "cetorhinus-maximus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 114,
+      "fishId": "galeocerdo-cuvier",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 115,
+      "fishId": "prionace-glauca",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 116,
+      "fishId": "isurus-oxyrinchus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 117,
+      "fishId": "sphyrna-lewini",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 118,
+      "fishId": "alopias-vulpinus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 119,
+      "fishId": "mitsukurina-owstoni",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 120,
+      "fishId": "chlamydoselachus-anguineus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 121,
+      "fishId": "somniosus-microcephalus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 122,
+      "fishId": "heterodontus-japonicus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 123,
+      "fishId": "mobula-alfredi",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 124,
+      "fishId": "anguilla-japonica",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/unagi/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 125,
+      "fishId": "salmo-salar",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 126,
+      "fishId": "oncorhynchus-keta",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 127,
+      "fishId": "oncorhynchus-nerka",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Alaska Department of Fish and Game — Lower Cook Inlet",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 128,
+      "fishId": "oncorhynchus-kisutch",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Alaska Department of Fish and Game — Lower Cook Inlet",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 129,
+      "fishId": "oncorhynchus-tshawytscha",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Alaska Department of Fish and Game — Lower Cook Inlet",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 130,
+      "fishId": "oncorhynchus-gorbuscha",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/karafutomasu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 131,
+      "fishId": "oncorhynchus-masou",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/sakuramasu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 132,
+      "fishId": "oncorhynchus-mykiss",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/nijimasu/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 133,
+      "fishId": "thunnus-thynnus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 134,
+      "fishId": "thunnus-maccoyii",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 135,
+      "fishId": "thunnus-tonggol",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 136,
+      "fishId": "thunnus-atlanticus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 137,
+      "fishId": "scomber-scombrus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 138,
+      "fishId": "clupea-pallasii",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 139,
+      "fishId": "scomberomorus-commerson",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/yokoshimasawara/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 140,
+      "fishId": "acanthocybium-solandri",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 141,
+      "fishId": "trachurus-murphyi",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 142,
+      "fishId": "mallotus-villosus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 143,
+      "fishId": "hippoglossus-stenolepis",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Alaska Department of Fish and Game — Lower Cook Inlet",
+          "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 144,
+      "fishId": "hippoglossus-hippoglossus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 145,
+      "fishId": "reinhardtius-hippoglossoides",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 146,
+      "fishId": "verasper-moseri",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/matsukawa/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 147,
+      "fishId": "verasper-variegatus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 148,
+      "fishId": "gadus-morhua",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 149,
+      "fishId": "dissostichus-eleginoides",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 150,
+      "fishId": "anoplopoma-fimbria",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 151,
+      "fishId": "sebastolobus-macrochir",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 152,
+      "fishId": "lophius-piscatorius",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 153,
+      "fishId": "lophius-americanus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 154,
+      "fishId": "regalecus-glesne",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 155,
+      "fishId": "latimeria-chalumnae",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 156,
+      "fishId": "anoplogaster-cornuta",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 157,
+      "fishId": "melanocetus-johnsonii",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 158,
+      "fishId": "chauliodus-sloani",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 159,
+      "fishId": "hoplostethus-atlanticus",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 160,
+      "fishId": "bathynomus-giganteus",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 161,
+      "fishId": "architeuthis-dux",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 162,
+      "fishId": "mesocentrotus-nudus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 163,
+      "fishId": "strongylocentrotus-intermedius",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 164,
+      "fishId": "hemicentrotus-pulcherrimus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 165,
+      "fishId": "heliocidaris-crassispina",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 166,
+      "fishId": "mizuhopecten-yessoensis",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 167,
+      "fishId": "conger-myriaster",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/anago/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 168,
+      "fishId": "saxidomus-purpurata",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 169,
+      "fishId": "pseudocardium-sachalinense",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 170,
+      "fishId": "panopea-generosa",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 171,
+      "fishId": "panopea-japonica",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 172,
+      "fishId": "anadara-broughtonii",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 173,
+      "fishId": "fulvia-mutica",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 174,
+      "fishId": "mactra-chinensis",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 175,
+      "fishId": "meretrix-lusoria",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 176,
+      "fishId": "ruditapes-philippinarum",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 177,
+      "fishId": "haliotis-discus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 178,
+      "fishId": "haliotis-gigantea",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 179,
+      "fishId": "turbo-sazae",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 180,
+      "fishId": "neptunea-polycostata",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 181,
+      "fishId": "pandalus-eous",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 182,
+      "fishId": "pandalus-hypsinotus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 183,
+      "fishId": "pandalus-nipponensis",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 184,
+      "fishId": "marsupenaeus-japonicus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 185,
+      "fishId": "penaeus-monodon",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 186,
+      "fishId": "penaeus-vannamei",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 187,
+      "fishId": "paralithodes-camtschaticus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 188,
+      "fishId": "erimacrus-isenbeckii",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 189,
+      "fishId": "chionoecetes-japonicus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 190,
+      "fishId": "portunus-trituberculatus",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/gazami/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 191,
+      "fishId": "paralithodes-brevipes",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 192,
+      "fishId": "sepia-esculenta",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/sumiika/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 193,
+      "fishId": "sepia-lycidas",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kaminariika/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 194,
+      "fishId": "dosidicus-gigas",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 195,
+      "fishId": "heterololigo-bleekeri",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/yariika/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 196,
+      "fishId": "uroteuthis-edulis",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/kensakiika/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 197,
+      "fishId": "enteroctopus-dofleini",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 198,
+      "fishId": "octopus-vulgaris",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 199,
+      "fishId": "apostichopus-japonicus",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 200,
+      "fishId": "halocynthia-roretzi",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 201,
+      "fishId": "otodus-megalodon",
+      "kind": "extinct",
+      "sources": []
+    },
+    {
+      "no": 202,
+      "fishId": "dactylioceras-commune",
+      "kind": "extinct",
+      "sources": []
+    },
+    {
+      "no": 203,
+      "fishId": "clione-limacina",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 204,
+      "fishId": "aurelia-aurita",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 205,
+      "fishId": "chelonia-mydas",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 206,
+      "fishId": "mola-mola",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 207,
+      "fishId": "hypselodoris-festiva",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 208,
+      "fishId": "gymnothorax-kidako",
+      "kind": "angling",
+      "sources": [
+        {
+          "name": "Honda釣り倶楽部 — 釣魚図鑑・釣期",
+          "url": "https://www.honda.co.jp/fishing/picture-book/utsubo/",
+          "referenceIds": []
+        }
+      ]
+    },
+    {
+      "no": 209,
+      "fishId": "sphyraena-barracuda",
+      "kind": "unconfirmed",
+      "sources": []
+    },
+    {
+      "no": 210,
+      "fishId": "hapalochlaena-lunulata",
+      "kind": "observation",
+      "sources": []
+    },
+    {
+      "no": 211,
+      "fishId": "pseudocarcinus-gigas",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 212,
+      "fishId": "mytilus-galloprovincialis",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 213,
+      "fishId": "magallana-gigas",
+      "kind": "harvest",
+      "sources": []
+    },
+    {
+      "no": 214,
+      "fishId": "helicoprion-sp",
+      "kind": "extinct",
+      "sources": []
+    }
+  ]
+}

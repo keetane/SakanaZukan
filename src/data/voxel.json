@@ -1,0 +1,21 @@
+{
+  "sky": "#87ceeb",
+  "cloud": "#f5faff",
+  "seaDeep": "#287bb5",
+  "seaNear": "#269bc1",
+  "shallows": "#54c8c8",
+  "foam": "#d9f5ff",
+  "sand": "#e8ce91",
+  "rock": "#7c858b",
+  "vegetation": "#58a74e",
+  "floatRed": "#ef5350",
+  "combo": "#ffd54f",
+  "waveCount": 360,
+  "waveCountLight": 140,
+  "particleLimit": 64,
+  "rodTipRightOffset": 0.85,
+  "skin": "#e3ab82",
+  "handVoxelSize": 0.025,
+  "coastCellSize": 1.5,
+  "rodSegments": 18
+}
