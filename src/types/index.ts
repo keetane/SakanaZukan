@@ -124,6 +124,7 @@ export interface FishCatch {
   weightKg: number;
 }
 export interface PlaySession extends GameOptions, Metrics {
+  perfectBonusApplied?: boolean;
   /** Absent on historical character-based records; never convert those values. */
   comboUnit?: "character" | "question";
   id: string;

@@ -1,5 +1,5 @@
 {
-  "appName": "Typing Fishing",
+  "appName": "さなかずかん",
   "supportedLanguages": [
     "ja",
     "en"
@@ -33,7 +33,8 @@
   },
   "catch": {
     "rarityBoostPerRank": 0.35,
-    "sizeBiasPerRank": 0.32
+    "sizeBiasPerRank": 0.32,
+    "perfectRarityBoostPerStar": 0.5
   },
   "maxProfileNameLength": 16,
   "maxProfiles": 12,

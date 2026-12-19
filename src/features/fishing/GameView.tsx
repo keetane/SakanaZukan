@@ -173,6 +173,7 @@ export function GameView({
           </div>
         )}
       </div>
+      {game.phase === "landing" && game.session?.perfectBonusApplied && <div className="landing-perfect" role="status">{t("パーフェクト！ すごい！")}</div>}
       {game.phase === "landing" && <button className="button landing-skip" onClick={()=>{game.skipLanding();render(n=>n+1);}}>{t("釣果を見る")}</button>}
       {game.phase === "landing" && game.session && <div className={`catch-reveal ${options.spotId==='diving'?'diving-catch-reveal':''}`} style={{animationDelay:options.spotId==='diving'?`${divingArt.timing.revealDelayMs}ms`:undefined,animationDuration:`${config.animationMs.landingLift}ms`}} data-testid="catch-reveal" data-fish-id={game.session.catch.fishId}><FishImage fish={fishById.get(game.session.catch.fishId)!} pixel showCredit={false}/></div>}
       <div className="immersive-input-stack">

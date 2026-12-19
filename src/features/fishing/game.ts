@@ -9,6 +9,7 @@ import type {
 } from "../../types";
 import { PlayClock } from "./clock";
 import { initialScore, metrics, scoreKey } from "./score";
+import { isPerfect } from "./perfect";
 import { drawCatch, fishById } from "./catch";
 import { drawDivingEncounter } from "./divingEncounter";
 import { TypingEngine, type KeyLike } from "../typing/engine";
@@ -169,6 +170,7 @@ export class FishingGame {
       incorrect: this.score.incorrect,
       maxCombo: this.score.maxCombo,
       comboUnit: "question",
+      perfectBonusApplied: isPerfect(this.score),
       points: this.score.points,
       keyStats: structuredClone(this.keyStats),
       ...drawCatch(
@@ -177,8 +179,10 @@ export class FishingGame {
         this.options.levelId,
         this.options.spotId,
         this.rng,
+        [],
+        isPerfect(this.score),
       ),
     };
-    if(this.options.spotId==='diving' && this.previewCatch && this.previewCatch.fishId!=='starfish' && this.session.catchRank && fishById.get(this.previewCatch.fishId)!.minRank<=this.session.catchRank) this.session.catch={...this.previewCatch};
+    if(!isPerfect(this.score) && this.options.spotId==='diving' && this.previewCatch && this.previewCatch.fishId!=='starfish' && this.session.catchRank && fishById.get(this.previewCatch.fishId)!.minRank<=this.session.catchRank) this.session.catch={...this.previewCatch};
   }
 }

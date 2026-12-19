@@ -115,3 +115,5 @@ PlayerSettingsに `renderQuality?: "auto" | "high" | "standard" | "light"`、`re
 - `sources`: `{name, url, referenceIds: number[]}`。固定HTTPSリンクのみ。FishBase/SeaLifeBaseのページ内参照番号を保持し、出典と非営利条件をダイアログと同梱権利表示に記載する。
 
 既存の `fish.json.ecologyStatus: review-needed` と分類・ゲームサイズは維持。学名グループの違い（日本のマイワシ/ホンベラなど）は日本の資料を優先し、ゲーム用IDは変えない。体重単位に疑義のある値や古い未検証の巨大記録は採用しない。データを更新したら `npm test`、`npm run build` と `tests/e2e/species-details.spec.ts` を実行する。
+
+2026-12-19: PlaySessionの任意boolean `perfectBonusApplied` は、そのプレイの最終抽選にノーミスボーナスを適用したかを記録する。省略された旧記録は有効なままとし、過去の釣果は再抽選しない。保存時にboolean型を検証する。

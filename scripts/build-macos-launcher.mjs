@@ -87,8 +87,8 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
-<key>CFBundleName</key><string>Typing Fishing</string>
-<key>CFBundleDisplayName</key><string>Typing Fishing</string>
+<key>CFBundleName</key><string>Sashimi</string>
+<key>CFBundleDisplayName</key><string>さなかずかん</string>
 <key>CFBundleIdentifier</key><string>local.typingfishing.launcher</string>
 <key>CFBundleExecutable</key><string>TypingFishingLauncher</string>
 <key>CFBundlePackageType</key><string>APPL</string>
@@ -104,6 +104,11 @@ writeFileSync(
 <key>TypingFishingNodePath</key><string>${escape(process.execPath)}</string>
 </dict></plist>\n`,
 );
+for (const [language, name] of [['ja', 'さなかずかん'], ['en', 'Sashimi']]) {
+  const directory = join(resources, `${language}.lproj`);
+  mkdirSync(directory, { recursive: true });
+  writeFileSync(join(directory, 'InfoPlist.strings'), `"CFBundleName" = "${name}";\n"CFBundleDisplayName" = "${name}";\n`);
+}
 writeFileSync(join(app, "Contents", "PkgInfo"), "APPL????");
 run("/usr/bin/plutil", ["-lint", join(app, "Contents", "Info.plist")]);
 run("/usr/bin/codesign", ["--force", "--sign", "-", app]);

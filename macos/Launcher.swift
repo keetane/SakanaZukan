@@ -3,7 +3,8 @@ import Foundation
 
 private let launcherEnglish: [String: String] = [
     "ブラウザで開く": "Open in Browser",
-    "Typing Fishing を終了": "Quit Typing Fishing",
+    "さなかずかん": "Sashimi",
+    "さなかずかん を終了": "Quit Sashimi",
     "Node.jsが見つかりません。プロジェクトで npm run launcher:build を実行し直してください。": "Node.js was not found. Run npm run launcher:build in the project to rebuild the launcher.",
     "ローカルサーバーが終了しました。アプリを起動し直してください。": "The local server stopped. Please reopen the app.",
     "ローカルサーバーを起動できませんでした。": "The local server could not be started.",
@@ -49,7 +50,7 @@ final class LauncherDelegate: NSObject, NSApplicationDelegate {
         open.target = self
         submenu.addItem(open)
         submenu.addItem(.separator())
-        submenu.addItem(NSMenuItem(title: text("Typing Fishing を終了"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
+        submenu.addItem(NSMenuItem(title: text("さなかずかん を終了"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q"))
         application.submenu = submenu
         menu.addItem(application)
         NSApp.mainMenu = menu
@@ -129,7 +130,7 @@ final class LauncherDelegate: NSObject, NSApplicationDelegate {
         failed = true; startupTimeout?.cancel()
         if smokeTest { fputs("LAUNCHER_FAILED: \(message)\n", stderr); NSApp.terminate(nil); return }
         let alert = NSAlert()
-        alert.messageText = "Typing Fishing"
+        alert.messageText = text("さなかずかん")
         alert.informativeText = message
         alert.alertStyle = .warning
         alert.addButton(withTitle: text("閉じる"))

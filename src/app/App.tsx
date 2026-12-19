@@ -1,3 +1,4 @@
+import { isPerfect } from "../features/fishing/perfect";
 import { RarityBadge } from "../features/encyclopedia/RarityBadge";
 import { createI18n } from "../i18n/core";
 import { LanguagePicker } from "../i18n/LanguagePicker";
@@ -123,8 +124,8 @@ export function App() {
     document.documentElement.lang = language;
     document.title =
       language === "en"
-        ? "Typing Fishing | Learn to type by the sea"
-        : "Typing Fishing | タイピングフィッシング";
+        ? "Sashimi | Learn to type by the sea"
+        : "さなかずかん | タイピングで海へ";
   }, [language]);
   function changeLanguage(nextLanguage: Language) {
     setTemporaryLanguage(nextLanguage);
@@ -301,13 +302,13 @@ export function App() {
                 !activeRun && navigate(profile ? "home" : "profiles")
               }
               disabled={activeRun}
-              aria-label={t("Typing Fishing ホーム")}
+              aria-label={t("さなかずかん ホーム")}
             >
               <span className="brand-icon">
                 <img src={`${import.meta.env.BASE_URL}assets/icons/fishing.png`} alt="" width="48" height="48" />
               </span>
               <span>
-                Typing <b>Fishing</b>
+                <b>{t(config.appName)}</b>
                 <small>{t("タイピングで、海へ出よう。")}</small>
               </span>
             </button>
@@ -831,7 +832,7 @@ export function App() {
           {!activeRun && (
             <footer className="site-footer">
               <span>
-                <Icon name="wave" size={19} /> Typing Fishing
+                <Icon name="wave" size={19} /> {t(config.appName)}
               </span>
               <p>{t("あせらず、たのしく、ひと文字ずつ。")}</p>
               <span className="footer-note">
@@ -931,7 +932,8 @@ export function App() {
 function Hero({onStart,label,button,disabled=false,onCollection,onRecords}:{onStart:()=>void;label:string;button:string;disabled?:boolean;onCollection?:()=>void;onRecords?:()=>void}) {
   const {t}=useI18n();
   return <section className="hero title-hero" data-testid="title-hero">
-    <img className="title-art" src={`${import.meta.env.BASE_URL}assets/pixel2d/title/title_screen.png`} alt="SakanaZukan" width="1672" height="941"/>
+    <img className="title-art" src={`${import.meta.env.BASE_URL}assets/pixel2d/title/title_screen.png`} alt="" width="1672" height="941"/>
+    <h1 className="app-title">{t(config.appName)}</h1>
     <div className="title-actions"><p>{label}</p><div className="title-buttons">
       <button className="button coral" onClick={onStart} disabled={disabled}>{button}</button>
       {onCollection&&<button className="button secondary" onClick={onCollection} disabled={disabled}>{t("図鑑をひらく")}</button>}
@@ -1282,6 +1284,7 @@ function Result({
             : t("ひと文字ずつのがんばりが、この一匹に。")}
         </p>
       </div>
+      {isPerfect(s) && <section className="perfect-celebration" role="status" data-testid="perfect-celebration"><h2>{t("パーフェクト！ すごい！")}</h2><p>{t("ミスなしで最後まで！ ていねいに打てたね！")}</p>{s.perfectBonusApplied && <p>{t("パーフェクトボーナスで、高レアの生き物が出やすくなったよ！")}</p>}</section>}
       <div className="result-layout">
         <section className={`catch-card ${result.isNew ? "new-species" : ""}`}>
           <div className="catch-badges">

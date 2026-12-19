@@ -10,6 +10,7 @@ import thresholds from "../../data/scoring.json";
 import config from "../../data/settings.json";
 import diving from "../../data/diving.json";
 import fishData from "../../data/fish.json";
+import { isPerfect } from "./perfect";
 import { metrics } from "./score";
 // JSON tuple/enum shapes are validated by the master-data tests before release.
 export const fish = fishData as unknown as Fish[];
@@ -30,6 +31,7 @@ export function drawCatch(
   spot: SpotId,
   rng = Math.random,
   excludedIds: readonly string[] = [],
+  perfectBonus = false,
 ): { catchRank: Rank | null; catch: FishCatch } {
   const m = metrics(s, duration);
   const special = s.correct + s.incorrect === 0 || m.accuracy < 10;
@@ -41,7 +43,8 @@ export function drawCatch(
     const weights = pool.map(
       (f) =>
         f.weight *
-        (1 + (rank - 1) * (f.rarity - 1) * config.catch.rarityBoostPerRank),
+        (1 + (rank - 1) * (f.rarity - 1) * config.catch.rarityBoostPerRank) *
+        (1 + (perfectBonus && isPerfect(s) ? (f.rarity - 1) * config.catch.perfectRarityBoostPerStar : 0)),
     );
     let target = rng() * weights.reduce((a, b) => a + b, 0);
     selected = pool[pool.length - 1];
